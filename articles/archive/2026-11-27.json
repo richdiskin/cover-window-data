@@ -4,7 +4,7 @@
   "theme": "mmqb",
   "theme_label": "Monday Morning Quarterback",
   "published_at": "2026-11-25T05:32:33Z",
-  "count": 26,
+  "count": 28,
   "lead_id": "fanatic_team-den",
   "articles": [
     {
@@ -2426,6 +2426,188 @@
         {
           "label": "ESPN game recap (AP): Ole Miss 41, Mississippi State 17 (Nov. 27, 2026)",
           "url": "https://www.espn.com/college-football/recap/_/gameId/401856762"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-west-virginia",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "west-virginia",
+      "team_ids": [
+        "west-virginia"
+      ],
+      "tab_id": "big12",
+      "game_id": "401856880",
+      "title": "West Virginia vs Utah: Mountaineers Never Quit in Salt Lake City, 28-52",
+      "byline": "Jolene Buckhannon, The West Virginia Fanatic",
+      "matchup": "Final: Utah Utes (12-0) 52, West Virginia Mountaineers (5-7) 28, Fri., Nov. 27, Rice-Eccles Stadium, Salt Lake City. Regular season complete",
+      "date": "2026-11-27",
+      "word_count": 313,
+      "text": "West Virginia lost 52-28 at unbeaten Utah on Friday night, and our year is done at 5-7, one win shy of a bowl. It was 52-7 in the third quarter in Salt Lake City. The Mountaineers scored the last 21 points anyway, because that's who we are.\n\nThe first half was a nightmare. Devon Dampier threw touchdowns of 12, 21 and 45 yards, and our 54-yard punt came right back 92 yards for a Utah touchdown. We had two field-goal chances in the first half and Jack Cassidy missed both. By halftime it was 38-7.\n\nScotty Fox Jr. never stopped swinging. He ran in from the 2 with 12 seconds left in the half for our first score. Then, after Utah went 75 yards on the first snap of the second half and added another touchdown, Fox went to work. He found Armoni Weaver-Bomar for a 33-yard touchdown late in the third and hit DJ Epps for a 40-yarder early in the fourth. Fox finished 15 of 27 for 253 yards and two touchdown throws, plus the rushing score.\n\nEpps had five catches for 97 yards. Martavious Boswell broke a 40-yard touchdown run with 1:53 left, and Ashton Woods intercepted a Utah throw. We ran for 191 yards to Utah's 111 and never lost the ball.\n\nKameron Reddic made eight tackles, and Geimere Latimer II made seven. Those guys kept playing in a game that was decided by halftime on the scoreboard but never in their hearts. Our 23 first downs say this offense had answers once it found its feet.\n\nFive wins, two in league play. That stings, and I won't pretend it doesn't. But a team that walks into a 12-0 building, gets punched in the mouth and wins the second half 21-14 is a team that will be heard from next fall. Take Me Home, Country Roads. Let's Go, Mountaineers.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "West Virginia lost 52-28 at unbeaten Utah on Friday night, and our year is done at 5-7, one win shy of a bowl. It was 52-7 in the third quarter in Salt Lake City. The Mountaineers scored the last 21 points anyway, because that's who we are."
+        },
+        {
+          "type": "paragraph",
+          "text": "The first half was a nightmare. Devon Dampier threw touchdowns of 12, 21 and 45 yards, and our 54-yard punt came right back 92 yards for a Utah touchdown. We had two field-goal chances in the first half and Jack Cassidy missed both. By halftime it was 38-7."
+        },
+        {
+          "type": "paragraph",
+          "text": "Scotty Fox Jr. never stopped swinging. He ran in from the 2 with 12 seconds left in the half for our first score. Then, after Utah went 75 yards on the first snap of the second half and added another touchdown, Fox went to work. He found Armoni Weaver-Bomar for a 33-yard touchdown late in the third and hit DJ Epps for a 40-yarder early in the fourth. Fox finished 15 of 27 for 253 yards and two touchdown throws, plus the rushing score."
+        },
+        {
+          "type": "paragraph",
+          "text": "Epps had five catches for 97 yards. Martavious Boswell broke a 40-yard touchdown run with 1:53 left, and Ashton Woods intercepted a Utah throw. We ran for 191 yards to Utah's 111 and never lost the ball."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kameron Reddic made eight tackles, and Geimere Latimer II made seven. Those guys kept playing in a game that was decided by halftime on the scoreboard but never in their hearts. Our 23 first downs say this offense had answers once it found its feet."
+        },
+        {
+          "type": "paragraph",
+          "text": "Five wins, two in league play. That stings, and I won't pretend it doesn't. But a team that walks into a 12-0 building, gets punched in the mouth and wins the second half 21-14 is a team that will be heard from next fall. Take Me Home, Country Roads. Let's Go, Mountaineers."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Utah beat West Virginia 52-28 on Friday, Nov. 27, at Rice-Eccles Stadium. The Mountaineers finish 5-7, 2-7 Big 12."
+        },
+        {
+          "type": "fact",
+          "text": "Scotty Fox Jr. threw for 253 yards and two touchdowns and ran for another score."
+        },
+        {
+          "type": "fact",
+          "text": "West Virginia scored the last 21 points and outrushed Utah 191 yards to 111."
+        },
+        {
+          "type": "jab",
+          "text": "Utah needed a 92-yard punt return to build its lead, and we won the second half."
+        },
+        {
+          "type": "fact",
+          "text": "Season complete at 5-7."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Utah 52, West Virginia 28 (Nov. 27, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856880"
+        },
+        {
+          "label": "ESPN play-by-play, West Virginia at Utah (Nov. 27, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856880"
+        },
+        {
+          "label": "ESPN game page, West Virginia at Utah (Nov. 27, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856880"
+        },
+        {
+          "label": "ESPN West Virginia Mountaineers 2026 schedule",
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/277"
+        },
+        {
+          "label": "Big 12 Conference: Texas Tech secures berth in Edward Jones Big 12 Football Championship; will face Utah (Nov. 26, 2026)",
+          "url": "https://big12sports.com/news/2026/11/27/football-texas-tech-secures-berth-in-edward-jones-big-12-championship-will-face-utah.aspx"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-utah",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "utah",
+      "team_ids": [
+        "utah"
+      ],
+      "tab_id": "big12",
+      "game_id": "401856880",
+      "title": "Utah vs West Virginia: Dampier's Five Scores Seal a Perfect 12-0, 52-28",
+      "byline": "Aspen Mortensen, The Utah Fanatic",
+      "matchup": "Final: Utah Utes (12-0) 52, West Virginia Mountaineers (5-7) 28, Fri., Nov. 27, Rice-Eccles Stadium, Salt Lake City. Next: vs Texas Tech, Fri., Dec. 4, 8:00 PM ET, AT&T Stadium, Arlington",
+      "date": "2026-11-27",
+      "word_count": 312,
+      "text": "Twelve and oh. Read it twice, Utes fans. Utah beat West Virginia 52-28 at Rice-Eccles Stadium on Friday night, finished the regular season unbeaten, and now we head to Arlington to play Texas Tech for the Big 12 title.\n\nDevon Dampier was unstoppable. He completed 17 of 21 throws for 393 yards and five touchdowns, and most of them came before the Mountaineers knew what hit them. Wayshawn Parker caught the first one from 12 yards out. Braden Pegan took the next from 21. Kyri Shoels went 45 for another. Pegan caught a 75-yarder on the very first snap of the second half, and Larry Simmons hauled in an 8-yarder to make it 52-7 midway through the third quarter. Pegan finished with 134 yards on five catches.\n\nThen there was Creed Whittemore. West Virginia boomed a 54-yard punt early in the second quarter, and Whittemore brought it back 92 yards for a touchdown, and the rout was on. Daniel Bray added a 14-yard touchdown run, Dillon Curtis drilled a 45-yard field goal and made all seven extra points, and we led 38-7 at halftime.\n\nWe racked up 531 yards and averaged 13.5 yards a throw. Johnathan Hall and Nate Ritchie each made eight tackles, and two missed West Virginia field goals kept the Mountaineers off the board until 12 seconds before the break.\n\nFine, the Mountaineers piled up three touchdowns after we went up 52-7, and the coaches will have plenty to say about that on the film. Scotty Fox Jr. and DJ Epps made some plays against us late. We'll need a sharper fourth quarter in Arlington.\n\nBut we're 12-0, 9-0 in the Big 12, and Texas Tech is waiting at AT&T Stadium on Friday, Dec. 4, at 8:00 PM ET. The Red Raiders scored 41 straight on Thanksgiving night. We scored 52 on Black Friday. Bring it on. Go Utes.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Twelve and oh. Read it twice, Utes fans. Utah beat West Virginia 52-28 at Rice-Eccles Stadium on Friday night, finished the regular season unbeaten, and now we head to Arlington to play Texas Tech for the Big 12 title."
+        },
+        {
+          "type": "paragraph",
+          "text": "Devon Dampier was unstoppable. He completed 17 of 21 throws for 393 yards and five touchdowns, and most of them came before the Mountaineers knew what hit them. Wayshawn Parker caught the first one from 12 yards out. Braden Pegan took the next from 21. Kyri Shoels went 45 for another. Pegan caught a 75-yarder on the very first snap of the second half, and Larry Simmons hauled in an 8-yarder to make it 52-7 midway through the third quarter. Pegan finished with 134 yards on five catches."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then there was Creed Whittemore. West Virginia boomed a 54-yard punt early in the second quarter, and Whittemore brought it back 92 yards for a touchdown, and the rout was on. Daniel Bray added a 14-yard touchdown run, Dillon Curtis drilled a 45-yard field goal and made all seven extra points, and we led 38-7 at halftime."
+        },
+        {
+          "type": "paragraph",
+          "text": "We racked up 531 yards and averaged 13.5 yards a throw. Johnathan Hall and Nate Ritchie each made eight tackles, and two missed West Virginia field goals kept the Mountaineers off the board until 12 seconds before the break."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fine, the Mountaineers piled up three touchdowns after we went up 52-7, and the coaches will have plenty to say about that on the film. Scotty Fox Jr. and DJ Epps made some plays against us late. We'll need a sharper fourth quarter in Arlington."
+        },
+        {
+          "type": "paragraph",
+          "text": "But we're 12-0, 9-0 in the Big 12, and Texas Tech is waiting at AT&T Stadium on Friday, Dec. 4, at 8:00 PM ET. The Red Raiders scored 41 straight on Thanksgiving night. We scored 52 on Black Friday. Bring it on. Go Utes."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Utah beat West Virginia 52-28 on Friday, Nov. 27, at Rice-Eccles Stadium to finish the regular season 12-0, 9-0 Big 12."
+        },
+        {
+          "type": "fact",
+          "text": "Devon Dampier completed 17 of 21 throws for 393 yards and five touchdowns."
+        },
+        {
+          "type": "fact",
+          "text": "Creed Whittemore returned a punt 92 yards for a touchdown, and Braden Pegan caught two scores for 134 yards."
+        },
+        {
+          "type": "jab",
+          "text": "West Virginia's offense found the end zone once before we led 52-7."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs Texas Tech, Big 12 Championship, Fri., Dec. 4, 8:00 PM ET, AT&T Stadium, Arlington."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Utah 52, West Virginia 28 (Nov. 27, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856880"
+        },
+        {
+          "label": "ESPN play-by-play, West Virginia at Utah (Nov. 27, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856880"
+        },
+        {
+          "label": "ESPN game page, West Virginia at Utah (Nov. 27, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856880"
+        },
+        {
+          "label": "ESPN Utah Utes 2026 schedule",
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/254"
+        },
+        {
+          "label": "Big 12 Conference: Texas Tech secures berth in Edward Jones Big 12 Football Championship; will face Utah (Nov. 26, 2026)",
+          "url": "https://big12sports.com/news/2026/11/27/football-texas-tech-secures-berth-in-edward-jones-big-12-championship-will-face-utah.aspx"
         }
       ],
       "sources_display": "button",
