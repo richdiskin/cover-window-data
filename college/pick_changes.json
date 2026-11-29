@@ -7486,5 +7486,57 @@
    "argument_quote": null
   },
   "status": "final"
+ },
+ {
+  "game_id": "401864547",
+  "league": "college",
+  "handicapper": "Next Man Up",
+  "market": "side",
+  "original": {
+   "pick": "Hawai'i Rainbow Warriors −13.5",
+   "line": -13.5,
+   "made_at": "2026-11-23T18:00:17Z"
+  },
+  "final": {
+   "pick": "Sacramento State Hornets +13.5",
+   "line": 13.5
+  },
+  "changed_at": "2026-11-29T01:26:00Z",
+  "kickoff": "2026-11-29T04:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Game-day personnel rebuild, not a line move: DraftKings is unchanged at Hawai'i −13.5 / 39.5 as of the 8:26 PM ET check Saturday Nov 28. With Micah Alejado out and Bjorn Jurgensen making his first start (8 of 15 for 46 yards in relief at Nevada), Next Man Up's projection is Hawai'i Rainbow Warriors 23, Sacramento State Hornets 13, so the card turns from Hawai'i Rainbow Warriors −13.5 to Sacramento State Hornets +13.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Sacramento State at Hawai'i: https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401864547 (checked Nov 28, 2026, 8:26 PM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401864547",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401864547",
+  "league": "college",
+  "handicapper": "Next Man Up",
+  "market": "total",
+  "original": {
+   "pick": "Over 39.5",
+   "line": 39.5,
+   "made_at": "2026-11-23T18:00:17Z"
+  },
+  "final": {
+   "pick": "Under 39.5",
+   "line": 39.5
+  },
+  "changed_at": "2026-11-29T01:26:00Z",
+  "kickoff": "2026-11-29T04:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Game-day personnel rebuild, not a line move: DraftKings is unchanged at Hawai'i −13.5 / 39.5 as of the 8:26 PM ET check Saturday Nov 28. With Micah Alejado out and Bjorn Jurgensen making his first start (8 of 15 for 46 yards in relief at Nevada), Next Man Up's projection is Hawai'i Rainbow Warriors 23, Sacramento State Hornets 13, so the card turns from Over 39.5 to Under 39.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Sacramento State at Hawai'i: https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401864547 (checked Nov 28, 2026, 8:26 PM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401864547",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
  }
 ]
