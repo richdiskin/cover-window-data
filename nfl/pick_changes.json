@@ -544,5 +544,83 @@
    "argument_quote": null
   },
   "status": "final"
+ },
+ {
+  "game_id": "401873093",
+  "league": "nfl",
+  "handicapper": "Follow The Money",
+  "market": "side",
+  "original": {
+   "pick": "No pick",
+   "line": -1.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "New England Patriots −3",
+   "line": -3.0
+  },
+  "changed_at": "2026-11-29T11:58:26Z",
+  "kickoff": "2026-11-29T21:05Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Consensus spread opened New England Patriots +1.5 (Nov 25, 3:32 PM ET) and is −3 now, a 4.5-point move. The side pick quotes the consensus spread now (New England Patriots −3). Consensus total opened 35.5 (Nov 24, 4:27 AM ET) and is 35.5 now. Follow The Money has no total pick. So Follow The Money turns the card from no pick into New England Patriots −3 (Sunday morning check, Nov 29, 6:58 AM ET).",
+   "source": "Action Network consensus line history, New England Patriots at Los Angeles Chargers (book 15): https://api.actionnetwork.com/web/v2/markets/event/291006/history?bookIds=15 (checked Nov 29, 6:58 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/291006/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873093",
+  "league": "nfl",
+  "handicapper": "In The Trenches",
+  "market": "side",
+  "original": {
+   "pick": "New England Patriots +1.5",
+   "line": 1.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Los Angeles Chargers +3",
+   "line": 3.0
+  },
+  "changed_at": "2026-11-29T11:58:26Z",
+  "kickoff": "2026-11-29T21:05Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for New England Patriots at Los Angeles Chargers moved from Los Angeles Chargers −1.5 / 35.5 to New England Patriots −3 / 35.5 by the Nov 29, 6:58 AM ET check; In The Trenches's unchanged projection (Los Angeles Chargers 21, New England Patriots 23 (Total 44)) no longer sits on the side it had, so the game-day rerun turns the card from New England Patriots +1.5 into Los Angeles Chargers +3.",
+   "source": "ESPN game summary pickcenter (DraftKings), New England Patriots at Los Angeles Chargers: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873093 (checked Nov 29, 6:58 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873093",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873093",
+  "league": "nfl",
+  "handicapper": "Writer",
+  "market": "total",
+  "original": {
+   "pick": "Over 35.5",
+   "line": 35.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Under 35.5",
+   "line": 35.5
+  },
+  "changed_at": "2026-11-29T11:58:26Z",
+  "kickoff": "2026-11-29T21:05Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Game-day personnel rebuild, not a line move: DraftKings is New England Patriots −3 / 35.5 as of the Nov 29, 6:58 AM ET check (the card was written against Los Angeles Chargers −1.5 / 35.5). Patriots QB Drake Maye (fibula) and Chargers QB Justin Herbert (concussion) are out, so Tommy DeVito and DJ Uiagalelei (first NFL start) play (NFL.com Week 12 report; ESPN, CBS Sports, AP Nov 27); NE WRs A.J. Brown and Romeo Doubs are out (NFL.com); the Chargers scored 168 points in ten games with Herbert (ESPN team schedule). Low confidence: the side clears by 1 and the total by 1.5. The Writer projection is now Los Angeles Chargers 15, New England Patriots 19, which turns the Writer pick from Over 35.5 to Under 35.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), New England Patriots at Los Angeles Chargers: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873093 (checked Nov 29, 6:58 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873093",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
  }
 ]

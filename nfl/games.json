@@ -3545,13 +3545,13 @@
               "team": "New England Patriots",
               "label": "Share as a Patriots fan",
               "image_url": "https://raw.githubusercontent.com/richdiskin/tcw-share/main/x/v5/new-england-patriots-at-los-angeles-chargers__gambler__new-england-patriots.png",
-              "caption": "Our final: Patriots 24, Chargers 21. Wes Chandler and Charlie Joiner are not walking through that door; Los Angeles Chargers retired Joiner's No. 18: https://www.thecoverwindow.com/nfl/gambler/new-england-patriots-at-los-angeles-chargers"
+              "caption": "Our final: Patriots 19, Chargers 15. Wes Chandler and Charlie Joiner are not walking through that door; Los Angeles Chargers retired Joiner's No. 18: https://www.thecoverwindow.com/nfl/gambler/new-england-patriots-at-los-angeles-chargers"
             },
             {
               "team": "Los Angeles Chargers",
               "label": "Share as a Chargers fan",
               "image_url": "https://raw.githubusercontent.com/richdiskin/tcw-share/main/x/v5/new-england-patriots-at-los-angeles-chargers__gambler__los-angeles-chargers.png",
-              "caption": "Our final: Patriots 24, Chargers 21. Troy Brown and Stanley Morgan are not walking through that door; Brown won three Super Bowl rings: https://www.thecoverwindow.com/nfl/gambler/new-england-patriots-at-los-angeles-chargers"
+              "caption": "Our final: Patriots 19, Chargers 15. Troy Brown and Stanley Morgan are not walking through that door; Brown won three Super Bowl rings: https://www.thecoverwindow.com/nfl/gambler/new-england-patriots-at-los-angeles-chargers"
             }
           ]
         }
@@ -3594,40 +3594,162 @@
         "source": "Action Network consensus (book_id 15 \"Consensus\"; open = book_id 30 \"Open\")",
         "source_url": "https://www.actionnetwork.com/nfl/odds",
         "api": "https://api.actionnetwork.com/web/v2/scoreboard/nfl?bookIds=15,30",
-        "fetched_at_utc": "2026-11-24T14:56:03Z",
+        "fetched_at_utc": "2026-11-29T11:58:12Z",
         "action_network_game_id": 291006,
-        "home_line": -1.5,
+        "home_line": 3,
         "total": 35.5,
         "open_home_line": -1.5,
         "open_total": 45.5,
-        "spread_display": "Los Angeles Chargers −1.5",
+        "spread_display": "Los Angeles Chargers +3",
         "open_timestamp": ""
       },
       "injuries": {
-        "source": "NFL.com official injury report, https://www.nfl.com/injuries/league/2026/reg12 (not out yet; checked Nov 24, 9:56 AM ET)",
-        "fetched_at_utc": "2026-11-24T14:56:17Z",
-        "away": null,
-        "home": null
+        "source": "NFL.com official injury report, https://www.nfl.com/injuries/league/2026/reg12, and ESPN game summary injuries, event 401873093 (checked Nov 29, 6:29 AM ET). Key players only. Quarterbacks: Tommy DeVito starts for the Patriots and DJ Uiagalelei for the Chargers, with Jake Browning as his backup (ESPN, Nov 27; CBS Sports/AP, Nov 27).",
+        "fetched_at_utc": "2026-11-29T11:29:00Z",
+        "away": [
+          {
+            "team": "NE",
+            "player": "Drake Maye",
+            "position": "QB",
+            "injury": "Fibula",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Out"
+          },
+          {
+            "team": "NE",
+            "player": "A.J. Brown",
+            "position": "WR",
+            "injury": "Hamstring",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Out"
+          },
+          {
+            "team": "NE",
+            "player": "Romeo Doubs",
+            "position": "WR",
+            "injury": "Shoulder",
+            "practice_status": "Limited Participation in Practice",
+            "game_status": "Out"
+          },
+          {
+            "team": "NE",
+            "player": "Carlton Davis III",
+            "position": "CB",
+            "injury": "Knee",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Out"
+          },
+          {
+            "team": "NE",
+            "player": "Walter Rouse",
+            "position": "T",
+            "injury": "Concussion",
+            "practice_status": "Full Participation in Practice",
+            "game_status": "Questionable"
+          },
+          {
+            "team": "NE",
+            "player": "Alijah Vera-Tucker",
+            "position": "G",
+            "injury": "Hamstring",
+            "practice_status": "Limited Participation in Practice",
+            "game_status": "Questionable"
+          },
+          {
+            "team": "NE",
+            "player": "Christian Barmore",
+            "position": "DT",
+            "injury": "Knee",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Questionable"
+          }
+        ],
+        "home": [
+          {
+            "team": "LAC",
+            "player": "Justin Herbert",
+            "position": "QB",
+            "injury": "Concussion",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Out"
+          },
+          {
+            "team": "LAC",
+            "player": "Keaton Mitchell",
+            "position": "RB",
+            "injury": "Knee",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Out"
+          },
+          {
+            "team": "LAC",
+            "player": "Daiyan Henley",
+            "position": "LB",
+            "injury": "Knee",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Out"
+          },
+          {
+            "team": "LAC",
+            "player": "Brenen Thompson",
+            "position": "WR",
+            "injury": "Hamstring",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Doubtful"
+          },
+          {
+            "team": "LAC",
+            "player": "Akheem Mesidor",
+            "position": "DE",
+            "injury": "Ankle",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Doubtful"
+          },
+          {
+            "team": "LAC",
+            "player": "David Njoku",
+            "position": "TE",
+            "injury": "Shoulder",
+            "practice_status": "Limited Participation in Practice",
+            "game_status": "Questionable"
+          },
+          {
+            "team": "LAC",
+            "player": "Tarheeb Still",
+            "position": "CB",
+            "injury": "Ankle",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Questionable"
+          },
+          {
+            "team": "LAC",
+            "player": "Tuli Tuipulotu",
+            "position": "DE",
+            "injury": "Ankle",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Questionable"
+          }
+        ]
       },
       "schedule_source": "ESPN public scoreboard https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261129",
-      "spread": "New England Patriots +1.5",
-      "story_text": "Patriots 24, Chargers 21. Patriots cover the 1.5. Over 35.5. The Formula projects New England by 3.8 against a 1.5-point line.",
+      "spread": "New England Patriots −3",
+      "story_text": "Patriots 19, Chargers 15. Patriots cover the 3. Under 35.5. The Formula projects New England by 4 against a 3-point line.",
       "why_this_score": "",
       "betting_text": "",
-      "total_pick": "Over",
+      "total_pick": "Under",
       "total_reason_public": "",
       "line_used": {
-        "home_line": -1.5,
+        "home_line": 3,
         "total": 35.5,
-        "source": "Consensus line as of Nov 24, 9:56 AM ET",
-        "as_of_utc": "2026-11-24T14:56:03Z"
+        "source": "ESPN game summary pickcenter (DraftKings), as of Nov 29, 6:58 AM ET",
+        "as_of_utc": "2026-11-29T11:58:12Z"
       },
       "total_line": 35.5,
       "prediction": {
-        "away_score": 24,
-        "home_score": 21,
+        "away_score": 19,
+        "home_score": 15,
         "winner": "New England Patriots",
-        "covers": "New England Patriots +1.5"
+        "covers": "New England Patriots −3"
       },
       "handicappers": [
         {
@@ -3638,7 +3760,7 @@
         },
         {
           "id": "H2",
-          "public_case": "Projected points: Los Angeles Chargers 20.9, New England Patriots 24. Availability: expected starting quarterbacks Justin Herbert (LAC) and Drake Maye (NE). NFL.com official Week 12 injury report (checked Nov 24, 9:56 AM ET): not out yet, so no quarterback is ruled out.",
+          "public_case": "Projected points: Los Angeles Chargers 18.9, New England Patriots 22. Availability: expected starting quarterbacks DJ Uiagalelei (LAC) and Tommy DeVito (NE). NFL.com official Week 12 injury report (checked Nov 29, 6:58 AM ET): Justin Herbert (concussion) and Drake Maye (fibula) are out. DJ Uiagalelei is not LAC’s main starter this season (Justin Herbert). Tommy DeVito is not NE’s main starter this season (Drake Maye). Unrounded: New England Patriots by 3.1, total 40.9; shown as the nearest whole-number score that is not a tie and not on the spread or total.",
           "market": "spread",
           "best_bet": false
         },
@@ -3650,7 +3772,7 @@
         },
         {
           "id": "H4",
-          "public_case": "No consensus spread posted since Nov 24, 12:15 AM ET, so no line move is measured. Total opened 35.5 (Nov 24, 4:27 AM ET) and is 35.5 now, a 0-point move. The bets-versus-money split is not published free, so it is not included.",
+          "public_case": "Consensus spread opened New England Patriots +1.5 (Nov 25, 3:32 PM ET) and is −3 now, a 4.5-point move. The side pick quotes the consensus spread now (New England Patriots −3). Consensus total opened 35.5 (Nov 24, 4:27 AM ET) and is 35.5 now. Follow The Money has no total pick. Lines are the Action Network consensus as of Nov 29, 6:58 AM ET; the open is the first consensus line posted at or after Nov 24, 12:15 AM ET. The bets-versus-money split is not published free, so it is not included.",
           "market": "spread",
           "best_bet": false
         },
@@ -3667,10 +3789,10 @@
       },
       "sourced_reasons": [
         "Schedule, venue, TV: ESPN scoreboard, as of Nov 24, 9:56 AM ET; kickoff also matches Action Network's listed start time.",
-        "Lines: Action Network consensus line as of Nov 24, 9:56 AM ET.",
+        "Lines: ESPN game summary pickcenter (DraftKings) as of Nov 29, 6:58 AM ET; Follow The Money uses the Action Network consensus line history.",
         "The Formula ratings: nflverse play-by-play as of Nov 24, 9:56 AM ET, Weeks 1–11 finals.",
         "The Formula total: nflverse game results, 2026 Weeks 1–11 finals.",
-        "Injuries: NFL.com official Week 12 injury report not out yet (checked Nov 24, 9:56 AM ET); Next Man Up uses each team’s last starter.",
+        "Injuries: NFL.com official Week 12 injury report (https://www.nfl.com/injuries/league/2026/reg12) and ESPN team injury updates, checked Nov 29, 6:29 AM ET; key players are noted in the Sunday morning update.",
         "Follow The Money: move from the first consensus line at or after Nov 24, 12:15 AM ET (Action Network line history).",
         "Records and points: ESPN team pages, as of Nov 24, 9:56 AM ET.",
         "Next Man Up: 2026 game scores (nflverse game results); expected starting quarterbacks from nflverse play-by-play, the NFL.com Week 12 injury report and team announcements.",
@@ -3682,84 +3804,84 @@
       "writer_total": {
         "label": "",
         "source": "Cover Writer",
-        "projected_total": 45,
+        "projected_total": 34,
         "market_total": 35.5,
-        "pick": "Over",
-        "text": "Over 35.5"
+        "pick": "Under",
+        "text": "Under 35.5"
       },
       "display": {
         "writer": {
-          "score_line": "Projected: Los Angeles Chargers 21, New England Patriots 24 (Total 45)",
-          "side": "New England Patriots +1.5",
-          "ou": "Over 35.5",
+          "score_line": "Projected: Los Angeles Chargers 15, New England Patriots 19 (Total 34)",
+          "side": "New England Patriots −3",
+          "ou": "Under 35.5",
           "label": ""
         },
         "handicappers": [
           {
             "name": "The Formula",
-            "side_line": "Side: New England Patriots +1.5 · Likes this side",
+            "side_line": "Side: New England Patriots −3",
             "ou_line": "O/U: Over 35.5 · Likes this total",
-            "score_line": "Projected: Los Angeles Chargers 21, New England Patriots 24 (Total 45)",
-            "basis_line": "Net ratings Los Angeles Chargers −8.3, New England Patriots −2.8 (nflverse play-by-play, Nov 24, 2026)",
+            "score_line": "Projected: Los Angeles Chargers 20, New England Patriots 24 (Total 44)",
+            "basis_line": "Net ratings Los Angeles Chargers −8.3, New England Patriots −2.8 (nflverse play-by-play, Nov 24, 2026). Unrounded: New England Patriots by 3.8, total 44.9; shown as the nearest whole-number score that is not a tie and not on the spread or total.",
             "independent": true,
-            "distance_from_spread": 4.5,
-            "distance_from_total": 9.5
+            "distance_from_spread": 1,
+            "distance_from_total": 8.5
           },
           {
             "name": "Next Man Up",
-            "side_line": "Side: New England Patriots +1.5 · Likes this side",
+            "side_line": "Side: New England Patriots −3",
             "ou_line": "O/U: Over 35.5 · Likes this total",
-            "score_line": "Projected: Los Angeles Chargers 21, New England Patriots 24 (Total 45)",
-            "basis_line": "Projected points: Los Angeles Chargers 20.9, New England Patriots 24. Availability: expected starting quarterbacks Justin Herbert (LAC) and Drake Maye (NE). NFL.com official Week 12 injury report (checked Nov 24, 9:56 AM ET): not out yet, so no quarterback is ruled out.",
+            "score_line": "Projected: Los Angeles Chargers 18, New England Patriots 22 (Total 40)",
+            "basis_line": "Projected points: Los Angeles Chargers 18.9, New England Patriots 22. Availability: expected starting quarterbacks DJ Uiagalelei (LAC) and Tommy DeVito (NE). NFL.com official Week 12 injury report (checked Nov 29, 6:58 AM ET): Justin Herbert (concussion) and Drake Maye (fibula) are out. DJ Uiagalelei is not LAC’s main starter this season (Justin Herbert). Tommy DeVito is not NE’s main starter this season (Drake Maye). Unrounded: New England Patriots by 3.1, total 40.9; shown as the nearest whole-number score that is not a tie and not on the spread or total.",
             "independent": true,
-            "distance_from_spread": 4.5,
-            "distance_from_total": 9.5
+            "distance_from_spread": 1,
+            "distance_from_total": 4.5
           },
           {
             "name": "Letdown Watch",
-            "side_line": "Side: New England Patriots +1.5 · Likes this side",
+            "side_line": "Side: New England Patriots −3 · Likes this side",
             "ou_line": "O/U: Over 35.5 · Likes this total",
             "score_line": "Projected: Los Angeles Chargers 20, New England Patriots 26 (Total 46)",
             "basis_line": "Rest and travel: New England Patriots: coming off a bye, travels 2589 miles, last game was also away from home; Los Angeles Chargers: 7 days since its last game, plays at home. Projected: Patriots by 6.7, total 45.8.",
             "independent": true,
-            "distance_from_spread": 7.5,
+            "distance_from_spread": 3,
             "distance_from_total": 10.5
           },
           {
             "name": "Follow The Money",
-            "side_line": "Side: no pick (no line move measured)",
+            "side_line": "Side: New England Patriots −3 · Likes this side",
             "ou_line": "O/U: no pick (not enough total movement)",
             "score_line": "No score of its own — reads the market (see the market line).",
-            "basis_line": "No consensus spread posted since Nov 24, 12:15 AM ET, so no line move is measured. Total opened 35.5 (Nov 24, 4:27 AM ET) and is 35.5 now, a 0-point move. The bets-versus-money split is not published free, so it is not included.",
+            "basis_line": "Consensus spread opened New England Patriots +1.5 (Nov 25, 3:32 PM ET) and is −3 now, a 4.5-point move. The side pick quotes the consensus spread now (New England Patriots −3). Consensus total opened 35.5 (Nov 24, 4:27 AM ET) and is 35.5 now. Follow The Money has no total pick. Lines are the Action Network consensus as of Nov 29, 6:58 AM ET; the open is the first consensus line posted at or after Nov 24, 12:15 AM ET. The bets-versus-money split is not published free, so it is not included.",
             "independent": false,
-            "distance_from_spread": 0.5,
-            "distance_from_total": 0.5
+            "distance_from_spread": 4.5,
+            "distance_from_total": 0.0
           },
           {
             "name": "In The Trenches",
-            "side_line": "Side: New England Patriots +1.5 · Likes this side",
+            "side_line": "Side: Los Angeles Chargers +3",
             "ou_line": "O/U: Over 35.5 · Likes this total",
             "score_line": "Projected: Los Angeles Chargers 21, New England Patriots 23 (Total 44)",
             "basis_line": "Line-of-scrimmage matchup (nflverse play-by-play through Week 11). Projected points: Los Angeles Chargers 20.6, New England Patriots 23.4.",
             "independent": true,
-            "distance_from_spread": 3.5,
+            "distance_from_spread": 1,
             "distance_from_total": 8.5
           }
         ],
         "best_bets": [],
-        "story_text": "My Patriots vs Chargers prediction is a New England road win against a Los Angeles team that hasn't won at home all year. Patriots +1.5 gets my spread pick, a low 35.5 sends my over/under call to the Over, and I've got it Patriots 24, Chargers 21.\n\nThe Hollywood Christmas Parade fills Hollywood Boulevard on Sunday, and Benny Ishikawa will spend the afternoon at SoFi hoping the Chargers give Los Angeles something else to celebrate. His team is 1-9 and 0-5 at home.\n\nThe Formula: Net ratings Los Angeles Chargers −8.3, New England Patriots −2.8 (nflverse play-by-play, Nov 24, 2026).\n\nNew England is 5-5 and comes off a bye after losses to Green Bay and to Detroit in Munich. Drake Maye has 18 touchdown throws against 11 interceptions, but he is listed out with a fractured right fibula from the Munich loss, according to the latest injury listings, and Tommy DeVito also played quarterback in that game. Elijah Ponder has 7.5 sacks. The Patriots are 5-1 against AFC teams, and the long cross-country trip is softened by two weeks to prepare. New England scored 45 points against Las Vegas in a 45-17 win in Week 5.\n\nThe Chargers have scored only 168 points in ten games. Justin Herbert has eight touchdown throws and 11 interceptions and is listed questionable after entering the concussion protocol, according to the latest injury listings. Omarion Hampton has 563 rushing yards. Los Angeles has lost close games, 27-24 to the Jets last Sunday, and it has been blown out, 44-22 by Houston at home.\n\nThe room is unanimous. The Formula has Chargers 21, Patriots 24. Next Man Up has Chargers 21, Patriots 24. Letdown Watch has Chargers 20, Patriots 26. In The Trenches has Chargers 21, Patriots 23. All four take the Patriots +1.5 and Over 35.5. Follow The Money offers no pick this week.\n\nThe total is the number that jumps out. At 35.5, it is low for these two teams, and both quarterback situations explain why. Eight of the Chargers' ten games and eight of New England's ten finished with more than 35.5 points. The Chargers' defense has allowed 266 points, and the Patriots have scored 221. The forecast is 72 degrees, and SoFi has a roof.\n\nPatriots 24, Chargers 21 adds up to 45, which clears 35.5 by nine and a half, and a three-point New England win is a point and a half more than the spread needs. If New England's offense looks like it did against Las Vegas, this could get away from Los Angeles early. If New England's offense stalls instead, a three-point game is still the most likely finish.\n\nColleen Sheehan gets the road win and a late drive back to Hollywood through parade closures. Benny gets one more Sunday of waiting for the home win that hasn't come.\n\nPatriots 24, Chargers 21. Patriots cover the 1.5. Over 35.5.",
-        "fanatic_score_line": "Projected: Los Angeles Chargers 21, New England Patriots 24",
+        "story_text": "My Patriots vs Chargers prediction is a New England road win against a Los Angeles team that hasn't won at home all year. Patriots −3 gets my spread pick, Under 35.5 is my over/under call even at a number this low, and I've got it Patriots 19, Chargers 15.\n\nThe Hollywood Christmas Parade fills Hollywood Boulevard on Sunday, and Benny Ishikawa will spend the afternoon at SoFi hoping the Chargers give Los Angeles something else to celebrate. His team is 1-9 and 0-5 at home.\n\nThe Formula: Net ratings Los Angeles Chargers −8.3, New England Patriots −2.8 (nflverse play-by-play, Nov 24, 2026).\n\nNew England is 5-5 and comes off a bye after losses to Green Bay and to Detroit in Munich. Drake Maye has 18 touchdown throws against 11 interceptions, but he is out with a fractured right fibula, and Tommy DeVito starts after going 12 of 24 for 81 yards in relief against Detroit (CBS Sports and AP, Nov 27). New England scored 45 points against Las Vegas in a 45-17 win in Week 5.\n\nThe Chargers have scored only 168 points in ten games. Justin Herbert has eight touchdown throws and 11 interceptions but he is out in the concussion protocol, and DJ Uiagalelei makes his first NFL start (ESPN, Nov 27). Omarion Hampton has 563 rushing yards. Los Angeles has lost close games, 27-24 to the Jets last Sunday, and it has been blown out, 44-22 by Houston at home.\n\nSunday morning update: as of Nov 29, 6:58 AM ET, DraftKings has Patriots −3, total 35.5. This preview was written against Chargers −1.5, total 35.5, so the spread moved from Chargers −1.5 to Patriots −3 and the total is unchanged. We stay on Patriots −3 with Patriots 19, Chargers 15, because Patriots by 4 is more than the 3. The final moves from Patriots 24, Chargers 21 to Patriots 19, Chargers 15 because both starting quarterbacks are out and New England is without receivers A.J. Brown and Romeo Doubs. We now take the Under 35.5 instead of the Over 35.5: the new final adds up to 34, under 35.5. Official statuses (NFL.com Week 12 report, ESPN team updates, checked Nov 29, 6:58 AM ET): Patriots quarterback Drake Maye (fibula), receivers A.J. Brown (hamstring) and Romeo Doubs (shoulder) and cornerback Carlton Davis III (knee) are out, and defensive tackle Christian Barmore (knee) is questionable. Chargers quarterback Justin Herbert (concussion), running back Keaton Mitchell (knee) and linebacker Daiyan Henley (knee) are out, receiver Brenen Thompson (hamstring) and defensive end Akheem Mesidor (ankle) are doubtful, and tight end David Njoku (shoulder) and defensive end Tuli Tuipulotu (ankle) are questionable. Tommy DeVito starts for New England and DJ Uiagalelei for Los Angeles (ESPN, CBS Sports and AP, Nov 27).\n\nFollow The Money, which follows the Action Network consensus: the consensus spread opened Chargers −1.5 and is Patriots −3 now, and the consensus total has not moved from 35.5, so it takes Patriots −3 and has no total pick (no move of a full point). The Formula: Patriots 24, Chargers 20 on net ratings. It stays on Patriots −3 (Patriots by 4 clears the 3) and stays on the Over, now 35.5 (44 points). Next Man Up: Patriots 22, Chargers 18 on who's playing. It stays on Patriots −3 (Patriots by 4 clears the 3) and stays on the Over, now 35.5 (40 points). Letdown Watch: Patriots 26, Chargers 20 on rest and travel. It stays on Patriots −3 (Patriots by 6 clears the 3) and stays on the Over, now 35.5 (46 points). In The Trenches: Patriots 23, Chargers 21 on the line of scrimmage. It moves from Patriots +1.5 to Chargers +3 (Patriots by 2 stays inside the 3) and stays on the Over, now 35.5 (44 points).\n\nThe total is the number that jumps out. At 35.5, it is low for these two teams, and both quarterback situations explain why. Eight of the Chargers' ten games and eight of New England's ten finished with more than 35.5 points, but those games had Maye and Herbert. Sunday has DeVito, a first-time starter and a New England team without receivers A.J. Brown and Romeo Doubs. The risk to the Under is a Chargers defense that has allowed 266 points and is without linebacker Daiyan Henley. SoFi has a roof.\n\nPatriots 19, Chargers 15 adds up to 34, a point and a half under 35.5, and a four-point New England win clears the 3 by a point. With two backup quarterbacks, this is a low-confidence call on both.\n\nColleen Sheehan gets the road win and a late drive back to Hollywood through parade closures. Benny gets one more Sunday of waiting for the home win that hasn't come.\n\nPatriots 19, Chargers 15. Patriots cover the 3. Under 35.5.",
+        "fanatic_score_line": "Projected: Los Angeles Chargers 15, New England Patriots 19",
         "market": {
-          "score_line": "Market: Los Angeles Chargers 19, New England Patriots 17 (Total 36)",
-          "spread": "Los Angeles Chargers −1.5",
+          "score_line": "Market: Los Angeles Chargers 16, New England Patriots 19 (Total 35)",
+          "spread": "New England Patriots −3",
           "total": "35.5",
-          "source": "Consensus line as of Nov 24, 9:56 AM ET",
+          "source": "ESPN game summary pickcenter (DraftKings), as of Nov 29, 6:58 AM ET",
           "note": "The market’s own numbers, shown for comparison only."
         }
       },
-      "gambler_story": "My Patriots vs Chargers prediction is a New England road win against a Los Angeles team that hasn't won at home all year. Patriots +1.5 gets my spread pick, a low 35.5 sends my over/under call to the Over, and I've got it Patriots 24, Chargers 21.\n\nThe Hollywood Christmas Parade fills Hollywood Boulevard on Sunday, and Benny Ishikawa will spend the afternoon at SoFi hoping the Chargers give Los Angeles something else to celebrate. His team is 1-9 and 0-5 at home.\n\nThe Formula: Net ratings Los Angeles Chargers −8.3, New England Patriots −2.8 (nflverse play-by-play, Nov 24, 2026).\n\nNew England is 5-5 and comes off a bye after losses to Green Bay and to Detroit in Munich. Drake Maye has 18 touchdown throws against 11 interceptions, but he is listed out with a fractured right fibula from the Munich loss, according to the latest injury listings, and Tommy DeVito also played quarterback in that game. Elijah Ponder has 7.5 sacks. The Patriots are 5-1 against AFC teams, and the long cross-country trip is softened by two weeks to prepare. New England scored 45 points against Las Vegas in a 45-17 win in Week 5.\n\nThe Chargers have scored only 168 points in ten games. Justin Herbert has eight touchdown throws and 11 interceptions and is listed questionable after entering the concussion protocol, according to the latest injury listings. Omarion Hampton has 563 rushing yards. Los Angeles has lost close games, 27-24 to the Jets last Sunday, and it has been blown out, 44-22 by Houston at home.\n\nThe room is unanimous. The Formula has Chargers 21, Patriots 24. Next Man Up has Chargers 21, Patriots 24. Letdown Watch has Chargers 20, Patriots 26. In The Trenches has Chargers 21, Patriots 23. All four take the Patriots +1.5 and Over 35.5. Follow The Money offers no pick this week.\n\nThe total is the number that jumps out. At 35.5, it is low for these two teams, and both quarterback situations explain why. Eight of the Chargers' ten games and eight of New England's ten finished with more than 35.5 points. The Chargers' defense has allowed 266 points, and the Patriots have scored 221. The forecast is 72 degrees, and SoFi has a roof.\n\nPatriots 24, Chargers 21 adds up to 45, which clears 35.5 by nine and a half, and a three-point New England win is a point and a half more than the spread needs. If New England's offense looks like it did against Las Vegas, this could get away from Los Angeles early. If New England's offense stalls instead, a three-point game is still the most likely finish.\n\nColleen Sheehan gets the road win and a late drive back to Hollywood through parade closures. Benny gets one more Sunday of waiting for the home win that hasn't come.\n\nPatriots 24, Chargers 21. Patriots cover the 1.5. Over 35.5.",
-      "fanatic_story": "Colleen Sheehan booked her hotel in Hollywood because it looked fun on the website. Then Benny Ishikawa sent her the road closures. The Hollywood Christmas Parade is on Sunday, Hollywood Boulevard between Orange and Highland is shut down all weekend, and Highland, Vine and Sunset close starting at four in the afternoon.\n\nBenny: So you'll be fine getting to the game. Getting back to your hotel is your problem.\n\nColleen: I'm from Quincy. I've been stuck behind worse.\n\nBenny lives in Torrance and has had Chargers season tickets since the team came up the freeway from San Diego. He's not having a good year. Nobody in powder blue is. The Chargers have one win in ten games, and they haven't won at home at all. Benny has been to all five home losses and stayed until the end of every one, which his wife calls loyalty and his brother calls a cry for help.\n\nBenny: We beat Baltimore. On the road. That happened.\n\nColleen: That was two weeks ago.\n\nBenny: And it was beautiful.\n\nHe's not wrong about the beautiful part. A win is a win when you've only got one. And last Sunday the Chargers scored plenty against the Jets and still lost by three, which Benny swears felt like progress.\n\nColleen's Patriots are sitting at five and five, and she is mostly at peace with it. Drake Maye broke his right fibula in the Detroit game and is listed out, and Colleen is trying very hard not to talk about it. She'll tell you the Patriots won four of five in one stretch this fall, including a blowout of Las Vegas, and she'll leave out the last two weeks, a home loss to Green Bay and a long afternoon against Detroit in Munich.\n\nColleen: The Munich thing doesn't count. That was basically a vacation.\n\nBenny: You lost by twenty-five.\n\nColleen: On vacation.\n\nThe Patriots have had two weeks to forget about it, with a bye last weekend, and Colleen thinks the rest is exactly what they needed. Elijah Ponder has seven and a half sacks. Christian Elliss has been everywhere. DeMario Douglas has been the most reliable receiver on the roster.\n\nBenny's case is shorter, and it starts with Justin Herbert getting through the concussion protocol. Omarion Hampton runs hard. Khalil Mack is still out there chasing quarterbacks at an age when most players are coaching high school.\n\nBenny: All we need is one clean game. No turnovers. Herbert gets time. Hampton gets going. That's it.\n\nColleen: That's a lot of things.\n\nBenny: It's three things.\n\nColleen: That's three more than you've had at home.\n\nThat one hurt, and she knew it. She bought him a churro at the stadium to make up for it, which he accepted without saying thank you.\n\nBoth of them expect points. The Chargers' defense has had trouble keeping people out of the end zone, and the Patriots have put up big numbers at times this year. Benny thinks Herbert is due for a big day in his own building. Colleen thinks her team has had too long to sit with the Munich loss to come out flat.\n\nWhat they agree on is that it'll be close at the end, and that the walk back to the car will be miserable for one of them. Colleen is hoping she can get back to Hollywood before the parade traffic shuts everything down. Benny has offered to drive her, which is generous, and also means she has to listen to his talk-radio station the whole way.\n\nBenny: Win or lose, I'm getting you to the parade.\n\nColleen: Win or lose, I'm wearing this jersey to the parade.\n\nMy call: Patriots 24, Chargers 21.",
-      "fanatic_final_sentence": "Patriots 24, Chargers 21.",
+      "gambler_story": "My Patriots vs Chargers prediction is a New England road win against a Los Angeles team that hasn't won at home all year. Patriots −3 gets my spread pick, Under 35.5 is my over/under call even at a number this low, and I've got it Patriots 19, Chargers 15.\n\nThe Hollywood Christmas Parade fills Hollywood Boulevard on Sunday, and Benny Ishikawa will spend the afternoon at SoFi hoping the Chargers give Los Angeles something else to celebrate. His team is 1-9 and 0-5 at home.\n\nThe Formula: Net ratings Los Angeles Chargers −8.3, New England Patriots −2.8 (nflverse play-by-play, Nov 24, 2026).\n\nNew England is 5-5 and comes off a bye after losses to Green Bay and to Detroit in Munich. Drake Maye has 18 touchdown throws against 11 interceptions, but he is out with a fractured right fibula, and Tommy DeVito starts after going 12 of 24 for 81 yards in relief against Detroit (CBS Sports and AP, Nov 27). New England scored 45 points against Las Vegas in a 45-17 win in Week 5.\n\nThe Chargers have scored only 168 points in ten games. Justin Herbert has eight touchdown throws and 11 interceptions but he is out in the concussion protocol, and DJ Uiagalelei makes his first NFL start (ESPN, Nov 27). Omarion Hampton has 563 rushing yards. Los Angeles has lost close games, 27-24 to the Jets last Sunday, and it has been blown out, 44-22 by Houston at home.\n\nSunday morning update: as of Nov 29, 6:58 AM ET, DraftKings has Patriots −3, total 35.5. This preview was written against Chargers −1.5, total 35.5, so the spread moved from Chargers −1.5 to Patriots −3 and the total is unchanged. We stay on Patriots −3 with Patriots 19, Chargers 15, because Patriots by 4 is more than the 3. The final moves from Patriots 24, Chargers 21 to Patriots 19, Chargers 15 because both starting quarterbacks are out and New England is without receivers A.J. Brown and Romeo Doubs. We now take the Under 35.5 instead of the Over 35.5: the new final adds up to 34, under 35.5. Official statuses (NFL.com Week 12 report, ESPN team updates, checked Nov 29, 6:58 AM ET): Patriots quarterback Drake Maye (fibula), receivers A.J. Brown (hamstring) and Romeo Doubs (shoulder) and cornerback Carlton Davis III (knee) are out, and defensive tackle Christian Barmore (knee) is questionable. Chargers quarterback Justin Herbert (concussion), running back Keaton Mitchell (knee) and linebacker Daiyan Henley (knee) are out, receiver Brenen Thompson (hamstring) and defensive end Akheem Mesidor (ankle) are doubtful, and tight end David Njoku (shoulder) and defensive end Tuli Tuipulotu (ankle) are questionable. Tommy DeVito starts for New England and DJ Uiagalelei for Los Angeles (ESPN, CBS Sports and AP, Nov 27).\n\nFollow The Money, which follows the Action Network consensus: the consensus spread opened Chargers −1.5 and is Patriots −3 now, and the consensus total has not moved from 35.5, so it takes Patriots −3 and has no total pick (no move of a full point). The Formula: Patriots 24, Chargers 20 on net ratings. It stays on Patriots −3 (Patriots by 4 clears the 3) and stays on the Over, now 35.5 (44 points). Next Man Up: Patriots 22, Chargers 18 on who's playing. It stays on Patriots −3 (Patriots by 4 clears the 3) and stays on the Over, now 35.5 (40 points). Letdown Watch: Patriots 26, Chargers 20 on rest and travel. It stays on Patriots −3 (Patriots by 6 clears the 3) and stays on the Over, now 35.5 (46 points). In The Trenches: Patriots 23, Chargers 21 on the line of scrimmage. It moves from Patriots +1.5 to Chargers +3 (Patriots by 2 stays inside the 3) and stays on the Over, now 35.5 (44 points).\n\nThe total is the number that jumps out. At 35.5, it is low for these two teams, and both quarterback situations explain why. Eight of the Chargers' ten games and eight of New England's ten finished with more than 35.5 points, but those games had Maye and Herbert. Sunday has DeVito, a first-time starter and a New England team without receivers A.J. Brown and Romeo Doubs. The risk to the Under is a Chargers defense that has allowed 266 points and is without linebacker Daiyan Henley. SoFi has a roof.\n\nPatriots 19, Chargers 15 adds up to 34, a point and a half under 35.5, and a four-point New England win clears the 3 by a point. With two backup quarterbacks, this is a low-confidence call on both.\n\nColleen Sheehan gets the road win and a late drive back to Hollywood through parade closures. Benny gets one more Sunday of waiting for the home win that hasn't come.\n\nPatriots 19, Chargers 15. Patriots cover the 3. Under 35.5.",
+      "fanatic_story": "Colleen Sheehan booked her hotel in Hollywood because it looked fun on the website. Then Benny Ishikawa sent her the road closures. The Hollywood Christmas Parade is on Sunday, Hollywood Boulevard between Orange and Highland is shut down all weekend, and Highland, Vine and Sunset close starting at four in the afternoon.\n\nBenny: So you'll be fine getting to the game. Getting back to your hotel is your problem.\n\nColleen: I'm from Quincy. I've been stuck behind worse.\n\nBenny lives in Torrance and has had Chargers season tickets since the team came up the freeway from San Diego. He's not having a good year. Nobody in powder blue is. The Chargers have one win in ten games, and they haven't won at home at all. Benny has been to all five home losses and stayed until the end of every one, which his wife calls loyalty and his brother calls a cry for help.\n\nBenny: We beat Baltimore. On the road. That happened.\n\nColleen: That was two weeks ago.\n\nBenny: And it was beautiful.\n\nHe's not wrong about the beautiful part. A win is a win when you've only got one. And last Sunday the Chargers scored plenty against the Jets and still lost by three, which Benny swears felt like progress.\n\nColleen's Patriots are sitting at five and five, and she is mostly at peace with it. Drake Maye broke his right fibula in the Detroit game and is out, Tommy DeVito starts in his place, and Colleen is trying very hard not to talk about it. She'll tell you the Patriots won four of five in one stretch this fall, including a blowout of Las Vegas, and she'll leave out the last two weeks, a home loss to Green Bay and a long afternoon against Detroit in Munich.\n\nColleen: The Munich thing doesn't count. That was basically a vacation.\n\nBenny: You lost by twenty-five.\n\nColleen: On vacation.\n\nThe Patriots have had two weeks to forget about it, with a bye last weekend, and Colleen thinks the rest is exactly what they needed. Elijah Ponder has seven and a half sacks. Christian Elliss has been everywhere. DeMario Douglas has been the most reliable receiver on the roster.\n\nBenny's case is shorter, and it starts with a quarterback nobody planned on. Justin Herbert is out in the concussion protocol, and DJ Uiagalelei, an undrafted free agent who played at Clemson, Oregon State and Florida State, makes his first NFL start. Omarion Hampton runs hard. Khalil Mack is still out there chasing quarterbacks at an age when most players are coaching high school.\n\nBenny: All we need is one clean game. No turnovers. DJ gets time. Hampton gets going. That's it.\n\nColleen: That's a lot of things.\n\nBenny: It's three things.\n\nColleen: That's three more than you've had at home.\n\nThat one hurt, and she knew it. She bought him a churro at the stadium to make up for it, which he accepted without saying thank you.\n\nNeither of them expects many points. Both teams are down to their backup quarterbacks, and Colleen's Patriots are also without receivers A.J. Brown and Romeo Doubs. Benny thinks the new kid settles in fast in his own building. Colleen thinks her team has had too long to sit with the Munich loss to come out flat.\n\nWhat they agree on is that it'll be close at the end, and that the walk back to the car will be miserable for one of them. Colleen is hoping she can get back to Hollywood before the parade traffic shuts everything down. Benny has offered to drive her, which is generous, and also means she has to listen to his talk-radio station the whole way.\n\nBenny: Win or lose, I'm getting you to the parade.\n\nColleen: Win or lose, I'm wearing this jersey to the parade.\n\nMy call: Patriots 19, Chargers 15.",
+      "fanatic_final_sentence": "Patriots 19, Chargers 15.",
       "preview_sources": [],
       "story_sources": [
         "ESPN team pages https://www.espn.com/nfl/team/_/name/ne and https://www.espn.com/nfl/team/_/name/lac, retrieved Nov 24, 9:56 AM ET"
