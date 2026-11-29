@@ -7356,5 +7356,109 @@
    "argument_quote": null
   },
   "status": "final"
+ },
+ {
+  "game_id": "401864548",
+  "league": "college",
+  "handicapper": "The Formula",
+  "market": "side",
+  "original": {
+   "pick": "Nevada Wolf Pack +5.5",
+   "line": 5.5,
+   "made_at": "2026-11-23T18:00:17Z"
+  },
+  "final": {
+   "pick": "UNLV Rebels −4",
+   "line": -4.0
+  },
+  "changed_at": "2026-11-29T00:23:00Z",
+  "kickoff": "2026-11-29T02:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for Nevada at UNLV moved from UNLV Rebels −5.5 to UNLV Rebels −4 by the 7:23 PM ET check Saturday Nov 28; The Formula's projection of UNLV Rebels 26, Nevada Wolf Pack 21 no longer covers the side it had, so the game-day rerun turns the card from Nevada Wolf Pack +5.5 into UNLV Rebels −4.",
+   "source": "ESPN game summary pickcenter (DraftKings), Nevada at UNLV: https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401864548 (checked Nov 28, 2026, 7:23 PM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401864548",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401864548",
+  "league": "college",
+  "handicapper": "Next Man Up",
+  "market": "side",
+  "original": {
+   "pick": "Nevada Wolf Pack +5.5",
+   "line": 5.5,
+   "made_at": "2026-11-23T18:00:17Z"
+  },
+  "final": {
+   "pick": "UNLV Rebels −4",
+   "line": -4.0
+  },
+  "changed_at": "2026-11-29T00:23:00Z",
+  "kickoff": "2026-11-29T02:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for Nevada at UNLV moved from UNLV Rebels −5.5 to UNLV Rebels −4 by the 7:23 PM ET check Saturday Nov 28; Next Man Up's projection of UNLV Rebels 23, Nevada Wolf Pack 18 no longer covers the side it had, so the game-day rerun turns the card from Nevada Wolf Pack +5.5 into UNLV Rebels −4.",
+   "source": "ESPN game summary pickcenter (DraftKings), Nevada at UNLV: https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401864548 (checked Nov 28, 2026, 7:23 PM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401864548",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401864548",
+  "league": "college",
+  "handicapper": "Follow The Money",
+  "market": "side",
+  "original": {
+   "pick": "No pick",
+   "line": -5.5,
+   "made_at": "2026-11-23T18:00:17Z"
+  },
+  "final": {
+   "pick": "Nevada Wolf Pack +4",
+   "line": 4.0
+  },
+  "changed_at": "2026-11-29T00:23:00Z",
+  "kickoff": "2026-11-29T02:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Action Network consensus spread for Nevada at UNLV opened UNLV Rebels −5.5 at 10:16 AM ET Tuesday Nov 24, after the Monday night game ended, and was −4 at the 7:23 PM ET check Saturday Nov 28, a 1.5-point move, so Follow The Money turns the card from pending into Nevada Wolf Pack +4.",
+   "source": "Action Network consensus line history, Nevada at UNLV (book 15): https://api.actionnetwork.com/web/v2/markets/event/290236/history?bookIds=15 (checked Nov 28, 2026, 7:23 PM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/290236/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401856873",
+  "league": "college",
+  "handicapper": "Letdown Watch",
+  "market": "total",
+  "original": {
+   "pick": "Under 53.5",
+   "line": 53.5,
+   "made_at": "2026-11-23T18:00:17Z"
+  },
+  "final": {
+   "pick": "Over 52.5",
+   "line": 52.5
+  },
+  "changed_at": "2026-11-29T00:23:00Z",
+  "kickoff": "2026-11-29T02:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings total for Arizona State at Arizona moved from 53.5 to 52.5 by the 7:23 PM ET check Saturday Nov 28; Letdown Watch's projection of Arizona Wildcats 34, Arizona State Sun Devils 19 (Total 53) is now on the other side of the number, so the game-day rerun turns the card from Under 53.5 into Over 52.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Arizona State at Arizona: https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856873 (checked Nov 28, 2026, 7:23 PM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856873",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
  }
 ]
