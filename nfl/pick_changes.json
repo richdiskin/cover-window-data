@@ -622,5 +622,265 @@
    "argument_quote": null
   },
   "status": "final"
+ },
+ {
+  "game_id": "401873092",
+  "league": "nfl",
+  "handicapper": "Follow The Money",
+  "market": "side",
+  "original": {
+   "pick": "No pick",
+   "line": 7.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Arizona Cardinals +6.5",
+   "line": 6.5
+  },
+  "changed_at": "2026-11-29T11:58:29Z",
+  "kickoff": "2026-11-29T21:25Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Consensus spread opened Arizona Cardinals +7.5 (Nov 24, 1:13 AM ET) and is +6.5 now, a 1-point move. The side pick quotes the consensus spread now (Arizona Cardinals +6.5). Consensus total opened 41 (Nov 24, 1:13 AM ET) and is 41.5 now, a 0.5-point move. Follow The Money has no total pick. So Follow The Money turns the card from no pick into Arizona Cardinals +6.5 (Sunday morning check, Nov 29, 6:58 AM ET).",
+   "source": "Action Network consensus line history, Washington Commanders at Arizona Cardinals (book 15): https://api.actionnetwork.com/web/v2/markets/event/291004/history?bookIds=15 (checked Nov 29, 6:58 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/291004/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873092",
+  "league": "nfl",
+  "handicapper": "Writer",
+  "market": "side",
+  "original": {
+   "pick": "Arizona Cardinals +7.5",
+   "line": 7.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Washington Commanders −6.5",
+   "line": -6.5
+  },
+  "changed_at": "2026-11-29T11:58:29Z",
+  "kickoff": "2026-11-29T21:25Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Game-day personnel rebuild, not a line move: DraftKings is Washington Commanders −6.5 / 41.5 as of the Nov 29, 6:58 AM ET check (the card was written against Washington Commanders −7.5 / 41.5). Arizona scored 3, 6 and 7 points in its last three games (ESPN team schedule); Josh Johnson started the 34-7 loss at Kansas City and starts again with QB Carson Beck out (NFL.com Week 12 report; ESPN Nov 27); Washington won its last two, 24-21 and 22-20 (ESPN). The Writer projection is now Arizona Cardinals 13, Washington Commanders 24, which turns the Writer pick from Arizona Cardinals +7.5 to Washington Commanders −6.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Washington Commanders at Arizona Cardinals: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873092 (checked Nov 29, 6:58 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873092",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873092",
+  "league": "nfl",
+  "handicapper": "Writer",
+  "market": "total",
+  "original": {
+   "pick": "Over 41.5",
+   "line": 41.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Under 41.5",
+   "line": 41.5
+  },
+  "changed_at": "2026-11-29T11:58:29Z",
+  "kickoff": "2026-11-29T21:25Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Game-day personnel rebuild, not a line move: DraftKings is Washington Commanders −6.5 / 41.5 as of the Nov 29, 6:58 AM ET check (the card was written against Washington Commanders −7.5 / 41.5). Arizona scored 3, 6 and 7 points in its last three games (ESPN team schedule); Josh Johnson started the 34-7 loss at Kansas City and starts again with QB Carson Beck out (NFL.com Week 12 report; ESPN Nov 27); Washington won its last two, 24-21 and 22-20 (ESPN). The Writer projection is now Arizona Cardinals 13, Washington Commanders 24, which turns the Writer pick from Over 41.5 to Under 41.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Washington Commanders at Arizona Cardinals: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873092 (checked Nov 29, 6:58 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873092",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873091",
+  "league": "nfl",
+  "handicapper": "The Formula",
+  "market": "total",
+  "original": {
+   "pick": "Under 46.5",
+   "line": 46.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Over 41.5",
+   "line": 41.5
+  },
+  "changed_at": "2026-11-29T11:58:29Z",
+  "kickoff": "2026-11-29T21:25Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for Seattle Seahawks at San Francisco 49ers moved from San Francisco 49ers −3 / 46.5 to Seattle Seahawks −1.5 / 41.5 by the Nov 29, 6:58 AM ET check; The Formula's unchanged projection (San Francisco 49ers 26, Seattle Seahawks 20 (Total 46)) no longer sits on the side it had, so the game-day rerun turns the card from Under 46.5 into Over 41.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Seattle Seahawks at San Francisco 49ers: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091 (checked Nov 29, 6:58 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873091",
+  "league": "nfl",
+  "handicapper": "Next Man Up",
+  "market": "side",
+  "original": {
+   "pick": "Seattle Seahawks +3",
+   "line": 3.0,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "San Francisco 49ers +1.5",
+   "line": 1.5
+  },
+  "changed_at": "2026-11-29T11:58:29Z",
+  "kickoff": "2026-11-29T21:25Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Game-day personnel rebuild, not a line move: 49ers quarterback Brock Purdy (ankle) is out and Mac Jones starts (ESPN, Seattle Times, Nov 27). Next Man Up re-ran with the named starters (flat 2.0-point backup-quarterback penalty) to San Francisco 49ers 22, Seattle Seahawks 23 (Total 45); against DraftKings Seattle Seahawks −1.5 / 41.5 at the Nov 29, 6:58 AM ET check, the card turns from Seattle Seahawks +3 into San Francisco 49ers +1.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Seattle Seahawks at San Francisco 49ers: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091 (checked Nov 29, 6:58 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873091",
+  "league": "nfl",
+  "handicapper": "Next Man Up",
+  "market": "total",
+  "original": {
+   "pick": "Under 46.5",
+   "line": 46.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Over 41.5",
+   "line": 41.5
+  },
+  "changed_at": "2026-11-29T11:58:29Z",
+  "kickoff": "2026-11-29T21:25Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Game-day personnel rebuild, not a line move: 49ers quarterback Brock Purdy (ankle) is out and Mac Jones starts (ESPN, Seattle Times, Nov 27). Next Man Up re-ran with the named starters (flat 2.0-point backup-quarterback penalty) to San Francisco 49ers 22, Seattle Seahawks 23 (Total 45); against DraftKings Seattle Seahawks −1.5 / 41.5 at the Nov 29, 6:58 AM ET check, the card turns from Under 46.5 into Over 41.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Seattle Seahawks at San Francisco 49ers: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091 (checked Nov 29, 6:58 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873091",
+  "league": "nfl",
+  "handicapper": "Letdown Watch",
+  "market": "side",
+  "original": {
+   "pick": "Seattle Seahawks +3",
+   "line": 3.0,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "San Francisco 49ers +1.5",
+   "line": 1.5
+  },
+  "changed_at": "2026-11-29T11:58:29Z",
+  "kickoff": "2026-11-29T21:25Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for Seattle Seahawks at San Francisco 49ers moved from San Francisco 49ers −3 / 46.5 to Seattle Seahawks −1.5 / 41.5 by the Nov 29, 6:58 AM ET check; Letdown Watch's unchanged projection (San Francisco 49ers 24, Seattle Seahawks 23 (Total 47)) no longer sits on the side it had, so the game-day rerun turns the card from Seattle Seahawks +3 into San Francisco 49ers +1.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Seattle Seahawks at San Francisco 49ers: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091 (checked Nov 29, 6:58 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873091",
+  "league": "nfl",
+  "handicapper": "Follow The Money",
+  "market": "side",
+  "original": {
+   "pick": "No pick",
+   "line": -3,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Seattle Seahawks −1.5",
+   "line": -1.5
+  },
+  "changed_at": "2026-11-29T11:58:29Z",
+  "kickoff": "2026-11-29T21:25Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Consensus spread opened Seattle Seahawks +3.5 (Nov 24, 7:28 AM ET) and is −1.5 now, a 5-point move. The side pick quotes the consensus spread now (Seattle Seahawks −1.5). Consensus total opened 46.5 (Nov 24, 4:19 AM ET) and is 41.5 now, a 5-point move: Under. The total pick quotes the consensus total now (41.5). So Follow The Money turns the card from no pick into Seattle Seahawks −1.5 (Sunday morning check, Nov 29, 6:58 AM ET).",
+   "source": "Action Network consensus line history, Seattle Seahawks at San Francisco 49ers (book 15): https://api.actionnetwork.com/web/v2/markets/event/291005/history?bookIds=15 (checked Nov 29, 6:58 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/291005/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873091",
+  "league": "nfl",
+  "handicapper": "Follow The Money",
+  "market": "total",
+  "original": {
+   "pick": "No pick",
+   "line": 46.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Under 41.5",
+   "line": 41.5
+  },
+  "changed_at": "2026-11-29T11:58:29Z",
+  "kickoff": "2026-11-29T21:25Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Consensus spread opened Seattle Seahawks +3.5 (Nov 24, 7:28 AM ET) and is −1.5 now, a 5-point move. The side pick quotes the consensus spread now (Seattle Seahawks −1.5). Consensus total opened 46.5 (Nov 24, 4:19 AM ET) and is 41.5 now, a 5-point move: Under. The total pick quotes the consensus total now (41.5). So Follow The Money turns the card from no pick into Under 41.5 (Sunday morning check, Nov 29, 6:58 AM ET).",
+   "source": "Action Network consensus line history, Seattle Seahawks at San Francisco 49ers (book 15): https://api.actionnetwork.com/web/v2/markets/event/291005/history?bookIds=15 (checked Nov 29, 6:58 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/291005/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873091",
+  "league": "nfl",
+  "handicapper": "Writer",
+  "market": "total",
+  "original": {
+   "pick": "Over 46.5",
+   "line": 46.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Under 41.5",
+   "line": 41.5
+  },
+  "changed_at": "2026-11-29T11:58:29Z",
+  "kickoff": "2026-11-29T21:25Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Game-day personnel rebuild, not a line move: DraftKings is Seattle Seahawks −1.5 / 41.5 as of the Nov 29, 6:58 AM ET check (the card was written against San Francisco 49ers −3 / 46.5). 49ers QB Brock Purdy (ankle) is out and Mac Jones starts (NFL.com Week 12 report; ESPN Nov 27); Seahawks G Quenton Nelson and T Abraham Lucas are out (NFL.com); NWS hourly for Santa Clara (MTR/97,86) has SSE wind 17 mph at 1 PM PT with gridpoint gusts 31-32 mph and light rain chances of 33 percent at 1 PM PT, 52 at 2 PM, 53 at 3 PM and 88 at 4 PM PT, all inside the game window (NWS update 2:10 AM PT, re-pulled 6:55 AM ET). Counterpoint: Seahawks DT Jarran Reed is out. Low confidence. The Writer projection is now San Francisco 49ers 20, Seattle Seahawks 19, which turns the Writer pick from Over 46.5 to Under 41.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Seattle Seahawks at San Francisco 49ers: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091 (checked Nov 29, 6:58 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
  }
 ]
