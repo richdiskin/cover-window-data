@@ -4,7 +4,7 @@
   "theme": "mmqb",
   "theme_label": "Monday Morning Quarterback",
   "published_at": "2026-11-25T05:32:33Z",
-  "count": 138,
+  "count": 148,
   "lead_id": null,
   "articles": [
     {
@@ -8788,6 +8788,916 @@
         {
           "label": "ESPN game recap (AP): North Carolina 35, NC State 6 (Nov. 28, 2026)",
           "url": "https://www.espn.com/college-football/recap/_/gameId/401858313"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-sacramento-state",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "sacramento-state",
+      "team_ids": [
+        "sacramento-state"
+      ],
+      "tab_id": "mac",
+      "game_id": "401864547",
+      "title": "Sacramento State vs Hawai'i: Ene and Meadors Keep It Close in Honolulu, Hornets Fall at the End, 13-16",
+      "byline": "Mateo Villaseñor, The Sacramento State Fanatic",
+      "matchup": "Final: Hawai'i Rainbow Warriors (4-8) 16, Sacramento State Hornets (2-10) 13, Sat., Nov. 28, Clarence T.C. Ching Athletics Complex, Honolulu. Regular season complete",
+      "date": "2026-11-28",
+      "word_count": 304,
+      "text": "Eight seconds. Sacramento State went to Honolulu on Saturday night, held Hawai'i without a touchdown after the second quarter, and lost 16-13 on a 43-yard kick with eight seconds left. The Hornets finish 2-10, 1-7, and this one stings more than most.\n\nWe came out swinging. Isaiah Ene capped a 10-play, 90-yard drive with an 11-yard touchdown run in the first quarter, and Grant Meadors made a 23-yarder in the second for a 10-7 lead. Hawai'i tied it with a field goal on the last play of the half.\n\nThe fourth quarter was a fight. Hawai'i went up 13-10, and Jamar Curtis answered by taking the kickoff 79 yards to the Hawai'i 15. Meadors made it 13-13 from 26 yards. Then Hawai'i drove to our 2, and Boogsie Silvera punched the ball loose and Leki Holani recovered it. I jumped so high I nearly lost my hat.\n\nAnd then the flags. We drew 13 penalties for 133 yards, and a personal foul on our punt with five minutes left handed Hawai'i the ball at its own 46. They converted two fourth downs on that last drive, and the kick went through. Meadors had missed a 31-yarder late in the third, and I thought about that one the whole way home.\n\nEne ran 14 times for 70 yards. Brian Salazar Jr. went 9 of 20 for 106 yards. Miles Tucker and Fata Puloka made five tackles each, Jamel Howard Jr. had two tackles for loss, and Hamish Adams punted four times for a 46.8-yard average. We had zero turnovers, and Daniel Swinney chipped in 30 yards on seven carries.\n\nTwo and ten is a hard year. But this team flew to Honolulu, went toe to toe for 59 minutes and 52 seconds, and never quit. Fix the penalties, and next year looks different. Stingers up.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Eight seconds. Sacramento State went to Honolulu on Saturday night, held Hawai'i without a touchdown after the second quarter, and lost 16-13 on a 43-yard kick with eight seconds left. The Hornets finish 2-10, 1-7, and this one stings more than most."
+        },
+        {
+          "type": "paragraph",
+          "text": "We came out swinging. Isaiah Ene capped a 10-play, 90-yard drive with an 11-yard touchdown run in the first quarter, and Grant Meadors made a 23-yarder in the second for a 10-7 lead. Hawai'i tied it with a field goal on the last play of the half."
+        },
+        {
+          "type": "paragraph",
+          "text": "The fourth quarter was a fight. Hawai'i went up 13-10, and Jamar Curtis answered by taking the kickoff 79 yards to the Hawai'i 15. Meadors made it 13-13 from 26 yards. Then Hawai'i drove to our 2, and Boogsie Silvera punched the ball loose and Leki Holani recovered it. I jumped so high I nearly lost my hat."
+        },
+        {
+          "type": "paragraph",
+          "text": "And then the flags. We drew 13 penalties for 133 yards, and a personal foul on our punt with five minutes left handed Hawai'i the ball at its own 46. They converted two fourth downs on that last drive, and the kick went through. Meadors had missed a 31-yarder late in the third, and I thought about that one the whole way home."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ene ran 14 times for 70 yards. Brian Salazar Jr. went 9 of 20 for 106 yards. Miles Tucker and Fata Puloka made five tackles each, Jamel Howard Jr. had two tackles for loss, and Hamish Adams punted four times for a 46.8-yard average. We had zero turnovers, and Daniel Swinney chipped in 30 yards on seven carries."
+        },
+        {
+          "type": "paragraph",
+          "text": "Two and ten is a hard year. But this team flew to Honolulu, went toe to toe for 59 minutes and 52 seconds, and never quit. Fix the penalties, and next year looks different. Stingers up."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Sacramento State lost 16-13 at Hawai'i on Saturday, Nov. 28, at the Clarence T.C. Ching Athletics Complex on a 43-yard field goal with eight seconds left."
+        },
+        {
+          "type": "fact",
+          "text": "The Hornets finish 2-10, 1-7."
+        },
+        {
+          "type": "fact",
+          "text": "Isaiah Ene ran for 70 yards and an 11-yard touchdown, Grant Meadors made field goals from 23 and 26, and Jamar Curtis returned a kickoff 79 yards."
+        },
+        {
+          "type": "jab",
+          "text": "Hawai'i needed our flags and eight seconds to beat us. Not exactly a statement."
+        },
+        {
+          "type": "fact",
+          "text": "Regular season complete at 2-10."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Hawai'i 16, Sacramento State 13 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401864547"
+        },
+        {
+          "label": "ESPN play-by-play, Sacramento State at Hawai'i (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401864547"
+        },
+        {
+          "label": "ESPN game page, Sacramento State at Hawai'i (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401864547"
+        },
+        {
+          "label": "ESPN Sacramento State Hornets 2026 schedule",
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/16"
+        },
+        {
+          "label": "ESPN game recap (AP): Hawai'i 16, Sacramento State 13 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401864547"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-hawai-i",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "hawai-i",
+      "team_ids": [
+        "hawai-i"
+      ],
+      "tab_id": "mwc",
+      "game_id": "401864547",
+      "title": "Hawai'i vs Sacramento State: Olvera-Harle Wins It From 43 With Eight Seconds Left, 16-13",
+      "byline": "Kainoa Akana-Baird, The Hawai'i Fanatic",
+      "matchup": "Final: Hawai'i Rainbow Warriors (4-8) 16, Sacramento State Hornets (2-10) 13, Sat., Nov. 28, Clarence T.C. Ching Athletics Complex, Honolulu. Regular season complete",
+      "date": "2026-11-28",
+      "word_count": 307,
+      "text": "Brother, that was a lot of work for a win. Sean Olvera-Harle made a 43-yard field goal with eight seconds left on Saturday night at the Ching Complex, and Hawai'i beat Sacramento State 16-13. The 'Bows finish 4-8, 2-6 in the Mountain West, and the last home game of the year ends with a smile.\n\nIt was 13-13 for most of the fourth quarter, and we nearly let it get away. Bjorn Jurgensen ran 38 yards to the Sacramento State 5 with eight minutes left, and a few plays later we fumbled at the 2. Boogsie Silvera knocked it loose and Leki Holani fell on it. I didn't say a word for a full minute.\n\nOur defense forced a punt, and a personal foul on the Hornets' punt gave us the ball at our 46 with 5:04 to go. Then came 12 plays and two fourth-down conversions. Blaze Kamoku caught a 4-yard throw on fourth-and-3 at midfield, and Cam Barfield ran for 3 on fourth-and-1 with 46 seconds left. From the 26, Olvera-Harle made it look easy. Three for 3 on the night, from 25, 31 and 43.\n\nJurgensen was steady all night, 34 of 50 for 288 yards. Titan Lacaden caught eight balls for 81 yards and Kamoku seven for 47. DeVon Rice scored our only touchdown on a 5-yard run that capped a 16-play, 90-yard drive in the second quarter, and Olvera-Harle's 25-yarder at the end of the half tied it 10-10.\n\nThe defense held Sacramento State to 257 yards. Wynden Ho'ohuli and Jamih Otis made six tackles each, and Josh Sagapolutele got a sack. On the very last play the Hornets lost 16 yards, and that was that.\n\nFour wins isn't what anyone wanted. But we won the close one at home to finish it, and I'll take that into the offseason. Go 'Bows.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Brother, that was a lot of work for a win. Sean Olvera-Harle made a 43-yard field goal with eight seconds left on Saturday night at the Ching Complex, and Hawai'i beat Sacramento State 16-13. The 'Bows finish 4-8, 2-6 in the Mountain West, and the last home game of the year ends with a smile."
+        },
+        {
+          "type": "paragraph",
+          "text": "It was 13-13 for most of the fourth quarter, and we nearly let it get away. Bjorn Jurgensen ran 38 yards to the Sacramento State 5 with eight minutes left, and a few plays later we fumbled at the 2. Boogsie Silvera knocked it loose and Leki Holani fell on it. I didn't say a word for a full minute."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our defense forced a punt, and a personal foul on the Hornets' punt gave us the ball at our 46 with 5:04 to go. Then came 12 plays and two fourth-down conversions. Blaze Kamoku caught a 4-yard throw on fourth-and-3 at midfield, and Cam Barfield ran for 3 on fourth-and-1 with 46 seconds left. From the 26, Olvera-Harle made it look easy. Three for 3 on the night, from 25, 31 and 43."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jurgensen was steady all night, 34 of 50 for 288 yards. Titan Lacaden caught eight balls for 81 yards and Kamoku seven for 47. DeVon Rice scored our only touchdown on a 5-yard run that capped a 16-play, 90-yard drive in the second quarter, and Olvera-Harle's 25-yarder at the end of the half tied it 10-10."
+        },
+        {
+          "type": "paragraph",
+          "text": "The defense held Sacramento State to 257 yards. Wynden Ho'ohuli and Jamih Otis made six tackles each, and Josh Sagapolutele got a sack. On the very last play the Hornets lost 16 yards, and that was that."
+        },
+        {
+          "type": "paragraph",
+          "text": "Four wins isn't what anyone wanted. But we won the close one at home to finish it, and I'll take that into the offseason. Go 'Bows."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Hawai'i beat Sacramento State 16-13 on Saturday, Nov. 28, at the Clarence T.C. Ching Athletics Complex on Sean Olvera-Harle's 43-yard field goal with eight seconds left."
+        },
+        {
+          "type": "fact",
+          "text": "The Rainbow Warriors finish 4-8, 2-6 in the Mountain West."
+        },
+        {
+          "type": "fact",
+          "text": "Bjorn Jurgensen went 34 of 50 for 288 yards, and Hawai'i converted two fourth downs on the winning drive."
+        },
+        {
+          "type": "jab",
+          "text": "Sacramento State drew 13 penalties for 133 yards. Thanks for the help on that last drive."
+        },
+        {
+          "type": "fact",
+          "text": "Regular season complete at 4-8."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Hawai'i 16, Sacramento State 13 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401864547"
+        },
+        {
+          "label": "ESPN play-by-play, Sacramento State at Hawai'i (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401864547"
+        },
+        {
+          "label": "ESPN game page, Sacramento State at Hawai'i (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401864547"
+        },
+        {
+          "label": "ESPN Hawai'i Rainbow Warriors 2026 schedule",
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/62"
+        },
+        {
+          "label": "ESPN game recap (AP): Hawai'i 16, Sacramento State 13 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401864547"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-fresno-state",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "fresno-state",
+      "team_ids": [
+        "fresno-state"
+      ],
+      "tab_id": "pac12",
+      "game_id": "401860927",
+      "title": "Fresno State vs Oregon State: Appleget Scores Early, Bulldogs Can't Repeat the Halloween Night, 10-38",
+      "byline": "Rosalind 'Roz' Ayala, The Fresno State Fanatic",
+      "matchup": "Final: Oregon State Beavers (7-5) 38, Fresno State Bulldogs (6-6) 10, Sat., Nov. 28, Valley Children's Stadium, Fresno. Regular season complete",
+      "date": "2026-11-28",
+      "word_count": 320,
+      "text": "That's not how I wanted the regular season to end. Oregon State came into Valley Children's Stadium on Saturday and beat Fresno State 38-10, a month after we beat the Beavers 38-22 on Halloween. The Bulldogs finish 6-6, 3-4 in the Pac-12.\n\nThe first quarter gave me hope. Oregon State scored first, and Jayden Mandal answered with a 31-yard touchdown to Jake Appleget with 1:29 left in the quarter. Seven to 7. Then the Beavers scored twice in the second quarter, the last one on a 38-yard throw with six seconds left in the half, and we never got back in it after that.\n\nThe numbers tell you how strange this one was. We had 26 first downs to their 18, and we held the ball for 35:58. But we gained only 338 yards, ran 39 times for 93, and gave up seven sacks. Mandal went 16 of 30 for 187 yards and the touchdown, and he got hit all night. Khristian Martin came in and went 5 of 14 for 58 yards.\n\nThe killer came midway through the fourth. Mandal got sacked, the ball came loose, and Oregon State's Daniel Matagi returned it 59 yards for a touchdown to make it 38-10. Then Isaiah Houi intercepted Martin in the end zone with 37 seconds to play.\n\nSome bright spots. Josiah Freeman caught six balls for 73 yards, and Bryson Donelson ran 14 times for 57 and caught two for 31 more. Appleget finished with three catches for 64 yards. Manaki Watanabe made a 23-yard field goal in the fourth. Gerayas Grimes made 11 tackles, and Maverick Noonan got a sack. Kiontre Harris and K'vion Thunderbird added six tackles each.\n\nWe're 6-6 and bowl eligible, so there's one more game with this group. Get the protection fixed, get the run game going again and go win the last one. I'll be there in red, as loud as ever. Go Dogs.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "That's not how I wanted the regular season to end. Oregon State came into Valley Children's Stadium on Saturday and beat Fresno State 38-10, a month after we beat the Beavers 38-22 on Halloween. The Bulldogs finish 6-6, 3-4 in the Pac-12."
+        },
+        {
+          "type": "paragraph",
+          "text": "The first quarter gave me hope. Oregon State scored first, and Jayden Mandal answered with a 31-yard touchdown to Jake Appleget with 1:29 left in the quarter. Seven to 7. Then the Beavers scored twice in the second quarter, the last one on a 38-yard throw with six seconds left in the half, and we never got back in it after that."
+        },
+        {
+          "type": "paragraph",
+          "text": "The numbers tell you how strange this one was. We had 26 first downs to their 18, and we held the ball for 35:58. But we gained only 338 yards, ran 39 times for 93, and gave up seven sacks. Mandal went 16 of 30 for 187 yards and the touchdown, and he got hit all night. Khristian Martin came in and went 5 of 14 for 58 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "The killer came midway through the fourth. Mandal got sacked, the ball came loose, and Oregon State's Daniel Matagi returned it 59 yards for a touchdown to make it 38-10. Then Isaiah Houi intercepted Martin in the end zone with 37 seconds to play."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some bright spots. Josiah Freeman caught six balls for 73 yards, and Bryson Donelson ran 14 times for 57 and caught two for 31 more. Appleget finished with three catches for 64 yards. Manaki Watanabe made a 23-yard field goal in the fourth. Gerayas Grimes made 11 tackles, and Maverick Noonan got a sack. Kiontre Harris and K'vion Thunderbird added six tackles each."
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 6-6 and bowl eligible, so there's one more game with this group. Get the protection fixed, get the run game going again and go win the last one. I'll be there in red, as loud as ever. Go Dogs."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Fresno State lost 38-10 to Oregon State on Saturday, Nov. 28, at Valley Children's Stadium. The Bulldogs are 6-6, 3-4 in the Pac-12."
+        },
+        {
+          "type": "fact",
+          "text": "Jayden Mandal threw a 31-yard touchdown to Jake Appleget, and Manaki Watanabe kicked a 23-yard field goal."
+        },
+        {
+          "type": "fact",
+          "text": "Fresno State had 26 first downs and 35:58 of possession but gave up seven sacks and a 59-yard fumble-return touchdown."
+        },
+        {
+          "type": "jab",
+          "text": "Enjoy it, Beavers. We still have the Halloween tape."
+        },
+        {
+          "type": "fact",
+          "text": "Regular season complete at 6-6."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Oregon State 38, Fresno State 10 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401860927"
+        },
+        {
+          "label": "ESPN play-by-play, Oregon State at Fresno State (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401860927"
+        },
+        {
+          "label": "ESPN game page, Oregon State at Fresno State (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401860927"
+        },
+        {
+          "label": "ESPN Fresno State Bulldogs 2026 schedule",
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/278"
+        },
+        {
+          "label": "ESPN game recap (AP): Oregon State 38, Fresno State 10 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401860927"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-oregon-state",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "oregon-state",
+      "team_ids": [
+        "oregon-state"
+      ],
+      "tab_id": "pac12",
+      "game_id": "401860927",
+      "title": "Oregon State vs Fresno State: Murphy, Legree and Seven Sacks Settle the Halloween Score, 38-10",
+      "byline": "Juniper Ostrowski, The Oregon State Fanatic",
+      "matchup": "Final: Oregon State Beavers (7-5) 38, Fresno State Bulldogs (6-6) 10, Sat., Nov. 28, Valley Children's Stadium, Fresno. Regular season complete",
+      "date": "2026-11-28",
+      "word_count": 303,
+      "text": "Remember Halloween? Fresno State beat us 38-22 that night. On Saturday the Beavers went to Valley Children's Stadium and won the rematch 38-10. Oregon State is 7-5, 4-3 in the Pac-12, and that one felt like getting a bill paid back with interest.\n\nMaalik Murphy was surgical. He went 20 of 26 for 258 yards and two touchdowns with no interceptions. He found Adonis McDaniel from 5 yards in the second quarter, and then he capped a 93-yard drive by hitting Jesse Legree for 38 yards with six seconds to go before halftime. Twenty-one to 7 at the break, and Legree finished with 10 catches for 123 yards.\n\nJake Reichle got the scoring going with a 4-yard run in the first quarter and added a 3-yarder in the fourth to make it 31-10. Cornell Hatcher Jr. broke a 61-yard run and finished with 68 yards on four carries, and Caleb Ojeda made his only field goal try, a 36-yarder in the third.\n\nBut the defense owned this game. Seven sacks. Takari Hickle and Logan Knapp each had 1.5, and Aiden Sullivan, Gyriece Goodman, Jaylen Hill and Jacob Schuster got one apiece. Sullivan made 18 tackles, which is not a typo. Midway through the fourth, Hickle sacked Jayden Mandal, the ball came out, and Daniel Matagi scooped it up and rumbled 59 yards for a touchdown. Thirty-eight to 10. I may have scared a seagull.\n\nFresno State held the ball for 35:58 and kept trying, but the Bulldogs got only a field goal after halftime. Khristian Martin's last try at our end zone ended in Isaiah Houi's arms with 37 seconds to go. Zero turnovers for us, too.\n\nSeven wins, a road rematch won by four touchdowns, and a defense that makes quarterbacks nervous. Wherever the Beavers go next, I'm packing orange. Go Beavs.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Remember Halloween? Fresno State beat us 38-22 that night. On Saturday the Beavers went to Valley Children's Stadium and won the rematch 38-10. Oregon State is 7-5, 4-3 in the Pac-12, and that one felt like getting a bill paid back with interest."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maalik Murphy was surgical. He went 20 of 26 for 258 yards and two touchdowns with no interceptions. He found Adonis McDaniel from 5 yards in the second quarter, and then he capped a 93-yard drive by hitting Jesse Legree for 38 yards with six seconds to go before halftime. Twenty-one to 7 at the break, and Legree finished with 10 catches for 123 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jake Reichle got the scoring going with a 4-yard run in the first quarter and added a 3-yarder in the fourth to make it 31-10. Cornell Hatcher Jr. broke a 61-yard run and finished with 68 yards on four carries, and Caleb Ojeda made his only field goal try, a 36-yarder in the third."
+        },
+        {
+          "type": "paragraph",
+          "text": "But the defense owned this game. Seven sacks. Takari Hickle and Logan Knapp each had 1.5, and Aiden Sullivan, Gyriece Goodman, Jaylen Hill and Jacob Schuster got one apiece. Sullivan made 18 tackles, which is not a typo. Midway through the fourth, Hickle sacked Jayden Mandal, the ball came out, and Daniel Matagi scooped it up and rumbled 59 yards for a touchdown. Thirty-eight to 10. I may have scared a seagull."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fresno State held the ball for 35:58 and kept trying, but the Bulldogs got only a field goal after halftime. Khristian Martin's last try at our end zone ended in Isaiah Houi's arms with 37 seconds to go. Zero turnovers for us, too."
+        },
+        {
+          "type": "paragraph",
+          "text": "Seven wins, a road rematch won by four touchdowns, and a defense that makes quarterbacks nervous. Wherever the Beavers go next, I'm packing orange. Go Beavs."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Oregon State beat Fresno State 38-10 on Saturday, Nov. 28, at Valley Children's Stadium in Fresno. The Beavers are 7-5, 4-3 in the Pac-12."
+        },
+        {
+          "type": "fact",
+          "text": "Maalik Murphy threw for 258 yards and two touchdowns, and Jesse Legree caught 10 balls for 123 yards."
+        },
+        {
+          "type": "fact",
+          "text": "The Beavers sacked Jayden Mandal seven times, Aiden Sullivan made 18 tackles, and Daniel Matagi returned a fumble 59 yards for a touchdown."
+        },
+        {
+          "type": "jab",
+          "text": "Fresno State had the ball for 36 minutes and scored 10 points with it. Happy belated Halloween."
+        },
+        {
+          "type": "fact",
+          "text": "Regular season complete at 7-5."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Oregon State 38, Fresno State 10 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401860927"
+        },
+        {
+          "label": "ESPN play-by-play, Oregon State at Fresno State (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401860927"
+        },
+        {
+          "label": "ESPN game page, Oregon State at Fresno State (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401860927"
+        },
+        {
+          "label": "ESPN Oregon State Beavers 2026 schedule",
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/204"
+        },
+        {
+          "label": "ESPN game recap (AP): Oregon State 38, Fresno State 10 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401860927"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-texas-state",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "texas-state",
+      "team_ids": [
+        "texas-state"
+      ],
+      "tab_id": "pac12",
+      "game_id": "401860928",
+      "title": "Texas State vs Utah State: Jackson Throws for 394 and Sparks Scores Twice, Bobcats Fall Short in Logan, 31-37",
+      "byline": "Yesenia Calderwood, The Texas State Fanatic",
+      "matchup": "Final: Utah State Aggies (5-7) 37, Texas State Bobcats (7-5) 31, Sat., Nov. 28, Maverik Stadium, Logan. Regular season complete",
+      "date": "2026-11-28",
+      "word_count": 328,
+      "text": "Three straight wins, and then Logan. Texas State lost 37-31 at Utah State on Saturday, and the last throw of the night fell incomplete at the Aggies' 41. The Bobcats are 7-5, 5-2 in the Pac-12, and I'm still proud of this team, even if I'm grumpy about it today.\n\nBrad Jackson kept us in it. He went 27 of 45 for 394 yards and three touchdowns. Beau Sparks was a problem for them all night, eight catches for 143 yards and two scores, from 22 yards in the second quarter and 14 yards in the fourth. We put up 520 yards and 27 first downs.\n\nThe end of the half is the part I can't get past. Sparks had just put us up 10-6 with 28 seconds left. Utah State hit a 50-yard throw to the 5 as the clock ran out, and a personal foul and an interference flag on us gave them an untimed down at the 1. Anthony Garcia walked in, and instead of leading at the break we trailed 13-10.\n\nThe third quarter wasn't kind either. Davian Jackson ran in from 2 yards to make it 20-17, but Utah State answered with a touchdown, and then Jackson got strip-sacked seven seconds into the fourth and James Jennette recovered it for a touchdown. That made it 34-17.\n\nAnd still, these Bobcats fought. Sparks scored from 14 to make it 37-24, and with 1:40 left Jackson hit Kylen Evans for 24 yards and a touchdown. Utah State recovered the onside kick, but the defense got the ball back with 38 seconds left, and Jackson got us into Utah State territory before the final heave was broken up. Terrence Cooks II made 10 tackles, and Chase Davis had an interception.\n\nTen penalties for 64 yards hurt, and the one at the half hurt most. Seven wins is still a good year, and I can't wait to see where this team plays next. Eat 'em up, Cats.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three straight wins, and then Logan. Texas State lost 37-31 at Utah State on Saturday, and the last throw of the night fell incomplete at the Aggies' 41. The Bobcats are 7-5, 5-2 in the Pac-12, and I'm still proud of this team, even if I'm grumpy about it today."
+        },
+        {
+          "type": "paragraph",
+          "text": "Brad Jackson kept us in it. He went 27 of 45 for 394 yards and three touchdowns. Beau Sparks was a problem for them all night, eight catches for 143 yards and two scores, from 22 yards in the second quarter and 14 yards in the fourth. We put up 520 yards and 27 first downs."
+        },
+        {
+          "type": "paragraph",
+          "text": "The end of the half is the part I can't get past. Sparks had just put us up 10-6 with 28 seconds left. Utah State hit a 50-yard throw to the 5 as the clock ran out, and a personal foul and an interference flag on us gave them an untimed down at the 1. Anthony Garcia walked in, and instead of leading at the break we trailed 13-10."
+        },
+        {
+          "type": "paragraph",
+          "text": "The third quarter wasn't kind either. Davian Jackson ran in from 2 yards to make it 20-17, but Utah State answered with a touchdown, and then Jackson got strip-sacked seven seconds into the fourth and James Jennette recovered it for a touchdown. That made it 34-17."
+        },
+        {
+          "type": "paragraph",
+          "text": "And still, these Bobcats fought. Sparks scored from 14 to make it 37-24, and with 1:40 left Jackson hit Kylen Evans for 24 yards and a touchdown. Utah State recovered the onside kick, but the defense got the ball back with 38 seconds left, and Jackson got us into Utah State territory before the final heave was broken up. Terrence Cooks II made 10 tackles, and Chase Davis had an interception."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ten penalties for 64 yards hurt, and the one at the half hurt most. Seven wins is still a good year, and I can't wait to see where this team plays next. Eat 'em up, Cats."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Texas State lost 37-31 at Utah State on Saturday, Nov. 28, at Maverik Stadium in Logan. The Bobcats are 7-5, 5-2 in the Pac-12."
+        },
+        {
+          "type": "fact",
+          "text": "Brad Jackson threw for 394 yards and three touchdowns, and Beau Sparks caught eight balls for 143 yards and two scores."
+        },
+        {
+          "type": "fact",
+          "text": "Utah State scored on an untimed down at the end of the first half and recovered a strip-sack in the end zone seven seconds into the fourth quarter."
+        },
+        {
+          "type": "jab",
+          "text": "Utah State needed a free play at the half to get there. We'll take our 520 yards home."
+        },
+        {
+          "type": "fact",
+          "text": "Regular season complete at 7-5."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Utah State 37, Texas State 31 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401860928"
+        },
+        {
+          "label": "ESPN play-by-play, Texas State at Utah State (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401860928"
+        },
+        {
+          "label": "ESPN game page, Texas State at Utah State (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401860928"
+        },
+        {
+          "label": "ESPN Texas State Bobcats 2026 schedule",
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/326"
+        },
+        {
+          "label": "ESPN game recap (AP): Utah State 37, Texas State 31 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401860928"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-utah-state",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "utah-state",
+      "team_ids": [
+        "utah-state"
+      ],
+      "tab_id": "pac12",
+      "game_id": "401860928",
+      "title": "Utah State vs Texas State: Hillstead, Watson and Jennette Close Out the Home Year, 37-31",
+      "byline": "Hyrum Tolleson, The Utah State Fanatic",
+      "matchup": "Final: Utah State Aggies (5-7) 37, Texas State Bobcats (7-5) 31, Sat., Nov. 28, Maverik Stadium, Logan. Regular season complete",
+      "date": "2026-11-28",
+      "word_count": 338,
+      "text": "What a way to close the year at Maverik. Utah State beat Texas State 37-31 on Saturday, and it took Bobby Arnold knocking down a heave at our 41 on the final snap to finish it. The Aggies end the season 5-7, 3-4 in the Pac-12, and 5-1 at home, and I'm calling that a win for the soul.\n\nThe end of the first half was pure chaos, in the best way. Texas State had just gone up 10-6 with 28 seconds left. Then McCae Hillstead went deep to Anthony Garcia for 50 yards to the 5 as the clock hit zero. A Texas State personal foul and an interference flag gave us one untimed down at the 1, and Garcia took the direct snap and walked in. Thirteen to 10 at the half.\n\nHillstead was on it all night. He went 18 of 31 for 326 yards, and he hit Collin Remenowsky for a 3-yard touchdown late in the third to make it 27-17. Kaina Watson caught six balls for 129 yards. Javen Jacobs ran one in from 4 yards out early in the third quarter, and Garcia finished with three catches for 79 yards.\n\nThen James Jennette ended the debate. Seven seconds into the fourth quarter, he sacked Brad Jackson, knocked the ball loose and fell on it in the end zone. Thirty-four to 17. Kian Afrookhteh added his third field goal, a 42-yarder, and went 3 for 3 on the day with four extra points.\n\nTexas State didn't go away. Jackson threw for 394 yards, and the Bobcats scored twice in the fourth to make it a six-point game. We recovered the onside kick, and on the last drive Arnold and Kye Stokes broke up throws while Adonis Jackson kept the pressure on. Mataira Brown made 11 tackles, and Asher Cunningham had 10 tackles and an interception.\n\nFive wins wasn't the goal. But we won 12 of our last 14 games at Maverik, and this one will warm us up until spring ball. Go Aggies.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "What a way to close the year at Maverik. Utah State beat Texas State 37-31 on Saturday, and it took Bobby Arnold knocking down a heave at our 41 on the final snap to finish it. The Aggies end the season 5-7, 3-4 in the Pac-12, and 5-1 at home, and I'm calling that a win for the soul."
+        },
+        {
+          "type": "paragraph",
+          "text": "The end of the first half was pure chaos, in the best way. Texas State had just gone up 10-6 with 28 seconds left. Then McCae Hillstead went deep to Anthony Garcia for 50 yards to the 5 as the clock hit zero. A Texas State personal foul and an interference flag gave us one untimed down at the 1, and Garcia took the direct snap and walked in. Thirteen to 10 at the half."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hillstead was on it all night. He went 18 of 31 for 326 yards, and he hit Collin Remenowsky for a 3-yard touchdown late in the third to make it 27-17. Kaina Watson caught six balls for 129 yards. Javen Jacobs ran one in from 4 yards out early in the third quarter, and Garcia finished with three catches for 79 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then James Jennette ended the debate. Seven seconds into the fourth quarter, he sacked Brad Jackson, knocked the ball loose and fell on it in the end zone. Thirty-four to 17. Kian Afrookhteh added his third field goal, a 42-yarder, and went 3 for 3 on the day with four extra points."
+        },
+        {
+          "type": "paragraph",
+          "text": "Texas State didn't go away. Jackson threw for 394 yards, and the Bobcats scored twice in the fourth to make it a six-point game. We recovered the onside kick, and on the last drive Arnold and Kye Stokes broke up throws while Adonis Jackson kept the pressure on. Mataira Brown made 11 tackles, and Asher Cunningham had 10 tackles and an interception."
+        },
+        {
+          "type": "paragraph",
+          "text": "Five wins wasn't the goal. But we won 12 of our last 14 games at Maverik, and this one will warm us up until spring ball. Go Aggies."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Utah State beat Texas State 37-31 on Saturday, Nov. 28, at Maverik Stadium in Logan. The Aggies finish 5-7, 3-4 in the Pac-12, and 5-1 at home."
+        },
+        {
+          "type": "fact",
+          "text": "McCae Hillstead threw for 326 yards and a touchdown, and Kaina Watson caught six balls for 129 yards."
+        },
+        {
+          "type": "fact",
+          "text": "Anthony Garcia scored on an untimed down at the end of the first half, and James Jennette recovered his own strip-sack in the end zone for a 34-17 lead."
+        },
+        {
+          "type": "jab",
+          "text": "Texas State had 520 yards and the last throw of the night. Bobby Arnold had the last word."
+        },
+        {
+          "type": "fact",
+          "text": "Regular season complete at 5-7."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Utah State 37, Texas State 31 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401860928"
+        },
+        {
+          "label": "ESPN play-by-play, Texas State at Utah State (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401860928"
+        },
+        {
+          "label": "ESPN game page, Texas State at Utah State (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401860928"
+        },
+        {
+          "label": "ESPN Utah State Aggies 2026 schedule",
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/328"
+        },
+        {
+          "label": "ESPN game recap (AP): Utah State 37, Texas State 31 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401860928"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-baylor",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "baylor",
+      "team_ids": [
+        "baylor"
+      ],
+      "tab_id": "big12",
+      "game_id": "401856874",
+      "title": "Baylor vs Houston: Knighten Runs for Three Scores, Bears Fall on the Final Snap, 27-30",
+      "byline": "Maggie Whitlock, The Baylor Fanatic",
+      "matchup": "Final: Houston Cougars (9-3) 30, Baylor Bears (6-6) 27, Sat., Nov. 28, TDECU Stadium, Houston. Regular season complete",
+      "date": "2026-11-28",
+      "word_count": 308,
+      "text": "One second. That's how close we were. Baylor led Houston 27-20 with 1:22 left on Saturday night at TDECU Stadium, and the Bears lost 30-27 on a 50-yard field goal by Jonathan Dimas as time expired, after the officials put one second back on the clock. We're 6-6, 4-5 in the Big 12, and I'm going to need a minute.\n\nCaden Knighten was unbelievable. Twelve carries, 133 yards, three touchdowns. He scored from 9 yards in the second quarter, then broke a 74-yard run to make it 14-13, and with 1:22 to go he ran in from 9 again to put us ahead for the first time. DJ Lagway kept it himself for two, and we led 27-20. I was hugging strangers in green and gold.\n\nThen it went away fast. Houston went 75 yards in 29 seconds, and Keisean Henderson found Koby Young for a 42-yard touchdown with 53 seconds left. We went three-and-out, and Henderson's 26-yard throw to Amare Thomas got Houston to our 31 to set up the kick. Sic 'em, but ouch.\n\nLagway went 20 of 39 for 266 yards. Gavin Freeman caught nine balls for 90 yards, Jadon Porter had three for 61 and Jayden McGowan two for 56. Rhett Armstrong made both of his field goals, from 39 and 29 yards, and the 29-yarder with 4:59 left cut it to 20-19.\n\nThe defense worked hard against a Houston offense that ran 54 times for 275 yards. Kaleb Burns and Devin Turner each made 12 tackles, and Burns added a sack. Micah Gifford had eight tackles and an interception. Kyland Reed, Daniel Cobbs and Garrick Ponder each got a sack.\n\nSix wins means we're bowl eligible, and this group has one more chance to finish it right. Knighten's going to be a problem for a lot of people next year. Sic 'em, Bears.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "One second. That's how close we were. Baylor led Houston 27-20 with 1:22 left on Saturday night at TDECU Stadium, and the Bears lost 30-27 on a 50-yard field goal by Jonathan Dimas as time expired, after the officials put one second back on the clock. We're 6-6, 4-5 in the Big 12, and I'm going to need a minute."
+        },
+        {
+          "type": "paragraph",
+          "text": "Caden Knighten was unbelievable. Twelve carries, 133 yards, three touchdowns. He scored from 9 yards in the second quarter, then broke a 74-yard run to make it 14-13, and with 1:22 to go he ran in from 9 again to put us ahead for the first time. DJ Lagway kept it himself for two, and we led 27-20. I was hugging strangers in green and gold."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then it went away fast. Houston went 75 yards in 29 seconds, and Keisean Henderson found Koby Young for a 42-yard touchdown with 53 seconds left. We went three-and-out, and Henderson's 26-yard throw to Amare Thomas got Houston to our 31 to set up the kick. Sic 'em, but ouch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lagway went 20 of 39 for 266 yards. Gavin Freeman caught nine balls for 90 yards, Jadon Porter had three for 61 and Jayden McGowan two for 56. Rhett Armstrong made both of his field goals, from 39 and 29 yards, and the 29-yarder with 4:59 left cut it to 20-19."
+        },
+        {
+          "type": "paragraph",
+          "text": "The defense worked hard against a Houston offense that ran 54 times for 275 yards. Kaleb Burns and Devin Turner each made 12 tackles, and Burns added a sack. Micah Gifford had eight tackles and an interception. Kyland Reed, Daniel Cobbs and Garrick Ponder each got a sack."
+        },
+        {
+          "type": "paragraph",
+          "text": "Six wins means we're bowl eligible, and this group has one more chance to finish it right. Knighten's going to be a problem for a lot of people next year. Sic 'em, Bears."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Baylor lost 30-27 at Houston on Saturday, Nov. 28, at TDECU Stadium on a 50-yard field goal as time expired. The Bears are 6-6, 4-5 in the Big 12."
+        },
+        {
+          "type": "fact",
+          "text": "Caden Knighten ran for 133 yards and three touchdowns, from 9, 74 and 9 yards, and his last score gave Baylor a 27-20 lead with 1:22 left."
+        },
+        {
+          "type": "fact",
+          "text": "DJ Lagway threw for 266 yards and ran in a two-point try, and Kaleb Burns and Devin Turner made 12 tackles each."
+        },
+        {
+          "type": "jab",
+          "text": "Houston needed a review to find one more second. We'll remember that one."
+        },
+        {
+          "type": "fact",
+          "text": "Regular season complete at 6-6."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Houston 30, Baylor 27 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856874"
+        },
+        {
+          "label": "ESPN play-by-play, Baylor at Houston (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856874"
+        },
+        {
+          "label": "ESPN game page, Baylor at Houston (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856874"
+        },
+        {
+          "label": "ESPN Baylor Bears 2026 schedule",
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/239"
+        },
+        {
+          "label": "ESPN game recap (AP): Houston 30, Baylor 27 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856874"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-houston",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "houston",
+      "team_ids": [
+        "houston"
+      ],
+      "tab_id": "big12",
+      "game_id": "401856874",
+      "title": "Houston vs Baylor: Dimas Does It Again From 50 as Time Expires, 30-27",
+      "byline": "Yolanda 'Yo' Pacheco, The Houston Fanatic",
+      "matchup": "Final: Houston Cougars (9-3) 30, Baylor Bears (6-6) 27, Sat., Nov. 28, TDECU Stadium, Houston. Regular season complete",
+      "date": "2026-11-28",
+      "word_count": 325,
+      "text": "Two weeks in a row, Coogs. Two walk-off field goals. Jonathan Dimas drilled a 50-yarder as time expired on Saturday night at TDECU Stadium, and Houston beat Baylor 30-27. We're 9-3, 6-3 in the Big 12, we went 6-0 at home for the first time since 2016, and I have no voice left to lose.\n\nWe were dead. Caden Knighten ran in from 9 yards with 1:22 left, DJ Lagway ran in the conversion, and Baylor led 27-20. It was the first time the Bears had led all night. Then the Cougars needed only 29 seconds to go 75 yards, and Koby Young caught a 42-yard touchdown down the right side with 53 seconds left. Twenty-seven all.\n\nBaylor went three-and-out, and we got it back at our 27 with 22 seconds to go. Henderson hit Amare Thomas for 26 yards to the Baylor 31, and the clock looked like it hit zero. After a review, the officials put one second back. One second. Dimas jogged out, and the place went crazy.\n\nHenderson was terrific in his second straight game in place of Conner Weigman. He went 20 of 30 for 265 yards and that touchdown to Young, and he ran 17 times for 93 yards, including a 1-yard score in the first quarter. Makhi Hughes ran 24 times for 93 yards and scored from 23 yards out on our first touchdown, and Re'Shaun Sanford II added 74 on the ground. Thomas caught seven balls for 79 yards. We piled up 540 yards and 30 first downs.\n\nDimas went 3 for 3 on field goals, from 25, 32 and 50, plus three extra points. Kentrell Webb led the defense with eight tackles. Jalen Mayo had a sack, two tackles for loss and an interception.\n\nKnighten gave us fits, I'll admit it. But a 9-3 season with a freshman quarterback stepping in late and a kicker who doesn't miss when it matters? I'll take it. Go Coogs.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two weeks in a row, Coogs. Two walk-off field goals. Jonathan Dimas drilled a 50-yarder as time expired on Saturday night at TDECU Stadium, and Houston beat Baylor 30-27. We're 9-3, 6-3 in the Big 12, we went 6-0 at home for the first time since 2016, and I have no voice left to lose."
+        },
+        {
+          "type": "paragraph",
+          "text": "We were dead. Caden Knighten ran in from 9 yards with 1:22 left, DJ Lagway ran in the conversion, and Baylor led 27-20. It was the first time the Bears had led all night. Then the Cougars needed only 29 seconds to go 75 yards, and Koby Young caught a 42-yard touchdown down the right side with 53 seconds left. Twenty-seven all."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baylor went three-and-out, and we got it back at our 27 with 22 seconds to go. Henderson hit Amare Thomas for 26 yards to the Baylor 31, and the clock looked like it hit zero. After a review, the officials put one second back. One second. Dimas jogged out, and the place went crazy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Henderson was terrific in his second straight game in place of Conner Weigman. He went 20 of 30 for 265 yards and that touchdown to Young, and he ran 17 times for 93 yards, including a 1-yard score in the first quarter. Makhi Hughes ran 24 times for 93 yards and scored from 23 yards out on our first touchdown, and Re'Shaun Sanford II added 74 on the ground. Thomas caught seven balls for 79 yards. We piled up 540 yards and 30 first downs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dimas went 3 for 3 on field goals, from 25, 32 and 50, plus three extra points. Kentrell Webb led the defense with eight tackles. Jalen Mayo had a sack, two tackles for loss and an interception."
+        },
+        {
+          "type": "paragraph",
+          "text": "Knighten gave us fits, I'll admit it. But a 9-3 season with a freshman quarterback stepping in late and a kicker who doesn't miss when it matters? I'll take it. Go Coogs."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Houston beat Baylor 30-27 on Saturday, Nov. 28, at TDECU Stadium on Jonathan Dimas' 50-yard field goal as time expired. The Cougars are 9-3, 6-3 in the Big 12, and 6-0 at home."
+        },
+        {
+          "type": "fact",
+          "text": "Keisean Henderson threw a 42-yard touchdown to Koby Young with 53 seconds left to tie it 27-27, then hit Amare Thomas for 26 yards to set up the winning kick."
+        },
+        {
+          "type": "fact",
+          "text": "Henderson threw for 265 yards and ran for 93, and Houston gained 540 yards."
+        },
+        {
+          "type": "jab",
+          "text": "Baylor led for 29 seconds all night. Enjoy the bus ride, Bears."
+        },
+        {
+          "type": "fact",
+          "text": "Regular season complete at 9-3."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Houston 30, Baylor 27 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856874"
+        },
+        {
+          "label": "ESPN play-by-play, Baylor at Houston (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856874"
+        },
+        {
+          "label": "ESPN game page, Baylor at Houston (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856874"
+        },
+        {
+          "label": "ESPN Houston Cougars 2026 schedule",
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/248"
+        },
+        {
+          "label": "ESPN game recap (AP): Houston 30, Baylor 27 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856874"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-arizona-state",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "arizona-state",
+      "team_ids": [
+        "arizona-state"
+      ],
+      "tab_id": "big12",
+      "game_id": "401856873",
+      "title": "Arizona State vs Arizona: Fette and Harris Fight to the End, Sun Devils Fall in Tucson, 21-42",
+      "byline": "Skylar Vanterpool, The Arizona State Fanatic",
+      "matchup": "Final: Arizona Wildcats (9-3) 42, Arizona State Sun Devils (6-6) 21, Sat., Nov. 28, Casino Del Sol Stadium, Tucson. Regular season complete",
+      "date": "2026-11-28",
+      "word_count": 320,
+      "text": "I'm not going to sugarcoat a rivalry loss. Arizona beat us 42-21 on Saturday night in Tucson, and the Territorial Cup stays down there for another year. The Sun Devils finish the regular season 6-6, 4-5 in the Big 12, and the second quarter is going to follow me around all winter.\n\nIt opened like a shootout. Arizona scored first, and less than a minute later Jake Fette hit Reed Harris for a 70-yard touchdown. Seven to 7. Then Arizona scored 35 straight points, and two of those touchdowns came from their defense. Fette lost a handoff that Taye Brown returned 50 yards, and a fake punt that Nick McLarty threw ended up in Gavin Hunter's hands for a 32-yard return. Forty-two to 7 at the half. Ugh.\n\nHere's what kills me. We outgained them 482 yards to 270. We had 25 first downs to their 11, and we held the ball for 42:46. Five times we went for it on fourth down and didn't get it, and four of those were inside their 20. Points were right there, and we kept leaving them on the field.\n\nFette never quit. The freshman went 30 of 53 for 369 yards and two touchdowns, and he got sacked seven times and kept getting up. Harris was magnificent, 12 catches for 173 yards, and he found the end zone again from 3 yards out in the third quarter. Raiden Vines-Bright caught four for 93, and Cardae Mack ran one in from a yard with 2:18 left.\n\nCredit the defense for the second half. Arizona didn't score after the break. Owen Long made seven tackles with 1.5 for loss, and Montana Warren and Albert Smith III each got a sack.\n\nSix and six means we're bowl eligible, and we get one more game to finish this the right way. Fix the red zone, protect Fette, and get the Cup back next year. Forks up.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "I'm not going to sugarcoat a rivalry loss. Arizona beat us 42-21 on Saturday night in Tucson, and the Territorial Cup stays down there for another year. The Sun Devils finish the regular season 6-6, 4-5 in the Big 12, and the second quarter is going to follow me around all winter."
+        },
+        {
+          "type": "paragraph",
+          "text": "It opened like a shootout. Arizona scored first, and less than a minute later Jake Fette hit Reed Harris for a 70-yard touchdown. Seven to 7. Then Arizona scored 35 straight points, and two of those touchdowns came from their defense. Fette lost a handoff that Taye Brown returned 50 yards, and a fake punt that Nick McLarty threw ended up in Gavin Hunter's hands for a 32-yard return. Forty-two to 7 at the half. Ugh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here's what kills me. We outgained them 482 yards to 270. We had 25 first downs to their 11, and we held the ball for 42:46. Five times we went for it on fourth down and didn't get it, and four of those were inside their 20. Points were right there, and we kept leaving them on the field."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fette never quit. The freshman went 30 of 53 for 369 yards and two touchdowns, and he got sacked seven times and kept getting up. Harris was magnificent, 12 catches for 173 yards, and he found the end zone again from 3 yards out in the third quarter. Raiden Vines-Bright caught four for 93, and Cardae Mack ran one in from a yard with 2:18 left."
+        },
+        {
+          "type": "paragraph",
+          "text": "Credit the defense for the second half. Arizona didn't score after the break. Owen Long made seven tackles with 1.5 for loss, and Montana Warren and Albert Smith III each got a sack."
+        },
+        {
+          "type": "paragraph",
+          "text": "Six and six means we're bowl eligible, and we get one more game to finish this the right way. Fix the red zone, protect Fette, and get the Cup back next year. Forks up."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Arizona State lost 42-21 at Arizona on Saturday, Nov. 28, at Casino Del Sol Stadium in Tucson. The Sun Devils are 6-6, 4-5 in the Big 12."
+        },
+        {
+          "type": "fact",
+          "text": "Jake Fette threw for 369 yards and two touchdowns to Reed Harris, who caught 12 balls for 173 yards."
+        },
+        {
+          "type": "fact",
+          "text": "Arizona State outgained Arizona 482-270 but came up empty on fourth down five times, four inside the Arizona 20."
+        },
+        {
+          "type": "jab",
+          "text": "Arizona had 270 yards and needed two defensive touchdowns to win. We'll see you in Tempe."
+        },
+        {
+          "type": "fact",
+          "text": "Regular season complete at 6-6."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Arizona 42, Arizona State 21 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856873"
+        },
+        {
+          "label": "ESPN play-by-play, Arizona State at Arizona (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856873"
+        },
+        {
+          "label": "ESPN game page, Arizona State at Arizona (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856873"
+        },
+        {
+          "label": "ESPN Arizona State Sun Devils 2026 schedule",
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/9"
+        },
+        {
+          "label": "ESPN game recap (AP): Arizona 42, Arizona State 21 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856873"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-arizona",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "arizona",
+      "team_ids": [
+        "arizona"
+      ],
+      "tab_id": "big12",
+      "game_id": "401856873",
+      "title": "Arizona vs Arizona State: Fifita Keeps the Territorial Cup in His Home Finale, 42-21",
+      "byline": "Inez Paloverde, The Arizona Fanatic",
+      "matchup": "Final: Arizona Wildcats (9-3) 42, Arizona State Sun Devils (6-6) 21, Sat., Nov. 28, Casino Del Sol Stadium, Tucson. Regular season complete",
+      "date": "2026-11-28",
+      "word_count": 337,
+      "text": "The Cup stays in Tucson. Noah Fifita played his last game at Casino Del Sol Stadium on Saturday night and sent the Sun Devils home with a 42-21 loss in the 100th playing of the Territorial Cup. Arizona is 9-3, 6-3 in the Big 12, and I may never sit down again.\n\nFifita was Fifita. He went 13 of 18 for 232 yards and three touchdowns, two of them to Giovanni Richardson, from 8 and 62 yards in the first quarter. He ran one in himself from 22 yards in the second, and then he found Chris Hunter III for 41 yards with 2:54 left in the half. Forty-two to 7 at the break.\n\nAnd that second quarter. Twenty-eight points, and the defense and special teams got in on it. Taye Brown scooped up a Jake Fette fumble and went 50 yards for a touchdown. Two minutes later the Sun Devils tried a fake punt, Nick McLarty threw it, and Gavin Hunter caught it one-handed and took it 32 yards the other way. I screamed so loud the man in front of me turned around and high-fived me.\n\nThe defense sacked Fette seven times. Kevin Moorer Jr. had 2.5 of them, and Everett Roussaw Jr., Mays Pese, Ezra Funa and Dominic Lolesio each got one. Brown finished with nine tackles. Cooper Blomstrom and Tyrese Boss had eight apiece, and Boss broke up three throws.\n\nI won't pretend the second half was pretty. Arizona State held the ball for most of the night and scored twice after the break. Fette threw for 369 yards, and Reed Harris caught 12 balls for 173 of them. But the Sun Devils came up empty on fourth down five times, four of them inside our 20, and a defense that bends without breaking is a defense I'll take every week.\n\nBack-to-back nine-win seasons for the first time in 51 years, the Cup four times in five years, and a quarterback who gave this place five full seasons. Thank you, Noah. Bear Down.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Cup stays in Tucson. Noah Fifita played his last game at Casino Del Sol Stadium on Saturday night and sent the Sun Devils home with a 42-21 loss in the 100th playing of the Territorial Cup. Arizona is 9-3, 6-3 in the Big 12, and I may never sit down again."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fifita was Fifita. He went 13 of 18 for 232 yards and three touchdowns, two of them to Giovanni Richardson, from 8 and 62 yards in the first quarter. He ran one in himself from 22 yards in the second, and then he found Chris Hunter III for 41 yards with 2:54 left in the half. Forty-two to 7 at the break."
+        },
+        {
+          "type": "paragraph",
+          "text": "And that second quarter. Twenty-eight points, and the defense and special teams got in on it. Taye Brown scooped up a Jake Fette fumble and went 50 yards for a touchdown. Two minutes later the Sun Devils tried a fake punt, Nick McLarty threw it, and Gavin Hunter caught it one-handed and took it 32 yards the other way. I screamed so loud the man in front of me turned around and high-fived me."
+        },
+        {
+          "type": "paragraph",
+          "text": "The defense sacked Fette seven times. Kevin Moorer Jr. had 2.5 of them, and Everett Roussaw Jr., Mays Pese, Ezra Funa and Dominic Lolesio each got one. Brown finished with nine tackles. Cooper Blomstrom and Tyrese Boss had eight apiece, and Boss broke up three throws."
+        },
+        {
+          "type": "paragraph",
+          "text": "I won't pretend the second half was pretty. Arizona State held the ball for most of the night and scored twice after the break. Fette threw for 369 yards, and Reed Harris caught 12 balls for 173 of them. But the Sun Devils came up empty on fourth down five times, four of them inside our 20, and a defense that bends without breaking is a defense I'll take every week."
+        },
+        {
+          "type": "paragraph",
+          "text": "Back-to-back nine-win seasons for the first time in 51 years, the Cup four times in five years, and a quarterback who gave this place five full seasons. Thank you, Noah. Bear Down."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Arizona beat Arizona State 42-21 on Saturday, Nov. 28, at Casino Del Sol Stadium in Tucson to keep the Territorial Cup. The Wildcats are 9-3, 6-3 in the Big 12."
+        },
+        {
+          "type": "fact",
+          "text": "Noah Fifita, in his final home game, threw three touchdowns, two to Giovanni Richardson, and ran for another."
+        },
+        {
+          "type": "fact",
+          "text": "Taye Brown returned a fumble 50 yards and Gavin Hunter returned a fake-punt interception 32 yards for touchdowns, and Arizona sacked Jake Fette seven times."
+        },
+        {
+          "type": "jab",
+          "text": "You threw for 369 yards and still had to watch us carry the Cup off the field."
+        },
+        {
+          "type": "fact",
+          "text": "Regular season complete at 9-3."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Arizona 42, Arizona State 21 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856873"
+        },
+        {
+          "label": "ESPN play-by-play, Arizona State at Arizona (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856873"
+        },
+        {
+          "label": "ESPN game page, Arizona State at Arizona (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856873"
+        },
+        {
+          "label": "ESPN Arizona Wildcats 2026 schedule",
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/12"
+        },
+        {
+          "label": "ESPN game recap (AP): Arizona 42, Arizona State 21 (Nov. 28, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856873"
         }
       ],
       "sources_display": "button",
