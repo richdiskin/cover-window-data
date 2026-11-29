@@ -76,5 +76,369 @@
    "argument_quote": null
   },
   "status": "final"
+ },
+ {
+  "game_id": "401873087",
+  "league": "nfl",
+  "handicapper": "The Formula",
+  "market": "total",
+  "original": {
+   "pick": "Under 50.5",
+   "line": 50.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Over 47.5",
+   "line": 47.5
+  },
+  "changed_at": "2026-11-29T11:26:57Z",
+  "kickoff": "2026-11-29T18:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for New Orleans Saints at Cincinnati Bengals moved from Cincinnati Bengals −10 / 50.5 to Cincinnati Bengals −9.5 / 47.5 by the Nov 29, 6:26 AM ET check; The Formula's unchanged projection (Cincinnati Bengals 31, New Orleans Saints 18 (Total 49)) no longer sits on the side it had, so the game-day rerun turns the card from Under 50.5 into Over 47.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), New Orleans Saints at Cincinnati Bengals: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087 (checked Nov 29, 6:26 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873087",
+  "league": "nfl",
+  "handicapper": "Next Man Up",
+  "market": "total",
+  "original": {
+   "pick": "Under 50.5",
+   "line": 50.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Over 47.5",
+   "line": 47.5
+  },
+  "changed_at": "2026-11-29T11:26:57Z",
+  "kickoff": "2026-11-29T18:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for New Orleans Saints at Cincinnati Bengals moved from Cincinnati Bengals −10 / 50.5 to Cincinnati Bengals −9.5 / 47.5 by the Nov 29, 6:26 AM ET check; Next Man Up's unchanged projection (Cincinnati Bengals 27, New Orleans Saints 22 (Total 49)) no longer sits on the side it had, so the game-day rerun turns the card from Under 50.5 into Over 47.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), New Orleans Saints at Cincinnati Bengals: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087 (checked Nov 29, 6:26 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873087",
+  "league": "nfl",
+  "handicapper": "Follow The Money",
+  "market": "total",
+  "original": {
+   "pick": "No pick",
+   "line": 50.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Under 48.5",
+   "line": 48.5
+  },
+  "changed_at": "2026-11-29T11:26:57Z",
+  "kickoff": "2026-11-29T18:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Consensus spread opened Cincinnati Bengals −10 (Nov 24, 3:08 AM ET) and is −9.5 now, a 0.5-point move. Follow The Money has no side pick. Consensus total opened 50.5 (Nov 24, 3:08 AM ET) and is 48.5 now, a 2-point move: Under. The total pick quotes the consensus total now (48.5), not the game total listed on this page (47.5). So Follow The Money turns the card from no pick into Under 48.5 (Sunday morning check, Nov 29, 6:26 AM ET).",
+   "source": "Action Network consensus line history, New Orleans Saints at Cincinnati Bengals (book 15): https://api.actionnetwork.com/web/v2/markets/event/290997/history?bookIds=15 (checked Nov 29, 6:26 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/290997/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873087",
+  "league": "nfl",
+  "handicapper": "In The Trenches",
+  "market": "total",
+  "original": {
+   "pick": "Under 50.5",
+   "line": 50.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Over 47.5",
+   "line": 47.5
+  },
+  "changed_at": "2026-11-29T11:26:57Z",
+  "kickoff": "2026-11-29T18:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for New Orleans Saints at Cincinnati Bengals moved from Cincinnati Bengals −10 / 50.5 to Cincinnati Bengals −9.5 / 47.5 by the Nov 29, 6:26 AM ET check; In The Trenches's unchanged projection (Cincinnati Bengals 28, New Orleans Saints 22 (Total 50)) no longer sits on the side it had, so the game-day rerun turns the card from Under 50.5 into Over 47.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), New Orleans Saints at Cincinnati Bengals: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087 (checked Nov 29, 6:26 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873088",
+  "league": "nfl",
+  "handicapper": "Follow The Money",
+  "market": "side",
+  "original": {
+   "pick": "No pick",
+   "line": 6.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Indianapolis Colts +5.5",
+   "line": 5.5
+  },
+  "changed_at": "2026-11-29T11:26:57Z",
+  "kickoff": "2026-11-29T18:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Consensus spread opened Indianapolis Colts +6.5 (Nov 24, 3:47 AM ET) and is +5.5 now, a 1-point move. The side pick quotes the consensus spread now (Indianapolis Colts +5.5), not the game line listed on this page (Indianapolis Colts +4.5). Consensus total opened 41.5 (Nov 24, 3:16 AM ET) and is 41.5 now. Follow The Money has no total pick. So Follow The Money turns the card from no pick into Indianapolis Colts +5.5 (Sunday morning check, Nov 29, 6:26 AM ET).",
+   "source": "Action Network consensus line history, New York Giants at Indianapolis Colts (book 15): https://api.actionnetwork.com/web/v2/markets/event/291001/history?bookIds=15 (checked Nov 29, 6:26 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/291001/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873089",
+  "league": "nfl",
+  "handicapper": "The Formula",
+  "market": "side",
+  "original": {
+   "pick": "New York Jets −3.5",
+   "line": -3.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Miami Dolphins +6",
+   "line": 6.0
+  },
+  "changed_at": "2026-11-29T11:26:57Z",
+  "kickoff": "2026-11-29T18:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for New York Jets at Miami Dolphins moved from New York Jets −3.5 / 41 to New York Jets −6 / 40.5 by the Nov 29, 6:26 AM ET check; The Formula's unchanged projection (Miami Dolphins 19, New York Jets 24 (Total 43)) no longer sits on the side it had, so the game-day rerun turns the card from New York Jets −3.5 into Miami Dolphins +6.",
+   "source": "ESPN game summary pickcenter (DraftKings), New York Jets at Miami Dolphins: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873089 (checked Nov 29, 6:26 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873089",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873089",
+  "league": "nfl",
+  "handicapper": "Follow The Money",
+  "market": "side",
+  "original": {
+   "pick": "No pick",
+   "line": 3.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "New York Jets −6",
+   "line": -6.0
+  },
+  "changed_at": "2026-11-29T11:26:57Z",
+  "kickoff": "2026-11-29T18:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Consensus spread opened New York Jets −3.5 (Nov 24, 4:14 AM ET) and is −6 now, a 2.5-point move. The side pick quotes the consensus spread now (New York Jets −6). Consensus total opened 41.5 (Nov 24, 3:10 AM ET) and is 40.5 now, a 1-point move: Under. The total pick quotes the consensus total now (40.5). So Follow The Money turns the card from no pick into New York Jets −6 (Sunday morning check, Nov 29, 6:26 AM ET).",
+   "source": "Action Network consensus line history, New York Jets at Miami Dolphins (book 15): https://api.actionnetwork.com/web/v2/markets/event/290998/history?bookIds=15 (checked Nov 29, 6:26 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/290998/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873089",
+  "league": "nfl",
+  "handicapper": "Follow The Money",
+  "market": "total",
+  "original": {
+   "pick": "No pick",
+   "line": 41,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Under 40.5",
+   "line": 40.5
+  },
+  "changed_at": "2026-11-29T11:26:57Z",
+  "kickoff": "2026-11-29T18:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Consensus spread opened New York Jets −3.5 (Nov 24, 4:14 AM ET) and is −6 now, a 2.5-point move. The side pick quotes the consensus spread now (New York Jets −6). Consensus total opened 41.5 (Nov 24, 3:10 AM ET) and is 40.5 now, a 1-point move: Under. The total pick quotes the consensus total now (40.5). So Follow The Money turns the card from no pick into Under 40.5 (Sunday morning check, Nov 29, 6:26 AM ET).",
+   "source": "Action Network consensus line history, New York Jets at Miami Dolphins (book 15): https://api.actionnetwork.com/web/v2/markets/event/290998/history?bookIds=15 (checked Nov 29, 6:26 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/290998/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873084",
+  "league": "nfl",
+  "handicapper": "Follow The Money",
+  "market": "total",
+  "original": {
+   "pick": "No pick",
+   "line": 42.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Under 41.5",
+   "line": 41.5
+  },
+  "changed_at": "2026-11-29T11:26:57Z",
+  "kickoff": "2026-11-29T18:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Consensus spread opened Minnesota Vikings −6.5 (Nov 24, 3:52 AM ET) and is −6.5 now. Follow The Money has no side pick. Consensus total opened 42.5 (Nov 24, 3:52 AM ET) and is 41.5 now, a 1-point move: Under. The total pick quotes the consensus total now (41.5). So Follow The Money turns the card from no pick into Under 41.5 (Sunday morning check, Nov 29, 6:26 AM ET).",
+   "source": "Action Network consensus line history, Atlanta Falcons at Minnesota Vikings (book 15): https://api.actionnetwork.com/web/v2/markets/event/291000/history?bookIds=15 (checked Nov 29, 6:26 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/291000/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873090",
+  "league": "nfl",
+  "handicapper": "Follow The Money",
+  "market": "total",
+  "original": {
+   "pick": "No pick",
+   "line": 47.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Over 48.5",
+   "line": 48.5
+  },
+  "changed_at": "2026-11-29T11:26:57Z",
+  "kickoff": "2026-11-29T18:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Consensus spread opened Jacksonville Jaguars −14.5 (Nov 25, 1:59 PM ET) and is −14 now, a 0.5-point move. Follow The Money has no side pick. Consensus total opened 47.5 (Nov 24, 2:02 PM ET) and is 48.5 now, a 1-point move: Over. The total pick quotes the consensus total now (48.5). So Follow The Money turns the card from no pick into Over 48.5 (Sunday morning check, Nov 29, 6:26 AM ET).",
+   "source": "Action Network consensus line history, Tennessee Titans at Jacksonville Jaguars (book 15): https://api.actionnetwork.com/web/v2/markets/event/291003/history?bookIds=15 (checked Nov 29, 6:26 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/291003/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873090",
+  "league": "nfl",
+  "handicapper": "Writer",
+  "market": "side",
+  "original": {
+   "pick": "Tennessee Titans +14.5",
+   "line": 14.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Jacksonville Jaguars −13.5",
+   "line": -13.5
+  },
+  "changed_at": "2026-11-29T11:26:57Z",
+  "kickoff": "2026-11-29T18:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Game-day personnel rebuild, not a line move: DraftKings is Jacksonville Jaguars −13.5 / 48.5 as of the Nov 29, 6:26 AM ET check (the card was written against Jacksonville Jaguars −14.5 / 47.5). Tennessee's last four games totaled 51, 79, 63 and 81 points and its defense allowed 27, 43, 40 and 51 (ESPN team schedule); Jacksonville beat Tennessee 40-23 on Nov 15 (ESPN); Titans CB Cor'Dale Flott and S Terrell Burgess are out (NFL.com Week 12 report); NWS has Jacksonville dry (16 percent showers, wind near 10 mph). The Writer projection is now Jacksonville Jaguars 34, Tennessee Titans 19, which turns the Writer pick from Tennessee Titans +14.5 to Jacksonville Jaguars −13.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Tennessee Titans at Jacksonville Jaguars: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873090 (checked Nov 29, 6:26 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873090",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873090",
+  "league": "nfl",
+  "handicapper": "Writer",
+  "market": "total",
+  "original": {
+   "pick": "Under 47.5",
+   "line": 47.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Over 48.5",
+   "line": 48.5
+  },
+  "changed_at": "2026-11-29T11:26:57Z",
+  "kickoff": "2026-11-29T18:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Game-day personnel rebuild, not a line move: DraftKings is Jacksonville Jaguars −13.5 / 48.5 as of the Nov 29, 6:26 AM ET check (the card was written against Jacksonville Jaguars −14.5 / 47.5). Tennessee's last four games totaled 51, 79, 63 and 81 points and its defense allowed 27, 43, 40 and 51 (ESPN team schedule); Jacksonville beat Tennessee 40-23 on Nov 15 (ESPN); Titans CB Cor'Dale Flott and S Terrell Burgess are out (NFL.com Week 12 report); NWS has Jacksonville dry (16 percent showers, wind near 10 mph). The Writer projection is now Jacksonville Jaguars 34, Tennessee Titans 19, which turns the Writer pick from Under 47.5 to Over 48.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Tennessee Titans at Jacksonville Jaguars: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873090 (checked Nov 29, 6:26 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873090",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873085",
+  "league": "nfl",
+  "handicapper": "Follow The Money",
+  "market": "total",
+  "original": {
+   "pick": "No pick",
+   "line": 46.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Over 47.5",
+   "line": 47.5
+  },
+  "changed_at": "2026-11-29T11:26:57Z",
+  "kickoff": "2026-11-29T18:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Consensus spread opened Houston Texans −6.5 (Nov 24, 3:10 AM ET) and is −6.5 now. Follow The Money has no side pick. Consensus total opened 46.5 (Nov 24, 3:53 AM ET) and is 47.5 now, a 1-point move: Over. The total pick quotes the consensus total now (47.5). So Follow The Money turns the card from no pick into Over 47.5 (Sunday morning check, Nov 29, 6:26 AM ET).",
+   "source": "Action Network consensus line history, Baltimore Ravens at Houston Texans (book 15): https://api.actionnetwork.com/web/v2/markets/event/290999/history?bookIds=15 (checked Nov 29, 6:26 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/290999/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401873085",
+  "league": "nfl",
+  "handicapper": "Writer",
+  "market": "total",
+  "original": {
+   "pick": "Under 46.5",
+   "line": 46.5,
+   "made_at": "2026-11-24T14:56:03Z"
+  },
+  "final": {
+   "pick": "Over 47.5",
+   "line": 47.5
+  },
+  "changed_at": "2026-11-29T11:26:57Z",
+  "kickoff": "2026-11-29T18:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Game-day personnel rebuild, not a line move: DraftKings is Houston Texans −6.5 / 47.5 as of the Nov 29, 6:26 AM ET check (the card was written against Houston Texans −6.5 / 46.5). Texans DE Danielle Hunter and Ravens DT Nnamdi Madubuike and S Jaylinn Hawkins are out (NFL.com Week 12 report); Baltimore allowed 36, 33, 23 and 35 in its last four and Houston's last four games totaled 48, 66, 51 and 29 (ESPN team schedule). Missing defensive starters on both sides push the total up. Low confidence: 1.5-point edge on both the side and the total. The Writer projection is now Houston Texans 27, Baltimore Ravens 22, which turns the Writer pick from Under 46.5 to Over 47.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Baltimore Ravens at Houston Texans: https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873085 (checked Nov 29, 6:26 AM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873085",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
  }
 ]
