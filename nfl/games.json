@@ -4922,40 +4922,138 @@
         "source": "Action Network consensus (book_id 15 \"Consensus\"; open = book_id 30 \"Open\")",
         "source_url": "https://www.actionnetwork.com/nfl/odds",
         "api": "https://api.actionnetwork.com/web/v2/scoreboard/nfl?bookIds=15,30",
-        "fetched_at_utc": "2026-11-24T14:56:03Z",
+        "fetched_at_utc": "2026-11-30T10:59:59Z",
         "action_network_game_id": 291007,
-        "home_line": -3,
+        "home_line": -3.5,
         "total": 43.5,
         "open_home_line": -3.5,
         "open_total": 44.5,
-        "spread_display": "Tampa Bay Buccaneers −3",
+        "spread_display": "Tampa Bay Buccaneers −3.5",
         "open_timestamp": ""
       },
       "injuries": {
-        "source": "NFL.com official injury report, https://www.nfl.com/injuries/league/2026/reg12 (not out yet; checked Nov 24, 9:56 AM ET)",
-        "fetched_at_utc": "2026-11-24T14:56:17Z",
-        "away": null,
-        "home": null
+        "source": "NFL.com official injury report, https://www.nfl.com/injuries/league/2026/reg12, and ESPN game summary injuries, event 401873094 (checked Nov 30, 5:58 AM ET). Key players only. ESPN lists Josh Hayes, Benjamin Morrison, Jalen McMillan and Jonathon Brooks on injured reserve, and Tez Johnson (TB WR, illness) and Jackson Kuwatch (CAR LB, illness) as questionable; NFL.com lists Hayes and Morrison out, McMillan and Brooks questionable, and no game status for Johnson or Kuwatch. Baker Mayfield and Bryce Young have no designation (NFL.com).",
+        "fetched_at_utc": "2026-11-30T10:58:00Z",
+        "away": [
+          {
+            "team": "CAR",
+            "player": "Bobby Okereke",
+            "position": "LB",
+            "injury": "Foot",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Out"
+          },
+          {
+            "team": "CAR",
+            "player": "Patrick Jones II",
+            "position": "LB",
+            "injury": "Ankle",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Out"
+          },
+          {
+            "team": "CAR",
+            "player": "Feleipe Franks",
+            "position": "TE",
+            "injury": "Wrist",
+            "practice_status": "Full Participation in Practice",
+            "game_status": "Questionable"
+          },
+          {
+            "team": "CAR",
+            "player": "Jonathon Brooks",
+            "position": "RB",
+            "injury": "Groin",
+            "practice_status": "Full Participation in Practice",
+            "game_status": "Questionable"
+          },
+          {
+            "team": "CAR",
+            "player": "Thomas Incoom",
+            "position": "LB",
+            "injury": "Calf",
+            "practice_status": "Full Participation in Practice",
+            "game_status": "Questionable"
+          }
+        ],
+        "home": [
+          {
+            "team": "TB",
+            "player": "Antoine Winfield Jr.",
+            "position": "S",
+            "injury": "Ankle",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Out"
+          },
+          {
+            "team": "TB",
+            "player": "Josh Hayes",
+            "position": "CB",
+            "injury": "Knee",
+            "practice_status": "Full Participation in Practice",
+            "game_status": "Out"
+          },
+          {
+            "team": "TB",
+            "player": "Benjamin Morrison",
+            "position": "CB",
+            "injury": "Hamstring, Back",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Out"
+          },
+          {
+            "team": "TB",
+            "player": "SirVocea Dennis",
+            "position": "LB",
+            "injury": "Back, Back",
+            "practice_status": "Did Not Participate In Practice",
+            "game_status": "Questionable"
+          },
+          {
+            "team": "TB",
+            "player": "Jalen McMillan",
+            "position": "WR",
+            "injury": "Knee, Calf",
+            "practice_status": "Limited Participation in Practice",
+            "game_status": "Questionable"
+          },
+          {
+            "team": "TB",
+            "player": "Christian Rozeboom",
+            "position": "LB",
+            "injury": "Finger",
+            "practice_status": "Full Participation in Practice",
+            "game_status": "Questionable"
+          },
+          {
+            "team": "TB",
+            "player": "Elijah Simmons",
+            "position": "DT",
+            "injury": "Concussion",
+            "practice_status": "Full Participation in Practice",
+            "game_status": "Questionable"
+          }
+        ]
       },
       "schedule_source": "ESPN public scoreboard https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261130",
-      "spread": "Carolina Panthers +3",
-      "story_text": "Buccaneers 24, Panthers 22. Panthers cover the 3. Over 43.5. The Formula projects Carolina by 0.8 against a 3-point line.",
+      "spread": "Carolina Panthers +3.5",
+      "story_text": "Buccaneers 24, Panthers 22. Panthers cover the 3.5. Over 43.5. The Formula projects Carolina by 1 against a 3.5-point line.",
       "why_this_score": "",
       "betting_text": "",
       "total_pick": "Over",
       "total_reason_public": "",
       "line_used": {
-        "home_line": -3,
+        "home_line": -3.5,
         "total": 43.5,
-        "source": "Consensus line as of Nov 24, 9:56 AM ET",
-        "as_of_utc": "2026-11-24T14:56:03Z"
+        "source": "ESPN game summary pickcenter (DraftKings), as of Nov 30, 5:59 AM ET",
+        "as_of_utc": "2026-11-30T10:59:59Z"
       },
       "total_line": 43.5,
       "prediction": {
         "away_score": 22,
         "home_score": 24,
         "winner": "Tampa Bay Buccaneers",
-        "covers": "Carolina Panthers +3"
+        "covers": "Carolina Panthers +3.5"
       },
       "handicappers": [
         {
@@ -4966,7 +5064,7 @@
         },
         {
           "id": "H2",
-          "public_case": "Projected points: Tampa Bay Buccaneers 24.6, Carolina Panthers 22. Availability: expected starting quarterbacks Baker Mayfield (TB) and Bryce Young (CAR). NFL.com official Week 12 injury report (checked Nov 24, 9:56 AM ET): not out yet, so no quarterback is ruled out.",
+          "public_case": "Projected points: Tampa Bay Buccaneers 24.6, Carolina Panthers 22. Availability: expected starting quarterbacks Baker Mayfield (TB) and Bryce Young (CAR). NFL.com official Week 12 injury report (checked Nov 30, 5:59 AM ET): neither starting quarterback is ruled out.",
           "market": "spread",
           "best_bet": false
         },
@@ -4978,7 +5076,7 @@
         },
         {
           "id": "H4",
-          "public_case": "Spread opened Tampa Bay Buccaneers −3 (Nov 24, 8:40 AM ET) and is Tampa Bay Buccaneers −3 now (Nov 24, 9:56 AM ET), a 0-point move. Total opened 43.5 (Nov 24, 4:41 AM ET) and is 43.5 now, a 0-point move. The bets-versus-money split is not published free, so it is not included.",
+          "public_case": "Consensus spread opened Tampa Bay Buccaneers −3 (Nov 24, 8:40 AM ET) and is −3.5 now, a 0.5-point move. Follow The Money has no side pick. Consensus total opened 43.5 (Nov 24, 4:41 AM ET) and is 43.5 now. Follow The Money has no total pick. Lines are the Action Network consensus as of Nov 30, 5:59 AM ET; the open is the first consensus line posted at or after Nov 24, 12:15 AM ET. The bets-versus-money split is not published free, so it is not included.",
           "market": "spread",
           "best_bet": false
         },
@@ -4995,10 +5093,10 @@
       },
       "sourced_reasons": [
         "Schedule, venue, TV: ESPN scoreboard, as of Nov 24, 9:56 AM ET; kickoff also matches Action Network's listed start time.",
-        "Lines: Action Network consensus line as of Nov 24, 9:56 AM ET.",
+        "Lines: ESPN game summary pickcenter (DraftKings) as of Nov 30, 5:59 AM ET; Follow The Money uses the Action Network consensus line history.",
         "The Formula ratings: nflverse play-by-play as of Nov 24, 9:56 AM ET, Weeks 1–11 finals.",
         "The Formula total: nflverse game results, 2026 Weeks 1–11 finals.",
-        "Injuries: NFL.com official Week 12 injury report not out yet (checked Nov 24, 9:56 AM ET); Next Man Up uses each team’s last starter.",
+        "Injuries: NFL.com official Week 12 injury report (https://www.nfl.com/injuries/league/2026/reg12) and ESPN team injury updates, checked Nov 30, 5:58 AM ET; key players are noted in the Monday morning update.",
         "Follow The Money: move from the first consensus line at or after Nov 24, 12:15 AM ET (Action Network line history).",
         "Records and points: ESPN team pages, as of Nov 24, 9:56 AM ET.",
         "Next Man Up: 2026 game scores (nflverse game results); expected starting quarterbacks from nflverse play-by-play, the NFL.com Week 12 injury report and team announcements.",
@@ -5018,39 +5116,39 @@
       "display": {
         "writer": {
           "score_line": "Projected: Tampa Bay Buccaneers 24, Carolina Panthers 22 (Total 46)",
-          "side": "Carolina Panthers +3",
+          "side": "Carolina Panthers +3.5",
           "ou": "Over 43.5",
           "label": ""
         },
         "handicappers": [
           {
             "name": "The Formula",
-            "side_line": "Side: Carolina Panthers +3 · Likes this side",
+            "side_line": "Side: Carolina Panthers +3.5 · Likes this side",
             "ou_line": "O/U: Over 43.5 · Likes this total",
             "score_line": "Projected: Tampa Bay Buccaneers 23, Carolina Panthers 24 (Total 47)",
             "basis_line": "Net ratings Tampa Bay Buccaneers −6.1, Carolina Panthers −3.6 (nflverse play-by-play, Nov 24, 2026)",
             "independent": true,
-            "distance_from_spread": 4.0,
+            "distance_from_spread": 4.5,
             "distance_from_total": 3.5
           },
           {
             "name": "Next Man Up",
-            "side_line": "Side: Carolina Panthers +3",
+            "side_line": "Side: Carolina Panthers +3.5",
             "ou_line": "O/U: Over 43.5 · Likes this total",
             "score_line": "Projected: Tampa Bay Buccaneers 24, Carolina Panthers 22 (Total 46)",
-            "basis_line": "Projected points: Tampa Bay Buccaneers 24.6, Carolina Panthers 22. Availability: expected starting quarterbacks Baker Mayfield (TB) and Bryce Young (CAR). NFL.com official Week 12 injury report (checked Nov 24, 9:56 AM ET): not out yet, so no quarterback is ruled out.",
+            "basis_line": "Projected points: Tampa Bay Buccaneers 24.6, Carolina Panthers 22. Availability: expected starting quarterbacks Baker Mayfield (TB) and Bryce Young (CAR). NFL.com official Week 12 injury report (checked Nov 30, 5:59 AM ET): neither starting quarterback is ruled out.",
             "independent": true,
-            "distance_from_spread": 1.0,
+            "distance_from_spread": 1.5,
             "distance_from_total": 2.5
           },
           {
             "name": "Letdown Watch",
-            "side_line": "Side: Tampa Bay Buccaneers −3",
+            "side_line": "Side: Tampa Bay Buccaneers −3.5",
             "ou_line": "O/U: Over 43.5",
             "score_line": "Projected: Tampa Bay Buccaneers 25, Carolina Panthers 21 (Total 46)",
             "basis_line": "Rest and travel: Carolina Panthers: 8 days since its last game, travels 510 miles; Tampa Bay Buccaneers: 8 days since its last game, plays at home. Projected: Buccaneers by 3.6, total 45.1.",
             "independent": true,
-            "distance_from_spread": 1.0,
+            "distance_from_spread": 0.5,
             "distance_from_total": 2.5
           },
           {
@@ -5058,34 +5156,34 @@
             "side_line": "Side: no pick (not enough line movement)",
             "ou_line": "O/U: no pick (not enough total movement)",
             "score_line": "No score of its own — reads the market (see the market line).",
-            "basis_line": "Spread opened Tampa Bay Buccaneers −3 (Nov 24, 8:40 AM ET) and is Tampa Bay Buccaneers −3 now (Nov 24, 9:56 AM ET), a 0-point move. Total opened 43.5 (Nov 24, 4:41 AM ET) and is 43.5 now, a 0-point move. The bets-versus-money split is not published free, so it is not included.",
+            "basis_line": "Consensus spread opened Tampa Bay Buccaneers −3 (Nov 24, 8:40 AM ET) and is −3.5 now, a 0.5-point move. Follow The Money has no side pick. Consensus total opened 43.5 (Nov 24, 4:41 AM ET) and is 43.5 now. Follow The Money has no total pick. Lines are the Action Network consensus as of Nov 30, 5:59 AM ET; the open is the first consensus line posted at or after Nov 24, 12:15 AM ET. The bets-versus-money split is not published free, so it is not included.",
             "independent": false,
-            "distance_from_spread": 0.0,
-            "distance_from_total": 0.5
+            "distance_from_spread": 0.5,
+            "distance_from_total": 0.0
           },
           {
             "name": "In The Trenches",
-            "side_line": "Side: Carolina Panthers +3",
+            "side_line": "Side: Carolina Panthers +3.5 · Likes this side",
             "ou_line": "O/U: Over 43.5",
             "score_line": "Projected: Tampa Bay Buccaneers 23, Carolina Panthers 21 (Total 44)",
             "basis_line": "Line-of-scrimmage matchup (nflverse play-by-play through Week 11). Projected points: Tampa Bay Buccaneers 22.4, Carolina Panthers 21.4.",
             "independent": true,
-            "distance_from_spread": 1.0,
+            "distance_from_spread": 1.5,
             "distance_from_total": 0.5
           }
         ],
         "best_bets": [],
-        "story_text": "For this Panthers vs Buccaneers prediction, I see Tampa Bay winning at home by two in a Monday night game Carolina can steal late. Count Panthers +3 as my spread pick and Over 43.5 as my over/under pick, with a final of Buccaneers 24, Panthers 22.\n\nWinter Village is open at Curtis Hixon Waterfront Park, presented by the Lightning, with skating at $17 a skater for 75 minutes, and Eddie Valdés is hoping the Bucs give him something warmer to cheer for on Monday night.\n\nThe Formula: Net ratings Tampa Bay Buccaneers −6.1, Carolina Panthers −3.6 (nflverse play-by-play, Nov 24, 2026).\n\nTampa Bay is 3-7 and 1-4 at home, and it has lost two straight, 27-24 at Chicago and 31-21 at Detroit. Baker Mayfield started the Detroit game and is the card's expected starter. Bucky Irving has 893 rushing yards and eight touchdowns, Josiah Trotter has 90 tackles and David Walker has five sacks. The Bucs did beat Carolina 43-13 in Charlotte in October.\n\nCarolina is 5-5 and has won two straight, 20-17 at New Orleans and 35-33 against Baltimore. Bryce Young has 18 touchdown throws against seven interceptions, Chuba Hubbard has 831 rushing yards and nine touchdowns, and Tetairoa McMillan has 731 receiving yards. The Panthers are 3-2 on the road.\n\nBoth teams have eight days of rest, so neither side has a rest advantage, and the Panthers make the trip south after a home win.\n\nThe room sides with the Panthers and agrees on the total. The Formula has Buccaneers 23, Panthers 24. Next Man Up has Buccaneers 24, Panthers 22. In The Trenches has Buccaneers 23, Panthers 21. Those three take the Panthers +3. Letdown Watch has Buccaneers 25, Panthers 21 and lays the 3 with Tampa Bay. All four are on Over 43.5. Follow The Money has nothing on this game.\n\nThe Over comes from Carolina's games. Six of the Panthers' ten went past 43.5, and the last two produced 37 and 68 points. Five of Tampa Bay's ten did too. The forecast is 67 degrees with some chance of rain.\n\nBuccaneers 24, Panthers 22 adds up to 46, two and a half past 43.5, and a two-point Tampa Bay win leaves Carolina a point clear of the 3.\n\nEddie gets a home win, only the second of the season at Raymond James. Tamika Rhodes gets the points and an eight-hour drive home to Gastonia.\n\nBuccaneers 24, Panthers 22. Panthers cover the 3. Over 43.5.",
+        "story_text": "For this Panthers vs Buccaneers prediction, I see Tampa Bay winning at home by two in a Monday night game Carolina can steal late. Count Panthers +3.5 as my spread pick and Over 43.5 as my over/under pick, with a final of Buccaneers 24, Panthers 22.\n\nWinter Village is open at Curtis Hixon Waterfront Park, presented by the Lightning, with skating at $17 a skater for 75 minutes, and Eddie Valdés is hoping the Bucs give him something warmer to cheer for on Monday night.\n\nThe Formula: Net ratings Tampa Bay Buccaneers −6.1, Carolina Panthers −3.6 (nflverse play-by-play, Nov 24, 2026).\n\nTampa Bay is 3-7 and 1-4 at home, and it has lost two straight, 27-24 at Chicago and 31-21 at Detroit. Baker Mayfield started the Detroit game and carries no injury designation for Monday night. Bucky Irving has 893 rushing yards and eight touchdowns, Josiah Trotter has 90 tackles and David Walker has five sacks. The Bucs did beat Carolina 43-13 in Charlotte in October.\n\nCarolina is 5-5 and has won two straight, 20-17 at New Orleans and 35-33 against Baltimore. Bryce Young has 18 touchdown throws against seven interceptions, Chuba Hubbard has 831 rushing yards and nine touchdowns, and Tetairoa McMillan has 731 receiving yards. The Panthers are 3-2 on the road.\n\nBoth teams have eight days of rest, so neither side has a rest advantage, and the Panthers make the trip south after a home win.\n\nMonday morning update: as of Nov 30, 5:59 AM ET, DraftKings has Buccaneers −3.5, total 43.5. This preview was written against Buccaneers −3, total 43.5, so the spread moved from Buccaneers −3 to Buccaneers −3.5 and the total is unchanged. We stay on Panthers +3.5 with Buccaneers 24, Panthers 22, because Buccaneers by 2 stays inside the 3.5. The Over holds, now 43.5, with 46 points. Official statuses (NFL.com Week 12 report, ESPN team updates, checked Nov 30, 5:59 AM ET): Buccaneers safety Antoine Winfield Jr. (ankle) and cornerbacks Josh Hayes (knee) and Benjamin Morrison (hamstring, back) are out (ESPN lists Hayes and Morrison on injured reserve), and linebacker SirVocea Dennis (back), receiver Jalen McMillan (knee, calf), linebacker Christian Rozeboom (finger) and defensive tackle Elijah Simmons (concussion) are questionable on NFL.com (ESPN lists McMillan on injured reserve). ESPN also lists receiver Tez Johnson (illness) as questionable; he has no designation on NFL.com. Panthers linebackers Bobby Okereke (foot) and Patrick Jones II (ankle) are out, and tight end Feleipe Franks (wrist), running back Jonathon Brooks (groin) and linebacker Thomas Incoom (calf) are questionable on NFL.com (ESPN lists Brooks on injured reserve); ESPN also lists linebacker Jackson Kuwatch (illness) as questionable. Neither Baker Mayfield nor Bryce Young carries a designation.\n\nFollow The Money, which follows the Action Network consensus: the consensus spread opened Buccaneers −3 and is Buccaneers −3.5 now, and the consensus total has not moved from 43.5, so it has no side pick (no move of a full point) and has no total pick (no move of a full point). The Formula: Panthers 24, Buccaneers 23 on net ratings. It stays on Panthers +3.5 (an outright Panthers win) and stays on the Over, now 43.5 (47 points). Next Man Up: Buccaneers 24, Panthers 22 on who's playing. It stays on Panthers +3.5 (Buccaneers by 2 stays inside the 3.5) and stays on the Over, now 43.5 (46 points). Letdown Watch: Buccaneers 25, Panthers 21 on rest and travel. It stays on Buccaneers −3.5 (Buccaneers by 4 clears the 3.5) and stays on the Over, now 43.5 (46 points). In The Trenches: Buccaneers 23, Panthers 21 on the line of scrimmage. It stays on Panthers +3.5 (Buccaneers by 2 stays inside the 3.5) and stays on the Over, now 43.5 (44 points).\n\nThe Over comes from Carolina's games. Six of the Panthers' ten went past 43.5, and the last two produced 37 and 68 points. Five of Tampa Bay's ten did too. The National Weather Service forecast for Tampa (updated 4:32 AM ET Monday) is 67 degrees and mostly cloudy at kickoff, with a 10 percent chance of rain and a light north wind.\n\nBuccaneers 24, Panthers 22 adds up to 46, two and a half past 43.5, and a two-point Tampa Bay win leaves Carolina a point and a half clear of the 3.5.\n\nEddie gets a home win, only the second of the season at Raymond James. Tamika Rhodes gets the points and an eight-hour drive home to Gastonia.\n\nBuccaneers 24, Panthers 22. Panthers cover the 3.5. Over 43.5.",
         "fanatic_score_line": "Projected: Tampa Bay Buccaneers 24, Carolina Panthers 22",
         "market": {
-          "score_line": "Market: Tampa Bay Buccaneers 23, Carolina Panthers 20 (Total 43)",
-          "spread": "Tampa Bay Buccaneers −3",
+          "score_line": "Market: Tampa Bay Buccaneers 24, Carolina Panthers 20 (Total 44)",
+          "spread": "Tampa Bay Buccaneers −3.5",
           "total": "43.5",
-          "source": "Consensus line as of Nov 24, 9:56 AM ET",
+          "source": "ESPN game summary pickcenter (DraftKings), as of Nov 30, 5:59 AM ET",
           "note": "The market’s own numbers, shown for comparison only."
         }
       },
-      "gambler_story": "For this Panthers vs Buccaneers prediction, I see Tampa Bay winning at home by two in a Monday night game Carolina can steal late. Count Panthers +3 as my spread pick and Over 43.5 as my over/under pick, with a final of Buccaneers 24, Panthers 22.\n\nWinter Village is open at Curtis Hixon Waterfront Park, presented by the Lightning, with skating at $17 a skater for 75 minutes, and Eddie Valdés is hoping the Bucs give him something warmer to cheer for on Monday night.\n\nThe Formula: Net ratings Tampa Bay Buccaneers −6.1, Carolina Panthers −3.6 (nflverse play-by-play, Nov 24, 2026).\n\nTampa Bay is 3-7 and 1-4 at home, and it has lost two straight, 27-24 at Chicago and 31-21 at Detroit. Baker Mayfield started the Detroit game and is the card's expected starter. Bucky Irving has 893 rushing yards and eight touchdowns, Josiah Trotter has 90 tackles and David Walker has five sacks. The Bucs did beat Carolina 43-13 in Charlotte in October.\n\nCarolina is 5-5 and has won two straight, 20-17 at New Orleans and 35-33 against Baltimore. Bryce Young has 18 touchdown throws against seven interceptions, Chuba Hubbard has 831 rushing yards and nine touchdowns, and Tetairoa McMillan has 731 receiving yards. The Panthers are 3-2 on the road.\n\nBoth teams have eight days of rest, so neither side has a rest advantage, and the Panthers make the trip south after a home win.\n\nThe room sides with the Panthers and agrees on the total. The Formula has Buccaneers 23, Panthers 24. Next Man Up has Buccaneers 24, Panthers 22. In The Trenches has Buccaneers 23, Panthers 21. Those three take the Panthers +3. Letdown Watch has Buccaneers 25, Panthers 21 and lays the 3 with Tampa Bay. All four are on Over 43.5. Follow The Money has nothing on this game.\n\nThe Over comes from Carolina's games. Six of the Panthers' ten went past 43.5, and the last two produced 37 and 68 points. Five of Tampa Bay's ten did too. The forecast is 67 degrees with some chance of rain.\n\nBuccaneers 24, Panthers 22 adds up to 46, two and a half past 43.5, and a two-point Tampa Bay win leaves Carolina a point clear of the 3.\n\nEddie gets a home win, only the second of the season at Raymond James. Tamika Rhodes gets the points and an eight-hour drive home to Gastonia.\n\nBuccaneers 24, Panthers 22. Panthers cover the 3. Over 43.5.",
+      "gambler_story": "For this Panthers vs Buccaneers prediction, I see Tampa Bay winning at home by two in a Monday night game Carolina can steal late. Count Panthers +3.5 as my spread pick and Over 43.5 as my over/under pick, with a final of Buccaneers 24, Panthers 22.\n\nWinter Village is open at Curtis Hixon Waterfront Park, presented by the Lightning, with skating at $17 a skater for 75 minutes, and Eddie Valdés is hoping the Bucs give him something warmer to cheer for on Monday night.\n\nThe Formula: Net ratings Tampa Bay Buccaneers −6.1, Carolina Panthers −3.6 (nflverse play-by-play, Nov 24, 2026).\n\nTampa Bay is 3-7 and 1-4 at home, and it has lost two straight, 27-24 at Chicago and 31-21 at Detroit. Baker Mayfield started the Detroit game and carries no injury designation for Monday night. Bucky Irving has 893 rushing yards and eight touchdowns, Josiah Trotter has 90 tackles and David Walker has five sacks. The Bucs did beat Carolina 43-13 in Charlotte in October.\n\nCarolina is 5-5 and has won two straight, 20-17 at New Orleans and 35-33 against Baltimore. Bryce Young has 18 touchdown throws against seven interceptions, Chuba Hubbard has 831 rushing yards and nine touchdowns, and Tetairoa McMillan has 731 receiving yards. The Panthers are 3-2 on the road.\n\nBoth teams have eight days of rest, so neither side has a rest advantage, and the Panthers make the trip south after a home win.\n\nMonday morning update: as of Nov 30, 5:59 AM ET, DraftKings has Buccaneers −3.5, total 43.5. This preview was written against Buccaneers −3, total 43.5, so the spread moved from Buccaneers −3 to Buccaneers −3.5 and the total is unchanged. We stay on Panthers +3.5 with Buccaneers 24, Panthers 22, because Buccaneers by 2 stays inside the 3.5. The Over holds, now 43.5, with 46 points. Official statuses (NFL.com Week 12 report, ESPN team updates, checked Nov 30, 5:59 AM ET): Buccaneers safety Antoine Winfield Jr. (ankle) and cornerbacks Josh Hayes (knee) and Benjamin Morrison (hamstring, back) are out (ESPN lists Hayes and Morrison on injured reserve), and linebacker SirVocea Dennis (back), receiver Jalen McMillan (knee, calf), linebacker Christian Rozeboom (finger) and defensive tackle Elijah Simmons (concussion) are questionable on NFL.com (ESPN lists McMillan on injured reserve). ESPN also lists receiver Tez Johnson (illness) as questionable; he has no designation on NFL.com. Panthers linebackers Bobby Okereke (foot) and Patrick Jones II (ankle) are out, and tight end Feleipe Franks (wrist), running back Jonathon Brooks (groin) and linebacker Thomas Incoom (calf) are questionable on NFL.com (ESPN lists Brooks on injured reserve); ESPN also lists linebacker Jackson Kuwatch (illness) as questionable. Neither Baker Mayfield nor Bryce Young carries a designation.\n\nFollow The Money, which follows the Action Network consensus: the consensus spread opened Buccaneers −3 and is Buccaneers −3.5 now, and the consensus total has not moved from 43.5, so it has no side pick (no move of a full point) and has no total pick (no move of a full point). The Formula: Panthers 24, Buccaneers 23 on net ratings. It stays on Panthers +3.5 (an outright Panthers win) and stays on the Over, now 43.5 (47 points). Next Man Up: Buccaneers 24, Panthers 22 on who's playing. It stays on Panthers +3.5 (Buccaneers by 2 stays inside the 3.5) and stays on the Over, now 43.5 (46 points). Letdown Watch: Buccaneers 25, Panthers 21 on rest and travel. It stays on Buccaneers −3.5 (Buccaneers by 4 clears the 3.5) and stays on the Over, now 43.5 (46 points). In The Trenches: Buccaneers 23, Panthers 21 on the line of scrimmage. It stays on Panthers +3.5 (Buccaneers by 2 stays inside the 3.5) and stays on the Over, now 43.5 (44 points).\n\nThe Over comes from Carolina's games. Six of the Panthers' ten went past 43.5, and the last two produced 37 and 68 points. Five of Tampa Bay's ten did too. The National Weather Service forecast for Tampa (updated 4:32 AM ET Monday) is 67 degrees and mostly cloudy at kickoff, with a 10 percent chance of rain and a light north wind.\n\nBuccaneers 24, Panthers 22 adds up to 46, two and a half past 43.5, and a two-point Tampa Bay win leaves Carolina a point and a half clear of the 3.5.\n\nEddie gets a home win, only the second of the season at Raymond James. Tamika Rhodes gets the points and an eight-hour drive home to Gastonia.\n\nBuccaneers 24, Panthers 22. Panthers cover the 3.5. Over 43.5.",
       "fanatic_story": "There's an ice rink on the Hillsborough River right now. Winter Village is up at Curtis Hixon Waterfront Park, put on by the Lightning, and Eddie Valdés took his kids skating there on Saturday. Seventeen dollars a skater with rentals, seventy-five minutes on the ice, and Eddie spent most of it holding onto the wall. He's lived in Ybor City his whole life and has never claimed to be a winter person.\n\nTamika Rhodes drove down from Gastonia on Sunday, eight hours with one stop for gas, and Eddie made her go skating too.\n\nTamika: I didn't drive five hundred miles to fall on ice in Florida.\n\nEddie: You didn't fall.\n\nTamika: I came close four times.\n\nMonday night is what she came for. Her Panthers have won two straight and sit at five and five, right in the thick of things. Last Sunday they beat Baltimore by two points, and Tamika says her voice still hasn't come all the way back.\n\nTamika: Bryce Young has eighteen touchdown throws. Chuba Hubbard has nine rushing touchdowns. Tetairoa McMillan catches everything.\n\nEddie: We beat you by thirty in your own building.\n\nTamika: That was October. Different team.\n\nIt was a long day for Carolina, and Eddie hasn't let her forget it. That was the high point of the Buccaneers' year, a stretch in the middle of the season when they won three of four and looked like themselves. Since then they've lost two straight, to Chicago by three and in Detroit, and Eddie is starting to feel the way he did in September when they lost the first four.\n\nEddie: Bucky Irving is the best thing about this team. Eight hundred and ninety-three yards. Eight touchdowns. He runs angry.\n\nTamika: Everybody on your team runs angry. You're three and seven.\n\nEddie: That's why.\n\nThe Bucs have been rough at home this year, with only one win at Raymond James, and that bothers Eddie more than anything. He grew up going to games at the old stadium with his dad. Home is supposed to mean something. Josiah Trotter has ninety tackles in the middle of the defense, and David Walker has five sacks. Eddie thinks the defense can get after Young if the crowd gets loud.\n\nTamika's defense doesn't have big names, but Princely Umanmielen has been getting home, and Devin Lloyd leads the team in tackles. She thinks the Panthers are better than they've been in years. She's been waiting a long time to say that.\n\nTamika: We're not the team you beat in October.\n\nEddie: You keep saying that.\n\nTamika: Because it keeps being true.\n\nBoth of them expect a close one. The Panthers have shown they can score, and the Bucs have shown they can run the ball when they need to. Eddie figures a home crowd on a Monday night gives Tampa Bay just enough to get it done. Tamika figures it'll come down to Young having the ball with a couple of minutes left and a chance to make something happen.\n\nEddie: If it's close at the end, I'm closing my eyes.\n\nTamika: You can't close your eyes during Monday Night Football.\n\nEddie: Watch me.\n\nAfter the game they're going back to Winter Village. Eddie wants another shot at the rink. Tamika wants one of the hot chocolates she saw on the way in and the right to stand at the wall and watch.\n\nTamika: I'm not skating again.\n\nEddie: You'll skate.\n\nMy call: Buccaneers 24, Panthers 22.",
       "fanatic_final_sentence": "Buccaneers 24, Panthers 22.",
       "preview_sources": [],
