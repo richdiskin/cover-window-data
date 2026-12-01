@@ -1,13 +1,199 @@
 {
   "schema": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "week": "2026-11-23",
   "theme": "mmqb",
   "theme_label": "Monday Morning Quarterback",
-  "published_at": "2026-12-01T01:44:05Z",
-  "count": 168,
+  "published_at": "2026-12-01T05:24:11Z",
+  "count": 170,
   "lead_id": null,
   "articles": [
+    {
+      "id": "fanatic_team-tb",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "tb",
+      "team_ids": [
+        "tb"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873094",
+      "title": "Tampa Bay Buccaneers vs Carolina Panthers Week 12: Irving Runs Hard, Panthers Run Away, 20-38",
+      "byline": "",
+      "matchup": "Final: Carolina Panthers (6-5) 38, Tampa Bay Buccaneers (3-8) 20, Mon., Nov. 30, Raymond James Stadium, Tampa. Next: vs Los Angeles Chargers, Sun., Dec. 6, 1:00 PM ET, Raymond James Stadium, Tampa",
+      "date": "2026-11-30",
+      "word_count": 389,
+      "text": "Last month we put 43 on the Carolina Panthers in their own building. Monday night at Raymond James Stadium, they returned the favor, beating us 38-20, and it went sideways from the very first drive.\n\nChase McLaughlin walked in 22 for 22 on field goals this season. He missed from 50 wide left on our opening drive, then clanged a 46-yarder off the left upright in the second quarter. Six points left on the field, and Carolina was up 17-0 before we got on the board.\n\nWe came in as the league's best run defense, allowing 82.1 yards a game. Chuba Hubbard ran for 198 and three touchdowns, the first back to top 100 on us all season. Bryce Young threw for 304 yards and two touchdowns, and Jalen Coker caught six balls for 162. Jacob Parrish chased Hubbard down from behind after a 71-yard run in the fourth, but Carolina punched it in from the 1 a few snaps later for 38-20.\n\nBucky Irving was our guy tonight. Fifteen carries, 144 yards, two touchdowns, and his 69-yarder on the first snap of the third quarter had the stadium roaring at 17-14. Emeka Egbuka caught seven balls for 74 yards, including the 8-yard touchdown with 20 seconds left in the half, and Ted Hurst III moved the chains on third-and-21 to keep that drive alive. Rookie linebacker Josiah Trotter made 10 tackles and ran down Coker at our 3 to end the half with no damage.\n\nBaker Mayfield, still playing through a foot injury and coming back from a fractured thumb, went 31 of 46 for 323 yards with a touchdown and two interceptions, and he was sacked six times. The one that hurts most: first-and-goal at their 4 in the fourth quarter, Irving fumbled, Cade Otton saved it at the 2, and then Tyrel Dodson intercepted Mayfield at the 1.\n\nCredit where it's due: Kevin Knowles recovered a muffed punt to set up Irving's second touchdown, and Sean Tucker brought seven kickoffs back for 174 yards. We were without Antoine Winfield Jr. and SirVocea Dennis, and Kenny Gainwell left with a shoulder injury in the second half.\n\nThat's three straight losses. We're 3-8 and 1-5 at home, and the Los Angeles Chargers come to Raymond James on Sunday, Dec. 6. Fire the cannons and let's get one back.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Last month we put 43 on the Carolina Panthers in their own building. Monday night at Raymond James Stadium, they returned the favor, beating us 38-20, and it went sideways from the very first drive."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chase McLaughlin walked in 22 for 22 on field goals this season. He missed from 50 wide left on our opening drive, then clanged a 46-yarder off the left upright in the second quarter. Six points left on the field, and Carolina was up 17-0 before we got on the board."
+        },
+        {
+          "type": "paragraph",
+          "text": "We came in as the league's best run defense, allowing 82.1 yards a game. Chuba Hubbard ran for 198 and three touchdowns, the first back to top 100 on us all season. Bryce Young threw for 304 yards and two touchdowns, and Jalen Coker caught six balls for 162. Jacob Parrish chased Hubbard down from behind after a 71-yard run in the fourth, but Carolina punched it in from the 1 a few snaps later for 38-20."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bucky Irving was our guy tonight. Fifteen carries, 144 yards, two touchdowns, and his 69-yarder on the first snap of the third quarter had the stadium roaring at 17-14. Emeka Egbuka caught seven balls for 74 yards, including the 8-yard touchdown with 20 seconds left in the half, and Ted Hurst III moved the chains on third-and-21 to keep that drive alive. Rookie linebacker Josiah Trotter made 10 tackles and ran down Coker at our 3 to end the half with no damage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baker Mayfield, still playing through a foot injury and coming back from a fractured thumb, went 31 of 46 for 323 yards with a touchdown and two interceptions, and he was sacked six times. The one that hurts most: first-and-goal at their 4 in the fourth quarter, Irving fumbled, Cade Otton saved it at the 2, and then Tyrel Dodson intercepted Mayfield at the 1."
+        },
+        {
+          "type": "paragraph",
+          "text": "Credit where it's due: Kevin Knowles recovered a muffed punt to set up Irving's second touchdown, and Sean Tucker brought seven kickoffs back for 174 yards. We were without Antoine Winfield Jr. and SirVocea Dennis, and Kenny Gainwell left with a shoulder injury in the second half."
+        },
+        {
+          "type": "paragraph",
+          "text": "That's three straight losses. We're 3-8 and 1-5 at home, and the Los Angeles Chargers come to Raymond James on Sunday, Dec. 6. Fire the cannons and let's get one back."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Carolina Panthers beat the Tampa Bay Buccaneers 38-20 on Monday, Nov. 30, at Raymond James Stadium. The Buccaneers are 3-8."
+        },
+        {
+          "type": "fact",
+          "text": "Bucky Irving ran 15 times for 144 yards and two touchdowns, including a 69-yard touchdown on the first play of the third quarter."
+        },
+        {
+          "type": "fact",
+          "text": "Chase McLaughlin entered 22 for 22 on field goals and missed from 50 and 46 yards."
+        },
+        {
+          "type": "jab",
+          "text": "We were the league's top run defense coming in, and Chuba Hubbard still ran for 198 yards."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs Los Angeles Chargers, Sunday, Dec. 6, 1:00 PM ET, Raymond James Stadium, Tampa."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Panthers 38, Buccaneers 20 (Nov. 30, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873094"
+        },
+        {
+          "label": "ESPN play-by-play, Panthers at Buccaneers (Nov. 30, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873094"
+        },
+        {
+          "label": "ESPN game page, Panthers at Buccaneers (Nov. 30, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873094"
+        },
+        {
+          "label": "ESPN Buccaneers schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/tb/tampa-bay-buccaneers"
+        },
+        {
+          "label": "ESPN game recap (AP): Panthers 38, Buccaneers 20 (Nov. 30, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873094"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-car",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "car",
+      "team_ids": [
+        "car"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873094",
+      "title": "Carolina Panthers vs Tampa Bay Buccaneers Week 12: Hubbard Runs Through Tampa, 38-20",
+      "byline": "",
+      "matchup": "Final: Carolina Panthers (6-5) 38, Tampa Bay Buccaneers (3-8) 20, Mon., Nov. 30, Raymond James Stadium, Tampa. Next: at Minnesota Vikings, Sun., Dec. 6, 4:25 PM ET, U.S. Bank Stadium, Minneapolis",
+      "date": "2026-11-30",
+      "word_count": 405,
+      "text": "Chuba Hubbard just ran straight through the best run defense in football. A career-high 198 yards, three touchdowns, the first three-touchdown night of his six-year career, and the Carolina Panthers walked into Raymond James Stadium on Monday night and flattened the Tampa Bay Buccaneers 38-20. Remember that 43-13 mess at our place last month? Consider it answered.\n\nTampa came in giving up 82.1 rushing yards a game, tops in the league. Chuba had 97 by halftime. His 48-yard burst on third-and-3 set up his own 3-yard touchdown for 10-0, his 2-yard run made it 24-14 in the third, and a 71-yard dash in the fourth set up the 1-yard plunge for 38-20. He's the first runner to top 100 yards on the Bucs this season, and that's three straight games with at least two rushing touchdowns.\n\nBryce Young was surgical: 22 of 29, 304 yards, two touchdowns, zero interceptions. He capped a 91-yard march by finding Mitchell Evans from 9 yards out for 17-0. Jalen Coker went off for a career-best 162 yards on six catches, including a 45-yarder on third-and-7 right after Bucky Irving's 69-yard touchdown run cut it to 17-14. After Zakee Wheatley intercepted Baker Mayfield, Young hit Coker from 15 yards for 31-14. Tetairoa McMillan chipped in six grabs for 77 yards.\n\nAnd the defense? Six sacks of Mayfield, two by Tershawn Wharton. Tyrel Dodson had nine tackles, a sack and the play of the night. Tampa had goal to go inside our 5 in the fourth quarter, and Dodson intercepted Mayfield at the 1 and brought it out 20 yards. That was the ballgame. We did it without linebackers Bobby Okereke (foot) and Patrick Jones II (ankle), both inactive.\n\nIt wasn't spotless. Trevor Etienne muffed a punt that handed Tampa a short field for Irving's second touchdown. And Coker should have gone down after his 60-yard catch-and-run at the end of the half instead of chasing the end zone with a timeout in our pocket. Josiah Trotter caught him at the 3, and the half ended with no points. The kid wanted six. We'll forgive him for 162 yards.\n\nThis was our first win in Tampa since 2017, and we had lost 11 of 13 to these guys before tonight. Now we're 6-5 and three games clear of the Bucs, Falcons and Saints in the NFC South. Next stop is Minnesota and the 8-3 Vikings on Sunday, Dec. 6. Keep Pounding.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chuba Hubbard just ran straight through the best run defense in football. A career-high 198 yards, three touchdowns, the first three-touchdown night of his six-year career, and the Carolina Panthers walked into Raymond James Stadium on Monday night and flattened the Tampa Bay Buccaneers 38-20. Remember that 43-13 mess at our place last month? Consider it answered."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tampa came in giving up 82.1 rushing yards a game, tops in the league. Chuba had 97 by halftime. His 48-yard burst on third-and-3 set up his own 3-yard touchdown for 10-0, his 2-yard run made it 24-14 in the third, and a 71-yard dash in the fourth set up the 1-yard plunge for 38-20. He's the first runner to top 100 yards on the Bucs this season, and that's three straight games with at least two rushing touchdowns."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bryce Young was surgical: 22 of 29, 304 yards, two touchdowns, zero interceptions. He capped a 91-yard march by finding Mitchell Evans from 9 yards out for 17-0. Jalen Coker went off for a career-best 162 yards on six catches, including a 45-yarder on third-and-7 right after Bucky Irving's 69-yard touchdown run cut it to 17-14. After Zakee Wheatley intercepted Baker Mayfield, Young hit Coker from 15 yards for 31-14. Tetairoa McMillan chipped in six grabs for 77 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "And the defense? Six sacks of Mayfield, two by Tershawn Wharton. Tyrel Dodson had nine tackles, a sack and the play of the night. Tampa had goal to go inside our 5 in the fourth quarter, and Dodson intercepted Mayfield at the 1 and brought it out 20 yards. That was the ballgame. We did it without linebackers Bobby Okereke (foot) and Patrick Jones II (ankle), both inactive."
+        },
+        {
+          "type": "paragraph",
+          "text": "It wasn't spotless. Trevor Etienne muffed a punt that handed Tampa a short field for Irving's second touchdown. And Coker should have gone down after his 60-yard catch-and-run at the end of the half instead of chasing the end zone with a timeout in our pocket. Josiah Trotter caught him at the 3, and the half ended with no points. The kid wanted six. We'll forgive him for 162 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "This was our first win in Tampa since 2017, and we had lost 11 of 13 to these guys before tonight. Now we're 6-5 and three games clear of the Bucs, Falcons and Saints in the NFC South. Next stop is Minnesota and the 8-3 Vikings on Sunday, Dec. 6. Keep Pounding."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Carolina Panthers beat the Tampa Bay Buccaneers 38-20 on Monday, Nov. 30, at Raymond James Stadium. The Panthers are 6-5."
+        },
+        {
+          "type": "fact",
+          "text": "Chuba Hubbard ran 25 times for a career-high 198 yards and three touchdowns."
+        },
+        {
+          "type": "fact",
+          "text": "Bryce Young went 22 of 29 for 304 yards and two touchdowns, and Jalen Coker had a career-best 162 receiving yards."
+        },
+        {
+          "type": "jab",
+          "text": "Tampa brought the league's top run defense, and Hubbard had 97 yards on it by halftime."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at Minnesota Vikings, Sunday, Dec. 6, 4:25 PM ET, U.S. Bank Stadium, Minneapolis."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Panthers 38, Buccaneers 20 (Nov. 30, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873094"
+        },
+        {
+          "label": "ESPN play-by-play, Panthers at Buccaneers (Nov. 30, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873094"
+        },
+        {
+          "label": "ESPN game page, Panthers at Buccaneers (Nov. 30, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873094"
+        },
+        {
+          "label": "ESPN Panthers schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/car/carolina-panthers"
+        },
+        {
+          "label": "ESPN game recap (AP): Panthers 38, Buccaneers 20 (Nov. 30, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873094"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
     {
       "id": "fanatic_team-cle",
       "kind": "fanatic_team",

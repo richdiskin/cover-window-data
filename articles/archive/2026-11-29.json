@@ -1,0 +1,1895 @@
+{
+  "schema": 1,
+  "date": "2026-11-29",
+  "theme": "mmqb",
+  "theme_label": "Monday Morning Quarterback",
+  "published_at": "2026-12-01T05:24:11Z",
+  "count": 20,
+  "lead_id": "fanatic_team-cle",
+  "articles": [
+    {
+      "id": "fanatic_team-cle",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "cle",
+      "team_ids": [
+        "cle"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873086",
+      "title": "Cleveland Browns vs Raiders Week 12: Rain, a Fumble and a Late Scare, 13-16",
+      "byline": "",
+      "matchup": "Final: Raiders (5-7) 16, Cleveland Browns (6-5) 13, Sun., Nov. 29, Huntington Bank Field, Cleveland. Next: vs Cincinnati Bengals, Sun., Dec. 6, 1:00 PM ET, Huntington Bank Field, Cleveland",
+      "date": "2026-11-29",
+      "word_count": 307,
+      "text": "Sunday night in the rain on the lakefront, and for a half it was our kind of game. Then one fumbled kickoff flipped it, and the Cleveland Browns lost 16-13 to the Raiders at Huntington Bank Field. Worse, we watched Deshaun Watson get carted off in the final minutes.\n\nMost important: Watson took a hard hit after a 4-yard run with 1:15 left while we were driving, got pushed out of bounds into the Raiders' sideline and had to be carted off. Football is secondary right now. Pray for him.\n\nWatson had been playing well, 24 of 37 for 270 yards and a touchdown. Right before halftime he marched us down and Jerry Jeudy made a sliding 4-yard touchdown catch with four seconds left for a 10-3 lead. Jeudy finished with five catches for 70 yards. KC Concepcion added 62, Harold Fannin Jr. caught six for 52, and Tylan Wallace had three for 42.\n\nThen the second half opened, Malachi Corley fumbled the kickoff, the Raiders recovered at our 27, and three plays later it was 10-10. Andre Szmyt hit a 48-yarder to put us back up 13-10 in the third, and he was perfect, 2 for 2. But Matt Gay tied it early in the fourth and won it with a 43-yarder with 6:38 left.\n\nThe defense deserved better. Carson Schwesinger was everywhere, 14 tackles and two sacks. Mason Graham made two stops in the backfield, and we sacked Fernando Mendoza six times and held the Raiders to 223 yards and 2.2 yards a carry.\n\nAfter Watson went down, Shedeur Sanders came in on fourth-and-6 and his throw for Fannin fell incomplete. That was it.\n\nWe're 6-5. Denzel Boston missed the game with a calf injury, and Corley left with a thigh injury. Cincinnati comes to town next, and we need everybody. Dawg Pound, bark loud.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sunday night in the rain on the lakefront, and for a half it was our kind of game. Then one fumbled kickoff flipped it, and the Cleveland Browns lost 16-13 to the Raiders at Huntington Bank Field. Worse, we watched Deshaun Watson get carted off in the final minutes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Most important: Watson took a hard hit after a 4-yard run with 1:15 left while we were driving, got pushed out of bounds into the Raiders' sideline and had to be carted off. Football is secondary right now. Pray for him."
+        },
+        {
+          "type": "paragraph",
+          "text": "Watson had been playing well, 24 of 37 for 270 yards and a touchdown. Right before halftime he marched us down and Jerry Jeudy made a sliding 4-yard touchdown catch with four seconds left for a 10-3 lead. Jeudy finished with five catches for 70 yards. KC Concepcion added 62, Harold Fannin Jr. caught six for 52, and Tylan Wallace had three for 42."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then the second half opened, Malachi Corley fumbled the kickoff, the Raiders recovered at our 27, and three plays later it was 10-10. Andre Szmyt hit a 48-yarder to put us back up 13-10 in the third, and he was perfect, 2 for 2. But Matt Gay tied it early in the fourth and won it with a 43-yarder with 6:38 left."
+        },
+        {
+          "type": "paragraph",
+          "text": "The defense deserved better. Carson Schwesinger was everywhere, 14 tackles and two sacks. Mason Graham made two stops in the backfield, and we sacked Fernando Mendoza six times and held the Raiders to 223 yards and 2.2 yards a carry."
+        },
+        {
+          "type": "paragraph",
+          "text": "After Watson went down, Shedeur Sanders came in on fourth-and-6 and his throw for Fannin fell incomplete. That was it."
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 6-5. Denzel Boston missed the game with a calf injury, and Corley left with a thigh injury. Cincinnati comes to town next, and we need everybody. Dawg Pound, bark loud."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Raiders beat the Cleveland Browns 16-13 on Sunday, Nov. 29, at Huntington Bank Field. The Browns are 6-5."
+        },
+        {
+          "type": "fact",
+          "text": "Jerry Jeudy caught a 4-yard touchdown with four seconds left in the first half."
+        },
+        {
+          "type": "fact",
+          "text": "Carson Schwesinger made 14 tackles and two sacks, and the defense had six sacks."
+        },
+        {
+          "type": "jab",
+          "text": "The Raiders gained 223 yards and needed a fumbled kickoff to find the end zone."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs Cincinnati Bengals, Sunday, Dec. 6, 1:00 PM ET, Huntington Bank Field, Cleveland."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Raiders 16, Browns 13 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873086"
+        },
+        {
+          "label": "ESPN play-by-play, Raiders at Browns (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873086"
+        },
+        {
+          "label": "ESPN game page, Raiders at Browns (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873086"
+        },
+        {
+          "label": "ESPN Browns schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/cle/cleveland-browns"
+        },
+        {
+          "label": "ESPN game recap (AP): Raiders 16, Browns 13 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873086"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-lv",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "lv",
+      "team_ids": [
+        "lv"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873086",
+      "title": "Raiders vs Cleveland Browns Week 12: Mendoza's First Win, 16-13",
+      "byline": "",
+      "matchup": "Final: Raiders (5-7) 16, Cleveland Browns (6-5) 13, Sun., Nov. 29, Huntington Bank Field, Cleveland. Next: vs Los Angeles Chargers, Sun., Dec. 13, 4:05 PM ET, Allegiant Stadium",
+      "date": "2026-11-29",
+      "word_count": 316,
+      "text": "Fernando Mendoza is a winner in the NFL. Write it down. The Raiders went into Cleveland on Sunday night, played through pouring rain for most of the first half, and came out with a 16-13 win against the Browns. Three-game losing streak, gone. First career win for the first player taken in April's draft, earned.\n\nMendoza was efficient all night, 11 of 15 for 174 yards and a touchdown, and he stood in there through six sacks. The touchdown came fast. Isaiah Pola-Mao recovered a fumbled kickoff at the Cleveland 27 to open the second half, and three plays later Mendoza found Michael Mayer wide open for 22 yards. 10-10.\n\nWith Brock Bowers inactive for the second straight week, Mayer stepped right up, five catches for 73 yards. Ashton Jeanty piled up 108 yards from scrimmage, 42 on the ground and 66 through the air, including a 31-yard screen in the fourth. Dylan Laube gave us a jolt on kickoffs, too, 64 yards on two returns.\n\nMatt Gay was the closer. Our kicker banked in a 54-yarder off the right upright in the rain before halftime, tied it with a 38-yarder early in the fourth, and hit from 43 with 6:38 left for the 16-13 lead. Three for three. Ice in his veins.\n\nThen the defense had to hold, and it did. Nakobe Dean made 10 tackles, Quay Walker and Treydan Stukes each had a tackle for loss, and Cleveland's last chance ended when Shedeur Sanders threw incomplete on fourth-and-6. Deshaun Watson had been hurt on the play before Sanders came in, carted off with 1:15 to go, and we're praying for him. Mendoza took two kneels, and that was the game.\n\nJermod McCoy left early with a knee injury, so keep him in your thoughts too.\n\nWe're 5-7. Bye week now, then the Chargers visit Allegiant Stadium on Dec. 13. Raider Nation, enjoy this one.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fernando Mendoza is a winner in the NFL. Write it down. The Raiders went into Cleveland on Sunday night, played through pouring rain for most of the first half, and came out with a 16-13 win against the Browns. Three-game losing streak, gone. First career win for the first player taken in April's draft, earned."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mendoza was efficient all night, 11 of 15 for 174 yards and a touchdown, and he stood in there through six sacks. The touchdown came fast. Isaiah Pola-Mao recovered a fumbled kickoff at the Cleveland 27 to open the second half, and three plays later Mendoza found Michael Mayer wide open for 22 yards. 10-10."
+        },
+        {
+          "type": "paragraph",
+          "text": "With Brock Bowers inactive for the second straight week, Mayer stepped right up, five catches for 73 yards. Ashton Jeanty piled up 108 yards from scrimmage, 42 on the ground and 66 through the air, including a 31-yard screen in the fourth. Dylan Laube gave us a jolt on kickoffs, too, 64 yards on two returns."
+        },
+        {
+          "type": "paragraph",
+          "text": "Matt Gay was the closer. Our kicker banked in a 54-yarder off the right upright in the rain before halftime, tied it with a 38-yarder early in the fourth, and hit from 43 with 6:38 left for the 16-13 lead. Three for three. Ice in his veins."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then the defense had to hold, and it did. Nakobe Dean made 10 tackles, Quay Walker and Treydan Stukes each had a tackle for loss, and Cleveland's last chance ended when Shedeur Sanders threw incomplete on fourth-and-6. Deshaun Watson had been hurt on the play before Sanders came in, carted off with 1:15 to go, and we're praying for him. Mendoza took two kneels, and that was the game."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jermod McCoy left early with a knee injury, so keep him in your thoughts too."
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 5-7. Bye week now, then the Chargers visit Allegiant Stadium on Dec. 13. Raider Nation, enjoy this one."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Raiders beat the Cleveland Browns 16-13 on Sunday, Nov. 29, at Huntington Bank Field. The Raiders are 5-7."
+        },
+        {
+          "type": "fact",
+          "text": "Fernando Mendoza got his first NFL win, going 11 of 15 for 174 yards and a touchdown to Michael Mayer."
+        },
+        {
+          "type": "fact",
+          "text": "Three field goals, from 54, 38 and 43 yards, decided it, the last with 6:38 left."
+        },
+        {
+          "type": "jab",
+          "text": "Cleveland's last snap was a fourth-and-6 incompletion."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs Los Angeles Chargers, Sunday, Dec. 13, 4:05 PM ET, Allegiant Stadium."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Raiders 16, Browns 13 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873086"
+        },
+        {
+          "label": "ESPN play-by-play, Raiders at Browns (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873086"
+        },
+        {
+          "label": "ESPN game page, Raiders at Browns (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873086"
+        },
+        {
+          "label": "ESPN Raiders schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/lv/las-vegas-raiders"
+        },
+        {
+          "label": "ESPN game recap (AP): Raiders 16, Browns 13 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873086"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-sea",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "sea",
+      "team_ids": [
+        "sea"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873091",
+      "title": "Seattle Seahawks vs San Francisco 49ers Week 12: Halftime Lead Slips Away, 17-20",
+      "byline": "",
+      "matchup": "Final: San Francisco 49ers (10-1) 20, Seattle Seahawks (6-5) 17, Sun., Nov. 29, Levi's Stadium, Santa Clara. Next: vs Dallas Cowboys, Mon., Dec. 7, 8:15 PM ET, Lumen Field, Seattle",
+      "date": "2026-11-29",
+      "word_count": 318,
+      "text": "At halftime in Santa Clara, on the same Levi's Stadium field where we won the Super Bowl in February, the Seattle Seahawks led 17-3 and the defending champs were humming. Then we didn't score again, and the San Francisco 49ers won 20-17.\n\nThat first half was as good as football gets. Sam Darnold hit Cooper Kupp for a 7-yard touchdown, then dropped a perfect deep ball to Jaxon Smith-Njigba for 56 yards on third-and-14. Jason Myers drilled a 43-yarder as the half ended. Smith-Njigba finished with seven catches for 138 yards, and nobody on the field was better.\n\nThe second half was a different game. The 49ers brought pressure after pressure, and by the end Darnold had been sacked nine times. We managed 62 yards after halftime. George Kittle scored late in the third, Upton Stout intercepted Darnold, and Mac Jones tied it on a 9-yard scramble throw to Christian McCaffrey. Eddy Pineiro's 22-yarder with 3:04 left put them in front.\n\nWe had one last chance with 1:01 to go. The ninth sack came on that drive, and then Darnold threw an interception to Ji'Ayir Brown trying to get us into field goal range. Darnold finished 19 of 27 for 211 yards with two touchdowns and two interceptions. \"We have to do a better job,\" he said.\n\nThe defense did its part for a long time. Ernest Jones IV made 10 tackles and broke up three throws, Julian Love had eight tackles, Josh Jobe grabbed an interception, and Derick Hall got a sack. Leonard Williams left in the second half with a stinger. Zach Charbonnet ran 15 times for 58 yards.\n\nMike Macdonald said the offense needs to take a hard look at where it is, and he's right. We're 6-5, still very much fighting for a playoff spot, and Dallas comes to Lumen Field for a Monday night game on Dec. 7. Twelfth Man, bring the noise.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At halftime in Santa Clara, on the same Levi's Stadium field where we won the Super Bowl in February, the Seattle Seahawks led 17-3 and the defending champs were humming. Then we didn't score again, and the San Francisco 49ers won 20-17."
+        },
+        {
+          "type": "paragraph",
+          "text": "That first half was as good as football gets. Sam Darnold hit Cooper Kupp for a 7-yard touchdown, then dropped a perfect deep ball to Jaxon Smith-Njigba for 56 yards on third-and-14. Jason Myers drilled a 43-yarder as the half ended. Smith-Njigba finished with seven catches for 138 yards, and nobody on the field was better."
+        },
+        {
+          "type": "paragraph",
+          "text": "The second half was a different game. The 49ers brought pressure after pressure, and by the end Darnold had been sacked nine times. We managed 62 yards after halftime. George Kittle scored late in the third, Upton Stout intercepted Darnold, and Mac Jones tied it on a 9-yard scramble throw to Christian McCaffrey. Eddy Pineiro's 22-yarder with 3:04 left put them in front."
+        },
+        {
+          "type": "paragraph",
+          "text": "We had one last chance with 1:01 to go. The ninth sack came on that drive, and then Darnold threw an interception to Ji'Ayir Brown trying to get us into field goal range. Darnold finished 19 of 27 for 211 yards with two touchdowns and two interceptions. \"We have to do a better job,\" he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "The defense did its part for a long time. Ernest Jones IV made 10 tackles and broke up three throws, Julian Love had eight tackles, Josh Jobe grabbed an interception, and Derick Hall got a sack. Leonard Williams left in the second half with a stinger. Zach Charbonnet ran 15 times for 58 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mike Macdonald said the offense needs to take a hard look at where it is, and he's right. We're 6-5, still very much fighting for a playoff spot, and Dallas comes to Lumen Field for a Monday night game on Dec. 7. Twelfth Man, bring the noise."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The San Francisco 49ers beat the Seattle Seahawks 20-17 on Sunday, Nov. 29, at Levi's Stadium. The Seahawks are 6-5."
+        },
+        {
+          "type": "fact",
+          "text": "Jaxon Smith-Njigba caught seven balls for 138 yards, including a 56-yard touchdown."
+        },
+        {
+          "type": "fact",
+          "text": "Seattle led 17-3 at halftime and did not score in the second half."
+        },
+        {
+          "type": "jab",
+          "text": "San Francisco needed its backup quarterback, a comeback and nine sacks to get past us."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs Dallas Cowboys, Monday, Dec. 7, 8:15 PM ET, Lumen Field, Seattle."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, 49ers 20, Seahawks 17 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873091"
+        },
+        {
+          "label": "ESPN play-by-play, Seahawks at 49ers (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873091"
+        },
+        {
+          "label": "ESPN game page, Seahawks at 49ers (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873091"
+        },
+        {
+          "label": "ESPN Seahawks schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/sea/seattle-seahawks"
+        },
+        {
+          "label": "ESPN game recap (AP): 49ers 20, Seahawks 17 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873091"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-sf",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "sf",
+      "team_ids": [
+        "sf"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873091",
+      "title": "San Francisco 49ers vs Seattle Seahawks Week 12: Mac Jones and Nine Sacks, 20-17",
+      "byline": "",
+      "matchup": "Final: San Francisco 49ers (10-1) 20, Seattle Seahawks (6-5) 17, Sun., Nov. 29, Levi's Stadium, Santa Clara. Next: at New York Giants, Sun., Dec. 6, 1:00 PM ET, MetLife Stadium, East Rutherford",
+      "date": "2026-11-29",
+      "word_count": 345,
+      "text": "Down 17-3 at halftime to the defending champs, with Brock Purdy out and Mac Jones running the offense from the opening snap for the first time this season. That was the biggest hole we'd been in all year. Then the San Francisco 49ers came out of the locker room and beat the Seattle Seahawks 20-17 at Levi's Stadium. I'm still hoarse.\n\nJones admitted the first half looked like he \"hadn't played football in like a year and a half.\" Fair. Seattle scored on a 7-yard throw to Cooper Kupp, a 56-yarder to Jaxon Smith-Njigba on third-and-14, and a Jason Myers field goal on the final play of the half.\n\nThe second half was all us. Jones hit George Kittle for an 18-yard touchdown late in the third. Upton Stout jumped a Sam Darnold throw for an interception, and Jones turned a scramble into a 9-yard touchdown to Christian McCaffrey early in the fourth. 17-17. The defense forced a three-and-out, Jones found Mike Evans for 30 yards on a 77-yard drive, and Eddy Pineiro kicked a 22-yarder with 3:04 left.\n\nAnd the rush. Nine sacks, the most in a game for this franchise since 1989. Nick Bosa got his first two of the season and said it best: \"When it rains, it pours.\" DeForest Buckner had 1 1/2 sacks and nine tackles, and Fred Warner had nine tackles. Seattle managed 62 yards after halftime and never scored.\n\nDarnold got one last chance with 1:01 left, took the ninth sack, and Ji'Ayir Brown sealed it with an interception. Ballgame.\n\nJones finished 18 of 35 for 225 yards and two touchdowns. Deebo Samuel Sr. caught six balls for 87 yards before leaving with a shoulder injury. Trent Williams said coming back against the No. 1 defense in the league was a big boost for this team. It's our biggest comeback since we rallied from 17 down against Detroit in the 2023 NFC title game.\n\nWe're 10-1 with a three-game lead in the division, and next up are the first-place Giants in New Jersey. Faithful, that was a statement.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Down 17-3 at halftime to the defending champs, with Brock Purdy out and Mac Jones running the offense from the opening snap for the first time this season. That was the biggest hole we'd been in all year. Then the San Francisco 49ers came out of the locker room and beat the Seattle Seahawks 20-17 at Levi's Stadium. I'm still hoarse."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jones admitted the first half looked like he \"hadn't played football in like a year and a half.\" Fair. Seattle scored on a 7-yard throw to Cooper Kupp, a 56-yarder to Jaxon Smith-Njigba on third-and-14, and a Jason Myers field goal on the final play of the half."
+        },
+        {
+          "type": "paragraph",
+          "text": "The second half was all us. Jones hit George Kittle for an 18-yard touchdown late in the third. Upton Stout jumped a Sam Darnold throw for an interception, and Jones turned a scramble into a 9-yard touchdown to Christian McCaffrey early in the fourth. 17-17. The defense forced a three-and-out, Jones found Mike Evans for 30 yards on a 77-yard drive, and Eddy Pineiro kicked a 22-yarder with 3:04 left."
+        },
+        {
+          "type": "paragraph",
+          "text": "And the rush. Nine sacks, the most in a game for this franchise since 1989. Nick Bosa got his first two of the season and said it best: \"When it rains, it pours.\" DeForest Buckner had 1 1/2 sacks and nine tackles, and Fred Warner had nine tackles. Seattle managed 62 yards after halftime and never scored."
+        },
+        {
+          "type": "paragraph",
+          "text": "Darnold got one last chance with 1:01 left, took the ninth sack, and Ji'Ayir Brown sealed it with an interception. Ballgame."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jones finished 18 of 35 for 225 yards and two touchdowns. Deebo Samuel Sr. caught six balls for 87 yards before leaving with a shoulder injury. Trent Williams said coming back against the No. 1 defense in the league was a big boost for this team. It's our biggest comeback since we rallied from 17 down against Detroit in the 2023 NFC title game."
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 10-1 with a three-game lead in the division, and next up are the first-place Giants in New Jersey. Faithful, that was a statement."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The San Francisco 49ers beat the Seattle Seahawks 20-17 on Sunday, Nov. 29, at Levi's Stadium. The 49ers are 10-1."
+        },
+        {
+          "type": "fact",
+          "text": "Mac Jones threw second-half touchdowns to George Kittle and Christian McCaffrey, and Eddy Pineiro won it with a 22-yard field goal."
+        },
+        {
+          "type": "fact",
+          "text": "The defense had nine sacks, the most for the 49ers in a game since 1989."
+        },
+        {
+          "type": "jab",
+          "text": "Seattle gained 62 yards after halftime."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at New York Giants, Sunday, Dec. 6, 1:00 PM ET, MetLife Stadium, East Rutherford."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, 49ers 20, Seahawks 17 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873091"
+        },
+        {
+          "label": "ESPN play-by-play, Seahawks at 49ers (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873091"
+        },
+        {
+          "label": "ESPN game page, Seahawks at 49ers (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873091"
+        },
+        {
+          "label": "ESPN 49ers schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/sf/san-francisco-49ers"
+        },
+        {
+          "label": "ESPN game recap (AP): 49ers 20, Seahawks 17 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873091"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-ari",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "ari",
+      "team_ids": [
+        "ari"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873092",
+      "title": "Arizona Cardinals vs Washington Commanders Week 12: Six Giveaways Sink Us, 17-27",
+      "byline": "",
+      "matchup": "Final: Washington Commanders (5-5-1) 27, Arizona Cardinals (3-9) 17, Sun., Nov. 29, State Farm Stadium, Glendale. Next: vs Philadelphia Eagles, Sun., Dec. 6, 4:05 PM ET, State Farm Stadium, Glendale",
+      "date": "2026-11-29",
+      "word_count": 333,
+      "text": "Mike LaFleur didn't sugarcoat it. \"The story of the game is obviously six turnovers,\" he said, and that's exactly what it was. The Arizona Cardinals lost 27-17 to the Washington Commanders at State Farm Stadium, our 12th straight home loss, a franchise record nobody wanted.\n\nHere's what hurts. The defense played its heart out in its first game with interim coordinator Teryl Austin calling it. Washington had 234 yards and 3.8 yards a play. Budda Baker made 11 tackles. Mack Wilson Sr. grabbed an interception, and Dante Stills blocked a 34-yard field goal try before halftime. We were tied 7-7 at the break after three first-half interceptions, which tells you how hard the defense was working.\n\nOur touchdown was pure scramble. Josh Johnson slipped to the turf on a bad snap, popped back up and found Tyler Allgeier, who broke tackles all the way into the end zone from 13 yards out. Allgeier ran for 83 yards, too, and Bam Knight had 54 on eight carries before a back injury kept him out after halftime.\n\nMidway through the third we had a drive going for the lead until a snap got away from Johnson, and Washington recovered. The Commanders kicked a 52-yarder, then put together a 13-play, 81-yard drive for a 17-7 lead in the fourth. On the kickoff that followed, we fumbled and Jordan Magee ran it back 24 yards. Fourteen points in 11 seconds.\n\nKedon Slovis came on in the fourth and gave us a spark, 8 of 11 for 98 yards with a 6-yard touchdown to Trey McBride, who caught six balls for 67 yards. Chad Ryland hit a 28-yard field goal. Johnson, 40 years old and banged up like the rest of us, finished 7 of 16 for 66 yards with three interceptions and a lost fumble.\n\nIt's four losses in a row now, and we're 3-9. The Eagles are next in Glendale. Hold on to the football, and let's finally win one at home. Red Sea, show up.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mike LaFleur didn't sugarcoat it. \"The story of the game is obviously six turnovers,\" he said, and that's exactly what it was. The Arizona Cardinals lost 27-17 to the Washington Commanders at State Farm Stadium, our 12th straight home loss, a franchise record nobody wanted."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here's what hurts. The defense played its heart out in its first game with interim coordinator Teryl Austin calling it. Washington had 234 yards and 3.8 yards a play. Budda Baker made 11 tackles. Mack Wilson Sr. grabbed an interception, and Dante Stills blocked a 34-yard field goal try before halftime. We were tied 7-7 at the break after three first-half interceptions, which tells you how hard the defense was working."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our touchdown was pure scramble. Josh Johnson slipped to the turf on a bad snap, popped back up and found Tyler Allgeier, who broke tackles all the way into the end zone from 13 yards out. Allgeier ran for 83 yards, too, and Bam Knight had 54 on eight carries before a back injury kept him out after halftime."
+        },
+        {
+          "type": "paragraph",
+          "text": "Midway through the third we had a drive going for the lead until a snap got away from Johnson, and Washington recovered. The Commanders kicked a 52-yarder, then put together a 13-play, 81-yard drive for a 17-7 lead in the fourth. On the kickoff that followed, we fumbled and Jordan Magee ran it back 24 yards. Fourteen points in 11 seconds."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kedon Slovis came on in the fourth and gave us a spark, 8 of 11 for 98 yards with a 6-yard touchdown to Trey McBride, who caught six balls for 67 yards. Chad Ryland hit a 28-yard field goal. Johnson, 40 years old and banged up like the rest of us, finished 7 of 16 for 66 yards with three interceptions and a lost fumble."
+        },
+        {
+          "type": "paragraph",
+          "text": "It's four losses in a row now, and we're 3-9. The Eagles are next in Glendale. Hold on to the football, and let's finally win one at home. Red Sea, show up."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Washington Commanders beat the Arizona Cardinals 27-17 on Sunday, Nov. 29, at State Farm Stadium. The Cardinals are 3-9."
+        },
+        {
+          "type": "fact",
+          "text": "It was Arizona's 12th straight home loss, a franchise record."
+        },
+        {
+          "type": "fact",
+          "text": "Kedon Slovis threw a 6-yard touchdown to Trey McBride in the fourth quarter, and Tyler Allgeier scored on a 13-yard catch."
+        },
+        {
+          "type": "jab",
+          "text": "Washington's offense managed 234 yards. Our six turnovers gave it the rest."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs Philadelphia Eagles, Sunday, Dec. 6, 4:05 PM ET, State Farm Stadium, Glendale."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Commanders 27, Cardinals 17 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873092"
+        },
+        {
+          "label": "ESPN play-by-play, Commanders at Cardinals (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873092"
+        },
+        {
+          "label": "ESPN game page, Commanders at Cardinals (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873092"
+        },
+        {
+          "label": "ESPN Cardinals schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/ari/arizona-cardinals"
+        },
+        {
+          "label": "ESPN game recap (AP): Commanders 27, Cardinals 17 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873092"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-wsh",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "wsh",
+      "team_ids": [
+        "wsh"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873092",
+      "title": "Washington Commanders vs Arizona Cardinals Week 12: Six Takeaways in the Desert, 27-17",
+      "byline": "",
+      "matchup": "Final: Washington Commanders (5-5-1) 27, Arizona Cardinals (3-9) 17, Sun., Nov. 29, State Farm Stadium, Glendale. Next: at Tennessee Titans, Sun., Dec. 6, 1:00 PM ET, Nissan Stadium, Nashville",
+      "date": "2026-11-29",
+      "word_count": 316,
+      "text": "Six takeaways. Four interceptions, two fumble recoveries, one of them returned for a touchdown. The Washington Commanders' offense never really got going in Glendale, and it didn't matter, because the defense took the ball away all afternoon and we beat the Arizona Cardinals 27-17. Three wins in a row.\n\nJeremy Reaves was the man of the day with two interceptions in the first half. Nick Cross grabbed another, so that's three interceptions before halftime alone. Yet it was 7-7 at the break, because Drew Stevens had a 34-yard try blocked and Arizona scored on a broken play when Josh Johnson fell down on a bad snap, got back up, and found Tyler Allgeier for 13 yards.\n\nJacory Croskey-Merritt gave us our first touchdown on a 5-yard run. In the third, Arizona was driving for the lead when Johnson wasn't ready for a snap, the ball got away, and Jer'Zhan Newton jumped on it. Stevens drilled a 52-yarder late in the third for a 10-7 lead.\n\nThen the offense finally put together a real drive, 13 plays and 81 yards, and Croskey-Merritt finished it from 2 yards out. 17-7. On the very next kickoff, Arizona fumbled, and Jordan Magee scooped it and went 24 yards for his first NFL touchdown. Two touchdowns in 11 seconds of game clock, 24-7. Stevens added a 53-yarder, and Rasul Douglas got the fourth interception late.\n\nJayden Daniels went 21 of 30 for 160 yards with an interception, and Stefon Diggs caught seven balls for 66 yards. Dan Quinn said it best: \"We were definitely in a storm, no doubt about it.\" And we had zero penalties the entire game.\n\nDaniels gave the credit where it belongs. \"Shoutout to the defense, creating all those turnovers,\" he said.\n\nWe're 5-5-1, back to .500, two games behind the Giants in the NFC East, and Nashville and the Titans are next. Hail to the Commanders.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Six takeaways. Four interceptions, two fumble recoveries, one of them returned for a touchdown. The Washington Commanders' offense never really got going in Glendale, and it didn't matter, because the defense took the ball away all afternoon and we beat the Arizona Cardinals 27-17. Three wins in a row."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jeremy Reaves was the man of the day with two interceptions in the first half. Nick Cross grabbed another, so that's three interceptions before halftime alone. Yet it was 7-7 at the break, because Drew Stevens had a 34-yard try blocked and Arizona scored on a broken play when Josh Johnson fell down on a bad snap, got back up, and found Tyler Allgeier for 13 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jacory Croskey-Merritt gave us our first touchdown on a 5-yard run. In the third, Arizona was driving for the lead when Johnson wasn't ready for a snap, the ball got away, and Jer'Zhan Newton jumped on it. Stevens drilled a 52-yarder late in the third for a 10-7 lead."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then the offense finally put together a real drive, 13 plays and 81 yards, and Croskey-Merritt finished it from 2 yards out. 17-7. On the very next kickoff, Arizona fumbled, and Jordan Magee scooped it and went 24 yards for his first NFL touchdown. Two touchdowns in 11 seconds of game clock, 24-7. Stevens added a 53-yarder, and Rasul Douglas got the fourth interception late."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jayden Daniels went 21 of 30 for 160 yards with an interception, and Stefon Diggs caught seven balls for 66 yards. Dan Quinn said it best: \"We were definitely in a storm, no doubt about it.\" And we had zero penalties the entire game."
+        },
+        {
+          "type": "paragraph",
+          "text": "Daniels gave the credit where it belongs. \"Shoutout to the defense, creating all those turnovers,\" he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 5-5-1, back to .500, two games behind the Giants in the NFC East, and Nashville and the Titans are next. Hail to the Commanders."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Washington Commanders beat the Arizona Cardinals 27-17 on Sunday, Nov. 29, at State Farm Stadium. The Commanders are 5-5-1."
+        },
+        {
+          "type": "fact",
+          "text": "Washington forced six turnovers, including two interceptions by Jeremy Reaves and a 24-yard fumble return touchdown by Jordan Magee."
+        },
+        {
+          "type": "fact",
+          "text": "Jacory Croskey-Merritt ran for two touchdowns."
+        },
+        {
+          "type": "jab",
+          "text": "Arizona gave the ball away six times and has now lost 12 straight at home."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at Tennessee Titans, Sunday, Dec. 6, 1:00 PM ET, Nissan Stadium, Nashville."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Commanders 27, Cardinals 17 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873092"
+        },
+        {
+          "label": "ESPN play-by-play, Commanders at Cardinals (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873092"
+        },
+        {
+          "label": "ESPN game page, Commanders at Cardinals (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873092"
+        },
+        {
+          "label": "ESPN Commanders schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/wsh/washington-commanders"
+        },
+        {
+          "label": "ESPN game recap (AP): Commanders 27, Cardinals 17 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873092"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-lac",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "lac",
+      "team_ids": [
+        "lac"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873093",
+      "title": "Los Angeles Chargers vs New England Patriots Week 12: Fast Opening, Long Night, 10-35",
+      "byline": "",
+      "matchup": "Final: New England Patriots (6-5) 35, Los Angeles Chargers (1-10) 10, Sun., Nov. 29, SoFi Stadium, Inglewood. Next: at Tampa Bay Buccaneers, Sun., Dec. 6, 1:00 PM ET, Raymond James Stadium, Tampa",
+      "date": "2026-11-29",
+      "word_count": 326,
+      "text": "For one drive, it was fun. DJ Uiagalelei, getting the first nod of his career with Justin Herbert in the concussion protocol, took us 67 yards in seven plays, and Omarion Hampton ran it in from 4 yards. 7-0 Chargers at SoFi Stadium. Then the New England Patriots scored the next 28 points, and we lost 35-10.\n\nIt turned fast. With 12 seconds left in the first quarter, Uiagalelei got strip-sacked by Elijah Ponder at our 22, Dre'Mont Jones recovered, and New England tied it four seconds into the second. Next drive, another fumble, Marcus Jones recovered, and Rhamondre Stevenson caught a touchdown. Then Mack Hollins caught one before halftime. 21-7 at the break, and two of those touchdowns came on short fields we handed them.\n\nStevenson scored again on a 15-yard run to open the third. Cameron Dicker got us a 28-yard field goal, but Stevenson's 2-yard run 5 seconds into the fourth quarter made it 35-10. He had four touchdowns, and New England went five for five in the red zone.\n\nUiagalelei finished 15 of 34 for 180 yards with an interception and two sacks, and ran five times for 25 yards. He didn't hide afterward. \"I just wanted to go out there and have no regrets, let the ball rip,\" he said. Respect.\n\nHampton was a bright spot again, 22 carries for 100 yards and the touchdown. Tre' Harris caught six balls for 57 yards, and Ladd McConkey had two for 38. We ran 69 plays to their 57, and it didn't matter. Del'Shawn Phillips made nine tackles, Teair Tart and Jamaree Caldwell each got a sack, and Cam Hart grabbed an interception.\n\nDerius Davis and left guard Logan Taylor were both ruled out after head injury evaluations, and Kimani Vidal hurt his knee in the fourth.\n\nWe're 1-10 and 0-6 at home. Jim Harbaugh said the team is playing for pride and respect, and for each other. Next stop: Tampa. Bolt up.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For one drive, it was fun. DJ Uiagalelei, getting the first nod of his career with Justin Herbert in the concussion protocol, took us 67 yards in seven plays, and Omarion Hampton ran it in from 4 yards. 7-0 Chargers at SoFi Stadium. Then the New England Patriots scored the next 28 points, and we lost 35-10."
+        },
+        {
+          "type": "paragraph",
+          "text": "It turned fast. With 12 seconds left in the first quarter, Uiagalelei got strip-sacked by Elijah Ponder at our 22, Dre'Mont Jones recovered, and New England tied it four seconds into the second. Next drive, another fumble, Marcus Jones recovered, and Rhamondre Stevenson caught a touchdown. Then Mack Hollins caught one before halftime. 21-7 at the break, and two of those touchdowns came on short fields we handed them."
+        },
+        {
+          "type": "paragraph",
+          "text": "Stevenson scored again on a 15-yard run to open the third. Cameron Dicker got us a 28-yard field goal, but Stevenson's 2-yard run 5 seconds into the fourth quarter made it 35-10. He had four touchdowns, and New England went five for five in the red zone."
+        },
+        {
+          "type": "paragraph",
+          "text": "Uiagalelei finished 15 of 34 for 180 yards with an interception and two sacks, and ran five times for 25 yards. He didn't hide afterward. \"I just wanted to go out there and have no regrets, let the ball rip,\" he said. Respect."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hampton was a bright spot again, 22 carries for 100 yards and the touchdown. Tre' Harris caught six balls for 57 yards, and Ladd McConkey had two for 38. We ran 69 plays to their 57, and it didn't matter. Del'Shawn Phillips made nine tackles, Teair Tart and Jamaree Caldwell each got a sack, and Cam Hart grabbed an interception."
+        },
+        {
+          "type": "paragraph",
+          "text": "Derius Davis and left guard Logan Taylor were both ruled out after head injury evaluations, and Kimani Vidal hurt his knee in the fourth."
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 1-10 and 0-6 at home. Jim Harbaugh said the team is playing for pride and respect, and for each other. Next stop: Tampa. Bolt up."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The New England Patriots beat the Los Angeles Chargers 35-10 on Sunday, Nov. 29, at SoFi Stadium. The Chargers are 1-10."
+        },
+        {
+          "type": "fact",
+          "text": "DJ Uiagalelei got the first nod of his career and led a 67-yard touchdown drive to open the scoring."
+        },
+        {
+          "type": "fact",
+          "text": "Omarion Hampton ran 22 times for 100 yards and a touchdown."
+        },
+        {
+          "type": "jab",
+          "text": "New England's first two touchdowns came on short fields we gave them."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at Tampa Bay Buccaneers, Sunday, Dec. 6, 1:00 PM ET, Raymond James Stadium, Tampa."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Patriots 35, Chargers 10 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873093"
+        },
+        {
+          "label": "ESPN play-by-play, Patriots at Chargers (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873093"
+        },
+        {
+          "label": "ESPN game page, Patriots at Chargers (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873093"
+        },
+        {
+          "label": "ESPN Chargers schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/lac/los-angeles-chargers"
+        },
+        {
+          "label": "ESPN game recap (AP): Patriots 35, Chargers 10 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873093"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-ne",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "ne",
+      "team_ids": [
+        "ne"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873093",
+      "title": "New England Patriots vs Los Angeles Chargers Week 12: Stevenson Scores Four, 35-10",
+      "byline": "",
+      "matchup": "Final: New England Patriots (6-5) 35, Los Angeles Chargers (1-10) 10, Sun., Nov. 29, SoFi Stadium, Inglewood. Next: vs Buffalo Bills, Sun., Dec. 6, 4:25 PM ET, Gillette Stadium, Foxborough",
+      "date": "2026-11-29",
+      "word_count": 330,
+      "text": "Rhamondre Stevenson, ladies and gentlemen. Four touchdowns at SoFi Stadium, a career high, three on the ground and one through the air, and the New England Patriots flattened the Los Angeles Chargers 35-10. He's the first NFL player with four touchdowns in a game this season and only the third in Patriots history to do it.\n\nWe came off the bye on a two-game skid, with Drake Maye out with a broken right fibula and Tommy DeVito running the offense for the second game in a row. Then the Chargers scored first on a 4-yard Omarion Hampton run, and I'll admit I got nervous. That's when it all turned.\n\nWith 12 seconds left in the first quarter, Elijah Ponder strip-sacked DJ Uiagalelei, Dre'Mont Jones recovered, and Stevenson walked in from 6 yards four seconds into the second to tie it. Next possession, Uiagalelei fumbled again, Marcus Jones recovered, and DeVito hit Stevenson for a 7-yard touchdown. 14-7. Before halftime DeVito found Mack Hollins from 11 yards out. Three touchdowns in one quarter, 21-7.\n\nStevenson ran untouched for 15 yards to open the third, 28-7, and capped it with a 2-yard run on the first snap of the fourth. He finished with 18 carries for 109 yards. DeVito was efficient and fearless, 17 of 22 for 188 yards and two touchdowns. Eli Raridon caught three balls for 69 yards, and Hunter Henry had five catches. Five red zone trips, five touchdowns.\n\nThe defense set the tone with those two takeaways, and Charles Woods added an interception he returned 45 yards. Kevin Byard made nine tackles. Mike Vrabel called it \"a big step in the right direction,\" and I'd say it was a giant one.\n\nHollins hurt his ankle, so keep an eye on that this week.\n\nWe're 6-5, still in the hunt a year after playing in the Super Bowl, and here come the Bills to Foxborough. We handed them their only loss back on Oct. 4. Let's do it again.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rhamondre Stevenson, ladies and gentlemen. Four touchdowns at SoFi Stadium, a career high, three on the ground and one through the air, and the New England Patriots flattened the Los Angeles Chargers 35-10. He's the first NFL player with four touchdowns in a game this season and only the third in Patriots history to do it."
+        },
+        {
+          "type": "paragraph",
+          "text": "We came off the bye on a two-game skid, with Drake Maye out with a broken right fibula and Tommy DeVito running the offense for the second game in a row. Then the Chargers scored first on a 4-yard Omarion Hampton run, and I'll admit I got nervous. That's when it all turned."
+        },
+        {
+          "type": "paragraph",
+          "text": "With 12 seconds left in the first quarter, Elijah Ponder strip-sacked DJ Uiagalelei, Dre'Mont Jones recovered, and Stevenson walked in from 6 yards four seconds into the second to tie it. Next possession, Uiagalelei fumbled again, Marcus Jones recovered, and DeVito hit Stevenson for a 7-yard touchdown. 14-7. Before halftime DeVito found Mack Hollins from 11 yards out. Three touchdowns in one quarter, 21-7."
+        },
+        {
+          "type": "paragraph",
+          "text": "Stevenson ran untouched for 15 yards to open the third, 28-7, and capped it with a 2-yard run on the first snap of the fourth. He finished with 18 carries for 109 yards. DeVito was efficient and fearless, 17 of 22 for 188 yards and two touchdowns. Eli Raridon caught three balls for 69 yards, and Hunter Henry had five catches. Five red zone trips, five touchdowns."
+        },
+        {
+          "type": "paragraph",
+          "text": "The defense set the tone with those two takeaways, and Charles Woods added an interception he returned 45 yards. Kevin Byard made nine tackles. Mike Vrabel called it \"a big step in the right direction,\" and I'd say it was a giant one."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hollins hurt his ankle, so keep an eye on that this week."
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 6-5, still in the hunt a year after playing in the Super Bowl, and here come the Bills to Foxborough. We handed them their only loss back on Oct. 4. Let's do it again."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The New England Patriots beat the Los Angeles Chargers 35-10 on Sunday, Nov. 29, at SoFi Stadium. The Patriots are 6-5."
+        },
+        {
+          "type": "fact",
+          "text": "Rhamondre Stevenson scored four touchdowns, three rushing and one receiving, and ran for 109 yards."
+        },
+        {
+          "type": "fact",
+          "text": "Tommy DeVito went 17 of 22 for 188 yards and two touchdowns."
+        },
+        {
+          "type": "jab",
+          "text": "The Chargers fumbled twice in their own territory, and we scored touchdowns both times."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs Buffalo Bills, Sunday, Dec. 6, 4:25 PM ET, Gillette Stadium, Foxborough."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Patriots 35, Chargers 10 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873093"
+        },
+        {
+          "label": "ESPN play-by-play, Patriots at Chargers (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873093"
+        },
+        {
+          "label": "ESPN game page, Patriots at Chargers (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873093"
+        },
+        {
+          "label": "ESPN Patriots schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/ne/new-england-patriots"
+        },
+        {
+          "label": "ESPN game recap (AP): Patriots 35, Chargers 10 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873093"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-bal",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "bal",
+      "team_ids": [
+        "bal"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873085",
+      "title": "Baltimore Ravens vs Houston Texans Week 12: So Close, Then Blocked, 23-26 OT",
+      "byline": "",
+      "matchup": "Final: Houston Texans (5-6) 26, Baltimore Ravens (4-8) 23, Sun., Nov. 29, Reliant Stadium, Houston. Next: vs Tampa Bay Buccaneers, Sun., Dec. 13, 1:00 PM ET, M&T Bank Stadium, Baltimore",
+      "date": "2026-11-29",
+      "word_count": 344,
+      "text": "We had it. Tied at 23, final seconds of regulation, Riley Patterson lining up from 41 yards to win it in Houston. The kick got blocked, the Texans won 26-23 in overtime, and the Baltimore Ravens have now lost seven straight.\n\nIt's been a long road since Oct. 11, the last time we won, and we've been doing it without Lamar Jackson, first the ankle, then thumb surgery. Jacoby Brissett, in his third game leading the offense, gave us a real chance. He threw for 251 yards and a touchdown with no interceptions, and he didn't get sacked once.\n\nThe big plays were beautiful. Brissett hit Devontez Walker for 57 yards to set up Justice Hill's 3-yard touchdown run in the first quarter. Then on the first snap of the second half, he found Zay Flowers, and Flowers was gone, 75 yards. 20-6. Flowers finished with five catches for 110 yards.\n\nBut the red zone killed us. First down at the 1 early in the second quarter, and Derrick Henry got stopped for no gain, then lost 3 yards, and we settled for a 22-yard field goal. Next drive, first down at the 11, another field goal. We went one for four in the red zone and two for 12 on third down, and Brissett said it himself: that makes it hard to beat a good team.\n\nThe defense brought the heat. Eight sacks of C.J. Stroud, with Mike Green getting 2 1/2 and Roquan Smith a half. T.J. Tampa made 11 tackles. We led 23-13 early in the fourth after Patterson's 31-yarder. Then Houston kicked a field goal, scored on a 32-yard throw with three minutes left, blocked our kick, and won it on a 57-yarder in overtime after our first overtime drive stalled at one first down.\n\nHenry ran 20 times for 83 yards. Patterson made three of four. Jesse Minter said every phase had chances to win it. He's right.\n\nWe're 4-8. After the bye, Tampa Bay comes to Baltimore on Dec. 13. Rest up, get healthy, and play like Ravens.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "We had it. Tied at 23, final seconds of regulation, Riley Patterson lining up from 41 yards to win it in Houston. The kick got blocked, the Texans won 26-23 in overtime, and the Baltimore Ravens have now lost seven straight."
+        },
+        {
+          "type": "paragraph",
+          "text": "It's been a long road since Oct. 11, the last time we won, and we've been doing it without Lamar Jackson, first the ankle, then thumb surgery. Jacoby Brissett, in his third game leading the offense, gave us a real chance. He threw for 251 yards and a touchdown with no interceptions, and he didn't get sacked once."
+        },
+        {
+          "type": "paragraph",
+          "text": "The big plays were beautiful. Brissett hit Devontez Walker for 57 yards to set up Justice Hill's 3-yard touchdown run in the first quarter. Then on the first snap of the second half, he found Zay Flowers, and Flowers was gone, 75 yards. 20-6. Flowers finished with five catches for 110 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "But the red zone killed us. First down at the 1 early in the second quarter, and Derrick Henry got stopped for no gain, then lost 3 yards, and we settled for a 22-yard field goal. Next drive, first down at the 11, another field goal. We went one for four in the red zone and two for 12 on third down, and Brissett said it himself: that makes it hard to beat a good team."
+        },
+        {
+          "type": "paragraph",
+          "text": "The defense brought the heat. Eight sacks of C.J. Stroud, with Mike Green getting 2 1/2 and Roquan Smith a half. T.J. Tampa made 11 tackles. We led 23-13 early in the fourth after Patterson's 31-yarder. Then Houston kicked a field goal, scored on a 32-yard throw with three minutes left, blocked our kick, and won it on a 57-yarder in overtime after our first overtime drive stalled at one first down."
+        },
+        {
+          "type": "paragraph",
+          "text": "Henry ran 20 times for 83 yards. Patterson made three of four. Jesse Minter said every phase had chances to win it. He's right."
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 4-8. After the bye, Tampa Bay comes to Baltimore on Dec. 13. Rest up, get healthy, and play like Ravens."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Houston Texans beat the Baltimore Ravens 26-23 in overtime on Sunday, Nov. 29. The Ravens are 4-8."
+        },
+        {
+          "type": "fact",
+          "text": "Jacoby Brissett threw a 75-yard touchdown to Zay Flowers on the first play of the second half."
+        },
+        {
+          "type": "fact",
+          "text": "Mike Green had 2 1/2 of the defense's eight sacks."
+        },
+        {
+          "type": "jab",
+          "text": "Houston needed a blocked kick and overtime to beat us."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs Tampa Bay Buccaneers, Sunday, Dec. 13, 1:00 PM ET, M&T Bank Stadium, Baltimore."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Texans 26, Ravens 23 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873085"
+        },
+        {
+          "label": "ESPN play-by-play, Ravens at Texans (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873085"
+        },
+        {
+          "label": "ESPN game page, Ravens at Texans (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873085"
+        },
+        {
+          "label": "ESPN Ravens schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/bal/baltimore-ravens"
+        },
+        {
+          "label": "ESPN game recap (AP): Texans 26, Ravens 23, OT (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873085"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-hou",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "hou",
+      "team_ids": [
+        "hou"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873085",
+      "title": "Houston Texans vs Baltimore Ravens Week 12: Blocked, Then Booted, 26-23 in OT",
+      "byline": "",
+      "matchup": "Final: Houston Texans (5-6) 26, Baltimore Ravens (4-8) 23, Sun., Nov. 29, Reliant Stadium, Houston. Next: at Pittsburgh Steelers, Sun., Dec. 6, 8:20 PM ET, Acrisure Stadium, Pittsburgh",
+      "date": "2026-11-29",
+      "word_count": 336,
+      "text": "Five one-score losses this season. Five. So when Riley Patterson lined up a 41-yard field goal with the game tied in the final seconds, every one of us in Houston braced for number six. Then Dominique Robinson got a hand on it. Overtime. And Ka'imi Fairbairn drilled a 57-yarder to beat the Baltimore Ravens 26-23.\n\nC.J. Stroud put it best: \"That's our season honestly, right there.\"\n\nThis one looked gone. Baltimore led 20-6 after Zay Flowers went 75 yards on the opening play of the third quarter, and it was 23-13 early in the fourth. Then the comeback. Fairbairn hit from 32 to make it 23-16. With three minutes left, Marvin Harrison Jr., back after missing two games with a hamstring injury, made a diving 15-yard catch, and on the very next snap Stroud hit him for a 32-yard touchdown. 23-23.\n\nBaltimore got the ball first in overtime and punted after one first down. Stroud led an eight-play, 45-yard drive, and the big one came on third-and-10 against a blitz. He lofted it up the sideline and Nico Collins came down with it, with T.J. Tampa flagged for interference on the play. DeMeco Ryans said he turned into a fan when he saw that catch. Same, Coach. Same.\n\nStroud threw for 346 yards and two touchdowns with no interceptions, and he took eight sacks and kept getting up. Collins caught six balls for 102 yards, Tank Dell had 64, and Dalton Schultz caught a 4-yard touchdown in the third. Fairbairn finished 4 of 5, and the miss was a 43-yarder at the end of the half.\n\nThe defense played most of the day without Will Anderson Jr., who got poked in the eye in the first quarter. Jadeveon Clowney, a former Raven, stepped up with two quarterback hits, a tackle for loss and a deflection. Reed Blankenship made 11 tackles. Clowney called every game from here a playoff game.\n\nWe're 5-6, alive and kicking, and next up is a prime-time trip to Pittsburgh. H-Town, believe again.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Five one-score losses this season. Five. So when Riley Patterson lined up a 41-yard field goal with the game tied in the final seconds, every one of us in Houston braced for number six. Then Dominique Robinson got a hand on it. Overtime. And Ka'imi Fairbairn drilled a 57-yarder to beat the Baltimore Ravens 26-23."
+        },
+        {
+          "type": "paragraph",
+          "text": "C.J. Stroud put it best: \"That's our season honestly, right there.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "This one looked gone. Baltimore led 20-6 after Zay Flowers went 75 yards on the opening play of the third quarter, and it was 23-13 early in the fourth. Then the comeback. Fairbairn hit from 32 to make it 23-16. With three minutes left, Marvin Harrison Jr., back after missing two games with a hamstring injury, made a diving 15-yard catch, and on the very next snap Stroud hit him for a 32-yard touchdown. 23-23."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baltimore got the ball first in overtime and punted after one first down. Stroud led an eight-play, 45-yard drive, and the big one came on third-and-10 against a blitz. He lofted it up the sideline and Nico Collins came down with it, with T.J. Tampa flagged for interference on the play. DeMeco Ryans said he turned into a fan when he saw that catch. Same, Coach. Same."
+        },
+        {
+          "type": "paragraph",
+          "text": "Stroud threw for 346 yards and two touchdowns with no interceptions, and he took eight sacks and kept getting up. Collins caught six balls for 102 yards, Tank Dell had 64, and Dalton Schultz caught a 4-yard touchdown in the third. Fairbairn finished 4 of 5, and the miss was a 43-yarder at the end of the half."
+        },
+        {
+          "type": "paragraph",
+          "text": "The defense played most of the day without Will Anderson Jr., who got poked in the eye in the first quarter. Jadeveon Clowney, a former Raven, stepped up with two quarterback hits, a tackle for loss and a deflection. Reed Blankenship made 11 tackles. Clowney called every game from here a playoff game."
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 5-6, alive and kicking, and next up is a prime-time trip to Pittsburgh. H-Town, believe again."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Houston Texans beat the Baltimore Ravens 26-23 in overtime on Sunday, Nov. 29. The Texans are 5-6."
+        },
+        {
+          "type": "fact",
+          "text": "Dominique Robinson blocked a 41-yard field goal try in the final seconds of regulation, and Ka'imi Fairbairn won it with a 57-yarder."
+        },
+        {
+          "type": "fact",
+          "text": "C.J. Stroud threw for 346 yards and two touchdowns, including a 32-yarder to Marvin Harrison Jr. that tied it 23-23."
+        },
+        {
+          "type": "jab",
+          "text": "Baltimore led by 10 in the fourth quarter and went home with a seventh straight loss."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at Pittsburgh Steelers, Sunday, Dec. 6, 8:20 PM ET, Acrisure Stadium, Pittsburgh."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Texans 26, Ravens 23 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873085"
+        },
+        {
+          "label": "ESPN play-by-play, Ravens at Texans (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873085"
+        },
+        {
+          "label": "ESPN game page, Ravens at Texans (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873085"
+        },
+        {
+          "label": "ESPN Texans schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/hou/houston-texans"
+        },
+        {
+          "label": "ESPN game recap (AP): Texans 26, Ravens 23, OT (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873085"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-ten",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "ten",
+      "team_ids": [
+        "ten"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873090",
+      "title": "Tennessee Titans vs Jacksonville Jaguars Week 12: Ward Fights, Defense Can't Hold, 20-37",
+      "byline": "",
+      "matchup": "Final: Jacksonville Jaguars (8-3) 37, Tennessee Titans (1-10) 20, Sun., Nov. 29, EverBank Stadium, Jacksonville. Next: vs Washington Commanders, Sun., Dec. 6, 1:00 PM ET, Nissan Stadium, Nashville",
+      "date": "2026-11-29",
+      "word_count": 314,
+      "text": "For a little while in Jacksonville it looked like our day. Cam Ward ran 9 yards for a touchdown on our opening drive. Then Jacksonville answered with touchdowns on its first four drives, and the Tennessee Titans lost 37-20.\n\nThat's six straight losses to Jacksonville, and it's hard to watch. Chris Rodriguez Jr. kept plunging in from 1 yard out, three times in all, and Trevor Lawrence added a 2-yard run for a 28-10 lead before halftime. Joey Slye's 39-yard field goal was our only answer in the second quarter.\n\nCredit to Ward, because he never quit. He finished 27 of 36 for 253 yards with no interceptions, ran seven times for 43 yards, and threw a 1-yard touchdown to Elic Ayomanor in the third to make it 31-17. Tony Pollard ground out 75 yards on 20 carries. Slye's 42-yarder with 22 seconds left in the quarter made it 31-20, and we had a game.\n\nCarnell Tate was the bright spot of the afternoon. Eight catches, 141 yards, and a 49-yard grab where he beat Travis Hunter on a double move. Chimere Dike caught six balls and brought five kickoffs back for 116 yards. Anthony Hill Jr. made 11 tackles, and Cedric Gray had nine. We had zero turnovers and drew only two flags.\n\nThen came the fourth-and-1. Down 11 with more than 10 minutes left, Robert Saleh kept the offense on the field at our own 20. Ward rolled left, Josh Hines-Allen batted the throw meant for Xavier Restrepo, and Jacksonville kicked a field goal. \"I just wanted to be aggressive,\" Saleh said. Bold call. It didn't work.\n\nWard isn't hanging his head. \"In two years, I'm going to be back to .500,\" he said. That's the attitude. Alontae Taylor (neck) and Chandler Zavala (hamstring) both left and were ruled out.\n\nWe're 1-10, and Washington visits Nashville next. Titan Up and play loose.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a little while in Jacksonville it looked like our day. Cam Ward ran 9 yards for a touchdown on our opening drive. Then Jacksonville answered with touchdowns on its first four drives, and the Tennessee Titans lost 37-20."
+        },
+        {
+          "type": "paragraph",
+          "text": "That's six straight losses to Jacksonville, and it's hard to watch. Chris Rodriguez Jr. kept plunging in from 1 yard out, three times in all, and Trevor Lawrence added a 2-yard run for a 28-10 lead before halftime. Joey Slye's 39-yard field goal was our only answer in the second quarter."
+        },
+        {
+          "type": "paragraph",
+          "text": "Credit to Ward, because he never quit. He finished 27 of 36 for 253 yards with no interceptions, ran seven times for 43 yards, and threw a 1-yard touchdown to Elic Ayomanor in the third to make it 31-17. Tony Pollard ground out 75 yards on 20 carries. Slye's 42-yarder with 22 seconds left in the quarter made it 31-20, and we had a game."
+        },
+        {
+          "type": "paragraph",
+          "text": "Carnell Tate was the bright spot of the afternoon. Eight catches, 141 yards, and a 49-yard grab where he beat Travis Hunter on a double move. Chimere Dike caught six balls and brought five kickoffs back for 116 yards. Anthony Hill Jr. made 11 tackles, and Cedric Gray had nine. We had zero turnovers and drew only two flags."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then came the fourth-and-1. Down 11 with more than 10 minutes left, Robert Saleh kept the offense on the field at our own 20. Ward rolled left, Josh Hines-Allen batted the throw meant for Xavier Restrepo, and Jacksonville kicked a field goal. \"I just wanted to be aggressive,\" Saleh said. Bold call. It didn't work."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ward isn't hanging his head. \"In two years, I'm going to be back to .500,\" he said. That's the attitude. Alontae Taylor (neck) and Chandler Zavala (hamstring) both left and were ruled out."
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 1-10, and Washington visits Nashville next. Titan Up and play loose."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Jacksonville Jaguars beat the Tennessee Titans 37-20 on Sunday, Nov. 29, at EverBank Stadium. The Titans are 1-10."
+        },
+        {
+          "type": "fact",
+          "text": "Cam Ward threw for 253 yards and a touchdown and ran for another score."
+        },
+        {
+          "type": "fact",
+          "text": "Carnell Tate caught eight balls for 141 yards."
+        },
+        {
+          "type": "jab",
+          "text": "Jacksonville needed two short field goals late to get to 37."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs Washington Commanders, Sunday, Dec. 6, 1:00 PM ET, Nissan Stadium, Nashville."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Jaguars 37, Titans 20 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873090"
+        },
+        {
+          "label": "ESPN play-by-play, Titans at Jaguars (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873090"
+        },
+        {
+          "label": "ESPN game page, Titans at Jaguars (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873090"
+        },
+        {
+          "label": "ESPN Titans schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/ten/tennessee-titans"
+        },
+        {
+          "label": "ESPN game recap (AP): Jaguars 37, Titans 20 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873090"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-jax",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "jax",
+      "team_ids": [
+        "jax"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873090",
+      "title": "Jacksonville Jaguars vs Tennessee Titans Week 12: Four Drives, Four Touchdowns, 37-20",
+      "byline": "",
+      "matchup": "Final: Jacksonville Jaguars (8-3) 37, Tennessee Titans (1-10) 20, Sun., Nov. 29, EverBank Stadium, Jacksonville. Next: at Chicago Bears, Sun., Dec. 6, 1:00 PM ET, Soldier Field, Chicago",
+      "date": "2026-11-29",
+      "word_count": 327,
+      "text": "Touchdown, touchdown, touchdown, touchdown. The Jacksonville Jaguars scored on their first four possessions at EverBank Stadium, kicked a 55-yard field goal on the fifth, and beat the Tennessee Titans 37-20. That's six straight wins against Tennessee, the longest streak either side has ever had in this rivalry.\n\nAnd we did it without Parker Washington and Bhayshul Tuten. Chris Rodriguez Jr. stepped right in and scored three times, all from 1 yard out, the first three-touchdown day of his career. Trevor Lawrence even got in on it, running in from 2 yards for his first rushing touchdown of the season and a 28-10 lead. The last time we opened a game with four straight touchdowns was 1998.\n\nLawrence was surgical, 25 of 31 for 258 yards and no interceptions. Jakobi Meyers caught six balls for 60 yards, and Brenton Strange and Josh Cameron each added 58. Cam Little was perfect, good from 55, 37 and 31.\n\nTravis Hunter was everywhere on both sides, eight tackles on defense plus two catches for 29 yards and a 9-yard run. Jessie Bates III, in only his second game in teal, delivered a thunderous hit on Elic Ayomanor that made sure he couldn't hang on to the ball, and new defensive tackle Jordan Davis shared a sack of Cam Ward with Josh Hines-Allen.\n\nHines-Allen made the play of the second half, too. Up 31-20 with more than 10 minutes left, Tennessee went for it on fourth-and-1 from its own 20, and he batted Ward's throw to the turf. Cam Little's field goal made it a two-score game.\n\nIt cost us, though. Left tackle Walker Little hurt his right knee, Strange left with a concussion, and Jarrian Jones hurt his knee. Liam Coen summed up the room: \"The standard's the standard.\"\n\nWe also became the first NFL team to score at least 34 points in eight straight home games. We're 8-3, and next up is Soldier Field in December. Duval, bring your coats.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Touchdown, touchdown, touchdown, touchdown. The Jacksonville Jaguars scored on their first four possessions at EverBank Stadium, kicked a 55-yard field goal on the fifth, and beat the Tennessee Titans 37-20. That's six straight wins against Tennessee, the longest streak either side has ever had in this rivalry."
+        },
+        {
+          "type": "paragraph",
+          "text": "And we did it without Parker Washington and Bhayshul Tuten. Chris Rodriguez Jr. stepped right in and scored three times, all from 1 yard out, the first three-touchdown day of his career. Trevor Lawrence even got in on it, running in from 2 yards for his first rushing touchdown of the season and a 28-10 lead. The last time we opened a game with four straight touchdowns was 1998."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lawrence was surgical, 25 of 31 for 258 yards and no interceptions. Jakobi Meyers caught six balls for 60 yards, and Brenton Strange and Josh Cameron each added 58. Cam Little was perfect, good from 55, 37 and 31."
+        },
+        {
+          "type": "paragraph",
+          "text": "Travis Hunter was everywhere on both sides, eight tackles on defense plus two catches for 29 yards and a 9-yard run. Jessie Bates III, in only his second game in teal, delivered a thunderous hit on Elic Ayomanor that made sure he couldn't hang on to the ball, and new defensive tackle Jordan Davis shared a sack of Cam Ward with Josh Hines-Allen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hines-Allen made the play of the second half, too. Up 31-20 with more than 10 minutes left, Tennessee went for it on fourth-and-1 from its own 20, and he batted Ward's throw to the turf. Cam Little's field goal made it a two-score game."
+        },
+        {
+          "type": "paragraph",
+          "text": "It cost us, though. Left tackle Walker Little hurt his right knee, Strange left with a concussion, and Jarrian Jones hurt his knee. Liam Coen summed up the room: \"The standard's the standard.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "We also became the first NFL team to score at least 34 points in eight straight home games. We're 8-3, and next up is Soldier Field in December. Duval, bring your coats."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Jacksonville Jaguars beat the Tennessee Titans 37-20 on Sunday, Nov. 29, at EverBank Stadium. The Jaguars are 8-3."
+        },
+        {
+          "type": "fact",
+          "text": "Chris Rodriguez Jr. scored three 1-yard touchdowns, and Trevor Lawrence ran for his first touchdown of the season."
+        },
+        {
+          "type": "fact",
+          "text": "It was the Jaguars' sixth straight win against the Titans, the longest streak in the series."
+        },
+        {
+          "type": "jab",
+          "text": "Tennessee went for it on fourth-and-1 at its own 20, and Josh Hines-Allen swatted it down."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at Chicago Bears, Sunday, Dec. 6, 1:00 PM ET, Soldier Field, Chicago."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Jaguars 37, Titans 20 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873090"
+        },
+        {
+          "label": "ESPN play-by-play, Titans at Jaguars (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873090"
+        },
+        {
+          "label": "ESPN game page, Titans at Jaguars (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873090"
+        },
+        {
+          "label": "ESPN Jaguars schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/jax/jacksonville-jaguars"
+        },
+        {
+          "label": "ESPN game recap (AP): Jaguars 37, Titans 20 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873090"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-atl",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "atl",
+      "team_ids": [
+        "atl"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873084",
+      "title": "Atlanta Falcons vs Minnesota Vikings Week 12: Bijan Can't Do It Alone, 14-28",
+      "byline": "",
+      "matchup": "Final: Minnesota Vikings (8-3) 28, Atlanta Falcons (3-8) 14, Sun., Nov. 29, U.S. Bank Stadium, Minneapolis. Next: vs Detroit Lions, Sun., Dec. 6, 1:00 PM ET, Mercedes-Benz Stadium, Atlanta",
+      "date": "2026-11-29",
+      "word_count": 316,
+      "text": "Bijan Robinson ran for 151 yards in Minneapolis, topped 1,000 for the third straight season, and the Atlanta Falcons still lost 28-14 to the Minnesota Vikings. When your best player does that and you lose by two touchdowns, the ending hurts even more.\n\nThe opening minutes were a nightmare. Myles Price ran the opening kickoff back 99 yards, and on Minnesota's first possession Kirk Cousins, yes, that Kirk Cousins, threw a touchdown to T.J. Hockenson. 14-0 before we blinked.\n\nBut this team fought back, and that part deserves credit. Robinson scored on a 3-yard run early in the second quarter. The defense stood tall on seven straight snaps inside our 7 late in the half and didn't give up a point. In the third quarter Michael Penix Jr. punched in a 1-yard run, and it was 14-14. We had the ball for 34:04 and ran for 197 yards.\n\nThen the fourth quarter happened. Byron Murphy Jr. went up and took one away from Drake London, and that set up a short Minnesota touchdown. On the next series the rush got to Penix, the ball came loose, and Minnesota recovered at our 22. Another touchdown. Another interception after that. Penix finished 14 of 21 for 175 yards with three interceptions and the lost fumble.\n\nRobinson stood up for his quarterback afterward. \"I thought it was incomplete. But it doesn't matter. I should have jumped on the ball,\" he said. That's a leader. He also moved ahead of Emmitt Smith for the fourth-most scrimmage yards by a player younger than 25 in NFL history.\n\nDrake London caught six balls for 108 yards, and Jammie Robinson, filling in at safety, got his first career interception. Delarrin Turner-Yell hurt his wrist on the opening kickoff and needs surgery, so keep him in your prayers.\n\nWe're 3-8, and Detroit is next, at home. Protect the ball, feed Bijan, and rise up.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bijan Robinson ran for 151 yards in Minneapolis, topped 1,000 for the third straight season, and the Atlanta Falcons still lost 28-14 to the Minnesota Vikings. When your best player does that and you lose by two touchdowns, the ending hurts even more."
+        },
+        {
+          "type": "paragraph",
+          "text": "The opening minutes were a nightmare. Myles Price ran the opening kickoff back 99 yards, and on Minnesota's first possession Kirk Cousins, yes, that Kirk Cousins, threw a touchdown to T.J. Hockenson. 14-0 before we blinked."
+        },
+        {
+          "type": "paragraph",
+          "text": "But this team fought back, and that part deserves credit. Robinson scored on a 3-yard run early in the second quarter. The defense stood tall on seven straight snaps inside our 7 late in the half and didn't give up a point. In the third quarter Michael Penix Jr. punched in a 1-yard run, and it was 14-14. We had the ball for 34:04 and ran for 197 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then the fourth quarter happened. Byron Murphy Jr. went up and took one away from Drake London, and that set up a short Minnesota touchdown. On the next series the rush got to Penix, the ball came loose, and Minnesota recovered at our 22. Another touchdown. Another interception after that. Penix finished 14 of 21 for 175 yards with three interceptions and the lost fumble."
+        },
+        {
+          "type": "paragraph",
+          "text": "Robinson stood up for his quarterback afterward. \"I thought it was incomplete. But it doesn't matter. I should have jumped on the ball,\" he said. That's a leader. He also moved ahead of Emmitt Smith for the fourth-most scrimmage yards by a player younger than 25 in NFL history."
+        },
+        {
+          "type": "paragraph",
+          "text": "Drake London caught six balls for 108 yards, and Jammie Robinson, filling in at safety, got his first career interception. Delarrin Turner-Yell hurt his wrist on the opening kickoff and needs surgery, so keep him in your prayers."
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 3-8, and Detroit is next, at home. Protect the ball, feed Bijan, and rise up."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Minnesota Vikings beat the Atlanta Falcons 28-14 on Sunday, Nov. 29, at U.S. Bank Stadium. The Falcons are 3-8."
+        },
+        {
+          "type": "fact",
+          "text": "Bijan Robinson ran 27 times for 151 yards and a touchdown, topping 1,000 yards for the third straight season."
+        },
+        {
+          "type": "fact",
+          "text": "Drake London caught six balls for 108 yards, and Jammie Robinson got his first career interception."
+        },
+        {
+          "type": "jab",
+          "text": "Minnesota's offense managed 291 yards. Our four turnovers did the rest."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs Detroit Lions, Sunday, Dec. 6, 1:00 PM ET, Mercedes-Benz Stadium, Atlanta."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Vikings 28, Falcons 14 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873084"
+        },
+        {
+          "label": "ESPN play-by-play, Falcons at Vikings (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873084"
+        },
+        {
+          "label": "ESPN game page, Falcons at Vikings (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873084"
+        },
+        {
+          "label": "ESPN Falcons schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/atl/atlanta-falcons"
+        },
+        {
+          "label": "ESPN game recap (AP): Vikings 28, Falcons 14 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873084"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-min",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "min",
+      "team_ids": [
+        "min"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873084",
+      "title": "Minnesota Vikings vs Atlanta Falcons Week 12: Price Opens, Defense Closes, 28-14",
+      "byline": "",
+      "matchup": "Final: Minnesota Vikings (8-3) 28, Atlanta Falcons (3-8) 14, Sun., Nov. 29, U.S. Bank Stadium, Minneapolis. Next: vs Carolina Panthers, Sun., Dec. 6, 4:25 PM ET, U.S. Bank Stadium, Minneapolis",
+      "date": "2026-11-29",
+      "word_count": 349,
+      "text": "Twelve seconds. That's how long it took U.S. Bank Stadium to lose its mind. Myles Price took the opening kickoff 99 yards to the house, and the Minnesota Vikings were on their way to a 28-14 win against the Atlanta Falcons.\n\nThen Kirk Cousins, in his first home game since coming back to us, took the offense right down the field and hit T.J. Hockenson for a 19-yard touchdown. That was our first opening-drive touchdown all season. 14-0 in the first quarter, and the place was roaring for the guy. Cousins said he's grateful \"for the fan support\" and wants to earn the applause. He earned some Sunday.\n\nIt got sticky after that. Seven snaps at the Atlanta 7 or closer late in the second quarter, and no points to show for it. Atlanta clawed back with two short touchdown runs and tied it at 14 in the third. Bijan Robinson was gashing us.\n\nThen the defense owned the fourth quarter. Byron Murphy Jr. made a leaping interception that gave us the ball at the Atlanta 32 with 13:11 left, and Aaron Jones Sr. finished the short drive with a 1-yard run. 21-14. Next time Atlanta had it, Andrew Van Ginkel and Jalen Redmond got to Michael Penix Jr., the ball came loose, and Tyrion Ingram-Dawkins jumped on it at the Atlanta 22. Jordan Mason scored from 6 yards out. 28-14. James Pierre added another interception for good measure, after Charles Demmings had grabbed one at our 8 right before halftime.\n\nThree sacks, four takeaways, and we did it without Blake Cashman, the heart of our run defense. Jalen Redmond had 1 1/2 sacks, and Ivan Pace Jr. made 10 tackles. Justin Jefferson caught eight balls for 74 yards, and Cousins went 19 of 29 for 186 yards.\n\nPrice also made Vikings history. He's the first player in franchise history with a punt return touchdown and a kickoff return touchdown in the same season.\n\nA week after that 35-10 thud against San Francisco, this was the answer Kevin O'Connell wanted. We're 8-3, and Carolina visits next Sunday afternoon. Skol.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Twelve seconds. That's how long it took U.S. Bank Stadium to lose its mind. Myles Price took the opening kickoff 99 yards to the house, and the Minnesota Vikings were on their way to a 28-14 win against the Atlanta Falcons."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then Kirk Cousins, in his first home game since coming back to us, took the offense right down the field and hit T.J. Hockenson for a 19-yard touchdown. That was our first opening-drive touchdown all season. 14-0 in the first quarter, and the place was roaring for the guy. Cousins said he's grateful \"for the fan support\" and wants to earn the applause. He earned some Sunday."
+        },
+        {
+          "type": "paragraph",
+          "text": "It got sticky after that. Seven snaps at the Atlanta 7 or closer late in the second quarter, and no points to show for it. Atlanta clawed back with two short touchdown runs and tied it at 14 in the third. Bijan Robinson was gashing us."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then the defense owned the fourth quarter. Byron Murphy Jr. made a leaping interception that gave us the ball at the Atlanta 32 with 13:11 left, and Aaron Jones Sr. finished the short drive with a 1-yard run. 21-14. Next time Atlanta had it, Andrew Van Ginkel and Jalen Redmond got to Michael Penix Jr., the ball came loose, and Tyrion Ingram-Dawkins jumped on it at the Atlanta 22. Jordan Mason scored from 6 yards out. 28-14. James Pierre added another interception for good measure, after Charles Demmings had grabbed one at our 8 right before halftime."
+        },
+        {
+          "type": "paragraph",
+          "text": "Three sacks, four takeaways, and we did it without Blake Cashman, the heart of our run defense. Jalen Redmond had 1 1/2 sacks, and Ivan Pace Jr. made 10 tackles. Justin Jefferson caught eight balls for 74 yards, and Cousins went 19 of 29 for 186 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Price also made Vikings history. He's the first player in franchise history with a punt return touchdown and a kickoff return touchdown in the same season."
+        },
+        {
+          "type": "paragraph",
+          "text": "A week after that 35-10 thud against San Francisco, this was the answer Kevin O'Connell wanted. We're 8-3, and Carolina visits next Sunday afternoon. Skol."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Minnesota Vikings beat the Atlanta Falcons 28-14 on Sunday, Nov. 29, at U.S. Bank Stadium. The Vikings are 8-3."
+        },
+        {
+          "type": "fact",
+          "text": "Myles Price returned the opening kickoff 99 yards for a touchdown."
+        },
+        {
+          "type": "fact",
+          "text": "The defense forced three fourth-quarter turnovers, and Aaron Jones Sr. and Jordan Mason scored short touchdowns."
+        },
+        {
+          "type": "jab",
+          "text": "Atlanta tied it in the third quarter and then gave it right back three times."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs Carolina Panthers, Sunday, Dec. 6, 4:25 PM ET, U.S. Bank Stadium, Minneapolis."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Vikings 28, Falcons 14 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873084"
+        },
+        {
+          "label": "ESPN play-by-play, Falcons at Vikings (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873084"
+        },
+        {
+          "label": "ESPN game page, Falcons at Vikings (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873084"
+        },
+        {
+          "label": "ESPN Vikings schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/min/minnesota-vikings"
+        },
+        {
+          "label": "ESPN game recap (AP): Vikings 28, Falcons 14 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873084"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-mia",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "mia",
+      "team_ids": [
+        "mia"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873089",
+      "title": "Miami Dolphins vs New York Jets Week 12: Flags and Third Downs, 12-23",
+      "byline": "",
+      "matchup": "Final: New York Jets (4-8) 23, Miami Dolphins (1-10) 12, Sun., Nov. 29, Hard Rock Stadium, Miami Gardens. Next: at Denver Broncos, Sun., Dec. 6, 4:05 PM ET, Empower Field at Mile High, Denver",
+      "date": "2026-11-29",
+      "word_count": 328,
+      "text": "Jeff Hafley called our self-inflicted mistakes the story of the game, and he's right. The Miami Dolphins lost 23-12 to the New York Jets at Hard Rock Stadium, and a bunch of it was on us. Nine penalties, third-and-long after third-and-long, and one conversion in 13 tries on third down.\n\nFor a while it was a slugfest nobody could win. The first nine possessions brought seven punts. Then Geno Smith hit a 54-yard touchdown, and after Daniel Carlson's 35-yard field goal cut it to 10-3, Isaiah Davis ran the kickoff back 93 yards to our 5. The Jets scored three plays later, and it was 17-3 at halftime.\n\nCarlson hit again from 39 in the third. Kyle McCord kept firing, 27 of 40 for 218 yards, but he got sacked five times and threw two interceptions. With 1:45 left he found Greg Dulcich for a 1-yard touchdown, our first trip to the end zone in 26 possessions across three games. Dulcich led us with seven catches.\n\nThere were bright spots, and one of them is going in the record books. Rookie linebacker Jacob Rodriguez made 10 tackles with a sack and went past 100 tackles for the season. He's the first Miami rookie to get there since Hall of Famer Zach Thomas in 1996. Remember the name. Chop Robinson had two tackles for loss, and we held the Jets to 75 rushing yards.\n\nOllie Gordon II ran 16 times for 65 yards and scared all of us when he left with a knee injury in the third quarter, but he came back in the final minutes. Malik Washington wasn't so lucky. He was carted off with a knee injury in the first quarter, and our right tackle, Austin Jackson, also left hurt.\n\nMcCord says the energy in the building is still there on Mondays. I believe him. We're 1-10, and it's a trip to the Rockies to see the Broncos next. Fix the flags, and let's go, Fins.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Jeff Hafley called our self-inflicted mistakes the story of the game, and he's right. The Miami Dolphins lost 23-12 to the New York Jets at Hard Rock Stadium, and a bunch of it was on us. Nine penalties, third-and-long after third-and-long, and one conversion in 13 tries on third down."
+        },
+        {
+          "type": "paragraph",
+          "text": "For a while it was a slugfest nobody could win. The first nine possessions brought seven punts. Then Geno Smith hit a 54-yard touchdown, and after Daniel Carlson's 35-yard field goal cut it to 10-3, Isaiah Davis ran the kickoff back 93 yards to our 5. The Jets scored three plays later, and it was 17-3 at halftime."
+        },
+        {
+          "type": "paragraph",
+          "text": "Carlson hit again from 39 in the third. Kyle McCord kept firing, 27 of 40 for 218 yards, but he got sacked five times and threw two interceptions. With 1:45 left he found Greg Dulcich for a 1-yard touchdown, our first trip to the end zone in 26 possessions across three games. Dulcich led us with seven catches."
+        },
+        {
+          "type": "paragraph",
+          "text": "There were bright spots, and one of them is going in the record books. Rookie linebacker Jacob Rodriguez made 10 tackles with a sack and went past 100 tackles for the season. He's the first Miami rookie to get there since Hall of Famer Zach Thomas in 1996. Remember the name. Chop Robinson had two tackles for loss, and we held the Jets to 75 rushing yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ollie Gordon II ran 16 times for 65 yards and scared all of us when he left with a knee injury in the third quarter, but he came back in the final minutes. Malik Washington wasn't so lucky. He was carted off with a knee injury in the first quarter, and our right tackle, Austin Jackson, also left hurt."
+        },
+        {
+          "type": "paragraph",
+          "text": "McCord says the energy in the building is still there on Mondays. I believe him. We're 1-10, and it's a trip to the Rockies to see the Broncos next. Fix the flags, and let's go, Fins."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The New York Jets beat the Miami Dolphins 23-12 on Sunday, Nov. 29, at Hard Rock Stadium. The Dolphins are 1-10."
+        },
+        {
+          "type": "fact",
+          "text": "Jacob Rodriguez went past 100 tackles, the first Miami rookie to do it since Zach Thomas in 1996."
+        },
+        {
+          "type": "fact",
+          "text": "Kyle McCord threw a late 1-yard touchdown to Greg Dulcich."
+        },
+        {
+          "type": "jab",
+          "text": "The Jets converted three of 14 third downs. We managed one of 13."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at Denver Broncos, Sunday, Dec. 6, 4:05 PM ET, Empower Field at Mile High, Denver."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Jets 23, Dolphins 12 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873089"
+        },
+        {
+          "label": "ESPN play-by-play, Jets at Dolphins (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873089"
+        },
+        {
+          "label": "ESPN game page, Jets at Dolphins (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873089"
+        },
+        {
+          "label": "ESPN Dolphins schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/mia/miami-dolphins"
+        },
+        {
+          "label": "ESPN game recap (AP): Jets 23, Dolphins 12 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873089"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-nyj",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "nyj",
+      "team_ids": [
+        "nyj"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873089",
+      "title": "New York Jets vs Miami Dolphins Week 12: Geno Comes Home a Winner, 23-12",
+      "byline": "",
+      "matchup": "Final: New York Jets (4-8) 23, Miami Dolphins (1-10) 12, Sun., Nov. 29, Hard Rock Stadium, Miami Gardens. Next: vs Denver Broncos, Sun., Dec. 13, 1:00 PM ET, MetLife Stadium, East Rutherford",
+      "date": "2026-11-29",
+      "word_count": 319,
+      "text": "The last time the New York Jets won at Hard Rock Stadium was 2014, and the quarterback that day was Geno Smith. Twelve years later, the South Florida kid did it again. Jets 23, Dolphins 12, and the road losing streak in Miami Gardens is finally, mercifully dead.\n\nNobody will frame the first quarter. The first nine possessions of the game produced seven punts, a turnover and one field goal, a 41-yarder from Jason Sanders. Then Smith found Adonai Mitchell deep for a 54-yard touchdown midway through the second, and the whole sideline woke up. 10-0.\n\nHere's where it turned. Miami kicked a field goal, and Isaiah Davis took the kickoff 93 yards to the Miami 5. Three plays later Andrew Beck took a direct snap and pushed in from 1 yard out. 17-3 at the half. Aaron Glenn said afterward, \"No one flinched.\" He's right.\n\nSmith was sharp, 14 of 22 for 243 yards, a touchdown and no interceptions. Garrett Wilson caught four balls for 94 yards, Mason Taylor added 50, and Braelon Allen ran for 54. Sanders, a former Dolphin, kicked three field goals, the last two from 30 and 28 to make it 23-6.\n\nThe defense smothered them. Five sacks, two interceptions, and Miami converted one of 13 third downs. Minkah Fitzpatrick, another former Dolphin, grabbed an interception early in the fourth, and Brandon Stephens got the other. Rookie David Bailey had two sacks and broke the team rookie record with 11 1/2. He limped off in the fourth with a knee issue, so say a prayer for that kid.\n\nGlenn got his first AFC East win as our head coach, and this team has back-to-back wins for the first time all season. \"We punched each other,\" Glenn said. \"But at the end of it, we were the ones that were standing.\"\n\nWe're 4-8. Bye week now, then Denver visits on Dec. 13. Rest up. J-E-T-S.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The last time the New York Jets won at Hard Rock Stadium was 2014, and the quarterback that day was Geno Smith. Twelve years later, the South Florida kid did it again. Jets 23, Dolphins 12, and the road losing streak in Miami Gardens is finally, mercifully dead."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nobody will frame the first quarter. The first nine possessions of the game produced seven punts, a turnover and one field goal, a 41-yarder from Jason Sanders. Then Smith found Adonai Mitchell deep for a 54-yard touchdown midway through the second, and the whole sideline woke up. 10-0."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here's where it turned. Miami kicked a field goal, and Isaiah Davis took the kickoff 93 yards to the Miami 5. Three plays later Andrew Beck took a direct snap and pushed in from 1 yard out. 17-3 at the half. Aaron Glenn said afterward, \"No one flinched.\" He's right."
+        },
+        {
+          "type": "paragraph",
+          "text": "Smith was sharp, 14 of 22 for 243 yards, a touchdown and no interceptions. Garrett Wilson caught four balls for 94 yards, Mason Taylor added 50, and Braelon Allen ran for 54. Sanders, a former Dolphin, kicked three field goals, the last two from 30 and 28 to make it 23-6."
+        },
+        {
+          "type": "paragraph",
+          "text": "The defense smothered them. Five sacks, two interceptions, and Miami converted one of 13 third downs. Minkah Fitzpatrick, another former Dolphin, grabbed an interception early in the fourth, and Brandon Stephens got the other. Rookie David Bailey had two sacks and broke the team rookie record with 11 1/2. He limped off in the fourth with a knee issue, so say a prayer for that kid."
+        },
+        {
+          "type": "paragraph",
+          "text": "Glenn got his first AFC East win as our head coach, and this team has back-to-back wins for the first time all season. \"We punched each other,\" Glenn said. \"But at the end of it, we were the ones that were standing.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 4-8. Bye week now, then Denver visits on Dec. 13. Rest up. J-E-T-S."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The New York Jets beat the Miami Dolphins 23-12 on Sunday, Nov. 29, at Hard Rock Stadium. The Jets are 4-8."
+        },
+        {
+          "type": "fact",
+          "text": "It was the Jets' first win in Miami Gardens since 2014, and Geno Smith was the winning quarterback both times."
+        },
+        {
+          "type": "fact",
+          "text": "Isaiah Davis returned a kickoff 93 yards to set up Andrew Beck's 1-yard touchdown."
+        },
+        {
+          "type": "jab",
+          "text": "Miami converted one of 13 third downs."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs Denver Broncos, Sunday, Dec. 13, 1:00 PM ET, MetLife Stadium, East Rutherford."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Jets 23, Dolphins 12 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873089"
+        },
+        {
+          "label": "ESPN play-by-play, Jets at Dolphins (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873089"
+        },
+        {
+          "label": "ESPN game page, Jets at Dolphins (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873089"
+        },
+        {
+          "label": "ESPN Jets schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/nyj/new-york-jets"
+        },
+        {
+          "label": "ESPN game recap (AP): Jets 23, Dolphins 12 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873089"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-ind",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "ind",
+      "team_ids": [
+        "ind"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873088",
+      "title": "Indianapolis Colts vs New York Giants Week 12: Taylor Runs, Punt Burns Us, 30-34",
+      "byline": "",
+      "matchup": "Final: New York Giants (7-3-1) 34, Indianapolis Colts (3-9) 30, Sun., Nov. 29, Lucas Oil Stadium, Indianapolis. Next: at Philadelphia Eagles, Sun., Dec. 13, 1:00 PM ET, Lincoln Financial Field, Philadelphia",
+      "date": "2026-11-29",
+      "word_count": 344,
+      "text": "For three quarters it felt like the old days at Lucas Oil Stadium. Anthony Richardson Sr. taking the opening snap at quarterback for the first time in nearly two years, Jonathan Taylor ripping off long touchdowns, the zone read humming. Then one punt flipped the whole day, and the Indianapolis Colts lost 34-30 to the New York Giants.\n\nTaylor was phenomenal. A 30-yard touchdown on our second offensive snap, a 32-yarder late in the half, 21 carries for 133 yards. It was his first 100-yard day in 19 games, going back to that 244-yard game in Berlin last November. Shane Steichen said having a running quarterback gave us \"an extra hat in the run game,\" and you could see it all day. We ran for 188 yards.\n\nRichardson went 14 of 25 for 198 yards with an interception, ran 13 times for 53 yards, and plowed in from 1 yard out to put us up 30-20 with 13:53 left. Spencer Shrader didn't miss, with field goals from 49, 38 and 44, the last one with two seconds left in the half for a 23-20 lead. Tyler Warren caught six balls for 63 yards, and Anthony Gould broke a 61-yard catch.\n\nThen it slipped away. The Giants drove 65 yards for a touchdown to make it 30-27. Our next drive stalled, and on the punt Rigoberto Sanchez's leg got tangled with two players and he went down. Xavier Gipson found the seam and went 67 yards. Jameis Winston moved the chains on fourth down late, and that was the game.\n\nA.J. Haulcy grabbed an interception, Bryce Boettcher made 10 tackles, and Adetomiwa Adebawore got a sack. Ashton Dulin brought five kickoffs back for 130 yards. We put up 386 yards and matched our season high in points. It hurts to lose a game like that.\n\nWe're 3-9, that's seven losses in eight weeks, and Arden Key left with a calf injury. Now comes a bye, then a trip to Philly on Dec. 13. Keep running the ball, keep Richardson moving, and finish one of these.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For three quarters it felt like the old days at Lucas Oil Stadium. Anthony Richardson Sr. taking the opening snap at quarterback for the first time in nearly two years, Jonathan Taylor ripping off long touchdowns, the zone read humming. Then one punt flipped the whole day, and the Indianapolis Colts lost 34-30 to the New York Giants."
+        },
+        {
+          "type": "paragraph",
+          "text": "Taylor was phenomenal. A 30-yard touchdown on our second offensive snap, a 32-yarder late in the half, 21 carries for 133 yards. It was his first 100-yard day in 19 games, going back to that 244-yard game in Berlin last November. Shane Steichen said having a running quarterback gave us \"an extra hat in the run game,\" and you could see it all day. We ran for 188 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Richardson went 14 of 25 for 198 yards with an interception, ran 13 times for 53 yards, and plowed in from 1 yard out to put us up 30-20 with 13:53 left. Spencer Shrader didn't miss, with field goals from 49, 38 and 44, the last one with two seconds left in the half for a 23-20 lead. Tyler Warren caught six balls for 63 yards, and Anthony Gould broke a 61-yard catch."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then it slipped away. The Giants drove 65 yards for a touchdown to make it 30-27. Our next drive stalled, and on the punt Rigoberto Sanchez's leg got tangled with two players and he went down. Xavier Gipson found the seam and went 67 yards. Jameis Winston moved the chains on fourth down late, and that was the game."
+        },
+        {
+          "type": "paragraph",
+          "text": "A.J. Haulcy grabbed an interception, Bryce Boettcher made 10 tackles, and Adetomiwa Adebawore got a sack. Ashton Dulin brought five kickoffs back for 130 yards. We put up 386 yards and matched our season high in points. It hurts to lose a game like that."
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 3-9, that's seven losses in eight weeks, and Arden Key left with a calf injury. Now comes a bye, then a trip to Philly on Dec. 13. Keep running the ball, keep Richardson moving, and finish one of these."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The New York Giants beat the Indianapolis Colts 34-30 on Sunday, Nov. 29, at Lucas Oil Stadium. The Colts are 3-9."
+        },
+        {
+          "type": "fact",
+          "text": "Jonathan Taylor ran 21 times for 133 yards and two touchdowns, his first 100-yard game in 19 games."
+        },
+        {
+          "type": "fact",
+          "text": "Anthony Richardson Sr. was our quarterback from the opening snap for the first time in nearly two years and ran for a touchdown."
+        },
+        {
+          "type": "jab",
+          "text": "We led by 10 in the fourth quarter. One punt return flipped it."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at Philadelphia Eagles, Sunday, Dec. 13, 1:00 PM ET, Lincoln Financial Field, Philadelphia."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Giants 34, Colts 30 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873088"
+        },
+        {
+          "label": "ESPN play-by-play, Giants at Colts (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873088"
+        },
+        {
+          "label": "ESPN game page, Giants at Colts (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873088"
+        },
+        {
+          "label": "ESPN Colts schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/ind/indianapolis-colts"
+        },
+        {
+          "label": "ESPN game recap (AP): Giants 34, Colts 30 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873088"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-nyg",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "nyg",
+      "team_ids": [
+        "nyg"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873088",
+      "title": "New York Giants vs Indianapolis Colts Week 12: Gipson Flips It, 34-30",
+      "byline": "",
+      "matchup": "Final: New York Giants (7-3-1) 34, Indianapolis Colts (3-9) 30, Sun., Nov. 29, Lucas Oil Stadium, Indianapolis. Next: vs San Francisco 49ers, Sun., Dec. 6, 1:00 PM ET, MetLife Stadium, East Rutherford",
+      "date": "2026-11-29",
+      "word_count": 341,
+      "text": "Two weeks ago Xavier Gipson was still searching for a way onto the field. On Sunday in Indianapolis he won us a football game with two huge plays, and the New York Giants came from 10 down in the fourth quarter to beat the Colts 34-30. Fourth win in five games. Still on top of the NFC East. Somebody pinch me.\n\nFirst, the moment. Down 30-27 with 6:48 to play, Gipson fielded a Rigoberto Sanchez punt on the run, found a seam near our sideline, slipped inside one man and was gone, 67 yards, untouched. Our first punt return touchdown since Dec. 31, 2023. John Harbaugh, an old special teams coach, put him back there for a reason. \"He flat-out won the game for us,\" Harbaugh said.\n\nGipson had already scored once, on a 49-yard end-around in the second quarter that put us up 20-10. A guy who spent part of this year on Philadelphia's practice squad now has two of the biggest plays of our season. You love to see it.\n\nRookie Malachi Fields was the other headline. Four catches, a season-high 140 yards, and a 25-yard touchdown on fourth-and-2 when J.J. McCarthy caught the Colts napping. McCarthy went 13 of 22 for 268 yards. Malik Nabers added 77 yards, including a 56-yard grab, and Dominic Zvada was perfect on two field goals and four extra points.\n\nIt wasn't all pretty. Jonathan Taylor ran for two long touchdowns, and Indy took a 23-20 lead into halftime, then went up 30-20 early in the fourth on an Anthony Richardson Sr. plunge. Then McCarthy marched us 65 yards in seven plays and Jameis Winston punched in a 1-yard touchdown run. 30-27. The defense forced a punt, and you know the rest.\n\nWinston closed it, too, moving the chains on fourth down with a 1-yard carry that he called \"the most exciting 4-inch run in NFL history.\" Jevon Holland had an interception, and Micah McFadden made 11 tackles.\n\nWe're 7-3-1, and the 49ers come to the Meadowlands next. Bring the noise, Big Blue.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two weeks ago Xavier Gipson was still searching for a way onto the field. On Sunday in Indianapolis he won us a football game with two huge plays, and the New York Giants came from 10 down in the fourth quarter to beat the Colts 34-30. Fourth win in five games. Still on top of the NFC East. Somebody pinch me."
+        },
+        {
+          "type": "paragraph",
+          "text": "First, the moment. Down 30-27 with 6:48 to play, Gipson fielded a Rigoberto Sanchez punt on the run, found a seam near our sideline, slipped inside one man and was gone, 67 yards, untouched. Our first punt return touchdown since Dec. 31, 2023. John Harbaugh, an old special teams coach, put him back there for a reason. \"He flat-out won the game for us,\" Harbaugh said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gipson had already scored once, on a 49-yard end-around in the second quarter that put us up 20-10. A guy who spent part of this year on Philadelphia's practice squad now has two of the biggest plays of our season. You love to see it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rookie Malachi Fields was the other headline. Four catches, a season-high 140 yards, and a 25-yard touchdown on fourth-and-2 when J.J. McCarthy caught the Colts napping. McCarthy went 13 of 22 for 268 yards. Malik Nabers added 77 yards, including a 56-yard grab, and Dominic Zvada was perfect on two field goals and four extra points."
+        },
+        {
+          "type": "paragraph",
+          "text": "It wasn't all pretty. Jonathan Taylor ran for two long touchdowns, and Indy took a 23-20 lead into halftime, then went up 30-20 early in the fourth on an Anthony Richardson Sr. plunge. Then McCarthy marched us 65 yards in seven plays and Jameis Winston punched in a 1-yard touchdown run. 30-27. The defense forced a punt, and you know the rest."
+        },
+        {
+          "type": "paragraph",
+          "text": "Winston closed it, too, moving the chains on fourth down with a 1-yard carry that he called \"the most exciting 4-inch run in NFL history.\" Jevon Holland had an interception, and Micah McFadden made 11 tackles."
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 7-3-1, and the 49ers come to the Meadowlands next. Bring the noise, Big Blue."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The New York Giants beat the Indianapolis Colts 34-30 on Sunday, Nov. 29, at Lucas Oil Stadium. The Giants are 7-3-1."
+        },
+        {
+          "type": "fact",
+          "text": "Xavier Gipson scored on a 67-yard punt return with 6:48 left and a 49-yard end-around."
+        },
+        {
+          "type": "fact",
+          "text": "Rookie Malachi Fields caught four balls for 140 yards and a fourth-down touchdown."
+        },
+        {
+          "type": "jab",
+          "text": "Indy led by 10 in the fourth quarter and lost on a punt."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs San Francisco 49ers, Sunday, Dec. 6, 1:00 PM ET, MetLife Stadium, East Rutherford."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Giants 34, Colts 30 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873088"
+        },
+        {
+          "label": "ESPN play-by-play, Giants at Colts (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873088"
+        },
+        {
+          "label": "ESPN game page, Giants at Colts (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873088"
+        },
+        {
+          "label": "ESPN Giants schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/nyg/new-york-giants"
+        },
+        {
+          "label": "ESPN game recap (AP): Giants 34, Colts 30 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873088"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-no",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "no",
+      "team_ids": [
+        "no"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873087",
+      "title": "New Orleans Saints vs Cincinnati Bengals Week 12: Stuck at the Doorstep, 9-19",
+      "byline": "",
+      "matchup": "Final: Cincinnati Bengals (8-3) 19, New Orleans Saints (3-8) 9, Sun., Nov. 29, Paycor Stadium, Cincinnati. Next: vs Green Bay Packers, Sun., Dec. 6, 1:00 PM ET, Caesars Superdome, New Orleans",
+      "date": "2026-11-29",
+      "word_count": 338,
+      "text": "Four trips inside the Cincinnati 20. One touchdown. Four tries on fourth down. Zero conversions. That is the whole story of a 19-9 loss to the Bengals in the rain at Paycor Stadium, and it stings because we moved the ball better than they did.\n\nThe trouble showed up right away. Our opening drive got us first-and-goal at the Cincinnati 2. Travis Etienne Jr. got 1 yard on two runs, then two throws from Tyler Shough fell incomplete, the last one with Alvin Kamara open while Shough was looking for Oscar Delp. Joe Burrow scrambled for a touchdown on their first drive, and we were chasing all afternoon.\n\nLate in the half Shough got stuffed on fourth-and-1 at our own 43, and Evan McPherson made us pay with a 54-yard field goal. 9-0 at halftime. Charlie Smyth got us on the board with a 22-yarder in the third, but Cincinnati answered with a field goal and a Burrow touchdown throw to make it 19-3.\n\nChris Olave was the best player on the field for us. Seven catches, 129 yards, a 40-yard grab, and he kept winning on the outside in the wet. Shough finished 20 of 38 for 238 yards with a touchdown and an interception, and he got hurt in the third quarter, a right shoulder injury, then came right back in. \"If I'm able to play, I want to play. I don't care how I feel,\" he said. That's our quarterback.\n\nBarion Brown gave us field position all day, 120 yards on five kickoff returns. Vernon Broughton got a sack, and Kaden Elliss had six tackles. We out-gained them 313 to 261 and had 23 first downs to their 17.\n\nShough hit Devaughn Vele for a 4-yard touchdown with 45 seconds left, but the two-point try failed and Cincinnati recovered the onside kick. Kellen Moore said it plainly: \"Didn't get it done.\"\n\nThat's three straight losses, and we're 3-8. Green Bay comes to the Caesars Superdome next Sunday. Get loud, Who Dat Nation. Finish the drives.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Four trips inside the Cincinnati 20. One touchdown. Four tries on fourth down. Zero conversions. That is the whole story of a 19-9 loss to the Bengals in the rain at Paycor Stadium, and it stings because we moved the ball better than they did."
+        },
+        {
+          "type": "paragraph",
+          "text": "The trouble showed up right away. Our opening drive got us first-and-goal at the Cincinnati 2. Travis Etienne Jr. got 1 yard on two runs, then two throws from Tyler Shough fell incomplete, the last one with Alvin Kamara open while Shough was looking for Oscar Delp. Joe Burrow scrambled for a touchdown on their first drive, and we were chasing all afternoon."
+        },
+        {
+          "type": "paragraph",
+          "text": "Late in the half Shough got stuffed on fourth-and-1 at our own 43, and Evan McPherson made us pay with a 54-yard field goal. 9-0 at halftime. Charlie Smyth got us on the board with a 22-yarder in the third, but Cincinnati answered with a field goal and a Burrow touchdown throw to make it 19-3."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chris Olave was the best player on the field for us. Seven catches, 129 yards, a 40-yard grab, and he kept winning on the outside in the wet. Shough finished 20 of 38 for 238 yards with a touchdown and an interception, and he got hurt in the third quarter, a right shoulder injury, then came right back in. \"If I'm able to play, I want to play. I don't care how I feel,\" he said. That's our quarterback."
+        },
+        {
+          "type": "paragraph",
+          "text": "Barion Brown gave us field position all day, 120 yards on five kickoff returns. Vernon Broughton got a sack, and Kaden Elliss had six tackles. We out-gained them 313 to 261 and had 23 first downs to their 17."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shough hit Devaughn Vele for a 4-yard touchdown with 45 seconds left, but the two-point try failed and Cincinnati recovered the onside kick. Kellen Moore said it plainly: \"Didn't get it done.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "That's three straight losses, and we're 3-8. Green Bay comes to the Caesars Superdome next Sunday. Get loud, Who Dat Nation. Finish the drives."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Cincinnati Bengals beat the New Orleans Saints 19-9 on Sunday, Nov. 29, at Paycor Stadium. The Saints are 3-8."
+        },
+        {
+          "type": "fact",
+          "text": "Chris Olave caught seven balls for 129 yards."
+        },
+        {
+          "type": "fact",
+          "text": "Tyler Shough threw for 238 yards and a late touchdown to Devaughn Vele after returning from a right shoulder injury."
+        },
+        {
+          "type": "jab",
+          "text": "Cincinnati managed 261 yards and still won, because we went 0 for 4 on fourth down."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs Green Bay Packers, Sunday, Dec. 6, 1:00 PM ET, Caesars Superdome, New Orleans."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Bengals 19, Saints 9 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873087"
+        },
+        {
+          "label": "ESPN play-by-play, Saints at Bengals (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873087"
+        },
+        {
+          "label": "ESPN game page, Saints at Bengals (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873087"
+        },
+        {
+          "label": "ESPN Saints schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/no/new-orleans-saints"
+        },
+        {
+          "label": "ESPN game recap (AP): Bengals 19, Saints 9 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873087"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-cin",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "cin",
+      "team_ids": [
+        "cin"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873087",
+      "title": "Cincinnati Bengals vs New Orleans Saints Week 12: Mafe Owns the Rain, 19-9",
+      "byline": "",
+      "matchup": "Final: Cincinnati Bengals (8-3) 19, New Orleans Saints (3-8) 9, Sun., Nov. 29, Paycor Stadium, Cincinnati. Next: at Cleveland Browns, Sun., Dec. 6, 1:00 PM ET, Huntington Bank Field, Cleveland",
+      "date": "2026-11-29",
+      "word_count": 361,
+      "text": "Back-to-back rain games, back-to-back games without a turnover, and this time we got the win to go with it. Bengals 19, Saints 9 at Paycor Stadium, in front of a drenched crowd of 65,839.\n\nJoe Burrow set the tone on the first drive, tucking it and scrambling 5 yards for a touchdown. The extra point missed, so it was 6-0, and the M-V-P chants came rolling down anyway. Late in the half our front stuffed Tyler Shough on fourth-and-1 at the New Orleans 43, and Evan McPherson drilled a 54-yarder with 1:01 left. 9-0 at the break.\n\nThe defense was the whole show. New Orleans had first-and-goal at our 2 on its opening drive. Two Travis Etienne Jr. runs got 1 yard, two throws fell incomplete, and the Saints left with zero. They went 0 for 4 on fourth down all day and scored once in four red zone trips.\n\nBoye Mafe was a menace in the wet. Two sacks, giving him a team-high 11 1/2 in his first season in stripes. Bryan Cook grabbed an interception, Dax Hill broke up six throws, and DJ Turner II led us with nine tackles.\n\nBurrow needed only 11 completions in 19 tries for 141 yards, a season low, but he made one of them historic. After McPherson's 31-yarder made it 12-3 late in the third, Burrow found rookie Colbie Young from 1 yard out with 7:58 to play. That throw tied Boomer Esiason for third in franchise history with 187 career touchdown throws. 19-3.\n\nWe did all of it without Tee Higgins, out with a hamstring injury, and with Ja'Marr Chase held to one catch for 15 yards. Samaje Perine carried 14 times for 64 yards and kept the chains moving in the slop. Burrow had a sore ankle afterward and said it was \"probably just some bumps and bruises.\" We'll take his word for it.\n\nNew Orleans scored with 45 seconds left, missed the two-point try, and we recovered the onside kick. A week after that 22-20 heartbreaker in Washington, the Bengals are 8-3 and still sitting on top of the AFC North. Next stop is Cleveland on Dec. 6. Who Dey.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Back-to-back rain games, back-to-back games without a turnover, and this time we got the win to go with it. Bengals 19, Saints 9 at Paycor Stadium, in front of a drenched crowd of 65,839."
+        },
+        {
+          "type": "paragraph",
+          "text": "Joe Burrow set the tone on the first drive, tucking it and scrambling 5 yards for a touchdown. The extra point missed, so it was 6-0, and the M-V-P chants came rolling down anyway. Late in the half our front stuffed Tyler Shough on fourth-and-1 at the New Orleans 43, and Evan McPherson drilled a 54-yarder with 1:01 left. 9-0 at the break."
+        },
+        {
+          "type": "paragraph",
+          "text": "The defense was the whole show. New Orleans had first-and-goal at our 2 on its opening drive. Two Travis Etienne Jr. runs got 1 yard, two throws fell incomplete, and the Saints left with zero. They went 0 for 4 on fourth down all day and scored once in four red zone trips."
+        },
+        {
+          "type": "paragraph",
+          "text": "Boye Mafe was a menace in the wet. Two sacks, giving him a team-high 11 1/2 in his first season in stripes. Bryan Cook grabbed an interception, Dax Hill broke up six throws, and DJ Turner II led us with nine tackles."
+        },
+        {
+          "type": "paragraph",
+          "text": "Burrow needed only 11 completions in 19 tries for 141 yards, a season low, but he made one of them historic. After McPherson's 31-yarder made it 12-3 late in the third, Burrow found rookie Colbie Young from 1 yard out with 7:58 to play. That throw tied Boomer Esiason for third in franchise history with 187 career touchdown throws. 19-3."
+        },
+        {
+          "type": "paragraph",
+          "text": "We did all of it without Tee Higgins, out with a hamstring injury, and with Ja'Marr Chase held to one catch for 15 yards. Samaje Perine carried 14 times for 64 yards and kept the chains moving in the slop. Burrow had a sore ankle afterward and said it was \"probably just some bumps and bruises.\" We'll take his word for it."
+        },
+        {
+          "type": "paragraph",
+          "text": "New Orleans scored with 45 seconds left, missed the two-point try, and we recovered the onside kick. A week after that 22-20 heartbreaker in Washington, the Bengals are 8-3 and still sitting on top of the AFC North. Next stop is Cleveland on Dec. 6. Who Dey."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Cincinnati Bengals beat the New Orleans Saints 19-9 on Sunday, Nov. 29, at Paycor Stadium. The Bengals are 8-3."
+        },
+        {
+          "type": "fact",
+          "text": "Joe Burrow ran for a touchdown and threw one to rookie Colbie Young, tying Boomer Esiason for third on the franchise list with 187."
+        },
+        {
+          "type": "fact",
+          "text": "Boye Mafe had two sacks, and the Saints went 0 for 4 on fourth down."
+        },
+        {
+          "type": "jab",
+          "text": "New Orleans had first-and-goal at our 2 on its first drive and came away empty."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at Cleveland Browns, Sunday, Dec. 6, 1:00 PM ET, Huntington Bank Field, Cleveland."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Bengals 19, Saints 9 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873087"
+        },
+        {
+          "label": "ESPN play-by-play, Saints at Bengals (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873087"
+        },
+        {
+          "label": "ESPN game page, Saints at Bengals (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873087"
+        },
+        {
+          "label": "ESPN Bengals schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/cin/cincinnati-bengals"
+        },
+        {
+          "label": "ESPN game recap (AP): Bengals 19, Saints 9 (Nov. 29, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873087"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    }
+  ]
+}
