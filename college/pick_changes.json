@@ -7538,5 +7538,421 @@
    "argument_quote": null
   },
   "status": "final"
+ },
+ {
+  "game_id": "401869535",
+  "league": "college",
+  "handicapper": "Next Man Up",
+  "market": "side",
+  "original": {
+   "pick": "Jacksonville State Gamecocks +13.5",
+   "line": 13.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "Liberty Flames −11.5",
+   "line": -11.5
+  },
+  "changed_at": "2026-12-04T20:43:00Z",
+  "kickoff": "2026-12-04T23:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for Jacksonville State at Liberty moved from Liberty Flames −13.5 to Liberty Flames −11.5 by the 3:43 PM ET check Friday Dec 4; Next Man Up's projection of Liberty Flames 29, Jacksonville State Gamecocks 17 no longer covers the side it had, so the game-day rerun turns the card from Jacksonville State Gamecocks +13.5 into Liberty Flames −11.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Jacksonville State at Liberty: https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869535 (checked Dec 4, 2026, 3:43 PM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869535",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401869535",
+  "league": "college",
+  "handicapper": "Follow The Money",
+  "market": "side",
+  "original": {
+   "pick": "No pick",
+   "line": -13.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "Jacksonville State Gamecocks +11.5",
+   "line": 11.5
+  },
+  "changed_at": "2026-12-04T20:43:00Z",
+  "kickoff": "2026-12-04T23:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Action Network consensus spread for Jacksonville State at Liberty opened Liberty Flames −13 at 8:37 AM ET Tuesday Dec 1, after the Monday night game ended, and was −11.5 at the 3:43 PM ET check Friday Dec 4, a 1.5-point move, so Follow The Money turns the card from pending into Jacksonville State Gamecocks +11.5.",
+   "source": "Action Network consensus line history, Jacksonville State at Liberty (book 15): https://api.actionnetwork.com/web/v2/markets/event/309831/history?bookIds=15 (checked Dec 4, 2026, 3:43 PM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/309831/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401869546",
+  "league": "college",
+  "handicapper": "The Formula",
+  "market": "total",
+  "original": {
+   "pick": "Under 51.5",
+   "line": 51.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "Over 50.5",
+   "line": 50.5
+  },
+  "changed_at": "2026-12-04T20:44:00Z",
+  "kickoff": "2026-12-05T00:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings total for Louisiana Tech at Georgia Southern moved from 51.5 to 50.5 by the 3:44 PM ET check Friday Dec 4; The Formula's projection of Georgia Southern Eagles 28, Louisiana Tech Bulldogs 23 (Total 51) is now on the other side of the number, so the game-day rerun turns the card from Under 51.5 into Over 50.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Louisiana Tech at Georgia Southern: https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869546 (checked Dec 4, 2026, 3:44 PM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869546",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401869546",
+  "league": "college",
+  "handicapper": "Letdown Watch",
+  "market": "total",
+  "original": {
+   "pick": "Under 51.5",
+   "line": 51.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "Over 50.5",
+   "line": 50.5
+  },
+  "changed_at": "2026-12-04T20:44:00Z",
+  "kickoff": "2026-12-05T00:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings total for Louisiana Tech at Georgia Southern moved from 51.5 to 50.5 by the 3:44 PM ET check Friday Dec 4; Letdown Watch's projection of Georgia Southern Eagles 31, Louisiana Tech Bulldogs 20 (Total 51) is now on the other side of the number, so the game-day rerun turns the card from Under 51.5 into Over 50.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Louisiana Tech at Georgia Southern: https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869546 (checked Dec 4, 2026, 3:44 PM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869546",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401869546",
+  "league": "college",
+  "handicapper": "Follow The Money",
+  "market": "side",
+  "original": {
+   "pick": "No pick",
+   "line": -3.0,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "Georgia Southern Eagles −3.5",
+   "line": -3.5
+  },
+  "changed_at": "2026-12-04T20:44:00Z",
+  "kickoff": "2026-12-05T00:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Action Network consensus spread for Louisiana Tech at Georgia Southern opened Georgia Southern Eagles −2.5 at 2:57 AM ET Tuesday Dec 1, after the Monday night game ended, and was −3.5 at the 3:44 PM ET check Friday Dec 4, a 1-point move, so Follow The Money turns the card from pending into Georgia Southern Eagles −3.5.",
+   "source": "Action Network consensus line history, Louisiana Tech at Georgia Southern (book 15): https://api.actionnetwork.com/web/v2/markets/event/310022/history?bookIds=15 (checked Dec 4, 2026, 3:44 PM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/310022/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401869546",
+  "league": "college",
+  "handicapper": "Follow The Money",
+  "market": "total",
+  "original": {
+   "pick": "No pick",
+   "line": 51.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "Under 50.5",
+   "line": 50.5
+  },
+  "changed_at": "2026-12-04T20:44:00Z",
+  "kickoff": "2026-12-05T00:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Action Network consensus total for Louisiana Tech at Georgia Southern opened 52.5 at 9:49 AM ET Tuesday Dec 1 and was 50.5 at the 3:44 PM ET check Friday Dec 4, a 2-point drop, so Follow The Money turns the card from pending into Under 50.5.",
+   "source": "Action Network consensus line history, Louisiana Tech at Georgia Southern (book 15): https://api.actionnetwork.com/web/v2/markets/event/310022/history?bookIds=15 (checked Dec 4, 2026, 3:44 PM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/310022/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401869533",
+  "league": "college",
+  "handicapper": "The Formula",
+  "market": "side",
+  "original": {
+   "pick": "Texas Tech Red Raiders +2.5",
+   "line": 2.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "Utah Utes −1.5",
+   "line": -1.5
+  },
+  "changed_at": "2026-12-04T20:44:00Z",
+  "kickoff": "2026-12-05T01:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for Texas Tech at Utah moved from Utah Utes −2.5 to Utah Utes −1.5 by the 3:44 PM ET check Friday Dec 4; The Formula's projection of Utah Utes 30, Texas Tech Red Raiders 28 no longer covers the side it had, so the game-day rerun turns the card from Texas Tech Red Raiders +2.5 into Utah Utes −1.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), Texas Tech at Utah: https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869533 (checked Dec 4, 2026, 3:44 PM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869533",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401869533",
+  "league": "college",
+  "handicapper": "Follow The Money",
+  "market": "side",
+  "original": {
+   "pick": "No pick",
+   "line": -2.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "Texas Tech Red Raiders +1.5",
+   "line": 1.5
+  },
+  "changed_at": "2026-12-04T20:44:00Z",
+  "kickoff": "2026-12-05T01:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Action Network consensus spread for Texas Tech at Utah opened Utah Utes −2.5 at 11:49 PM ET Monday Nov 30, after the Monday night game ended, and was −1.5 at the 3:44 PM ET check Friday Dec 4, a 1-point move, so Follow The Money turns the card from pending into Texas Tech Red Raiders +1.5.",
+   "source": "Action Network consensus line history, Texas Tech at Utah (book 15): https://api.actionnetwork.com/web/v2/markets/event/309973/history?bookIds=15 (checked Dec 4, 2026, 3:44 PM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/309973/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401869533",
+  "league": "college",
+  "handicapper": "Follow The Money",
+  "market": "total",
+  "original": {
+   "pick": "No pick",
+   "line": 61.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "Over 62.5",
+   "line": 62.5
+  },
+  "changed_at": "2026-12-04T20:44:00Z",
+  "kickoff": "2026-12-05T01:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Action Network consensus total for Texas Tech at Utah opened 61.5 at 11:49 PM ET Monday Nov 30 and was 62.5 at the 3:44 PM ET check Friday Dec 4, a 1-point rise, so Follow The Money turns the card from pending into Over 62.5.",
+   "source": "Action Network consensus line history, Texas Tech at Utah (book 15): https://api.actionnetwork.com/web/v2/markets/event/309973/history?bookIds=15 (checked Dec 4, 2026, 3:44 PM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/309973/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401869542",
+  "league": "college",
+  "handicapper": "Next Man Up",
+  "market": "side",
+  "original": {
+   "pick": "Boise State Broncos −16.5",
+   "line": -16.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "San Diego State Aztecs +17.5",
+   "line": 17.5
+  },
+  "changed_at": "2026-12-04T20:44:00Z",
+  "kickoff": "2026-12-05T01:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for San Diego State at Boise State moved from Boise State Broncos −16.5 to Boise State Broncos −17.5 by the 3:44 PM ET check Friday Dec 4; Next Man Up's projection of Boise State Broncos 38, San Diego State Aztecs 21 no longer covers the side it had, so the game-day rerun turns the card from Boise State Broncos −16.5 into San Diego State Aztecs +17.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), San Diego State at Boise State: https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869542 (checked Dec 4, 2026, 3:44 PM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869542",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401869542",
+  "league": "college",
+  "handicapper": "Letdown Watch",
+  "market": "side",
+  "original": {
+   "pick": "Boise State Broncos −16.5",
+   "line": -16.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "San Diego State Aztecs +17.5",
+   "line": 17.5
+  },
+  "changed_at": "2026-12-04T20:44:00Z",
+  "kickoff": "2026-12-05T01:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for San Diego State at Boise State moved from Boise State Broncos −16.5 to Boise State Broncos −17.5 by the 3:44 PM ET check Friday Dec 4; Letdown Watch's projection of Boise State Broncos 37, San Diego State Aztecs 20 no longer covers the side it had, so the game-day rerun turns the card from Boise State Broncos −16.5 into San Diego State Aztecs +17.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), San Diego State at Boise State: https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869542 (checked Dec 4, 2026, 3:44 PM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869542",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401869542",
+  "league": "college",
+  "handicapper": "Follow The Money",
+  "market": "side",
+  "original": {
+   "pick": "No pick",
+   "line": -16.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "Boise State Broncos −17.5",
+   "line": -17.5
+  },
+  "changed_at": "2026-12-04T20:44:00Z",
+  "kickoff": "2026-12-05T01:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Action Network consensus spread for San Diego State at Boise State opened Boise State Broncos −16.5 at 9:29 AM ET Tuesday Dec 1, after the Monday night game ended, and was −17.5 at the 3:44 PM ET check Friday Dec 4, a 1-point move, so Follow The Money turns the card from pending into Boise State Broncos −17.5.",
+   "source": "Action Network consensus line history, San Diego State at Boise State (book 15): https://api.actionnetwork.com/web/v2/markets/event/309832/history?bookIds=15 (checked Dec 4, 2026, 3:44 PM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/309832/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401874049",
+  "league": "college",
+  "handicapper": "The Formula",
+  "market": "side",
+  "original": {
+   "pick": "New Mexico Lobos −7",
+   "line": -7.0,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "North Dakota State Bison +9.5",
+   "line": 9.5
+  },
+  "changed_at": "2026-12-04T20:44:00Z",
+  "kickoff": "2026-12-05T02:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for North Dakota State at New Mexico moved from New Mexico Lobos −7 to New Mexico Lobos −9.5 by the 3:44 PM ET check Friday Dec 4; The Formula's projection of New Mexico Lobos 27, North Dakota State Bison 19 no longer covers the side it had, so the game-day rerun turns the card from New Mexico Lobos −7 into North Dakota State Bison +9.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), North Dakota State at New Mexico: https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401874049 (checked Dec 4, 2026, 3:44 PM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401874049",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401874049",
+  "league": "college",
+  "handicapper": "Next Man Up",
+  "market": "side",
+  "original": {
+   "pick": "New Mexico Lobos −7",
+   "line": -7.0,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "North Dakota State Bison +9.5",
+   "line": 9.5
+  },
+  "changed_at": "2026-12-04T20:44:00Z",
+  "kickoff": "2026-12-05T02:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "The DraftKings line for North Dakota State at New Mexico moved from New Mexico Lobos −7 to New Mexico Lobos −9.5 by the 3:44 PM ET check Friday Dec 4; Next Man Up's projection of New Mexico Lobos 26, North Dakota State Bison 18 no longer covers the side it had, so the game-day rerun turns the card from New Mexico Lobos −7 into North Dakota State Bison +9.5.",
+   "source": "ESPN game summary pickcenter (DraftKings), North Dakota State at New Mexico: https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401874049 (checked Dec 4, 2026, 3:44 PM ET)",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401874049",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401874049",
+  "league": "college",
+  "handicapper": "Follow The Money",
+  "market": "side",
+  "original": {
+   "pick": "No pick",
+   "line": -7.0,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "New Mexico Lobos −9.5",
+   "line": -9.5
+  },
+  "changed_at": "2026-12-04T20:44:00Z",
+  "kickoff": "2026-12-05T02:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Action Network consensus spread for North Dakota State at New Mexico opened New Mexico Lobos −7 at 5:50 AM ET Tuesday Dec 1, after the Monday night game ended, and was −9.5 at the 3:44 PM ET check Friday Dec 4, a 2.5-point move, so Follow The Money turns the card from pending into New Mexico Lobos −9.5.",
+   "source": "Action Network consensus line history, North Dakota State at New Mexico (book 15): https://api.actionnetwork.com/web/v2/markets/event/310091/history?bookIds=15 (checked Dec 4, 2026, 3:44 PM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/310091/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401874049",
+  "league": "college",
+  "handicapper": "Follow The Money",
+  "market": "total",
+  "original": {
+   "pick": "No pick",
+   "line": 39.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "Under 38.5",
+   "line": 38.5
+  },
+  "changed_at": "2026-12-04T20:44:00Z",
+  "kickoff": "2026-12-05T02:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Action Network consensus total for North Dakota State at New Mexico opened 39.5 at 5:50 AM ET Tuesday Dec 1 and was 38.5 at the 3:44 PM ET check Friday Dec 4, a 1-point drop, so Follow The Money turns the card from pending into Under 38.5.",
+   "source": "Action Network consensus line history, North Dakota State at New Mexico (book 15): https://api.actionnetwork.com/web/v2/markets/event/310091/history?bookIds=15 (checked Dec 4, 2026, 3:44 PM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/310091/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
  }
 ]
