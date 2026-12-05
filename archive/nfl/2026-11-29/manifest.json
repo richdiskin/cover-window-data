@@ -1,0 +1,29 @@
+{
+ "league": "nfl",
+ "date": "2026-11-29",
+ "label": "NFL, Week 12",
+ "status": "final",
+ "archived_utc": "2026-12-05T14:38:48Z",
+ "finalized_utc": "2026-12-05T14:38:48Z",
+ "pending_games": [],
+ "files": {
+  "games.json": {
+   "bytes": 445529,
+   "source": "main@d77a7a8:nfl/games.json"
+  },
+  "monday.json": {
+   "bytes": 58410,
+   "source": "main@d77a7a8:nfl/monday.json"
+  },
+  "results.json": {
+   "bytes": 5410,
+   "source": "ESPN scoreboard 20261125,20261126,20261127,20261129,20261130"
+  },
+  "standings.json": {
+   "bytes": 266,
+   "source": "main@d77a7a8:nfl/standings.json"
+  }
+ },
+ "read_only": true,
+ "note": "Archived exactly as it was live. Open with the same game pages, read-only."
+}
