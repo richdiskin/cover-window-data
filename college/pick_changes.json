@@ -7980,5 +7980,109 @@
    "argument_quote": null
   },
   "status": "final"
+ },
+ {
+  "game_id": "401869545",
+  "league": "college",
+  "handicapper": "Follow The Money",
+  "market": "side",
+  "original": {
+   "pick": "No pick",
+   "line": -9.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "Texas Longhorns +8",
+   "line": 8.0
+  },
+  "changed_at": "2026-12-05T12:40:00Z",
+  "kickoff": "2026-12-05T21:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Action Network consensus spread for Texas at Georgia opened Georgia Bulldogs −9.5 at 9:03 PM ET Tuesday Dec 1, after the Monday night game ended, and was −8 at the 7:40 AM ET check Saturday Dec 5, a 1.5-point move, so Follow The Money turns the card from pending into Texas Longhorns +8.",
+   "source": "Action Network consensus line history, Texas at Georgia (book 15): https://api.actionnetwork.com/web/v2/markets/event/309985/history?bookIds=15 (checked Dec 5, 2026, 7:40 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/309985/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401869545",
+  "league": "college",
+  "handicapper": "Follow The Money",
+  "market": "total",
+  "original": {
+   "pick": "No pick",
+   "line": 44.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "Under 43.5",
+   "line": 43.5
+  },
+  "changed_at": "2026-12-05T12:40:00Z",
+  "kickoff": "2026-12-05T21:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Action Network consensus total for Texas at Georgia opened 44.5 at 11:23 PM ET Monday Nov 30 and was 43.5 at the 7:40 AM ET check Saturday Dec 5, a 1-point drop, so Follow The Money turns the card from pending into Under 43.5.",
+   "source": "Action Network consensus line history, Texas at Georgia (book 15): https://api.actionnetwork.com/web/v2/markets/event/309985/history?bookIds=15 (checked Dec 5, 2026, 7:40 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/309985/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401869532",
+  "league": "college",
+  "handicapper": "Follow The Money",
+  "market": "side",
+  "original": {
+   "pick": "No pick",
+   "line": -7.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "North Texas Mean Green +4.5",
+   "line": 4.5
+  },
+  "changed_at": "2026-12-05T12:40:00Z",
+  "kickoff": "2026-12-06T01:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Action Network consensus spread for North Texas at UTSA opened UTSA Roadrunners −7.5 at 2:34 PM ET Tuesday Dec 1, after the Monday night game ended, and was −4.5 at the 7:40 AM ET check Saturday Dec 5, a 3-point move, so Follow The Money turns the card from pending into North Texas Mean Green +4.5.",
+   "source": "Action Network consensus line history, North Texas at UTSA (book 15): https://api.actionnetwork.com/web/v2/markets/event/310024/history?bookIds=15 (checked Dec 5, 2026, 7:40 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/310024/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
+ },
+ {
+  "game_id": "401869532",
+  "league": "college",
+  "handicapper": "Follow The Money",
+  "market": "total",
+  "original": {
+   "pick": "No pick",
+   "line": 54.5,
+   "made_at": "2026-11-30T15:44:41Z"
+  },
+  "final": {
+   "pick": "Over 57.5",
+   "line": 57.5
+  },
+  "changed_at": "2026-12-05T12:40:00Z",
+  "kickoff": "2026-12-06T01:00Z",
+  "reason": {
+   "type": "line_move",
+   "detail": "Action Network consensus total for North Texas at UTSA opened 54.5 at 7:23 AM ET Tuesday Dec 1 and was 57.5 at the 7:40 AM ET check Saturday Dec 5, a 3-point rise, so Follow The Money turns the card from pending into Over 57.5.",
+   "source": "Action Network consensus line history, North Texas at UTSA (book 15): https://api.actionnetwork.com/web/v2/markets/event/310024/history?bookIds=15 (checked Dec 5, 2026, 7:40 AM ET)",
+   "source_url": "https://api.actionnetwork.com/web/v2/markets/event/310024/history?bookIds=15",
+   "persuaded_by": null,
+   "argument_quote": null
+  },
+  "status": "final"
  }
 ]
