@@ -1,0 +1,2660 @@
+{
+ "site": "thecoverwindow.com",
+ "slate": "FBS · Week of Tue Dec 1 – Sat Dec 5, 2026",
+ "week_label": "FBS · Week of Tue Dec 1 – Sat Dec 5, 2026",
+ "slate_dates": [
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05"
+ ],
+ "tabs": [
+  {
+   "id": "sec",
+   "label": "SEC",
+   "conference": "SEC",
+   "teams": [
+    {
+     "id": "alabama",
+     "label": "Alabama",
+     "report": null
+    },
+    {
+     "id": "arkansas",
+     "label": "Arkansas",
+     "report": null
+    },
+    {
+     "id": "auburn",
+     "label": "Auburn",
+     "report": null
+    },
+    {
+     "id": "florida",
+     "label": "Florida",
+     "report": null
+    },
+    {
+     "id": "georgia",
+     "label": "Georgia",
+     "report": null
+    },
+    {
+     "id": "kentucky",
+     "label": "Kentucky",
+     "report": null
+    },
+    {
+     "id": "lsu",
+     "label": "LSU",
+     "report": null
+    },
+    {
+     "id": "mississippi-state",
+     "label": "Mississippi State",
+     "report": null
+    },
+    {
+     "id": "missouri",
+     "label": "Missouri",
+     "report": null
+    },
+    {
+     "id": "oklahoma",
+     "label": "Oklahoma",
+     "report": null
+    },
+    {
+     "id": "ole-miss",
+     "label": "Ole Miss",
+     "report": null
+    },
+    {
+     "id": "south-carolina",
+     "label": "South Carolina",
+     "report": null
+    },
+    {
+     "id": "tennessee",
+     "label": "Tennessee",
+     "report": null
+    },
+    {
+     "id": "texas",
+     "label": "Texas",
+     "report": null
+    },
+    {
+     "id": "texas-a-m",
+     "label": "Texas A&M",
+     "report": null
+    },
+    {
+     "id": "vanderbilt",
+     "label": "Vanderbilt",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "bigten",
+   "label": "Big Ten",
+   "conference": "Big Ten",
+   "teams": [
+    {
+     "id": "illinois",
+     "label": "Illinois",
+     "report": null
+    },
+    {
+     "id": "indiana",
+     "label": "Indiana",
+     "report": null
+    },
+    {
+     "id": "iowa",
+     "label": "Iowa",
+     "report": null
+    },
+    {
+     "id": "maryland",
+     "label": "Maryland",
+     "report": null
+    },
+    {
+     "id": "michigan",
+     "label": "Michigan",
+     "report": null
+    },
+    {
+     "id": "michigan-state",
+     "label": "Michigan State",
+     "report": null
+    },
+    {
+     "id": "minnesota",
+     "label": "Minnesota",
+     "report": null
+    },
+    {
+     "id": "nebraska",
+     "label": "Nebraska",
+     "report": null
+    },
+    {
+     "id": "northwestern",
+     "label": "Northwestern",
+     "report": null
+    },
+    {
+     "id": "ohio-state",
+     "label": "Ohio State",
+     "report": null
+    },
+    {
+     "id": "oregon",
+     "label": "Oregon",
+     "report": null
+    },
+    {
+     "id": "penn-state",
+     "label": "Penn State",
+     "report": null
+    },
+    {
+     "id": "purdue",
+     "label": "Purdue",
+     "report": null
+    },
+    {
+     "id": "rutgers",
+     "label": "Rutgers",
+     "report": null
+    },
+    {
+     "id": "ucla",
+     "label": "UCLA",
+     "report": null
+    },
+    {
+     "id": "usc",
+     "label": "USC",
+     "report": null
+    },
+    {
+     "id": "washington",
+     "label": "Washington",
+     "report": null
+    },
+    {
+     "id": "wisconsin",
+     "label": "Wisconsin",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "big12",
+   "label": "Big 12",
+   "conference": "Big 12",
+   "teams": [
+    {
+     "id": "arizona",
+     "label": "Arizona",
+     "report": null
+    },
+    {
+     "id": "arizona-state",
+     "label": "Arizona State",
+     "report": null
+    },
+    {
+     "id": "baylor",
+     "label": "Baylor",
+     "report": null
+    },
+    {
+     "id": "byu",
+     "label": "BYU",
+     "report": null
+    },
+    {
+     "id": "cincinnati",
+     "label": "Cincinnati",
+     "report": null
+    },
+    {
+     "id": "colorado",
+     "label": "Colorado",
+     "report": null
+    },
+    {
+     "id": "houston",
+     "label": "Houston",
+     "report": null
+    },
+    {
+     "id": "iowa-state",
+     "label": "Iowa State",
+     "report": null
+    },
+    {
+     "id": "kansas",
+     "label": "Kansas",
+     "report": null
+    },
+    {
+     "id": "kansas-state",
+     "label": "Kansas State",
+     "report": null
+    },
+    {
+     "id": "oklahoma-state",
+     "label": "Oklahoma State",
+     "report": null
+    },
+    {
+     "id": "tcu",
+     "label": "TCU",
+     "report": null
+    },
+    {
+     "id": "texas-tech",
+     "label": "Texas Tech",
+     "report": null
+    },
+    {
+     "id": "ucf",
+     "label": "UCF",
+     "report": null
+    },
+    {
+     "id": "utah",
+     "label": "Utah",
+     "report": null
+    },
+    {
+     "id": "west-virginia",
+     "label": "West Virginia",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "acc",
+   "label": "ACC",
+   "conference": "ACC",
+   "teams": [
+    {
+     "id": "boston-college",
+     "label": "Boston College",
+     "report": null
+    },
+    {
+     "id": "california",
+     "label": "California",
+     "report": null
+    },
+    {
+     "id": "clemson",
+     "label": "Clemson",
+     "report": null
+    },
+    {
+     "id": "duke",
+     "label": "Duke",
+     "report": null
+    },
+    {
+     "id": "florida-state",
+     "label": "Florida State",
+     "report": null
+    },
+    {
+     "id": "georgia-tech",
+     "label": "Georgia Tech",
+     "report": null
+    },
+    {
+     "id": "louisville",
+     "label": "Louisville",
+     "report": null
+    },
+    {
+     "id": "miami",
+     "label": "Miami",
+     "report": null
+    },
+    {
+     "id": "nc-state",
+     "label": "NC State",
+     "report": null
+    },
+    {
+     "id": "north-carolina",
+     "label": "North Carolina",
+     "report": null
+    },
+    {
+     "id": "pittsburgh",
+     "label": "Pittsburgh",
+     "report": null
+    },
+    {
+     "id": "smu",
+     "label": "SMU",
+     "report": null
+    },
+    {
+     "id": "stanford",
+     "label": "Stanford",
+     "report": null
+    },
+    {
+     "id": "syracuse",
+     "label": "Syracuse",
+     "report": null
+    },
+    {
+     "id": "virginia",
+     "label": "Virginia",
+     "report": null
+    },
+    {
+     "id": "virginia-tech",
+     "label": "Virginia Tech",
+     "report": null
+    },
+    {
+     "id": "wake-forest",
+     "label": "Wake Forest",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "aac",
+   "label": "American",
+   "conference": "American",
+   "teams": [
+    {
+     "id": "army",
+     "label": "Army",
+     "report": null
+    },
+    {
+     "id": "charlotte",
+     "label": "Charlotte",
+     "report": null
+    },
+    {
+     "id": "east-carolina",
+     "label": "East Carolina",
+     "report": null
+    },
+    {
+     "id": "florida-atlantic",
+     "label": "Florida Atlantic",
+     "report": null
+    },
+    {
+     "id": "memphis",
+     "label": "Memphis",
+     "report": null
+    },
+    {
+     "id": "navy",
+     "label": "Navy",
+     "report": null
+    },
+    {
+     "id": "north-texas",
+     "label": "North Texas",
+     "report": null
+    },
+    {
+     "id": "rice",
+     "label": "Rice",
+     "report": null
+    },
+    {
+     "id": "south-florida",
+     "label": "South Florida",
+     "report": null
+    },
+    {
+     "id": "temple",
+     "label": "Temple",
+     "report": null
+    },
+    {
+     "id": "tulane",
+     "label": "Tulane",
+     "report": null
+    },
+    {
+     "id": "tulsa",
+     "label": "Tulsa",
+     "report": null
+    },
+    {
+     "id": "uab",
+     "label": "UAB",
+     "report": null
+    },
+    {
+     "id": "utsa",
+     "label": "UTSA",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "mwc",
+   "label": "Mountain West",
+   "conference": "Mountain West",
+   "teams": [
+    {
+     "id": "air-force",
+     "label": "Air Force",
+     "report": null
+    },
+    {
+     "id": "hawai-i",
+     "label": "Hawai'i",
+     "report": null
+    },
+    {
+     "id": "nevada",
+     "label": "Nevada",
+     "report": null
+    },
+    {
+     "id": "new-mexico",
+     "label": "New Mexico",
+     "report": null
+    },
+    {
+     "id": "north-dakota-state",
+     "label": "North Dakota State",
+     "report": null
+    },
+    {
+     "id": "northern-illinois",
+     "label": "Northern Illinois",
+     "report": null
+    },
+    {
+     "id": "san-jose-state",
+     "label": "San José State",
+     "report": null
+    },
+    {
+     "id": "unlv",
+     "label": "UNLV",
+     "report": null
+    },
+    {
+     "id": "utep",
+     "label": "UTEP",
+     "report": null
+    },
+    {
+     "id": "wyoming",
+     "label": "Wyoming",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "sunbelt",
+   "label": "Sun Belt",
+   "conference": "Sun Belt",
+   "teams": [
+    {
+     "id": "app-state",
+     "label": "App State",
+     "report": null
+    },
+    {
+     "id": "arkansas-state",
+     "label": "Arkansas State",
+     "report": null
+    },
+    {
+     "id": "coastal-carolina",
+     "label": "Coastal Carolina",
+     "report": null
+    },
+    {
+     "id": "georgia-southern",
+     "label": "Georgia Southern",
+     "report": null
+    },
+    {
+     "id": "georgia-state",
+     "label": "Georgia State",
+     "report": null
+    },
+    {
+     "id": "james-madison",
+     "label": "James Madison",
+     "report": null
+    },
+    {
+     "id": "louisiana",
+     "label": "Louisiana",
+     "report": null
+    },
+    {
+     "id": "louisiana-tech",
+     "label": "Louisiana Tech",
+     "report": null
+    },
+    {
+     "id": "marshall",
+     "label": "Marshall",
+     "report": null
+    },
+    {
+     "id": "old-dominion",
+     "label": "Old Dominion",
+     "report": null
+    },
+    {
+     "id": "south-alabama",
+     "label": "South Alabama",
+     "report": null
+    },
+    {
+     "id": "southern-miss",
+     "label": "Southern Miss",
+     "report": null
+    },
+    {
+     "id": "troy",
+     "label": "Troy",
+     "report": null
+    },
+    {
+     "id": "ul-monroe",
+     "label": "UL Monroe",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "mac",
+   "label": "MAC",
+   "conference": "MAC",
+   "teams": [
+    {
+     "id": "akron",
+     "label": "Akron",
+     "report": null
+    },
+    {
+     "id": "ball-state",
+     "label": "Ball State",
+     "report": null
+    },
+    {
+     "id": "bowling-green",
+     "label": "Bowling Green",
+     "report": null
+    },
+    {
+     "id": "buffalo",
+     "label": "Buffalo",
+     "report": null
+    },
+    {
+     "id": "central-michigan",
+     "label": "Central Michigan",
+     "report": null
+    },
+    {
+     "id": "eastern-michigan",
+     "label": "Eastern Michigan",
+     "report": null
+    },
+    {
+     "id": "kent-state",
+     "label": "Kent State",
+     "report": null
+    },
+    {
+     "id": "massachusetts",
+     "label": "Massachusetts",
+     "report": null
+    },
+    {
+     "id": "miami-oh",
+     "label": "Miami (OH)",
+     "report": null
+    },
+    {
+     "id": "ohio",
+     "label": "Ohio",
+     "report": null
+    },
+    {
+     "id": "sacramento-state",
+     "label": "Sacramento State",
+     "report": null
+    },
+    {
+     "id": "toledo",
+     "label": "Toledo",
+     "report": null
+    },
+    {
+     "id": "western-michigan",
+     "label": "Western Michigan",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "cusa",
+   "label": "Conference USA",
+   "conference": "Conference USA",
+   "teams": [
+    {
+     "id": "delaware",
+     "label": "Delaware",
+     "report": null
+    },
+    {
+     "id": "florida-international",
+     "label": "Florida International",
+     "report": null
+    },
+    {
+     "id": "jacksonville-state",
+     "label": "Jacksonville State",
+     "report": null
+    },
+    {
+     "id": "kennesaw-state",
+     "label": "Kennesaw State",
+     "report": null
+    },
+    {
+     "id": "liberty",
+     "label": "Liberty",
+     "report": null
+    },
+    {
+     "id": "middle-tennessee",
+     "label": "Middle Tennessee",
+     "report": null
+    },
+    {
+     "id": "missouri-state",
+     "label": "Missouri State",
+     "report": null
+    },
+    {
+     "id": "new-mexico-state",
+     "label": "New Mexico State",
+     "report": null
+    },
+    {
+     "id": "sam-houston",
+     "label": "Sam Houston",
+     "report": null
+    },
+    {
+     "id": "western-kentucky",
+     "label": "Western Kentucky",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "pac12",
+   "label": "Pac-12",
+   "conference": "Pac-12",
+   "teams": [
+    {
+     "id": "boise-state",
+     "label": "Boise State",
+     "report": null
+    },
+    {
+     "id": "colorado-state",
+     "label": "Colorado State",
+     "report": null
+    },
+    {
+     "id": "fresno-state",
+     "label": "Fresno State",
+     "report": null
+    },
+    {
+     "id": "oregon-state",
+     "label": "Oregon State",
+     "report": null
+    },
+    {
+     "id": "san-diego-state",
+     "label": "San Diego State",
+     "report": null
+    },
+    {
+     "id": "texas-state",
+     "label": "Texas State",
+     "report": null
+    },
+    {
+     "id": "utah-state",
+     "label": "Utah State",
+     "report": null
+    },
+    {
+     "id": "washington-state",
+     "label": "Washington State",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "ind",
+   "label": "Independents",
+   "conference": "FBS Independent",
+   "teams": [
+    {
+     "id": "notre-dame",
+     "label": "Notre Dame",
+     "report": null
+    },
+    {
+     "id": "uconn",
+     "label": "UConn",
+     "report": null
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "game_id": "401869535",
+   "matchup": "Jacksonville State Gamecocks at Liberty Flames",
+   "away": {
+    "team": "Jacksonville State Gamecocks",
+    "conference": "Conference USA",
+    "record": "9-3",
+    "rank": null
+   },
+   "home": {
+    "team": "Liberty Flames",
+    "conference": "Conference USA",
+    "record": "11-1",
+    "rank": null
+   },
+   "kickoff_et": "6:00 PM ET Fri Dec 4",
+   "kickoff_utc": "2026-12-04T23:00Z",
+   "tv": [
+    "CBSSN"
+   ],
+   "venue": "Williams Stadium (VA)",
+   "conferences": [
+    "Conference USA"
+   ],
+   "team_ids": [
+    "jacksonville-state",
+    "liberty"
+   ],
+   "spread": "Liberty Flames −11.5",
+   "total_line": 50.5,
+   "prediction": {
+    "away_score": 18,
+    "home_score": 30,
+    "winner": "Liberty Flames",
+    "covers": "Liberty Flames −11.5"
+   },
+   "total_pick": "Under",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Liberty Flames 30, Jacksonville State Gamecocks 18 (Total 48)",
+     "side": "Liberty Flames −11.5",
+     "ou": "Under 50.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: Jacksonville State Gamecocks +11.5",
+      "ou_line": "O/U: Under 50.5",
+      "score_line": "Projected: Liberty Flames 30, Jacksonville State Gamecocks 20 (Total 50)",
+      "basis_line": "Net ratings Jacksonville State Gamecocks −5.1, Liberty Flames 4.4 (ESPN Football Power Index, Nov 30, 2026)",
+      "independent": true,
+      "distance_from_spread": 1.5,
+      "distance_from_total": 0.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: Liberty Flames −11.5",
+      "ou_line": "O/U: Under 50.5 · Likes this total",
+      "score_line": "Projected: Liberty Flames 29, Jacksonville State Gamecocks 17 (Total 46)",
+      "basis_line": "With the players available: projected points Jacksonville State Gamecocks 17.3, Liberty Flames 28.7.",
+      "independent": true,
+      "distance_from_spread": 0.5,
+      "distance_from_total": 4.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: Liberty Flames −11.5 · Likes this side",
+      "ou_line": "O/U: Under 50.5",
+      "score_line": "Projected: Liberty Flames 33, Jacksonville State Gamecocks 16 (Total 49)",
+      "basis_line": "Rest and travel read: projected points Jacksonville State Gamecocks 15.8, Liberty Flames 32.6.",
+      "independent": true,
+      "distance_from_spread": 5.5,
+      "distance_from_total": 1.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: Jacksonville State Gamecocks +11.5 · Likes this side",
+      "ou_line": "O/U: no pick",
+      "score_line": "No score of its own.",
+      "basis_line": "Consensus spread opened Liberty Flames −13 (Dec 1, 8:37 AM ET) and is −11.5 now, a 1.5-point move. The side pick quotes the consensus spread now (Jacksonville State Gamecocks +11.5). Consensus total opened 51.5 (Dec 1, 7:51 AM ET) and is 51.5 now. Follow The Money has no total pick. Lines are the Action Network consensus as of Dec 4, 3:43 PM ET; the open is the first consensus line posted after the Monday night game ended (Nov 30, 11:15 PM ET). The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: the trench reads split, so no side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "No score this week.",
+      "basis_line": "Jacksonville State Gamecocks 4.7 ypc vs Liberty Flames allowing 3.4; Liberty Flames 5.5 ypc vs Jacksonville State Gamecocks allowing 4.1 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     }
+    ],
+    "story_text": "The Conference USA Championship comes to Williams Stadium on Friday night, and Lynchburg will barely have the confetti swept up before its Christmas parade steps off from City Stadium on Sunday afternoon. For Jacksonville State vs Liberty, I'm taking Liberty Flames −11.5 and the Under 50.5, with Liberty winning a slower game than the total expects.\n\nBurl Ashcraft-Neeley has made this kind of trip before. The Gamecocks are in their third straight league title game, and he makes sure Gideon Fairweather hears about it at the gate. \"Third time, Gideon. We know where everything is.\"\n\nGideon laughs. \"Then you know where the visitors' tunnel is. I'll walk you over after.\"\n\nThe case for Liberty laying 11.5 is simple: it only has to win by 12, and that's my number. The Gamecocks do have history on their side. Jacksonville State won four of the five meetings from 2016 through 2025, including 31-21 in 2024 and 34-24 last September. Caden Creel is the reason this one could stay close. He has thrown for 2,660 yards and run for 951 more with 10 rushing touchdowns, and he scored three times on the ground at Delaware last week. That's the risk on the Flames' side.\n\nLiberty is the better team this year, and nobody in Lynchburg is pretending otherwise. The Flames are 11-1 and 8-0 in the league, they allow 15.7 points a game, and Deshawn Purdie has thrown 16 touchdowns against one interception. He threw for 361 yards and ran for 96 more in the 52-29 win at Missouri State. Kam Davis has 912 rushing yards and 12 touchdowns.\n\nThe common opponents cut both ways. Liberty beat Western Kentucky 45-14, and the Gamecocks lost there 34-24. But Jacksonville State also beat Missouri State and Delaware, and its other two losses came in the opener at North Dakota State and in overtime at Ohio.\n\nDraftKings opened Liberty Flames −12.5 with a 52.5 total. As of 3:43 PM ET Friday it's Liberty Flames −11.5 and 50.5. Liberty Flames 30, Jacksonville State Gamecocks 18 is a 12-point win, half a point past the number. The Conference USA availability report wasn't posted when I checked at 3:43 PM ET.\n\nThe Under comes from Liberty's defense. Six of Liberty's 12 games stayed under 50.5, and five of Jacksonville State's 12 did. Liberty held eight opponents to 17 or fewer, and Creel's carries shorten the night.\n\nThe room is split on the side and together on the total. The Formula has Liberty 30-20 and takes Jacksonville State +11.5 with the Under 50.5. Next Man Up has 29-17 and takes Liberty −11.5 with the Under 50.5. Letdown Watch has 33-16 and takes Liberty −11.5 with the Under 50.5. In The Trenches has no pick in this game. Follow The Money takes Jacksonville State Gamecocks +11.5 and has no total pick.\n\nLetdown Watch: \"Thirty-three to sixteen. Liberty's home with a trophy sitting on the field. That's no letdown spot.\"\n\nThe Formula: \"Thirty to twenty. The Flames win it, but Creel gets his yards and the Gamecocks hang around.\"\n\nMy number is Liberty by 12 with 48 points. The Flames get their trophy, Lynchburg gets a happy Sunday parade, and the Flames get past the number by half a point.\n\nLiberty Flames 30, Jacksonville State Gamecocks 18. Liberty Flames cover the 11.5. Under 50.5.",
+    "fanatic_score_line": "Projected: Liberty Flames 30, Jacksonville State Gamecocks 18",
+    "line_used": {
+     "home_line": "Liberty Flames −11.5",
+     "total": "50.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 4, 2026, 3:43 PM ET",
+     "fetched_at_utc": "2026-12-04T20:43Z"
+    },
+    "injuries": {
+     "away": [],
+     "home": [],
+     "source": "Not posted yet: the official conference availability report for this game, checked via kickoffstatus.com (https://kickoffstatus.com/games/2026-12-04-jacksonville-state-at-liberty/) on Dec 4, 2026, 3:43 PM ET",
+     "fetched_at_utc": "2026-12-04T20:43Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for Jacksonville State and Liberty (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for Jacksonville State (espn.com)",
+     "Trench stats: ESPN team stats for Liberty (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "Lynchburg has a Christmas parade stepping off from City Stadium on Sunday afternoon, but Gideon Fairweather wants a different procession first: the Liberty Flames carrying a Conference USA trophy around Williams Stadium on Friday night. Burl Ashcraft-Neeley came up from Calhoun County with one plan for Jacksonville State Gamecocks vs Liberty Flames, and it's to spoil Gideon's whole weekend before the first float rolls.\n\n\"Third straight title game,\" Burl says, setting his cooler down like it's a trophy case. \"Only one other school in this league ever did that. This is only your second one, period.\"\n\n\"Second is a fine place to start,\" Gideon says. \"The last time we hosted one of these, we went 13-0 and earned a trip to the Fiesta Bowl. I'm not asking for that. I'm asking for Friday.\"\n\nBurl doesn't argue the Fiesta Bowl. He just points at the series. Jacksonville State has won four of the five meetings since 2016, and the last two weren't flukes: 31-21 in 2024 and 34-24 last September. The Gamecocks won this league title in 2024, too, and Burl still has the hat.\n\n\"You beat us,\" Gideon says. \"I remember. I gave a whole talk on perseverance to my middle schoolers that Monday. They mostly wanted to know what was for lunch.\"\n\nGideon has better material this year. Liberty is 11-1, unbeaten in the league, and the only loss came in the opener at James Madison. Deshawn Purdie has thrown 16 touchdowns and one interception, which is the kind of number Gideon writes on a whiteboard and leaves there. Purdie threw for 361 yards at Missouri State last week and ran for 96 more, and the Flames piled up 678 yards and 31 straight points in that 52-29 win. Kam Davis has 912 rushing yards and 12 touchdowns, and Makai Jackson has 850 receiving yards.\n\n\"And the defense,\" Gideon says. \"Brenton Williams has seven sacks from the secondary. Derrell Farrar is everywhere. We gave up 15.7 a game.\"\n\nBurl nods slowly, the way a pitmaster nods at a brisket that isn't done yet. \"All true. Now let me tell you about Caden Creel.\"\n\nCreel is the whole Jacksonville State offense and most of its personality. He has thrown for 2,660 yards and run for 951, with 10 rushing touchdowns, and he ran in three of them at Delaware last Saturday. Deondre Johnson is his big-play target with 696 yards. On defense, Tae Floyd has eight sacks and Caleb Nix leads the team with 80 tackles.\n\n\"Creel runs it, the clock runs, and your guys stand around in the cold,\" Burl says. \"Low and slow. That's how we win the fourth quarter.\"\n\n\"It's Lynchburg in December,\" Gideon says. \"We're used to standing in the cold. Half this town will be standing along the parade route on Sunday waving at floats.\"\n\nThe two schools have shared a lot of opponents this fall, and Gideon has the list memorized. Liberty beat Western Kentucky 45-14. The Gamecocks lost at Western Kentucky. Liberty beat Sam Houston 35-3, and Burl counters that his team beat Sam Houston 47-14.\n\n\"See?\" Burl says. \"We're the same team, and we've got a quarterback who runs like he's late for supper.\"\n\n\"We're not the same team,\" Gideon says, kindly. \"We're the one hosting.\"\n\nHere's how Friday goes. Liberty takes the opening drive and Davis finishes it, and Williams Stadium gets loud early. Creel answers with a long run and a short touchdown throw, and the Gamecocks hang around through the first half because Creel keeps converting on third down with his legs. After halftime, Purdie finds Jackson deep, the Flames' defense starts winning on first down, and Liberty pulls away to a two-score lead. Jacksonville State gets a late touchdown to make Burl stand up and holler, but the trophy stays in Lynchburg.\n\nBurl will shake Gideon's hand and say Liberty earned it. Gideon will invite him to stay for the parade on Sunday and offer him a spot on the curb, and Burl will say he has a brisket waiting at home and a fourth straight title game to plan for.\n\nMy call: Liberty Flames 30, Jacksonville State Gamecocks 18.",
+    "market": {
+     "score_line": "",
+     "spread": "Liberty Flames −11.5",
+     "total": "50.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 4, 2026, 3:43 PM ET",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "Jacksonville State Gamecocks vs Liberty Flames: Title Night",
+    "gambler_headline": "Jacksonville State vs Liberty Pick: Flames −11.5, Under 50.5"
+   },
+   "gambler_story": "The Conference USA Championship comes to Williams Stadium on Friday night, and Lynchburg will barely have the confetti swept up before its Christmas parade steps off from City Stadium on Sunday afternoon. For Jacksonville State vs Liberty, I'm taking Liberty Flames −11.5 and the Under 50.5, with Liberty winning a slower game than the total expects.\n\nBurl Ashcraft-Neeley has made this kind of trip before. The Gamecocks are in their third straight league title game, and he makes sure Gideon Fairweather hears about it at the gate. \"Third time, Gideon. We know where everything is.\"\n\nGideon laughs. \"Then you know where the visitors' tunnel is. I'll walk you over after.\"\n\nThe case for Liberty laying 11.5 is simple: it only has to win by 12, and that's my number. The Gamecocks do have history on their side. Jacksonville State won four of the five meetings from 2016 through 2025, including 31-21 in 2024 and 34-24 last September. Caden Creel is the reason this one could stay close. He has thrown for 2,660 yards and run for 951 more with 10 rushing touchdowns, and he scored three times on the ground at Delaware last week. That's the risk on the Flames' side.\n\nLiberty is the better team this year, and nobody in Lynchburg is pretending otherwise. The Flames are 11-1 and 8-0 in the league, they allow 15.7 points a game, and Deshawn Purdie has thrown 16 touchdowns against one interception. He threw for 361 yards and ran for 96 more in the 52-29 win at Missouri State. Kam Davis has 912 rushing yards and 12 touchdowns.\n\nThe common opponents cut both ways. Liberty beat Western Kentucky 45-14, and the Gamecocks lost there 34-24. But Jacksonville State also beat Missouri State and Delaware, and its other two losses came in the opener at North Dakota State and in overtime at Ohio.\n\nDraftKings opened Liberty Flames −12.5 with a 52.5 total. As of 3:43 PM ET Friday it's Liberty Flames −11.5 and 50.5. Liberty Flames 30, Jacksonville State Gamecocks 18 is a 12-point win, half a point past the number. The Conference USA availability report wasn't posted when I checked at 3:43 PM ET.\n\nThe Under comes from Liberty's defense. Six of Liberty's 12 games stayed under 50.5, and five of Jacksonville State's 12 did. Liberty held eight opponents to 17 or fewer, and Creel's carries shorten the night.\n\nThe room is split on the side and together on the total. The Formula has Liberty 30-20 and takes Jacksonville State +11.5 with the Under 50.5. Next Man Up has 29-17 and takes Liberty −11.5 with the Under 50.5. Letdown Watch has 33-16 and takes Liberty −11.5 with the Under 50.5. In The Trenches has no pick in this game. Follow The Money takes Jacksonville State Gamecocks +11.5 and has no total pick.\n\nLetdown Watch: \"Thirty-three to sixteen. Liberty's home with a trophy sitting on the field. That's no letdown spot.\"\n\nThe Formula: \"Thirty to twenty. The Flames win it, but Creel gets his yards and the Gamecocks hang around.\"\n\nMy number is Liberty by 12 with 48 points. The Flames get their trophy, Lynchburg gets a happy Sunday parade, and the Flames get past the number by half a point.\n\nLiberty Flames 30, Jacksonville State Gamecocks 18. Liberty Flames cover the 11.5. Under 50.5."
+  },
+  {
+   "game_id": "401869546",
+   "matchup": "Louisiana Tech Bulldogs at Georgia Southern Eagles",
+   "away": {
+    "team": "Louisiana Tech Bulldogs",
+    "conference": "Sun Belt",
+    "record": "9-3",
+    "rank": null
+   },
+   "home": {
+    "team": "Georgia Southern Eagles",
+    "conference": "Sun Belt",
+    "record": "8-4",
+    "rank": null
+   },
+   "kickoff_et": "7:00 PM ET Fri Dec 4",
+   "kickoff_utc": "2026-12-05T00:00Z",
+   "tv": [
+    "ESPN"
+   ],
+   "venue": "Allen E. Paulson Stadium",
+   "conferences": [
+    "Sun Belt"
+   ],
+   "team_ids": [
+    "louisiana-tech",
+    "georgia-southern"
+   ],
+   "spread": "Georgia Southern Eagles −3.5",
+   "total_line": 50.5,
+   "prediction": {
+    "away_score": 22,
+    "home_score": 29,
+    "winner": "Georgia Southern Eagles",
+    "covers": "Georgia Southern Eagles −3.5"
+   },
+   "total_pick": "Over",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Georgia Southern Eagles 29, Louisiana Tech Bulldogs 22 (Total 51)",
+     "side": "Georgia Southern Eagles −3.5",
+     "ou": "Over 50.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: Georgia Southern Eagles −3.5",
+      "ou_line": "O/U: Over 50.5",
+      "score_line": "Projected: Georgia Southern Eagles 28, Louisiana Tech Bulldogs 23 (Total 51)",
+      "basis_line": "Net ratings Louisiana Tech Bulldogs −0.1, Georgia Southern Eagles 2.5 (ESPN Football Power Index, Nov 30, 2026)",
+      "independent": true,
+      "distance_from_spread": 1.5,
+      "distance_from_total": 0.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: Georgia Southern Eagles −3.5",
+      "ou_line": "O/U: Over 50.5",
+      "score_line": "Projected: Georgia Southern Eagles 28, Louisiana Tech Bulldogs 24 (Total 52)",
+      "basis_line": "With the players available: projected points Louisiana Tech Bulldogs 23.8, Georgia Southern Eagles 27.9.",
+      "independent": true,
+      "distance_from_spread": 0.5,
+      "distance_from_total": 1.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: Georgia Southern Eagles −3.5 · Likes this side",
+      "ou_line": "O/U: Over 50.5",
+      "score_line": "Projected: Georgia Southern Eagles 31, Louisiana Tech Bulldogs 20 (Total 51)",
+      "basis_line": "Rest and travel read: projected points Louisiana Tech Bulldogs 19.6, Georgia Southern Eagles 30.7.",
+      "independent": true,
+      "distance_from_spread": 7.5,
+      "distance_from_total": 0.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: Georgia Southern Eagles −3.5 · Likes this side",
+      "ou_line": "O/U: Under 50.5 · Likes this total",
+      "score_line": "No score of its own.",
+      "basis_line": "Consensus spread opened Georgia Southern Eagles −2.5 (Dec 1, 2:57 AM ET) and is −3.5 now, a 1-point move. The side pick quotes the consensus spread now (Georgia Southern Eagles −3.5). Consensus total opened 52.5 (Dec 1, 9:49 AM ET) and is 50.5 now, a 2-point move: Under. The total pick quotes the consensus total now (50.5). Lines are the Action Network consensus as of Dec 4, 3:44 PM ET; the open is the first consensus line posted after the Monday night game ended (Nov 30, 11:15 PM ET). The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: the trench reads split, so no side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "No score this week.",
+      "basis_line": "Louisiana Tech Bulldogs 3.8 ypc vs Georgia Southern Eagles allowing 3.3; Georgia Southern Eagles 4.6 ypc vs Louisiana Tech Bulldogs allowing 3.6 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     }
+    ],
+    "story_text": "Louisiana Tech left Allen E. Paulson Stadium on Saturday after a 41-3 loss, and six days later it's back in Statesboro for the Sun Belt Championship. Georgia Southern Eagles −3.5 and Over 50.5 are my Louisiana Tech vs Georgia Southern picks.\n\nRoyce Ogeechee hasn't stopped grinning since Saturday night. \"Y'all just left. Did you forget something?\"\n\nChamp Tullos takes it the way an old fullback takes a linebacker, head down. \"We forgot to show up, Royce. We're coming back to fix that.\"\n\nThat's the whole question. Was Saturday the real gap between these teams, or one bad night in a long season? Before it, Louisiana Tech had won eight in a row, and Blake Baker had thrown 21 touchdowns against one interception, with a 63-31 win over Southern Miss and a 48-3 win over Arkansas State in the last month. Alonzo Jackson Jr. has 11 sacks and 91 tackles. Then Georgia Southern held the Bulldogs to a field goal, and Baker threw only 13 times.\n\nI'm not projecting another blowout. Rematches rarely play out the same way twice, and Tech gets a week of film on what went wrong. But the Eagles look like the steadier team even without Saturday. Max Johnson has 2,801 yards, 20 touchdowns and three interceptions, Alex Taylor has 773 receiving yards, and Georgia Southern allows 17.0 points a game. The Eagles have won six straight, five of them by more than two touchdowns.\n\nThe shared games point the same way. Both teams won at Troy, Georgia Southern 45-7 and Louisiana Tech 41-17, and both beat Old Dominion. Georgia Southern also gets the same home crowd that watched Saturday's game, and the Bulldogs have to solve a defense that took away everything.\n\nDraftKings opened Georgia Southern Eagles −3.5 with a 49.5 total. As of 3:44 PM ET Friday it's Georgia Southern Eagles −3.5 and 50.5, so the side is back where it opened and the total is up a point. Georgia Southern Eagles 29, Louisiana Tech Bulldogs 22 is a seven-point win, clear of the three and a half, and 51 points is half a point past the total.\n\nThe Over is close, and I'll say so. My total is 51, half a point above the posted one. Louisiana Tech scored 63 on Southern Miss and 48 on Arkansas State in the last month, and Blake Baker threw only 13 times in Saturday's 41-3 loss.\n\nThe room is together on both. The Formula has Georgia Southern 28-23 and takes Georgia Southern −3.5 with the Over 50.5. Next Man Up has 28-24 and takes Georgia Southern −3.5 with the Over 50.5. Letdown Watch has 31-20 and takes Georgia Southern −3.5 with the Over 50.5. In The Trenches has no pick in this game. Follow The Money takes Georgia Southern Eagles −3.5 and the Under 50.5.\n\nNext Man Up: \"Twenty-eight to twenty-four. Tech scores a lot more than three this time. That's my whole Over.\"\n\nLetdown Watch: \"Thirty-one to twenty. Six days isn't long enough to forget what happened in that building.\"\n\nMy number is Georgia Southern by seven with 51 points. The Eagles lift the trophy on their own field, and the Bulldogs make a real game of it this time.\n\nGeorgia Southern Eagles 29, Louisiana Tech Bulldogs 22. Georgia Southern Eagles cover the 3.5. Over 50.5.",
+    "fanatic_score_line": "Projected: Georgia Southern Eagles 29, Louisiana Tech Bulldogs 22",
+    "line_used": {
+     "home_line": "Georgia Southern Eagles −3.5",
+     "total": "50.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 4, 2026, 3:44 PM ET",
+     "fetched_at_utc": "2026-12-04T20:44Z"
+    },
+    "injuries": {
+     "away": [
+      {
+       "player": "Dane Benedix",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Za'Qwaun Nunn",
+       "position": "DL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      }
+     ],
+     "home": [
+      {
+       "player": "Terrance Gibbs",
+       "position": "RB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Ashton Hollins",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Jeremiah Ware",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "King Phillips",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Colin Alexander",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Caleb Ellis",
+       "position": "DL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Kru Casey",
+       "position": "ILB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "RJ Myles",
+       "position": "ILB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      }
+     ],
+     "source": "Official availability report (Game Day posted Fri Dec 4, 7:34 AM PT), via kickoffstatus.com (https://kickoffstatus.com/games/2026-12-04-louisiana-tech-at-georgia-southern/), checked Dec 4, 2026, 3:44 PM ET. Key players only (Out, Doubtful, Questionable).",
+     "fetched_at_utc": "2026-12-04T20:44Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for Louisiana Tech and Georgia Southern (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for Louisiana Tech (espn.com)",
+     "Trench stats: ESPN team stats for Georgia Southern (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "Louisiana Tech Bulldogs vs Georgia Southern Eagles was supposed to be a once-a-year thing, and instead Statesboro gets it twice in six days. Royce Ogeechee spent Saturday night at Allen E. Paulson Stadium watching the Eagles win 41-3, and now Booker \"Champ\" Tullos is back in the same parking lot for the Sun Belt Championship, insisting the first one didn't count.\n\n\"It counted, Champ,\" Royce says. \"They put it on the scoreboard and everything.\"\n\n\"It counted the way a hailstorm counts,\" Champ says. \"You don't plant the whole orchard over because of one bad afternoon. You clean up and you come back.\"\n\nRoyce grew up in Bulloch County hearing his granddad tell stories about Georgia Southern's old championship teams, and he knows exactly what he's looking at. A rematch for a title, at home, against a team that just went home with three points.\n\n\"Granddad would say the second one is harder,\" Royce admits. \"I just don't want you to know he said that.\"\n\nChamp has reasons to believe the second one will look different. Before Saturday, Louisiana Tech had won eight straight. Blake Baker had thrown 21 touchdowns against one interception, which is about as careful as a quarterback gets. The Bulldogs beat Southern Miss 63-31 and Arkansas State 48-3, and they shut out UL Monroe and Old Dominion in back-to-back October weeks. Alonzo Jackson Jr. has 11 sacks and 91 tackles, and Jalen Mickens has 64 catches for 828 yards.\n\n\"Alonzo is the best player on either field,\" Champ says. \"Saturday he spent all night chasing Max Johnson, and he'll catch him this time.\"\n\nRoyce doesn't love that, because Max Johnson is the reason he sleeps well. Johnson has thrown for 2,801 yards with 20 touchdowns and three interceptions. Alex Taylor has 773 receiving yards and caught a touchdown in the 41-3 game. Anthony Bynum has seven sacks, and Brandon Tyson leads the Eagles with 78 tackles. Georgia Southern has won six straight since a three-point loss to James Madison, and the defense has given up 17.0 points a game all year.\n\n\"Saturday wasn't luck,\" Royce says. \"Jamarian Samuel ran it in. Taylor caught one. Our defense held Baker to 13 throws. That's a plan.\"\n\n\"That's a plan for one week,\" Champ says. \"Coach Cumbie will have a new one. Your Coach Helton knows it, too.\"\n\nThey both know the rest of the history is short. These two programs didn't meet in the regular season from 2016 through 2025, so the whole rivalry, as far as Champ is concerned, is one week old. He'd like to make it an even split.\n\nThe town is half in Christmas mode already. On Friday, Dec. 11, Christmas in the Boro takes over downtown Statesboro with Chili Town across from City Hall, and Royce has already told Champ he'll enter a pot of chili if the Eagles win the trophy.\n\n\"And if we win?\" Champ asks.\n\n\"Then I'll bring you a bowl. I'm not a monster.\"\n\nHere's how Friday night goes. Louisiana Tech comes out throwing early, because Baker isn't going to settle for 13 attempts again, and Mickens catches a couple of quick ones to get the Bulldogs on the board first. Paulson goes quiet for about a quarter. Then Johnson finds Taylor on a long one, the Eagles' ground game starts pounding Tech's front, and Georgia Southern takes the lead before halftime. Jackson gets home for a big sack in the third quarter to keep it close, and Champ is on his feet. But the Eagles answer with a long drive in the fourth, and Johnson finishes it with a touchdown throw that puts the trophy in Statesboro.\n\nChamp will shake Royce's hand and say it was a real game this time, which it will be. Royce will tell him the chili invitation still stands, and Champ will say he'll bring a peach cobbler to go with it, because a Ruston man doesn't show up at a cook-off empty-handed.\n\nMy call: Georgia Southern Eagles 29, Louisiana Tech Bulldogs 22.",
+    "market": {
+     "score_line": "",
+     "spread": "Georgia Southern Eagles −3.5",
+     "total": "50.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 4, 2026, 3:44 PM ET",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "Louisiana Tech Bulldogs vs Georgia Southern Eagles: Round Two",
+    "gambler_headline": "Louisiana Tech vs Georgia Southern Pick: Eagles −3.5, Over 50.5"
+   },
+   "gambler_story": "Louisiana Tech left Allen E. Paulson Stadium on Saturday after a 41-3 loss, and six days later it's back in Statesboro for the Sun Belt Championship. Georgia Southern Eagles −3.5 and Over 50.5 are my Louisiana Tech vs Georgia Southern picks.\n\nRoyce Ogeechee hasn't stopped grinning since Saturday night. \"Y'all just left. Did you forget something?\"\n\nChamp Tullos takes it the way an old fullback takes a linebacker, head down. \"We forgot to show up, Royce. We're coming back to fix that.\"\n\nThat's the whole question. Was Saturday the real gap between these teams, or one bad night in a long season? Before it, Louisiana Tech had won eight in a row, and Blake Baker had thrown 21 touchdowns against one interception, with a 63-31 win over Southern Miss and a 48-3 win over Arkansas State in the last month. Alonzo Jackson Jr. has 11 sacks and 91 tackles. Then Georgia Southern held the Bulldogs to a field goal, and Baker threw only 13 times.\n\nI'm not projecting another blowout. Rematches rarely play out the same way twice, and Tech gets a week of film on what went wrong. But the Eagles look like the steadier team even without Saturday. Max Johnson has 2,801 yards, 20 touchdowns and three interceptions, Alex Taylor has 773 receiving yards, and Georgia Southern allows 17.0 points a game. The Eagles have won six straight, five of them by more than two touchdowns.\n\nThe shared games point the same way. Both teams won at Troy, Georgia Southern 45-7 and Louisiana Tech 41-17, and both beat Old Dominion. Georgia Southern also gets the same home crowd that watched Saturday's game, and the Bulldogs have to solve a defense that took away everything.\n\nDraftKings opened Georgia Southern Eagles −3.5 with a 49.5 total. As of 3:44 PM ET Friday it's Georgia Southern Eagles −3.5 and 50.5, so the side is back where it opened and the total is up a point. Georgia Southern Eagles 29, Louisiana Tech Bulldogs 22 is a seven-point win, clear of the three and a half, and 51 points is half a point past the total.\n\nThe Over is close, and I'll say so. My total is 51, half a point above the posted one. Louisiana Tech scored 63 on Southern Miss and 48 on Arkansas State in the last month, and Blake Baker threw only 13 times in Saturday's 41-3 loss.\n\nThe room is together on both. The Formula has Georgia Southern 28-23 and takes Georgia Southern −3.5 with the Over 50.5. Next Man Up has 28-24 and takes Georgia Southern −3.5 with the Over 50.5. Letdown Watch has 31-20 and takes Georgia Southern −3.5 with the Over 50.5. In The Trenches has no pick in this game. Follow The Money takes Georgia Southern Eagles −3.5 and the Under 50.5.\n\nNext Man Up: \"Twenty-eight to twenty-four. Tech scores a lot more than three this time. That's my whole Over.\"\n\nLetdown Watch: \"Thirty-one to twenty. Six days isn't long enough to forget what happened in that building.\"\n\nMy number is Georgia Southern by seven with 51 points. The Eagles lift the trophy on their own field, and the Bulldogs make a real game of it this time.\n\nGeorgia Southern Eagles 29, Louisiana Tech Bulldogs 22. Georgia Southern Eagles cover the 3.5. Over 50.5."
+  },
+  {
+   "game_id": "401869533",
+   "matchup": "Texas Tech Red Raiders at Utah Utes",
+   "away": {
+    "team": "Texas Tech Red Raiders",
+    "conference": "Big 12",
+    "record": "11-1",
+    "rank": 11
+   },
+   "home": {
+    "team": "Utah Utes",
+    "conference": "Big 12",
+    "record": "12-0",
+    "rank": 2
+   },
+   "kickoff_et": "8:00 PM ET Fri Dec 4",
+   "kickoff_utc": "2026-12-05T01:00Z",
+   "tv": [
+    "ABC"
+   ],
+   "venue": "AT&T Stadium",
+   "conferences": [
+    "Big 12"
+   ],
+   "team_ids": [
+    "texas-tech",
+    "utah"
+   ],
+   "spread": "Utah Utes −1.5",
+   "total_line": 62.5,
+   "prediction": {
+    "away_score": 29,
+    "home_score": 31,
+    "winner": "Utah Utes",
+    "covers": "Utah Utes −1.5"
+   },
+   "total_pick": "Under",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Utah Utes 31, Texas Tech Red Raiders 29 (Total 60)",
+     "side": "Utah Utes −1.5",
+     "ou": "Under 62.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: Utah Utes −1.5",
+      "ou_line": "O/U: Under 62.5 · Likes this total",
+      "score_line": "Projected: Utah Utes 30, Texas Tech Red Raiders 28 (Total 58)",
+      "basis_line": "Net ratings Texas Tech Red Raiders 17.7, Utah Utes 19.8 (ESPN Football Power Index, Nov 30, 2026)",
+      "independent": true,
+      "distance_from_spread": 0.5,
+      "distance_from_total": 4.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: Utah Utes −1.5 · Likes this side",
+      "ou_line": "O/U: Over 62.5 · Likes this total",
+      "score_line": "Projected: Utah Utes 35, Texas Tech Red Raiders 30 (Total 65)",
+      "basis_line": "With the players available: projected points Texas Tech Red Raiders 30.1, Utah Utes 35.2 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 3.5,
+      "distance_from_total": 2.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: Texas Tech Red Raiders +1.5",
+      "ou_line": "O/U: Under 62.5 · Likes this total",
+      "score_line": "Projected: Utah Utes 29, Texas Tech Red Raiders 28 (Total 57)",
+      "basis_line": "Rest and travel read: projected points Texas Tech Red Raiders 28.3, Utah Utes 29.3 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 0.5,
+      "distance_from_total": 5.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: Texas Tech Red Raiders +1.5 · Likes this side",
+      "ou_line": "O/U: Over 62.5 · Likes this total",
+      "score_line": "No score of its own.",
+      "basis_line": "Consensus spread opened Utah Utes −2.5 (Nov 30, 11:49 PM ET) and is −1.5 now, a 1-point move. The side pick quotes the consensus spread now (Texas Tech Red Raiders +1.5). Consensus total opened 61.5 (Nov 30, 11:49 PM ET) and is 62.5 now, a 1-point move: Over. The total pick quotes the consensus total now (62.5). Lines are the Action Network consensus as of Dec 4, 3:44 PM ET; the open is the first consensus line posted after the Monday night game ended (Nov 30, 11:15 PM ET). The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: the trench reads split, so no side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "No score this week.",
+      "basis_line": "Texas Tech Red Raiders 5.1 ypc vs Utah Utes allowing 3.7; Utah Utes 5.4 ypc vs Texas Tech Red Raiders allowing 3.6 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     }
+    ],
+    "story_text": "The Big 12 is playing its last championship game on Friday night at AT&T Stadium, with former commissioners on hand and the defending champs from Lubbock trying to make it two in a row. My Texas Tech vs Utah prediction has Utah Utes −1.5 on the side and Under 62.5 on the total.\n\nAspen Mortensen is treating it like a downhill final. \"Twelve gates cleared, Bodie. One to go.\"\n\nBodie Ratliff tips his hat a quarter inch. \"We cleared it last year.\"\n\nHe's right, and that's the problem with taking Utah lightly. Texas Tech beat the Utes 34-10 in September of 2025, and the Red Raiders are the reigning champions of this game. They've also changed quarterbacks since the one loss at Cincinnati. Thomas Castellanos has thrown the most passes in each of the last five games, all wins, and he threw for 374 yards against TCU on Thanksgiving and 362 with five touchdowns against West Virginia. J'Koby Williams has 1,207 rushing yards, and A.J. Holmes Jr. has 10 sacks.\n\nUtah is the only team in this game that hasn't lost. The Utes are 12-0, they score 39.1 a game, and Devon Dampier has 2,928 passing yards with 29 touchdowns. He was 17 of 21 for 393 yards and five scores against West Virginia last week. Braden Pegan has 11 touchdown catches. The defense gives up 19.2 a game, a lot less than Texas Tech's 23.4.\n\nBut Utah has had a few close calls. The Utes won 27-24 at Colorado, 40-39 at Arizona and 28-20 over BYU. A two-point margin is exactly where this one sits for me. Utah Utes 31, Texas Tech Red Raiders 29 is a two-point win, half a point clear of the −1.5.\n\nThe total is the bigger story in the market. DraftKings opened Utah −2.5 with a 56.5 total. As of 3:44 PM ET Friday the side is down a point to Utah Utes −1.5, and the total has jumped six points to 62.5. I'm not chasing it. My total is 60. Tech's defense held Baylor to 10 and Colorado to seven, and both teams like to run the ball with a lead.\n\nThe room splits on the side and the total. The Formula has Utah 30-28 and takes Utah −1.5 with the Under 62.5. Next Man Up has 35-30 and takes Utah −1.5 with the Over 62.5. Letdown Watch has 29-28 and takes Texas Tech +1.5 with the Under 62.5. In The Trenches has no pick in this game. Follow The Money takes Texas Tech Red Raiders +1.5 and the Over 62.5.\n\nThe Formula: \"Thirty to twenty-eight. Utah wins it, but Tech won this game a year ago and knows how.\"\n\nNext Man Up: \"Thirty-five to thirty. Dampier is the best player on the field. Five touchdowns a week ago.\"\n\nBodie isn't saying much, which is normal. \"Mean,\" he says, about the Utah defense. Aspen takes that as a compliment.\n\nMy number is Utah by two with 60 points. The last Big 12 trophy goes to the newcomer, and it's close enough that nobody in Arlington leaves early.\n\nUtah Utes 31, Texas Tech Red Raiders 29. Utah Utes cover the 1.5. Under 62.5.",
+    "fanatic_score_line": "Projected: Utah Utes 31, Texas Tech Red Raiders 29",
+    "line_used": {
+     "home_line": "Utah Utes −1.5",
+     "total": "62.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 4, 2026, 3:44 PM ET",
+     "fetched_at_utc": "2026-12-04T20:44Z"
+    },
+    "injuries": {
+     "away": [
+      {
+       "player": "Jalen Jones",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Miquel Dingle Jr.",
+       "position": "S",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      }
+     ],
+     "home": [
+      {
+       "player": "Logan Castor",
+       "position": "LS",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Questionable"
+      }
+     ],
+     "source": "Official availability report (Update posted Thu Dec 3, 7:00 PM PT), via kickoffstatus.com (https://kickoffstatus.com/games/2026-12-04-texas-tech-at-utah/), checked Dec 4, 2026, 3:44 PM ET. Key players only (Out, Doubtful, Questionable).",
+     "fetched_at_utc": "2026-12-04T20:44Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for Texas Tech and Utah (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for Texas Tech (espn.com)",
+     "Trench stats: ESPN team stats for Utah (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "Texas Tech Red Raiders vs Utah Utes closes the book on the Big 12 Championship, because Friday night at AT&T Stadium is the 25th and final one, with former commissioners in the building and tribute videos for every champion who came before. Aspen Mortensen wants Utah's name to be the last one on that list, and Bodie Ratliff, who rode in from Lubbock and hasn't said ten words since, would like to keep it in West Texas.\n\n\"Twelve and oh,\" Aspen says, holding up both hands and two more fingers for effect. \"Twelve gates. Clean run.\"\n\nBodie looks at her hands. \"Last year,\" he says.\n\nThat's Bodie for \"we beat you 34-10 last year, and we're the defending champions.\" Aspen knows. She was there. Texas Tech beat Utah in September of 2025, and the Red Raiders went on to win this game for their first outright conference title in 70 years. Texas Tech has never lost to Utah, either, though Aspen points out that two of those three wins came in 1972 and 1973.\n\n\"Nobody on my team was alive,\" she says. \"Nobody's parents were alive.\"\n\n\"Still counts,\" Bodie says.\n\nUtah doesn't look much like any team Bodie has seen. Morgan Scalley is a first-year head coach, and his Utes have won all 12. Devon Dampier has 2,928 passing yards and 29 touchdowns, and against West Virginia last Friday he went 17 of 21 for 393 yards and five touchdowns. Braden Pegan has 11 touchdown catches and Wayshawn Parker has 766 rushing yards. The defense gives up 19.2 points a game, and Elijah Elliss and Trey Reynolds fly to the ball like they're late for a chairlift.\n\n\"I chart it like slalom,\" Aspen says. \"Our linebackers hit every gate. Your running backs miss the inside ones.\"\n\n\"J'Koby doesn't miss,\" Bodie says. That's three words, which is a speech.\n\nHe's got a point. J'Koby Williams has 1,207 rushing yards and nine touchdowns, and he's the reason Texas Tech can win ugly. The Red Raiders also changed quarterbacks halfway through the year, and since Thomas Castellanos took over, they haven't lost. He threw for 362 yards and five touchdowns against West Virginia, 263 and four at Oklahoma State, and 374 on Thanksgiving against TCU. Kenny Johnson has 803 receiving yards. On defense, A.J. Holmes Jr. has 10 sacks and Austin Romaine has 107 tackles.\n\n\"Holmes in your backfield all night,\" Bodie says.\n\n\"Then Dampier runs,\" Aspen says. \"He's faster than your ends, and he knows it.\"\n\nAspen admits the Utes have had a few close calls. They won 27-24 at Colorado and 40-39 at Arizona, and they beat BYU by just eight. Bodie's Red Raiders had their own rough patch with a loss at Cincinnati, and then they reeled off five straight with the new quarterback.\n\n\"Wind's up,\" Bodie says, which makes no sense indoors, and he knows it, and he says it anyway.\n\nThe building is going to feel like a farewell party. Joey McGuire's team knows how to win in Arlington. But Utah has handled every big stage this fall, and Aspen can't remember a big moment where Dampier blinked.\n\nHere's how Friday goes. Texas Tech hands the ball to Williams early and often, and the Red Raiders take the first lead with a long drive that eats most of the first quarter. Dampier answers with a deep throw to Pegan. Castellanos hits a couple of big plays, and it's tied at the half, and the Utah fans start doing math about the playoff. In the fourth quarter, Holmes gets a sack to force a Utah punt, but the Utes' defense gets the ball back, and Dampier runs for the go-ahead score late. Tech gets one more chance and comes up short at midfield.\n\nBodie will shake Aspen's hand and say \"good run,\" which is two words and the nicest thing he's said all year. Aspen will tell him the gate was tight and he'll grin about it longer than either of them is comfortable with.\n\nMy call: Utah Utes 31, Texas Tech Red Raiders 29.",
+    "market": {
+     "score_line": "",
+     "spread": "Utah Utes −1.5",
+     "total": "62.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 4, 2026, 3:44 PM ET",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "Texas Tech Red Raiders vs Utah Utes: The Last Big 12 Title",
+    "gambler_headline": "Texas Tech vs Utah Pick: Utes −1.5 and the Under 62.5"
+   },
+   "gambler_story": "The Big 12 is playing its last championship game on Friday night at AT&T Stadium, with former commissioners on hand and the defending champs from Lubbock trying to make it two in a row. My Texas Tech vs Utah prediction has Utah Utes −1.5 on the side and Under 62.5 on the total.\n\nAspen Mortensen is treating it like a downhill final. \"Twelve gates cleared, Bodie. One to go.\"\n\nBodie Ratliff tips his hat a quarter inch. \"We cleared it last year.\"\n\nHe's right, and that's the problem with taking Utah lightly. Texas Tech beat the Utes 34-10 in September of 2025, and the Red Raiders are the reigning champions of this game. They've also changed quarterbacks since the one loss at Cincinnati. Thomas Castellanos has thrown the most passes in each of the last five games, all wins, and he threw for 374 yards against TCU on Thanksgiving and 362 with five touchdowns against West Virginia. J'Koby Williams has 1,207 rushing yards, and A.J. Holmes Jr. has 10 sacks.\n\nUtah is the only team in this game that hasn't lost. The Utes are 12-0, they score 39.1 a game, and Devon Dampier has 2,928 passing yards with 29 touchdowns. He was 17 of 21 for 393 yards and five scores against West Virginia last week. Braden Pegan has 11 touchdown catches. The defense gives up 19.2 a game, a lot less than Texas Tech's 23.4.\n\nBut Utah has had a few close calls. The Utes won 27-24 at Colorado, 40-39 at Arizona and 28-20 over BYU. A two-point margin is exactly where this one sits for me. Utah Utes 31, Texas Tech Red Raiders 29 is a two-point win, half a point clear of the −1.5.\n\nThe total is the bigger story in the market. DraftKings opened Utah −2.5 with a 56.5 total. As of 3:44 PM ET Friday the side is down a point to Utah Utes −1.5, and the total has jumped six points to 62.5. I'm not chasing it. My total is 60. Tech's defense held Baylor to 10 and Colorado to seven, and both teams like to run the ball with a lead.\n\nThe room splits on the side and the total. The Formula has Utah 30-28 and takes Utah −1.5 with the Under 62.5. Next Man Up has 35-30 and takes Utah −1.5 with the Over 62.5. Letdown Watch has 29-28 and takes Texas Tech +1.5 with the Under 62.5. In The Trenches has no pick in this game. Follow The Money takes Texas Tech Red Raiders +1.5 and the Over 62.5.\n\nThe Formula: \"Thirty to twenty-eight. Utah wins it, but Tech won this game a year ago and knows how.\"\n\nNext Man Up: \"Thirty-five to thirty. Dampier is the best player on the field. Five touchdowns a week ago.\"\n\nBodie isn't saying much, which is normal. \"Mean,\" he says, about the Utah defense. Aspen takes that as a compliment.\n\nMy number is Utah by two with 60 points. The last Big 12 trophy goes to the newcomer, and it's close enough that nobody in Arlington leaves early.\n\nUtah Utes 31, Texas Tech Red Raiders 29. Utah Utes cover the 1.5. Under 62.5."
+  },
+  {
+   "game_id": "401869542",
+   "matchup": "San Diego State Aztecs at Boise State Broncos",
+   "away": {
+    "team": "San Diego State Aztecs",
+    "conference": "Pac-12",
+    "record": "6-6",
+    "rank": null
+   },
+   "home": {
+    "team": "Boise State Broncos",
+    "conference": "Pac-12",
+    "record": "10-2",
+    "rank": null
+   },
+   "kickoff_et": "8:00 PM ET Fri Dec 4",
+   "kickoff_utc": "2026-12-05T01:00Z",
+   "tv": [
+    "CBS"
+   ],
+   "venue": "Albertsons Stadium",
+   "conferences": [
+    "Pac-12"
+   ],
+   "team_ids": [
+    "san-diego-state",
+    "boise-state"
+   ],
+   "spread": "Boise State Broncos −17.5",
+   "total_line": 57.5,
+   "prediction": {
+    "away_score": 21,
+    "home_score": 35,
+    "winner": "Boise State Broncos",
+    "covers": "San Diego State Aztecs +17.5"
+   },
+   "total_pick": "Under",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Boise State Broncos 35, San Diego State Aztecs 21 (Total 56)",
+     "side": "San Diego State Aztecs +17.5",
+     "ou": "Under 57.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: San Diego State Aztecs +17.5",
+      "ou_line": "O/U: Over 57.5",
+      "score_line": "Projected: Boise State Broncos 37, San Diego State Aztecs 21 (Total 58)",
+      "basis_line": "Net ratings San Diego State Aztecs −6.6, Boise State Broncos 9.4 (ESPN Football Power Index, Nov 30, 2026)",
+      "independent": true,
+      "distance_from_spread": 1.5,
+      "distance_from_total": 0.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: San Diego State Aztecs +17.5",
+      "ou_line": "O/U: Over 57.5",
+      "score_line": "Projected: Boise State Broncos 38, San Diego State Aztecs 21 (Total 59)",
+      "basis_line": "With the players available: projected points San Diego State Aztecs 20.8, Boise State Broncos 37.4.",
+      "independent": true,
+      "distance_from_spread": 0.5,
+      "distance_from_total": 1.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: San Diego State Aztecs +17.5",
+      "ou_line": "O/U: Under 57.5",
+      "score_line": "Projected: Boise State Broncos 37, San Diego State Aztecs 20 (Total 57)",
+      "basis_line": "Rest and travel read: projected points San Diego State Aztecs 19.6, Boise State Broncos 37.3.",
+      "independent": true,
+      "distance_from_spread": 0.5,
+      "distance_from_total": 0.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: Boise State Broncos −17.5 · Likes this side",
+      "ou_line": "O/U: no pick",
+      "score_line": "No score of its own.",
+      "basis_line": "Consensus spread opened Boise State Broncos −16.5 (Dec 1, 9:29 AM ET) and is −17.5 now, a 1-point move. The side pick quotes the consensus spread now (Boise State Broncos −17.5). Consensus total opened 57.5 (Dec 1, 9:22 AM ET) and is 57.5 now. Follow The Money has no total pick. Lines are the Action Network consensus as of Dec 4, 3:44 PM ET; the open is the first consensus line posted after the Monday night game ended (Nov 30, 11:15 PM ET). The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: San Diego State Aztecs +17.5 · Likes this side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "Projected: Boise State Broncos 30, San Diego State Aztecs 24 (Total 54)",
+      "basis_line": "This read points to a side only. San Diego State Aztecs 4.5 ypc vs Boise State Broncos allowing 4.5; Boise State Broncos 5.4 ypc vs San Diego State Aztecs allowing 3.9 (2026 season). Boise State Broncos run game 1.5 ypc above what the opponent allows. The projected score is Boise State Broncos 30, San Diego State Aztecs 24, which does not cover Boise State Broncos −17.5. Side: San Diego State Aztecs +17.5.",
+      "independent": true,
+      "distance_from_spread": 11.5,
+      "distance_from_total": 3.5,
+      "landed_on_number": []
+     }
+    ],
+    "story_text": "San Diego State won 22-20 on the blue turf on Nov. 21, on a field goal as time expired, and Friday it goes back to Albertsons Stadium for the Pac-12 Championship. My San Diego State vs Boise State pick is San Diego State Aztecs +17.5 with the Under 57.5, because the Broncos should win the title but 17.5 is a lot to give a team that just beat them.\n\nThatcher Bluestem has his whole house lit up in blue for December. \"You got lucky once, Kai. We host this thing every year.\"\n\nKai Delgado-Sorensen shrugs like a guy who's paddled out in worse. \"Lucky is when you lead. We never led until the last kick, dude. That was patience.\"\n\nThis is a big price on a 6-6 team. The Aztecs have been beaten badly on the road, 66-14 at Oregon State and 41-16 at Toledo, and they score 25.3 a game. Stone Saunders has been the quarterback most of the second half of the year, and his numbers are rough: 4 touchdowns, 6 interceptions, and 7 of 25 at Washington State last week.\n\nBut this matchup isn't a mismatch. Boise State has won four of the seven meetings from 2016 through 2025, and San Diego State won the last one in 2025 by 10 before beating the Broncos again on Nov. 21. Javion Kinnard has 813 rushing yards, Tano Letuli has 111 tackles, and the Aztecs run the ball and play slow.\n\nBoise State is the better team on paper, and I have them winning by two touchdowns. Dylan Riley has 1,468 yards and 14 touchdowns, and he scored three times at Colorado State last week. Maddux Madsen has 21 touchdown passes and four interceptions, and Rasean Jones has 1,076 receiving yards. But the Broncos give up 26.5 a game, which isn't the defense of a team that blows people out every week.\n\nDraftKings opened Boise State Broncos −15.5 with a 57.5 total. As of 3:44 PM ET Friday it's Boise State Broncos −17.5, and the total hasn't moved. Boise State Broncos 35, San Diego State Aztecs 21 is a 14-point win, three and a half short of the number.\n\nThe Under rests on the Aztecs' style. The last two meetings ended 17-7 and 22-20, and Saunders' offense isn't built to trade touchdowns. Boise State will hand it to Riley with a lead, and that keeps the clock moving.\n\nThe room is with me on the side. The Formula (37-21), Next Man Up (38-21) and Letdown Watch (37-20) all have Boise State winning and take San Diego State +17.5. The Formula and Next Man Up go Over 57.5, and Letdown Watch goes Under. In The Trenches has Boise State 30-24 and also takes the Aztecs, with no over/under call. Follow The Money takes Boise State Broncos −17.5 and has no total pick.\n\nIn The Trenches: \"Thirty to twenty-four. San Diego State scored on all five second-half drives in that last game. The Aztecs can run on this front.\"\n\nLetdown Watch: \"Thirty-seven to twenty. Boise State is home, it's angry, and it's had two weeks to think about that kick.\"\n\nMy number is Boise State by 14 with 56 points. The Broncos get the trophy, and the Aztecs get the cover.\n\nBoise State Broncos 35, San Diego State Aztecs 21. San Diego State Aztecs cover the 17.5. Under 57.5.",
+    "fanatic_score_line": "Projected: Boise State Broncos 35, San Diego State Aztecs 21",
+    "line_used": {
+     "home_line": "Boise State Broncos −17.5",
+     "total": "57.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 4, 2026, 3:44 PM ET",
+     "fetched_at_utc": "2026-12-04T20:44Z"
+    },
+    "injuries": {
+     "away": [
+      {
+       "player": "Bert Emanuel JR",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      }
+     ],
+     "home": [
+      {
+       "player": "Carson Rasmussen",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      }
+     ],
+     "source": "Official availability report (Update posted Thu Dec 3, 7:04 PM PT), via kickoffstatus.com (https://kickoffstatus.com/games/2026-12-04-san-diego-state-at-boise-state/), checked Dec 4, 2026, 3:44 PM ET. Key players only (Out, Doubtful, Questionable).",
+     "fetched_at_utc": "2026-12-04T20:44Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for San Diego State and Boise State (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for San Diego State (espn.com)",
+     "Trench stats: ESPN team stats for Boise State (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "San Diego State Aztecs vs Boise State Broncos is a rematch 13 days in the making, and Thatcher Bluestem has thought about almost nothing else. The Aztecs beat his Broncos 22-20 on the blue turf on Nov. 21, on a 42-yard field goal by Cooper DiLeva as time expired, and now Kai Delgado-Sorensen is back in Boise for the Pac-12 Championship with a grin that Thatcher would describe as unacceptable.\n\n\"I'm not here to gloat,\" Kai says. \"I'm here to watch the same movie twice.\"\n\n\"It's not the same movie,\" Thatcher says. \"It's the sequel. In the sequel, the good guys win.\"\n\nBoise is lit up for the holidays, and Thatcher has made sure everything he owns is blue and glowing. Out at the Idaho Botanical Garden, Winter Garden aGlow has 900,000 lights and a brand-new Lake of Lights this year, and Thatcher has already announced he's taking Kai there after the game, partly to be nice and partly because the lights are blue and he wants Kai to feel surrounded.\n\n\"That's hospitality,\" Thatcher says.\n\n\"That's a hostage situation,\" Kai says.\n\nThatcher's case is simple. Boise State hosts championship games. This is the third straight year the title game has come to Albertsons Stadium, and the Broncos are going for a fourth straight conference title. Dylan Riley has 1,468 rushing yards and 14 touchdowns, and he ran for three in the 49-28 win at Colorado State last week. Maddux Madsen has 21 touchdown throws and only four interceptions. Rasean Jones has 1,076 receiving yards, and he caught seven balls for 136 yards in Fort Collins.\n\n\"We put up 49 last week,\" Thatcher says. \"On the road, in Fort Collins.\"\n\nKai's Aztecs don't look like a champion on paper. They're 6-6. They lost 66-14 at Oregon State in October and 20-14 at Washington State last week. Stone Saunders took over at quarterback in the middle of the season, and he's thrown four touchdowns. But Kai doesn't rate defenses by the scoreboard. He rates them by swell size.\n\n\"Your defense gave up 26.5 a game,\" he says. \"That's ankle-high mush, my friend. Ours? Tano Letuli has 111 tackles. Djibril Rahman has six sacks. That's a ten-foot wall.\"\n\n\"You gave up 30.2 a game,\" Thatcher says.\n\n\"Some walls have doors,\" Kai says.\n\nThe key to the first game, as Kai tells it to anyone who'll listen, was that San Diego State never led until the final kick. The Aztecs scored on all five of their second-half drives, got a fourth-down stop late, and let DiLeva finish it. Javion Kinnard has 813 rushing yards, and the Aztecs ran the clock down like they were trying to make the sun set early.\n\n\"That's the plan again,\" Kai says. \"Take the air out of the ball, keep your offense on the bench, and see what happens.\"\n\n\"What happens,\" Thatcher says, \"is Riley.\"\n\nThe two schools have been at this a long time. Boise State won four of the seven regular-season meetings from 2016 through 2025, but San Diego State won the 2025 game and the one two weeks ago. Thatcher has decided that's a coincidence. Kai has decided it's a trend.\n\nHere's how Friday goes. Boise State comes out angry. Riley breaks a long run on the first drive and the Broncos lead early, and Albertsons gets louder than it was in the first meeting. Kinnard keeps the Aztecs close with a long march before halftime, and for a few minutes Kai is sure the movie is repeating. But Madsen hits Jones on a deep ball in the third quarter, and the Broncos' defense, which spent two weeks watching that last drive, finally gets off the field. Riley finishes it with his second touchdown, and Boise State gets the trophy back on its own turf.\n\nKai will shake Thatcher's hand and say the Broncos surfed it better this time. Thatcher will take him to see the Lake of Lights, and Kai will admit, very quietly, that blue looks pretty good in the dark.\n\nMy call: Boise State Broncos 35, San Diego State Aztecs 21.",
+    "market": {
+     "score_line": "",
+     "spread": "Boise State Broncos −17.5",
+     "total": "57.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 4, 2026, 3:44 PM ET",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "San Diego State Aztecs vs Boise State Broncos: Blue Rematch",
+    "gambler_headline": "San Diego State vs Boise State Pick: Aztecs +17.5, Under 57.5"
+   },
+   "gambler_story": "San Diego State won 22-20 on the blue turf on Nov. 21, on a field goal as time expired, and Friday it goes back to Albertsons Stadium for the Pac-12 Championship. My San Diego State vs Boise State pick is San Diego State Aztecs +17.5 with the Under 57.5, because the Broncos should win the title but 17.5 is a lot to give a team that just beat them.\n\nThatcher Bluestem has his whole house lit up in blue for December. \"You got lucky once, Kai. We host this thing every year.\"\n\nKai Delgado-Sorensen shrugs like a guy who's paddled out in worse. \"Lucky is when you lead. We never led until the last kick, dude. That was patience.\"\n\nThis is a big price on a 6-6 team. The Aztecs have been beaten badly on the road, 66-14 at Oregon State and 41-16 at Toledo, and they score 25.3 a game. Stone Saunders has been the quarterback most of the second half of the year, and his numbers are rough: 4 touchdowns, 6 interceptions, and 7 of 25 at Washington State last week.\n\nBut this matchup isn't a mismatch. Boise State has won four of the seven meetings from 2016 through 2025, and San Diego State won the last one in 2025 by 10 before beating the Broncos again on Nov. 21. Javion Kinnard has 813 rushing yards, Tano Letuli has 111 tackles, and the Aztecs run the ball and play slow.\n\nBoise State is the better team on paper, and I have them winning by two touchdowns. Dylan Riley has 1,468 yards and 14 touchdowns, and he scored three times at Colorado State last week. Maddux Madsen has 21 touchdown passes and four interceptions, and Rasean Jones has 1,076 receiving yards. But the Broncos give up 26.5 a game, which isn't the defense of a team that blows people out every week.\n\nDraftKings opened Boise State Broncos −15.5 with a 57.5 total. As of 3:44 PM ET Friday it's Boise State Broncos −17.5, and the total hasn't moved. Boise State Broncos 35, San Diego State Aztecs 21 is a 14-point win, three and a half short of the number.\n\nThe Under rests on the Aztecs' style. The last two meetings ended 17-7 and 22-20, and Saunders' offense isn't built to trade touchdowns. Boise State will hand it to Riley with a lead, and that keeps the clock moving.\n\nThe room is with me on the side. The Formula (37-21), Next Man Up (38-21) and Letdown Watch (37-20) all have Boise State winning and take San Diego State +17.5. The Formula and Next Man Up go Over 57.5, and Letdown Watch goes Under. In The Trenches has Boise State 30-24 and also takes the Aztecs, with no over/under call. Follow The Money takes Boise State Broncos −17.5 and has no total pick.\n\nIn The Trenches: \"Thirty to twenty-four. San Diego State scored on all five second-half drives in that last game. The Aztecs can run on this front.\"\n\nLetdown Watch: \"Thirty-seven to twenty. Boise State is home, it's angry, and it's had two weeks to think about that kick.\"\n\nMy number is Boise State by 14 with 56 points. The Broncos get the trophy, and the Aztecs get the cover.\n\nBoise State Broncos 35, San Diego State Aztecs 21. San Diego State Aztecs cover the 17.5. Under 57.5."
+  },
+  {
+   "game_id": "401874049",
+   "matchup": "North Dakota State Bison at New Mexico Lobos",
+   "away": {
+    "team": "North Dakota State Bison",
+    "conference": "Mountain West",
+    "record": "10-2",
+    "rank": null
+   },
+   "home": {
+    "team": "New Mexico Lobos",
+    "conference": "Mountain West",
+    "record": "10-2",
+    "rank": null
+   },
+   "kickoff_et": "9:00 PM ET Fri Dec 4",
+   "kickoff_utc": "2026-12-05T02:00Z",
+   "tv": [
+    "Fox"
+   ],
+   "venue": "University Stadium (NM)",
+   "conferences": [
+    "Mountain West"
+   ],
+   "team_ids": [
+    "north-dakota-state",
+    "new-mexico"
+   ],
+   "spread": "New Mexico Lobos −9.5",
+   "total_line": 38.5,
+   "prediction": {
+    "away_score": 18,
+    "home_score": 26,
+    "winner": "New Mexico Lobos",
+    "covers": "North Dakota State Bison +9.5"
+   },
+   "total_pick": "Over",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: New Mexico Lobos 26, North Dakota State Bison 18 (Total 44)",
+     "side": "North Dakota State Bison +9.5",
+     "ou": "Over 38.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: North Dakota State Bison +9.5",
+      "ou_line": "O/U: Over 38.5 · Likes this total",
+      "score_line": "Projected: New Mexico Lobos 27, North Dakota State Bison 19 (Total 46)",
+      "basis_line": "Net ratings North Dakota State Bison −0.6, New Mexico Lobos 6.5 (ESPN Football Power Index, Nov 30, 2026)",
+      "independent": true,
+      "distance_from_spread": 1.5,
+      "distance_from_total": 7.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: North Dakota State Bison +9.5",
+      "ou_line": "O/U: Over 38.5 · Likes this total",
+      "score_line": "Projected: New Mexico Lobos 26, North Dakota State Bison 18 (Total 44)",
+      "basis_line": "With the players available: projected points North Dakota State Bison 17.8, New Mexico Lobos 25.9.",
+      "independent": true,
+      "distance_from_spread": 1.5,
+      "distance_from_total": 5.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: no score this week",
+      "ou_line": "O/U: no score this week",
+      "score_line": "No score this week.",
+      "basis_line": "Rest and travel read: no score this week.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: New Mexico Lobos −9.5 · Likes this side",
+      "ou_line": "O/U: Under 38.5 · Likes this total",
+      "score_line": "No score of its own.",
+      "basis_line": "Consensus spread opened New Mexico Lobos −7 (Dec 1, 5:50 AM ET) and is −9.5 now, a 2.5-point move. The side pick quotes the consensus spread now (New Mexico Lobos −9.5). Consensus total opened 39.5 (Dec 1, 5:50 AM ET) and is 38.5 now, a 1-point move: Under. The total pick quotes the consensus total now (38.5). Lines are the Action Network consensus as of Dec 4, 3:44 PM ET; the open is the first consensus line posted after the Monday night game ended (Nov 30, 11:15 PM ET). The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: the trench reads split, so no side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "No score this week.",
+      "basis_line": "North Dakota State Bison 3.9 ypc vs New Mexico Lobos allowing 2.6; New Mexico Lobos 4.8 ypc vs North Dakota State Bison allowing 3.5 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     }
+    ],
+    "story_text": "New Mexico hosts the Mountain West Championship on Friday night at University Stadium, and the next evening Nob Hill fills up for the Twinkle Light Parade. My North Dakota State vs New Mexico pick is North Dakota State Bison +9.5, and on the total I have Over 38.5.\n\nPaloma Begaye-Ortiz has been up since dawn, which for her means a balloon basket over the Rio Grande. \"Same field, same teams, Inga. We already did this in October.\"\n\nInga Halvorsen pulls a foil-covered dish out of a tote bag. \"You won by five, dear. Five is nothing. I've brought hotdish for the rematch either way.\"\n\nNew Mexico won that October game 21-16, and that's the first thing I keep coming back to. The Lobos have the best defense in this game, allowing 12.9 points a game, and Brett Karhu has nine sacks. Kiefer Sibley has 810 rushing yards, and he ran for 115 and two touchdowns in the 42-19 win over Air Force last week. Luke Moga threw for 248 yards and three touchdowns in that game.\n\nToa Fa'avae threw the most passes for New Mexico from September to mid-November, but Moga has led in attempts the last two weeks. For the Bison, Nathan Hayes has 2,054 yards and 18 touchdowns, but Preston Brown threw the most passes in the 38-31 win at San José State. The Mountain West's Friday morning availability report lists Hayes and DJ Scott as questionable, so I'm still pricing the Bison a little below their season numbers at quarterback.\n\nThe Bison are 10-2 in their first FBS season. They allow 14.7 points a game, Kelton McCaslin has 7.5 sacks, and Jackson Williams has 843 receiving yards. Both of their losses came by six or fewer, to UNLV and here.\n\nDraftKings opened New Mexico Lobos −7.5 with a 43.5 total. As of 3:44 PM ET Friday it's New Mexico Lobos −9.5 and 38.5, so the side has grown two points and the total has dropped five. New Mexico Lobos 26, North Dakota State Bison 18 is an eight-point win, a point and a half short, so my side is now the Bison.\n\nThe Over is the call I like better. A total of 38.5 is asking two good offenses to stay quiet. New Mexico has scored 31 or more six times, and North Dakota State has done it eight times. My total is 44, five and a half above the posted one.\n\nThe room is with me on both. The Formula has New Mexico 27-19 and Next Man Up has 26-18, and both take North Dakota State +9.5 with the Over 38.5. Letdown Watch doesn't have a score this week, and In The Trenches has no pick. Follow The Money takes New Mexico Lobos −9.5 and the Under 38.5.\n\nThe Formula: \"Twenty-seven to nineteen. New Mexico is the better defense, and it's home.\"\n\nNext Man Up: \"Twenty-six to eighteen. I'm watching who plays quarterback for the Bison. If it's Hayes, it gets tighter.\"\n\nMy number is New Mexico by eight with 44 points. Albuquerque gets its first Mountain West title game win, the Bison keep it inside the number, and the parade gets an extra float of happy people on Saturday.\n\nNew Mexico Lobos 26, North Dakota State Bison 18. North Dakota State Bison cover the 9.5. Over 38.5.",
+    "fanatic_score_line": "Projected: New Mexico Lobos 26, North Dakota State Bison 18",
+    "line_used": {
+     "home_line": "New Mexico Lobos −9.5",
+     "total": "38.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 4, 2026, 3:44 PM ET",
+     "fetched_at_utc": "2026-12-04T20:44Z"
+    },
+    "injuries": {
+     "away": [
+      {
+       "player": "Braylon Toliver",
+       "position": "RB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Drake Schlosser",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Kye Schlichting",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Cash Danner",
+       "position": "TE",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Earl Brown",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Tucker Thieneman",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Alijah Wayne",
+       "position": "DT",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Truman Griffith",
+       "position": "DE",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      }
+     ],
+     "home": [
+      {
+       "player": "Jack Layne",
+       "position": "QB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "James Laubstein",
+       "position": "QB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Abraham Williams",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Massiah Mingo",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Shawn Miller",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Troy Omiere",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Elvin Harris",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Kaden Robnett",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      }
+     ],
+     "source": "Official availability report (Initial posted Fri Dec 4, 9:20 AM PT), via kickoffstatus.com (https://kickoffstatus.com/games/2026-12-04-north-dakota-state-at-new-mexico/), checked Dec 4, 2026, 3:44 PM ET. Key players only (Out, Doubtful, Questionable).",
+     "fetched_at_utc": "2026-12-04T20:44Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for North Dakota State and New Mexico (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for North Dakota State (espn.com)",
+     "Trench stats: ESPN team stats for New Mexico (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "North Dakota State Bison vs New Mexico Lobos is the Mountain West Championship, and it's also the biggest weekend Albuquerque has had in a while. Paloma Begaye-Ortiz has the Lobos playing for a title at University Stadium on Friday night and the Twinkle Light Parade rolling down Route 66 through Nob Hill on Saturday, and Inga Halvorsen came all the way from Fargo to make sure only one of those things goes well.\n\n\"Red or green?\" Paloma asks, as a greeting.\n\n\"Hotdish,\" Inga says, as an answer, and hands her a dish wrapped in two towels.\n\nThis is a rematch, and both of them remember the first one. New Mexico beat North Dakota State 21-16 here on Oct. 24, one of only two losses the Bison have all season. Inga calls it \"a learning experience.\" Paloma calls it \"Tuesday,\" even though it was a Saturday, because she likes how it sounds.\n\n\"It's our first year in the FBS,\" Inga says. \"Ten wins. A title game. Back home they're calling it a transition year, and the transition is going just fine, thank you.\"\n\nShe isn't wrong. The Bison are 10-2. Their defense gives up 14.7 points a game, and Kelton McCaslin has 7.5 sacks. Donovan Woolen leads the team with 81 tackles. Jackson Williams has 57 catches for 843 yards, and he had seven catches for 117 yards and a touchdown in the 38-31 win at San José State last week. DJ Scott ran for two touchdowns in that one.\n\n\"Plus we won a three-way tiebreaker on a computer,\" Inga says. \"Very Fargo of us. Efficient. Nobody had to raise their voice.\"\n\nPaloma's Lobos did it the old-fashioned way, finishing alone in first at 7-1. New Mexico's defense is the stingiest in this game, allowing 12.9 points a game. Brett Karhu has nine sacks. Mercury Swaim leads the Lobos with 80 tackles and, according to Paloma, the best name in college football.\n\n\"That's not a debate,\" she says.\n\n\"I'd put Ingeborg up against it,\" Inga says.\n\nOn offense, Kiefer Sibley is the engine. He has 810 rushing yards, and he ran for 115 and two touchdowns in the 42-19 win over Air Force last Friday. Luke Moga threw for 248 yards and three touchdowns in that game, and Bailen George caught six balls for 100 yards and two scores.\n\n\"That offense floated like a balloon at dawn,\" Paloma says. \"Up and up.\"\n\n\"Balloons come down,\" Inga says. \"That's the whole thing about balloons.\"\n\nBoth of these teams have mixed and matched at quarterback, and both insiders know it. New Mexico used Toa Fa'avae most of the fall before Moga took over the last two games. North Dakota State's Nathan Hayes has thrown for 2,054 yards and 18 touchdowns, but Preston Brown threw the most in the win at San José State. The Mountain West's first availability report on Friday lists Hayes as questionable, and Scott too. Neither insider is saying who starts, because neither of them knows, and they're both too honest to guess.\n\nThe town is ready either way. On Saturday, the Twinkle Light Parade brings 145 groups, more than 4,000 people and over 300 vehicles down a mile of Route 66, including one tractor and one cement mixer, and Paloma has promised Inga a spot on the curb.\n\n\"A cement mixer,\" Inga says. \"In a parade.\"\n\n\"With lights on it,\" Paloma says. \"You'll love it.\"\n\nHere's how Friday goes. North Dakota State plays the way it always does, with Scott running between the tackles and the Bison defense smothering the first two Lobo drives. It's tight and low-scoring early, and Inga is calm, because this is exactly the game she wanted. But Sibley breaks a long run before halftime to give New Mexico the lead, and in the third quarter Moga finds George for a touchdown that gets University Stadium rocking. Williams makes a big catch to set up a Bison score late, but Karhu gets a fourth-quarter sack, and the Lobos run out the clock.\n\nInga will shake Paloma's hand and tell her the Lobos earned it, nice as can be. Then she'll ask where to stand for the cement mixer on Saturday, because if she's going to be at a parade in Albuquerque, she's going to see it.\n\nMy call: New Mexico Lobos 26, North Dakota State Bison 18.",
+    "market": {
+     "score_line": "",
+     "spread": "New Mexico Lobos −9.5",
+     "total": "38.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 4, 2026, 3:44 PM ET",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "North Dakota State Bison vs New Mexico Lobos: Albuquerque Rematch",
+    "gambler_headline": "North Dakota State vs New Mexico Pick: Bison +9.5, Over 38.5"
+   },
+   "gambler_story": "New Mexico hosts the Mountain West Championship on Friday night at University Stadium, and the next evening Nob Hill fills up for the Twinkle Light Parade. My North Dakota State vs New Mexico pick is North Dakota State Bison +9.5, and on the total I have Over 38.5.\n\nPaloma Begaye-Ortiz has been up since dawn, which for her means a balloon basket over the Rio Grande. \"Same field, same teams, Inga. We already did this in October.\"\n\nInga Halvorsen pulls a foil-covered dish out of a tote bag. \"You won by five, dear. Five is nothing. I've brought hotdish for the rematch either way.\"\n\nNew Mexico won that October game 21-16, and that's the first thing I keep coming back to. The Lobos have the best defense in this game, allowing 12.9 points a game, and Brett Karhu has nine sacks. Kiefer Sibley has 810 rushing yards, and he ran for 115 and two touchdowns in the 42-19 win over Air Force last week. Luke Moga threw for 248 yards and three touchdowns in that game.\n\nToa Fa'avae threw the most passes for New Mexico from September to mid-November, but Moga has led in attempts the last two weeks. For the Bison, Nathan Hayes has 2,054 yards and 18 touchdowns, but Preston Brown threw the most passes in the 38-31 win at San José State. The Mountain West's Friday morning availability report lists Hayes and DJ Scott as questionable, so I'm still pricing the Bison a little below their season numbers at quarterback.\n\nThe Bison are 10-2 in their first FBS season. They allow 14.7 points a game, Kelton McCaslin has 7.5 sacks, and Jackson Williams has 843 receiving yards. Both of their losses came by six or fewer, to UNLV and here.\n\nDraftKings opened New Mexico Lobos −7.5 with a 43.5 total. As of 3:44 PM ET Friday it's New Mexico Lobos −9.5 and 38.5, so the side has grown two points and the total has dropped five. New Mexico Lobos 26, North Dakota State Bison 18 is an eight-point win, a point and a half short, so my side is now the Bison.\n\nThe Over is the call I like better. A total of 38.5 is asking two good offenses to stay quiet. New Mexico has scored 31 or more six times, and North Dakota State has done it eight times. My total is 44, five and a half above the posted one.\n\nThe room is with me on both. The Formula has New Mexico 27-19 and Next Man Up has 26-18, and both take North Dakota State +9.5 with the Over 38.5. Letdown Watch doesn't have a score this week, and In The Trenches has no pick. Follow The Money takes New Mexico Lobos −9.5 and the Under 38.5.\n\nThe Formula: \"Twenty-seven to nineteen. New Mexico is the better defense, and it's home.\"\n\nNext Man Up: \"Twenty-six to eighteen. I'm watching who plays quarterback for the Bison. If it's Hayes, it gets tighter.\"\n\nMy number is New Mexico by eight with 44 points. Albuquerque gets its first Mountain West title game win, the Bison keep it inside the number, and the parade gets an extra float of happy people on Saturday.\n\nNew Mexico Lobos 26, North Dakota State Bison 18. North Dakota State Bison cover the 9.5. Over 38.5."
+  },
+  {
+   "game_id": "401858318",
+   "matchup": "Wake Forest Demon Deacons at Miami Hurricanes",
+   "away": {
+    "team": "Wake Forest Demon Deacons",
+    "conference": "ACC",
+    "record": "11-1",
+    "rank": 8
+   },
+   "home": {
+    "team": "Miami Hurricanes",
+    "conference": "ACC",
+    "record": "11-1",
+    "rank": 7
+   },
+   "kickoff_et": "12:00 PM ET Sat Dec 5",
+   "kickoff_utc": "2026-12-05T17:00Z",
+   "tv": [
+    "ABC"
+   ],
+   "venue": "Bank of America Stadium",
+   "conferences": [
+    "ACC"
+   ],
+   "team_ids": [
+    "wake-forest",
+    "miami"
+   ],
+   "spread": "Miami Hurricanes −3",
+   "total_line": 58.5,
+   "prediction": {
+    "away_score": 31,
+    "home_score": 30,
+    "winner": "Wake Forest Demon Deacons",
+    "covers": "Wake Forest Demon Deacons +3"
+   },
+   "total_pick": "Over",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Wake Forest Demon Deacons 31, Miami Hurricanes 30 (Total 61)",
+     "side": "Wake Forest Demon Deacons +3",
+     "ou": "Over 58.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: Wake Forest Demon Deacons +3",
+      "ou_line": "O/U: Under 58.5",
+      "score_line": "Projected: Miami Hurricanes 30, Wake Forest Demon Deacons 28 (Total 58)",
+      "basis_line": "Net ratings Wake Forest Demon Deacons 21.0, Miami Hurricanes 24.4 (ESPN Football Power Index, Nov 30, 2026)",
+      "independent": true,
+      "distance_from_spread": 1.0,
+      "distance_from_total": 0.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: Wake Forest Demon Deacons +3 · Likes this side",
+      "ou_line": "O/U: Over 58.5 · Likes this total",
+      "score_line": "Projected: Wake Forest Demon Deacons 34, Miami Hurricanes 33 (Total 67)",
+      "basis_line": "With the players available: projected points Wake Forest Demon Deacons 32.5, Miami Hurricanes 33.3 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 4.0,
+      "distance_from_total": 8.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: Wake Forest Demon Deacons +3 · Likes this side",
+      "ou_line": "O/U: Under 58.5",
+      "score_line": "Projected: Wake Forest Demon Deacons 29, Miami Hurricanes 28 (Total 57)",
+      "basis_line": "Rest and travel read: projected points Wake Forest Demon Deacons 28.9, Miami Hurricanes 27.6 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 4.0,
+      "distance_from_total": 1.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: no pick",
+      "ou_line": "O/U: Under 57.5 · Likes this total",
+      "score_line": "No score of its own.",
+      "basis_line": "Consensus spread opened Miami Hurricanes −3.5 (Dec 1, 12:10 PM ET) and is −3 now. Follow The Money has no side pick. Consensus total opened 58.5 (Dec 1, 9:59 AM ET) and is 57.5 now, a 1-point move: Under. The total pick quotes the consensus total now (57.5), not the game total listed on this page (58.5). Lines are the Action Network consensus as of Dec 5, 7:34 AM ET; the open is the first consensus line posted after the Monday night game ended (Nov 30, 11:15 PM ET). The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: the trench reads split, so no side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "No score this week.",
+      "basis_line": "Wake Forest Demon Deacons 5.0 ypc vs Miami Hurricanes allowing 2.7; Miami Hurricanes 5.0 ypc vs Wake Forest Demon Deacons allowing 3.1 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     }
+    ],
+    "story_text": "The ACC is crowning its champion in Charlotte at noon Saturday, the last annual title game before the playoff grows, and Scotty McCreery plays Fan Fest at Romare Bearden Park the night before. Wake Forest vs Miami gets two calls from me: Wake Forest Demon Deacons +3 and Over 58.5.\n\nJavi \"The Breeze\" Castillo walks into Uptown in linen, in December, with sunglasses on. \"We beat you in September, Eloise. In your house. Thirty-three, twenty.\"\n\nEloise Brightman-Rowe has prepared a rebuttal. \"And we haven't lost since. Nine straight. I'd like that entered into the record.\"\n\nThat's the case for the Demon Deacons, and it's a strong one. Since the 33-20 loss to Miami on Sept. 18, Wake Forest has won every game, most of them by a mile: 57-3 over Stanford, 51-7 over Virginia, 49-7 at SMU, 50-29 at Georgia Tech and 31-7 over Duke last week. Gio Lopez has 2,917 yards, 23 touchdowns and one interception all season. Carlos Hernandez has 80 catches for 1,270 yards. The Deacons score 43.3 a game and allow 15.5.\n\nMiami is every bit as good. Darian Mensah has 3,748 yards, 34 touchdowns and four interceptions, and he threw for 431 and five scores against Boston College last week. Malachi Toney has 13 touchdown catches, Mark Fletcher Jr. has 13 rushing touchdowns, and Marquise Lightfoot has 9.5 sacks. The Hurricanes' only loss was 31-24 at Notre Dame.\n\nSo who's better on a neutral field in Charlotte? I have it as close to a coin flip as these things get, with Wake winning by one. The first meeting was in September, Lopez threw 46 times that night, and the Deacons have been a different, more balanced team since.\n\nDraftKings opened Miami Hurricanes −3 with a 56.5 total. As of 7:34 AM ET Saturday it's Miami Hurricanes −3 and 58.5. Wake Forest Demon Deacons 31, Miami Hurricanes 30 has the Deacons winning outright, so the 3 is a cushion I'm not counting on. The ACC report has Wake's Ty Clark III and Miami's Joshua Moore and CharMar Brown out.\n\nThe Over is the easier call. Miami scores 42.8 a game and Wake Forest scores 43.3, and my total of 61 sits two and a half above the posted one. The soft spots are on defense in the close games: the Deacons gave up 27 at Louisville and 29 at Georgia Tech, and Miami gave up 35 to Florida State and 35 at North Carolina.\n\nThe room is together on the side and split on the total. The Formula has Miami 30-28 and takes Wake Forest +3 with the Under 58.5. Next Man Up has Wake Forest 34-33 and takes Wake Forest +3 with the Over 58.5. Letdown Watch has 29-28 and takes Wake Forest +3 with the Under 58.5. In The Trenches has no pick. Follow The Money has no side pick and takes the Under 57.5.\n\nNext Man Up: \"Thirty-four to thirty-three. Two offenses like this in one building? That total is too low.\"\n\nLetdown Watch: \"Twenty-nine to twenty-eight. Wake has been the steadier team for two months.\"\n\nMy number is Wake by one with 61 points. The final annual ACC title game goes down to the last possession, and Eloise rolls the Quad on Saturday night.\n\nWake Forest Demon Deacons 31, Miami Hurricanes 30. Wake Forest Demon Deacons cover the 3. Over 58.5.",
+    "fanatic_score_line": "Projected: Wake Forest Demon Deacons 31, Miami Hurricanes 30",
+    "line_used": {
+     "home_line": "Miami Hurricanes −3",
+     "total": "58.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 5, 2026, 7:34 AM ET",
+     "fetched_at_utc": "2026-12-05T12:34Z"
+    },
+    "injuries": {
+     "away": [
+      {
+       "player": "Ty Clark III",
+       "position": "RB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Landon Morris",
+       "position": "TE",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Dalton DeBoer",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Dylan Durbin",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Sydir Mitchell",
+       "position": "DL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Devin Cook",
+       "position": "DB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Rushaun Tongue",
+       "position": "DB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      }
+     ],
+     "home": [
+      {
+       "player": "CharMar Brown",
+       "position": "RB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Joshua Moore",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Luka Gilbert",
+       "position": "TE",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Romanas \"OJ\" Frederique Jr.",
+       "position": "DB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Jackson Cantwell",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Questionable"
+      }
+     ],
+     "source": "Official availability report (Update posted Fri Dec 4, 5:00 PM PT), via kickoffstatus.com (https://kickoffstatus.com/games/2026-12-05-wake-forest-at-miami/), checked Dec 5, 2026, 7:34 AM ET. Key players only (Out, Doubtful, Questionable).",
+     "fetched_at_utc": "2026-12-05T12:34Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for Wake Forest and Miami (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for Wake Forest (espn.com)",
+     "Trench stats: ESPN team stats for Miami (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "Wake Forest Demon Deacons vs Miami Hurricanes is the last annual ACC Championship, and Charlotte is treating it like a going-away party. Fan Fest fills Romare Bearden Park on Friday night with all 17 ACC mascots and a Scotty McCreery concert, and somewhere in the crowd Eloise Brightman-Rowe is preparing opening arguments while Javi \"The Breeze\" Castillo practices rhymes in linen, in December, in North Carolina.\n\n\"Mensah lets it fly, the Deacs say goodbye,\" Javi says.\n\n\"That doesn't rhyme with anything that happened after September,\" Eloise says. \"I'll allow it as an opening statement. I object to the content.\"\n\nThe content is this: Miami beat Wake Forest 33-20 in Winston-Salem on Sept. 18, and that's why the Hurricanes get the North sideline on Saturday. Javi brings it up about every four minutes. Eloise has a counterpoint ready every time.\n\n\"Nine straight wins since that night,\" she says. \"Longest run in program history. Six Power Four road wins, more than anybody in the country. The prosecution rests.\"\n\nThe prosecution's facts hold up. Wake beat Stanford 57-3, Virginia 51-7 and SMU 49-7, then went to Georgia Tech and scored 50. Gio Lopez has thrown for 2,917 yards with 23 touchdowns and one interception, which Eloise says is the most important number in this whole game. Carlos Hernandez has 80 catches for 1,270 yards, and Ty Clark III has 11 rushing touchdowns, though the ACC's availability report lists him out for this one. The defense allows 15.5 points a game.\n\n\"You're a debate team with shoulder pads,\" Javi says, fondly.\n\n\"And you're a fashion show with a quarterback,\" Eloise says. \"A very good quarterback. I'll concede that.\"\n\nShe has to. Darian Mensah has 3,748 yards, 34 touchdowns and four interceptions, and he threw for 431 yards and five touchdowns against Boston College last week. Malachi Toney has 13 touchdown catches. Mark Fletcher Jr. has 13 rushing touchdowns. Marquise Lightfoot has 9.5 sacks, and Mohamed Toure leads the Canes with 80 tackles.\n\n\"Toney goes deep, the Deacs can't sleep,\" Javi says.\n\n\"That one's better,\" Eloise admits.\n\nThese two might be the best offenses in the country. Miami was first in the nation in scoring and Wake was second when they clinched their spots, and they both score more than 42 a game. The Hurricanes' only loss was at Notre Dame. This is Miami's first trip to the ACC title game since 2017, and Wake's first since 2021. Wake has won the league twice, in 1970 and 2006, and Eloise has the years memorized like a closing argument.\n\n\"It's the last one of these,\" she says. \"The very last annual ACC Championship. I'd like our name on it.\"\n\n\"Everybody would like their name on it,\" Javi says. \"That's why we play it.\"\n\nCharlotte has hosted this game since 2010, and both of them have been here before, Javi in sunglasses and Eloise in a scarf she's had since 2021. This time Javi has promised that if Miami wins, he'll wear the sunglasses indoors for a week. Eloise has promised that if Wake wins, she'll personally roll the Quad back home, with a lot of help.\n\nHere's how Saturday goes. Miami gets the ball first, and Mensah hits Toney on a deep ball for a quick touchdown, and Javi is shouting before most people have found their seats. Lopez answers with a long drive and a throw to Hernandez. The first half is a track meet, and it's tied at the break. Fletcher scores twice in the second half, and Wake answers both times. Then late in the fourth, with Miami up by six, Lopez takes the Deacons the length of the field, finds Hernandez in the end zone, and the extra point puts Wake ahead by one. Miami gets one more shot, and Wake's defense holds near midfield.\n\nJavi will take his sunglasses off, which is how you know he means it, and shake Eloise's hand. Eloise will tell him the debate was close and the judges got it right, and then she'll ask him to come help with the toilet paper.\n\nMy call: Wake Forest Demon Deacons 31, Miami Hurricanes 30.",
+    "market": {
+     "score_line": "",
+     "spread": "Miami Hurricanes −3",
+     "total": "58.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 5, 2026, 7:34 AM ET",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "Wake Forest Demon Deacons vs Miami Hurricanes: Charlotte Finale",
+    "gambler_headline": "Wake Forest vs Miami Pick: Demon Deacons +3, Over 58.5"
+   },
+   "gambler_story": "The ACC is crowning its champion in Charlotte at noon Saturday, the last annual title game before the playoff grows, and Scotty McCreery plays Fan Fest at Romare Bearden Park the night before. Wake Forest vs Miami gets two calls from me: Wake Forest Demon Deacons +3 and Over 58.5.\n\nJavi \"The Breeze\" Castillo walks into Uptown in linen, in December, with sunglasses on. \"We beat you in September, Eloise. In your house. Thirty-three, twenty.\"\n\nEloise Brightman-Rowe has prepared a rebuttal. \"And we haven't lost since. Nine straight. I'd like that entered into the record.\"\n\nThat's the case for the Demon Deacons, and it's a strong one. Since the 33-20 loss to Miami on Sept. 18, Wake Forest has won every game, most of them by a mile: 57-3 over Stanford, 51-7 over Virginia, 49-7 at SMU, 50-29 at Georgia Tech and 31-7 over Duke last week. Gio Lopez has 2,917 yards, 23 touchdowns and one interception all season. Carlos Hernandez has 80 catches for 1,270 yards. The Deacons score 43.3 a game and allow 15.5.\n\nMiami is every bit as good. Darian Mensah has 3,748 yards, 34 touchdowns and four interceptions, and he threw for 431 and five scores against Boston College last week. Malachi Toney has 13 touchdown catches, Mark Fletcher Jr. has 13 rushing touchdowns, and Marquise Lightfoot has 9.5 sacks. The Hurricanes' only loss was 31-24 at Notre Dame.\n\nSo who's better on a neutral field in Charlotte? I have it as close to a coin flip as these things get, with Wake winning by one. The first meeting was in September, Lopez threw 46 times that night, and the Deacons have been a different, more balanced team since.\n\nDraftKings opened Miami Hurricanes −3 with a 56.5 total. As of 7:34 AM ET Saturday it's Miami Hurricanes −3 and 58.5. Wake Forest Demon Deacons 31, Miami Hurricanes 30 has the Deacons winning outright, so the 3 is a cushion I'm not counting on. The ACC report has Wake's Ty Clark III and Miami's Joshua Moore and CharMar Brown out.\n\nThe Over is the easier call. Miami scores 42.8 a game and Wake Forest scores 43.3, and my total of 61 sits two and a half above the posted one. The soft spots are on defense in the close games: the Deacons gave up 27 at Louisville and 29 at Georgia Tech, and Miami gave up 35 to Florida State and 35 at North Carolina.\n\nThe room is together on the side and split on the total. The Formula has Miami 30-28 and takes Wake Forest +3 with the Under 58.5. Next Man Up has Wake Forest 34-33 and takes Wake Forest +3 with the Over 58.5. Letdown Watch has 29-28 and takes Wake Forest +3 with the Under 58.5. In The Trenches has no pick. Follow The Money has no side pick and takes the Under 57.5.\n\nNext Man Up: \"Thirty-four to thirty-three. Two offenses like this in one building? That total is too low.\"\n\nLetdown Watch: \"Twenty-nine to twenty-eight. Wake has been the steadier team for two months.\"\n\nMy number is Wake by one with 61 points. The final annual ACC title game goes down to the last possession, and Eloise rolls the Quad on Saturday night.\n\nWake Forest Demon Deacons 31, Miami Hurricanes 30. Wake Forest Demon Deacons cover the 3. Over 58.5."
+  },
+  {
+   "game_id": "401869536",
+   "matchup": "Toledo Rockets at Buffalo Bulls",
+   "away": {
+    "team": "Toledo Rockets",
+    "conference": "MAC",
+    "record": "10-2",
+    "rank": null
+   },
+   "home": {
+    "team": "Buffalo Bulls",
+    "conference": "MAC",
+    "record": "9-3",
+    "rank": null
+   },
+   "kickoff_et": "12:00 PM ET Sat Dec 5",
+   "kickoff_utc": "2026-12-05T17:00Z",
+   "tv": [
+    "ESPN"
+   ],
+   "venue": "Ford Field",
+   "conferences": [
+    "MAC"
+   ],
+   "team_ids": [
+    "toledo",
+    "buffalo"
+   ],
+   "spread": "Toledo Rockets −7.5",
+   "total_line": 49.5,
+   "prediction": {
+    "away_score": 29,
+    "home_score": 21,
+    "winner": "Toledo Rockets",
+    "covers": "Toledo Rockets −7.5"
+   },
+   "total_pick": "Over",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Toledo Rockets 29, Buffalo Bulls 21 (Total 50)",
+     "side": "Toledo Rockets −7.5",
+     "ou": "Over 49.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: Buffalo Bulls +7.5",
+      "ou_line": "O/U: Over 49.5",
+      "score_line": "Projected: Toledo Rockets 29, Buffalo Bulls 22 (Total 51)",
+      "basis_line": "Net ratings Toledo Rockets −3.1, Buffalo Bulls −10.5 (ESPN Football Power Index, Nov 30, 2026)",
+      "independent": true,
+      "distance_from_spread": 0.5,
+      "distance_from_total": 1.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: Toledo Rockets −7.5 · Likes this side",
+      "ou_line": "O/U: Over 49.5 · Likes this total",
+      "score_line": "Projected: Toledo Rockets 31, Buffalo Bulls 21 (Total 52)",
+      "basis_line": "With the players available: projected points Toledo Rockets 31.0, Buffalo Bulls 21.2 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 2.5,
+      "distance_from_total": 2.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: Buffalo Bulls +7.5",
+      "ou_line": "O/U: Under 49.5",
+      "score_line": "Projected: Toledo Rockets 27, Buffalo Bulls 21 (Total 48)",
+      "basis_line": "Rest and travel read: projected points Toledo Rockets 27.5, Buffalo Bulls 20.8 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 1.5,
+      "distance_from_total": 1.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: no pick",
+      "ou_line": "O/U: no pick",
+      "score_line": "No score of its own.",
+      "basis_line": "Consensus spread opened Buffalo Bulls +7.5 (Dec 1, 12:35 AM ET) and is +7.5 now. Follow The Money has no side pick. Consensus total opened 49.5 (Dec 1, 9:11 AM ET) and is 49.5 now. Follow The Money has no total pick. Lines are the Action Network consensus as of Dec 5, 7:34 AM ET; the open is the first consensus line posted after the Monday night game ended (Nov 30, 11:15 PM ET). The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: the trench reads split, so no side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "No score this week.",
+      "basis_line": "Toledo Rockets 4.8 ypc vs Buffalo Bulls allowing 4.3; Buffalo Bulls 4.4 ypc vs Toledo Rockets allowing 3.1 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     }
+    ],
+    "story_text": "Toledo's alumni bus leaves Dorr Street at 8 a.m. Saturday for Detroit, and by noon the Rockets and Buffalo are playing for the MAC Championship at Ford Field in a rematch of the only league game Toledo lost. For Toledo vs Buffalo, I'm on Toledo Rockets −7.5 and the Over 49.5.\n\nKendra Woolcott opens with the forecast, like always. \"Indoors, Rocco. No wind, no snow, no nothing. Worst weather report of my life.\"\n\nRocco Szczepanski is already revving something that isn't there. \"You beat us in October. Enjoy it. That was a different engine.\"\n\nHe has a point. Buffalo won 23-8 at the Glass Bowl on Oct. 10, and Toledo hasn't lost since. The Rockets won their last six, including a 34-31 comeback at Ohio on a field goal as time expired. John Alan Richter has 2,903 yards, 22 touchdowns and three interceptions, CJ Miller has 971 rushing yards, and Adjatay Dabbs has nine touchdown catches. Andrew Zock has 13.5 sacks.\n\nBuffalo is a tough team to beat and a tough team to beat by a lot. The Bulls have won seven straight, and Messiah Burch has 1,440 rushing yards and 10 touchdowns. But look at how they've won: 21-17 over UAlbany, 31-28 over Robert Morris, two overtime games, and 17-9 at Akron last week. Jason Wright has completed 133 of 276 throws. The Bulls score 25.0 a game, and Toledo allows 20.9.\n\nThat's the heart of my side. Buffalo runs it, Toledo has the better quarterback, and in a game where the Bulls have to throw to catch up, the Rockets' pass rush takes over. The shared games split. Toledo beat Western Michigan 45-38, and Buffalo lost to the Broncos 20-17, but Buffalo's 28-7 win at Ball State was more lopsided than Toledo's 39-24 win there.\n\nDraftKings opened Toledo Rockets −6 with a 49.5 total. As of 7:34 AM ET Saturday it's Toledo Rockets −7.5 and 49.5. The total hasn't moved. Toledo Rockets 29, Buffalo Bulls 21 is an eight-point win, half a point clear.\n\nThe Over is the close call. My total is 50, half a point over. Toledo has scored 34 or more seven times, and Ford Field takes the weather out of it, which Kendra is taking personally. The October game was low-scoring, but Toledo's offense was still finding itself then.\n\nThe room splits on the side and the total. The Formula has Toledo 29-22 and takes Buffalo +7.5 with the Over 49.5. Next Man Up has 31-21 and takes Toledo −7.5 with the Over 49.5. Letdown Watch has 27-21 and takes Buffalo +7.5 with the Under 49.5. In The Trenches has no pick in this game. Follow The Money has no pick.\n\nNext Man Up: \"Thirty-one to twenty-one. Zock is the best player on the field, and Buffalo's quarterback has to throw at some point.\"\n\nLetdown Watch: \"Twenty-seven to twenty-one. Buffalo already beat this team once. Seven straight wins don't happen by accident.\"\n\nMy number is Toledo by eight with 50 points. The bus ride home to Toledo is a happy one, and the Bulls make the Rockets earn every yard.\n\nToledo Rockets 29, Buffalo Bulls 21. Toledo Rockets cover the 7.5. Over 49.5.",
+    "fanatic_score_line": "Projected: Toledo Rockets 29, Buffalo Bulls 21",
+    "line_used": {
+     "home_line": "Buffalo Bulls +7.5",
+     "total": "49.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 5, 2026, 7:34 AM ET",
+     "fetched_at_utc": "2026-12-05T12:34Z"
+    },
+    "injuries": {
+     "away": [],
+     "home": [],
+     "source": "Not posted yet: the official conference availability report for this game, checked via kickoffstatus.com (https://kickoffstatus.com/games/2026-12-05-toledo-at-buffalo/) on Dec 5, 2026, 7:34 AM ET",
+     "fetched_at_utc": "2026-12-05T12:34Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for Toledo and Buffalo (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for Toledo (espn.com)",
+     "Trench stats: ESPN team stats for Buffalo (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "Toledo Rockets vs Buffalo Bulls is the MAC Championship at Ford Field on Saturday, and Rocco Szczepanski will be on the alumni bus out of Toledo at 8 a.m., headed up to Detroit with a busload of people who've been waiting for this since October. Kendra Woolcott is driving in from Western New York with a cooler of wing sauce and a forecast she can't use, because for the first time all season her team is playing under a roof.\n\n\"No snow,\" Kendra says. \"No wind. No lake effect. I don't know who I am in here.\"\n\n\"You're a Buffalo fan in Michigan,\" Rocco says. \"Nobody knows who they are in Michigan.\"\n\nThis is the first time these two have ever met in the MAC Championship, and it's a rematch. Buffalo won 23-8 at the Glass Bowl on Oct. 10, and it was Toledo's only league loss all season. Kendra has the score on a sticker on her cooler. Rocco has asked her to peel it off. She has declined.\n\n\"That was a lawnmower engine day,\" Rocco says. \"Sputter, sputter, punt. We've rebuilt the whole thing since.\"\n\nHe isn't exaggerating much. Toledo came into the season under first-year coach Mike Jacobs without a single returning starter from last year, and now the Rockets are 10-2 and riding a six-game winning run. The last one was a beauty. At Ohio last week, CJ Miller ran for two fourth-quarter touchdowns, and the Rockets drove 65 yards in the final 44 seconds to win it on a field goal as time expired.\n\n\"That's a V8 drive,\" Rocco says. \"That's horsepower.\"\n\nJohn Alan Richter has thrown for 2,903 yards with 22 touchdowns and three interceptions. Adjatay Dabbs has nine touchdown catches. Julian Fox leads the team with 96 tackles. And then there's Andrew Zock, who has 13.5 sacks and leads the country in quarterback pressures, which Rocco says should be its own trophy.\n\n\"Zock's going to spend Saturday in your backfield,\" Rocco says. \"Bring him some of that wing sauce. He'll be hungry.\"\n\nKendra isn't worried, or at least she says she isn't. Buffalo has won seven straight, and it's done it the Buffalo way, with Messiah Burch running the ball over and over. Burch has 1,440 yards and 10 touchdowns, and he's gone over 100 yards in eight of his last nine games. He ran for 130 in the 17-9 win at Akron last week. Chance Morrow has 10 touchdown catches, and SaVeon Brown has 99 tackles.\n\n\"We don't win pretty,\" Kendra says. \"We win in January weather in October. We'll figure out how to do it in a dome.\"\n\nBuffalo is chasing its first MAC title since 2008, and Pete Lembo has the Bulls back in Detroit for the first time since 2020. Toledo, meanwhile, is making a record ninth trip to this game and going for its 13th league title. Rocco has the year of the last one, 2022, written on a piece of masking tape on his dashboard.\n\n\"Your dashboard is a disaster,\" Kendra says.\n\n\"My dashboard is a trophy case with a steering wheel,\" Rocco says.\n\nThe Bulls also own the recent history. Buffalo won five of the six meetings going back to 2018, including October's. Rocco points out that the Rockets were a different team then. Kendra points out that the scoreboard doesn't know that.\n\nHere's how Saturday goes. Buffalo comes out running, and Burch has 60 yards in the first quarter, and Kendra is sure the October game is repeating. Toledo stays patient. Richter hits Dabbs on a long touchdown, then Zock gets home on third down to force a punt, and the Rockets lead at halftime. Buffalo answers with a long drive in the third quarter and gets within a field goal. But in the fourth, Miller breaks a long run, Toledo scores, and Zock adds another sack that ends Buffalo's last real chance.\n\nKendra will shake Rocco's hand and tell him the Rockets earned it, and then she'll tell him she's celebrating anyway, in shorts, on the drive home, because that's what you do when you came all this way. Rocco will pop an imaginary hood, check the imaginary engine and declare it in perfect running order.\n\nMy call: Toledo Rockets 29, Buffalo Bulls 21.",
+    "market": {
+     "score_line": "",
+     "spread": "Toledo Rockets −7.5",
+     "total": "49.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 5, 2026, 7:34 AM ET",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "Toledo Rockets vs Buffalo Bulls: Detroit Bound for the MAC",
+    "gambler_headline": "Toledo vs Buffalo Pick: Rockets −7.5 and the Over 49.5"
+   },
+   "gambler_story": "Toledo's alumni bus leaves Dorr Street at 8 a.m. Saturday for Detroit, and by noon the Rockets and Buffalo are playing for the MAC Championship at Ford Field in a rematch of the only league game Toledo lost. For Toledo vs Buffalo, I'm on Toledo Rockets −7.5 and the Over 49.5.\n\nKendra Woolcott opens with the forecast, like always. \"Indoors, Rocco. No wind, no snow, no nothing. Worst weather report of my life.\"\n\nRocco Szczepanski is already revving something that isn't there. \"You beat us in October. Enjoy it. That was a different engine.\"\n\nHe has a point. Buffalo won 23-8 at the Glass Bowl on Oct. 10, and Toledo hasn't lost since. The Rockets won their last six, including a 34-31 comeback at Ohio on a field goal as time expired. John Alan Richter has 2,903 yards, 22 touchdowns and three interceptions, CJ Miller has 971 rushing yards, and Adjatay Dabbs has nine touchdown catches. Andrew Zock has 13.5 sacks.\n\nBuffalo is a tough team to beat and a tough team to beat by a lot. The Bulls have won seven straight, and Messiah Burch has 1,440 rushing yards and 10 touchdowns. But look at how they've won: 21-17 over UAlbany, 31-28 over Robert Morris, two overtime games, and 17-9 at Akron last week. Jason Wright has completed 133 of 276 throws. The Bulls score 25.0 a game, and Toledo allows 20.9.\n\nThat's the heart of my side. Buffalo runs it, Toledo has the better quarterback, and in a game where the Bulls have to throw to catch up, the Rockets' pass rush takes over. The shared games split. Toledo beat Western Michigan 45-38, and Buffalo lost to the Broncos 20-17, but Buffalo's 28-7 win at Ball State was more lopsided than Toledo's 39-24 win there.\n\nDraftKings opened Toledo Rockets −6 with a 49.5 total. As of 7:34 AM ET Saturday it's Toledo Rockets −7.5 and 49.5. The total hasn't moved. Toledo Rockets 29, Buffalo Bulls 21 is an eight-point win, half a point clear.\n\nThe Over is the close call. My total is 50, half a point over. Toledo has scored 34 or more seven times, and Ford Field takes the weather out of it, which Kendra is taking personally. The October game was low-scoring, but Toledo's offense was still finding itself then.\n\nThe room splits on the side and the total. The Formula has Toledo 29-22 and takes Buffalo +7.5 with the Over 49.5. Next Man Up has 31-21 and takes Toledo −7.5 with the Over 49.5. Letdown Watch has 27-21 and takes Buffalo +7.5 with the Under 49.5. In The Trenches has no pick in this game. Follow The Money has no pick.\n\nNext Man Up: \"Thirty-one to twenty-one. Zock is the best player on the field, and Buffalo's quarterback has to throw at some point.\"\n\nLetdown Watch: \"Twenty-seven to twenty-one. Buffalo already beat this team once. Seven straight wins don't happen by accident.\"\n\nMy number is Toledo by eight with 50 points. The bus ride home to Toledo is a happy one, and the Bulls make the Rockets earn every yard.\n\nToledo Rockets 29, Buffalo Bulls 21. Toledo Rockets cover the 7.5. Over 49.5."
+  },
+  {
+   "game_id": "401869545",
+   "matchup": "Texas Longhorns at Georgia Bulldogs",
+   "away": {
+    "team": "Texas Longhorns",
+    "conference": "SEC",
+    "record": "10-2",
+    "rank": 3
+   },
+   "home": {
+    "team": "Georgia Bulldogs",
+    "conference": "SEC",
+    "record": "11-1",
+    "rank": 1
+   },
+   "kickoff_et": "4:00 PM ET Sat Dec 5",
+   "kickoff_utc": "2026-12-05T21:00Z",
+   "tv": [
+    "ABC"
+   ],
+   "venue": "Mercedes-Benz Stadium",
+   "conferences": [
+    "SEC"
+   ],
+   "team_ids": [
+    "texas",
+    "georgia"
+   ],
+   "spread": "Georgia Bulldogs −8.5",
+   "total_line": 43.5,
+   "prediction": {
+    "away_score": 20,
+    "home_score": 28,
+    "winner": "Georgia Bulldogs",
+    "covers": "Texas Longhorns +8.5"
+   },
+   "total_pick": "Over",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Georgia Bulldogs 28, Texas Longhorns 20 (Total 48)",
+     "side": "Texas Longhorns +8.5",
+     "ou": "Over 43.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: Texas Longhorns +8.5 · Likes this side",
+      "ou_line": "O/U: Over 43.5 · Likes this total",
+      "score_line": "Projected: Georgia Bulldogs 27, Texas Longhorns 23 (Total 50)",
+      "basis_line": "Net ratings Texas Longhorns 25.1, Georgia Bulldogs 30.0 (ESPN Football Power Index, Nov 30, 2026)",
+      "independent": true,
+      "distance_from_spread": 4.5,
+      "distance_from_total": 6.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: Texas Longhorns +8.5",
+      "ou_line": "O/U: Over 43.5 · Likes this total",
+      "score_line": "Projected: Georgia Bulldogs 27, Texas Longhorns 20 (Total 47)",
+      "basis_line": "With the players available: projected points Texas Longhorns 19.8, Georgia Bulldogs 27.4 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 1.5,
+      "distance_from_total": 3.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: Georgia Bulldogs −8.5 · Likes this side",
+      "ou_line": "O/U: Over 43.5 · Likes this total",
+      "score_line": "Projected: Georgia Bulldogs 30, Texas Longhorns 18 (Total 48)",
+      "basis_line": "Rest and travel read: projected points Texas Longhorns 18.4, Georgia Bulldogs 30.1 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 3.5,
+      "distance_from_total": 4.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: Texas Longhorns +8 · Likes this side",
+      "ou_line": "O/U: Under 43.5 · Likes this total",
+      "score_line": "No score of its own.",
+      "basis_line": "Consensus spread opened Georgia Bulldogs −9.5 (Dec 1, 9:03 PM ET) and is −8 now, a 1.5-point move. The side pick quotes the consensus spread now (Texas Longhorns +8), not the game line listed on this page (Texas Longhorns +8.5). Consensus total opened 44.5 (Nov 30, 11:23 PM ET) and is 43.5 now, a 1-point move: Under. The total pick quotes the consensus total now (43.5). Lines are the Action Network consensus as of Dec 5, 7:40 AM ET; the open is the first consensus line posted after the Monday night game ended (Nov 30, 11:15 PM ET). The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: the trench reads split, so no side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "No score this week.",
+      "basis_line": "Texas Longhorns 3.5 ypc vs Georgia Bulldogs allowing 3.0; Georgia Bulldogs 5.7 ypc vs Texas Longhorns allowing 2.9 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     }
+    ],
+    "story_text": "The last SEC Championship Game is in Atlanta on Saturday afternoon, the 34th one in the city, and it's a rematch of the 2024 title game that Georgia won 22-19 in overtime. In Texas vs Georgia, the plays are Texas Longhorns +8.5 and Over 43.5: Georgia wins, but not by double digits.\n\nThad Okafor-Brandt calls it like a set list. \"Track one, the encore. Third straight title, Caro. Same venue, same band.\"\n\nCaro Whitfield raises one eyebrow. \"Same band that needed overtime the last time we played in this building. I've priced that, Thad. It's not worth eight and a half.\"\n\nShe's right about the price. Georgia is the better team: 11-1, 42.9 points a game, 12.8 allowed, and Gunner Stockton has 26 touchdowns against four interceptions. The Bulldogs beat Georgia Tech 63-0 last week, and they've won their last four by more than three touchdowns. Texas lost to Georgia 35-10 a year ago.\n\nBut Texas hasn't been blown out by anybody this season. Its two losses were both by three, to Oklahoma and Florida. It beat Ohio State 24-23, Tennessee 20-17 and LSU 22-21. The Longhorns allow 15.6 points a game, Colin Simmons has 10.5 sacks, and Rasheem Biles has 92 tackles. That defense is built to keep a title game close.\n\nThe worry is Arch Manning's mistakes. He has 22 touchdown passes but 11 interceptions, and he went 18 of 34 for 143 yards in the 16-6 win at Texas A&M last week. If Texas turns it over three times, Georgia wins by more than this. If it doesn't, this is a one-score game for most of the afternoon.\n\nDraftKings opened Georgia Bulldogs −9.5 with a 44.5 total. As of 7:40 AM ET Saturday it's Georgia Bulldogs −8.5 and 43.5. Georgia Bulldogs 28, Texas Longhorns 20 is an eight-point win, half a point short. The SEC report has Texas running back Hollywood Smothers out and Colin Simmons questionable.\n\nThe Over is a 48-point game for me, four and a half above. Georgia has scored 34 or more in nine games, and Texas put up 45 on Arkansas and 34 at Missouri. Texas will have to score more than it did at College Station to stay in it, and I think it does.\n\nThe room is split on the side and together on the total. The Formula has Georgia 27-23 and takes Texas +8.5 with the Over 43.5. Next Man Up has 27-20 and takes Texas +8.5 with the Over 43.5. Letdown Watch has 30-18 and takes Georgia −8.5 with the Over 43.5. In The Trenches has no pick in this game. Follow The Money takes Texas Longhorns +8 and the Under 43.5.\n\nLetdown Watch: \"Thirty to eighteen. Georgia's been here every year. Texas has been here once.\"\n\nThe Formula: \"Twenty-seven to twenty-three. Texas has lost two games all year, both by a field goal.\"\n\nMy number is Georgia by eight with 48 points. The Bulldogs close the book on the SEC title game with the trophy, and the Longhorns make them sweat for it.\n\nGeorgia Bulldogs 28, Texas Longhorns 20. Texas Longhorns cover the 8.5. Over 43.5.",
+    "fanatic_score_line": "Projected: Georgia Bulldogs 28, Texas Longhorns 20",
+    "line_used": {
+     "home_line": "Georgia Bulldogs −8.5",
+     "total": "43.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 5, 2026, 7:40 AM ET",
+     "fetched_at_utc": "2026-12-05T12:40Z"
+    },
+    "injuries": {
+     "away": [
+      {
+       "player": "Hollywood Smothers",
+       "position": "RB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Nick Townsend",
+       "position": "TE",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Trevor Goosby",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Hero Kanu",
+       "position": "DL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Kobe Black",
+       "position": "DB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Andre Cojoe",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Questionable"
+      },
+      {
+       "player": "Brandon Baker",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Questionable"
+      },
+      {
+       "player": "Colin Simmons",
+       "position": "EDG",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Questionable"
+      }
+     ],
+     "home": [
+      {
+       "player": "AJ Kruah",
+       "position": "ILB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Amaris Williams",
+       "position": "OLB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Kyron Jones",
+       "position": "DB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Nate Frazier",
+       "position": "RB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Questionable"
+      },
+      {
+       "player": "Landon Roldan",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Questionable"
+      },
+      {
+       "player": "Drew Bobo",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Questionable"
+      }
+     ],
+     "source": "Official availability report (Update posted Fri Dec 4, 5:10 PM PT), via kickoffstatus.com (https://kickoffstatus.com/games/2026-12-05-texas-at-georgia/), checked Dec 5, 2026, 7:40 AM ET. Key players only (Out, Doubtful, Questionable).",
+     "fetched_at_utc": "2026-12-05T12:40Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for Texas and Georgia (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for Texas (espn.com)",
+     "Trench stats: ESPN team stats for Georgia (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "Texas Longhorns vs Georgia Bulldogs is the 35th and last SEC Championship Game, and it's in Atlanta for the 34th time, at Mercedes-Benz Stadium for the 10th. Thad Okafor-Brandt has been building a set list for this one all week, and Caro Whitfield has been building a spreadsheet, and neither of them is going to let the other one have the last word on the final SEC title game ever.\n\n\"It's an encore,\" Thad says. \"We played this exact show two years ago. Georgia, Texas, this building. We won it in overtime, 22-19.\"\n\n\"You won it,\" Caro says. \"Hypothetically, I've called a board meeting about it every December since.\"\n\nThad is a DJ by trade, so he hears this game like a record. Georgia's side of the album is loud. The Bulldogs are 11-1, they score 42.9 points a game and give up 12.8, and they beat Georgia Tech 63-0 last Saturday. Gunner Stockton has thrown 26 touchdowns and four interceptions, and he went 20 of 26 for 233 yards and four scores against the Yellow Jackets. Talyn Taylor has seven touchdown catches. Chris Cole leads the defense in tackles and sacks.\n\n\"Album review,\" Thad says. \"Five out of five. No skips. One bad song against Auburn, and we don't play it live.\"\n\nGeorgia's only loss was 27-24 to Auburn in October. Since then, the Bulldogs have been playing like they want this trophy for the third year in a row, and Kirby Smart would have his fifth SEC title.\n\nCaro has a different way of keeping score. She sizes up every roster in imaginary Caro Bucks, and she's been writing numbers on a napkin since kickoff of the A&M game.\n\nThe SEC report lists Colin Simmons as questionable, and she is choosing optimism. \"Colin Simmons,\" she says. \"Ten and a half sacks. Very expensive. Rasheem Biles, 92 tackles. Also expensive. Our defense gives up 15.6 a game, and nobody has blown us out all year. That's a premium asset.\"\n\nShe's right about that. Texas lost twice, both times by three: to Oklahoma and to Florida. The Longhorns beat Ohio State 24-23, Tennessee 20-17 and LSU 22-21. Last week they beat Texas A&M 16-6 on the road. Every big game has been close, and Caro has the gray hairs to prove it, though she'd never admit to having gray hairs.\n\n\"Arch is going to be Arch,\" she says. \"Arch Manning has 22 touchdowns. He also has 11 interceptions, which is a number I've asked him to work on, privately, in my head.\"\n\n\"Our secondary noticed that number,\" Thad says.\n\nThe history mostly goes Thad's way. Georgia beat Texas 30-15 in Austin in 2024, then 22-19 in this game, then 35-10 last season. Texas is still chasing its first SEC title. Caro's position is that firsts have to happen sometime, and the last SEC title game would be a very elegant time for one.\n\n\"It would be poetic,\" she says.\n\n\"It would be a skip on my album,\" Thad says. \"A scratch right across the record.\"\n\nAtlanta's ready for a big weekend. The SEC's FanFare sets up at the Georgia World Congress Center next door, and both of them have plans. Thad wants a photo with the trophy. Caro wants to tour the building and estimate the price of the roof.\n\nHere's how Saturday goes. Georgia gets the ball first and Stockton finds Taylor for a quick touchdown, and Thad is announcing track one before the extra point. Texas doesn't flinch. Simmons gets a sack to stop the next drive, and Manning hits a long throw to set up a field goal. It's a one-score game at halftime. In the third quarter, Georgia's defense gets a big takeaway and turns it into points, and the Bulldogs stretch it out. Texas answers with a late touchdown and has a chance to make it really interesting, but Georgia recovers the onside kick and runs out the clock.\n\nCaro will shake Thad's hand, raise one eyebrow and say, \"Not as forecast.\" Thad will tell her the album has one more great track left, and she'll say she's going to need a refund on the encore.\n\nMy call: Georgia Bulldogs 28, Texas Longhorns 20.",
+    "market": {
+     "score_line": "",
+     "spread": "Georgia Bulldogs −8.5",
+     "total": "43.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 5, 2026, 7:40 AM ET",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "Texas Longhorns vs Georgia Bulldogs: The Final SEC Encore",
+    "gambler_headline": "Texas vs Georgia Pick: Longhorns +8.5 and the Over 43.5"
+   },
+   "gambler_story": "The last SEC Championship Game is in Atlanta on Saturday afternoon, the 34th one in the city, and it's a rematch of the 2024 title game that Georgia won 22-19 in overtime. In Texas vs Georgia, the plays are Texas Longhorns +8.5 and Over 43.5: Georgia wins, but not by double digits.\n\nThad Okafor-Brandt calls it like a set list. \"Track one, the encore. Third straight title, Caro. Same venue, same band.\"\n\nCaro Whitfield raises one eyebrow. \"Same band that needed overtime the last time we played in this building. I've priced that, Thad. It's not worth eight and a half.\"\n\nShe's right about the price. Georgia is the better team: 11-1, 42.9 points a game, 12.8 allowed, and Gunner Stockton has 26 touchdowns against four interceptions. The Bulldogs beat Georgia Tech 63-0 last week, and they've won their last four by more than three touchdowns. Texas lost to Georgia 35-10 a year ago.\n\nBut Texas hasn't been blown out by anybody this season. Its two losses were both by three, to Oklahoma and Florida. It beat Ohio State 24-23, Tennessee 20-17 and LSU 22-21. The Longhorns allow 15.6 points a game, Colin Simmons has 10.5 sacks, and Rasheem Biles has 92 tackles. That defense is built to keep a title game close.\n\nThe worry is Arch Manning's mistakes. He has 22 touchdown passes but 11 interceptions, and he went 18 of 34 for 143 yards in the 16-6 win at Texas A&M last week. If Texas turns it over three times, Georgia wins by more than this. If it doesn't, this is a one-score game for most of the afternoon.\n\nDraftKings opened Georgia Bulldogs −9.5 with a 44.5 total. As of 7:40 AM ET Saturday it's Georgia Bulldogs −8.5 and 43.5. Georgia Bulldogs 28, Texas Longhorns 20 is an eight-point win, half a point short. The SEC report has Texas running back Hollywood Smothers out and Colin Simmons questionable.\n\nThe Over is a 48-point game for me, four and a half above. Georgia has scored 34 or more in nine games, and Texas put up 45 on Arkansas and 34 at Missouri. Texas will have to score more than it did at College Station to stay in it, and I think it does.\n\nThe room is split on the side and together on the total. The Formula has Georgia 27-23 and takes Texas +8.5 with the Over 43.5. Next Man Up has 27-20 and takes Texas +8.5 with the Over 43.5. Letdown Watch has 30-18 and takes Georgia −8.5 with the Over 43.5. In The Trenches has no pick in this game. Follow The Money takes Texas Longhorns +8 and the Under 43.5.\n\nLetdown Watch: \"Thirty to eighteen. Georgia's been here every year. Texas has been here once.\"\n\nThe Formula: \"Twenty-seven to twenty-three. Texas has lost two games all year, both by a field goal.\"\n\nMy number is Georgia by eight with 48 points. The Bulldogs close the book on the SEC title game with the trophy, and the Longhorns make them sweat for it.\n\nGeorgia Bulldogs 28, Texas Longhorns 20. Texas Longhorns cover the 8.5. Over 43.5."
+  },
+  {
+   "game_id": "401869532",
+   "matchup": "North Texas Mean Green at UTSA Roadrunners",
+   "away": {
+    "team": "North Texas Mean Green",
+    "conference": "American",
+    "record": "8-4",
+    "rank": null
+   },
+   "home": {
+    "team": "UTSA Roadrunners",
+    "conference": "American",
+    "record": "10-2",
+    "rank": null
+   },
+   "kickoff_et": "8:00 PM ET Sat Dec 5",
+   "kickoff_utc": "2026-12-06T01:00Z",
+   "tv": [
+    "ABC"
+   ],
+   "venue": "Alamodome",
+   "conferences": [
+    "American"
+   ],
+   "team_ids": [
+    "north-texas",
+    "utsa"
+   ],
+   "spread": "UTSA Roadrunners −4.5",
+   "total_line": 57.5,
+   "prediction": {
+    "away_score": 32,
+    "home_score": 33,
+    "winner": "UTSA Roadrunners",
+    "covers": "North Texas Mean Green +4.5"
+   },
+   "total_pick": "Over",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: UTSA Roadrunners 33, North Texas Mean Green 32 (Total 65)",
+     "side": "North Texas Mean Green +4.5",
+     "ou": "Over 57.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: North Texas Mean Green +4.5 · Likes this side",
+      "ou_line": "O/U: Over 57.5 · Likes this total",
+      "score_line": "Projected: North Texas Mean Green 31, UTSA Roadrunners 30 (Total 61)",
+      "basis_line": "Net ratings North Texas Mean Green 1.4, UTSA Roadrunners −1.4 (ESPN Football Power Index, Nov 30, 2026)",
+      "independent": true,
+      "distance_from_spread": 5.5,
+      "distance_from_total": 3.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: North Texas Mean Green +4.5",
+      "ou_line": "O/U: Over 57.5 · Likes this total",
+      "score_line": "Projected: UTSA Roadrunners 37, North Texas Mean Green 34 (Total 71)",
+      "basis_line": "With the players available: projected points North Texas Mean Green 34.2, UTSA Roadrunners 36.6.",
+      "independent": true,
+      "distance_from_spread": 1.5,
+      "distance_from_total": 13.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: North Texas Mean Green +4.5 · Likes this side",
+      "ou_line": "O/U: Over 57.5 · Likes this total",
+      "score_line": "Projected: North Texas Mean Green 32, UTSA Roadrunners 31 (Total 63)",
+      "basis_line": "Rest and travel read: projected points North Texas Mean Green 31.6, UTSA Roadrunners 31.2.",
+      "independent": true,
+      "distance_from_spread": 5.5,
+      "distance_from_total": 5.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: North Texas Mean Green +4.5 · Likes this side",
+      "ou_line": "O/U: Over 57.5 · Likes this total",
+      "score_line": "No score of its own.",
+      "basis_line": "Consensus spread opened UTSA Roadrunners −7.5 (Dec 1, 2:34 PM ET) and is −4.5 now, a 3-point move. The side pick quotes the consensus spread now (North Texas Mean Green +4.5). Consensus total opened 54.5 (Dec 1, 7:23 AM ET) and is 57.5 now, a 3-point move: Over. The total pick quotes the consensus total now (57.5). Lines are the Action Network consensus as of Dec 5, 7:40 AM ET; the open is the first consensus line posted after the Monday night game ended (Nov 30, 11:15 PM ET). The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: the trench reads split, so no side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "No score this week.",
+      "basis_line": "North Texas Mean Green 5.0 ypc vs UTSA Roadrunners allowing 4.5; UTSA Roadrunners 5.0 ypc vs North Texas Mean Green allowing 4.5 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     }
+    ],
+    "story_text": "UTSA is hosting a conference title game at the Alamodome for the third time in six seasons, and the last time North Texas came for one, in 2022, the Roadrunners won 48-27. In North Texas vs UTSA, my side is North Texas Mean Green +4.5, and my total is Over 57.5.\n\nMarisol Ybarra already has a spot cleared on her wall for a new Fiesta medal. \"Birds up, Grady. We just beat you by 19 three weeks ago.\"\n\nGrady Mayhew-Ochoa hears it like a song in an odd time signature. \"Three weeks is a long time in Denton. We had a different drummer that day.\"\n\nThat's both the joke and the problem. North Texas has had a different quarterback lead the team in attempts in each of its last three games: Tayven Jackson in the 35-16 loss at UTSA, Chris Jimerson Jr. at Tulane and James Tyre against UAB. Jackson has 3,005 yards and 23 touchdowns, and nobody has said who starts. I'm pricing North Texas a step below its season numbers because of it, and the Mean Green still score enough to keep this close.\n\nHere's why. North Texas scores 38.8 a game, and Jahiem White has 1,419 rushing yards and 16 touchdowns. Justin Stevenson has 1,030 receiving yards. Even without Jackson leading the way, the Mean Green put up 24 at Tulane and 23 against UAB. And the 2025 meeting went 55-17 the other way.\n\nUTSA is 10-2, but it's not a team that pulls away. The Roadrunners won 19-17 at UAB, 16-14 at Rice and 28-22 over Tulsa last week. Owen McCown threw for 353 yards in that Tulsa win, but he has 15 touchdowns and seven interceptions on the season. UTSA allows 26.9 a game, and it gave up 60 at Florida Atlantic.\n\nDraftKings opened UTSA Roadrunners −7.5 with a 53.5 total. As of 7:40 AM ET Saturday it's UTSA Roadrunners −4.5 and 57.5. That's three points off the side and four on the total since the open. UTSA Roadrunners 33, North Texas Mean Green 32 is a one-point win. That's a long way from four and a half.\n\nThe Over is my favorite number on the card. My total is 65, seven and a half above the posted one. North Texas games have finished above 57.5 eight times this season, and UTSA's defense gives up nearly 27 a game. Even with the quarterback question, this has the look of a game decided by whoever has the ball last.\n\nThe room is together on both. The Formula has North Texas 31-30 and takes North Texas +4.5 with the Over 57.5. Next Man Up has UTSA 37-34 and takes North Texas +4.5 with the Over 57.5. Letdown Watch has North Texas 32-31 and takes North Texas +4.5 with the Over 57.5. In The Trenches has no pick in this game. Follow The Money takes North Texas Mean Green +4.5 and the Over 57.5.\n\nNext Man Up: \"Thirty-seven to thirty-four. UTSA wins it at home, but nobody's stopping White.\"\n\nThe Formula: \"Thirty-one to thirty. Two offenses, one roof, one possession.\"\n\nMy number is UTSA by one with 65 points. The Roadrunners keep the trophy in San Antonio, and the Mean Green make them sweat every second of it.\n\nUTSA Roadrunners 33, North Texas Mean Green 32. North Texas Mean Green cover the 4.5. Over 57.5.",
+    "fanatic_score_line": "Projected: UTSA Roadrunners 33, North Texas Mean Green 32",
+    "line_used": {
+     "home_line": "UTSA Roadrunners −4.5",
+     "total": "57.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 5, 2026, 7:40 AM ET",
+     "fetched_at_utc": "2026-12-05T12:40Z"
+    },
+    "injuries": {
+     "away": [],
+     "home": [],
+     "source": "Not posted yet: the official conference availability report for this game, checked via kickoffstatus.com (https://kickoffstatus.com/games/2026-12-05-north-texas-at-utsa/) on Dec 5, 2026, 7:40 AM ET",
+     "fetched_at_utc": "2026-12-05T12:40Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for North Texas and UTSA (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for North Texas (espn.com)",
+     "Trench stats: ESPN team stats for UTSA (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "North Texas Mean Green vs UTSA Roadrunners is the American Championship at the Alamodome on Saturday night, and Marisol Ybarra has seen this show before. The last time North Texas came to San Antonio for a title, in 2022, the Roadrunners won 48-27, and Grady Mayhew-Ochoa drove back to Denton that night with the radio off, which for a man who lives on music is a cry for help.\n\n\"Third title game we've hosted in this building,\" Marisol says. \"The first one against Western Kentucky, the second one against you. I have medals for both.\"\n\n\"You have medals for everything,\" Grady says. \"You have a medal for parallel parking.\"\n\nShe does not deny it. Marisol collects Fiesta medals, and every great Roadrunner play earns a new one. Her wall is already crowded, and she's cleared a fresh spot for Saturday.\n\nUTSA beat North Texas 35-16 at Homecoming on Nov. 14, and the Roadrunners finished alone in first in the league at 7-1. It's the third 10-win season in program history. Owen McCown threw for 353 yards and two touchdowns in the 28-22 win over Tulsa last week, and AJ Wilson caught four balls for 153 yards and both scores. Will Henderson III has 950 rushing yards, and Darion White leads the defense with 78 tackles.\n\n\"And students get in free,\" Marisol says. \"The whole student body. Bring your ID and your loudest voice.\"\n\nGrady's Mean Green offense plays in a time signature nobody can count. North Texas scores 38.8 points a game. Jahiem White has 1,419 rushing yards and 16 touchdowns, and Justin Stevenson has 1,030 receiving yards. Davion Rhodes has 8.5 sacks and Zakye Barker has 93 tackles. North Texas put up 50 on Charlotte, 52 on Rice and 49 at Navy, and Grady says every one of those games sounded like a seven-minute song with no chorus.\n\n\"Seven-eight time,\" he says. \"Your defense keeps counting to four.\"\n\nThe tricky part for Grady is who plays quarterback. Tayven Jackson has thrown for 3,005 yards and 23 touchdowns, but Chris Jimerson Jr. threw the most at Tulane, and James Tyre was 9 of 10 against UAB last week. Grady doesn't know who starts, and he isn't going to pretend he does.\n\n\"Whoever it is,\" he says, \"Jahiem is the lead singer. The quarterback just has to stay in tune.\"\n\nMarisol likes her chances in this building. But even she knows the Roadrunners haven't put many teams away lately. They beat UAB by two, Rice by two and Tulsa by six. They lost 60-29 at Florida Atlantic in early November. North Texas, meanwhile, won the 2025 meeting 55-17, and Grady has that score taped inside his guitar case.\n\n\"That was Denton,\" Marisol says. \"This is San Antonio. The parade always comes back around.\"\n\n\"I've been to your parades,\" Grady says. \"They're beautiful. I want a different ending.\"\n\nThe two schools have traded wins for a decade. From 2016 through 2025, UTSA won six of the eleven meetings and North Texas won five. Marisol has a medal for every one of the six. Grady doesn't collect anything, but he remembers every one of the five, track by track.\n\nHere's how Saturday goes. North Texas comes out fast, and White breaks a long touchdown run on the opening drive, and Grady is standing on his chair. McCown answers with a deep throw to Wilson. The first half turns into a shootout, with neither defense getting much done, and it's tied at the break. In the third quarter, Stevenson makes a big catch, and the Mean Green go up by a touchdown. UTSA answers twice in the fourth, and McCown leads a late drive that ends in a field goal for the lead. North Texas gets one last shot, and the Roadrunners' defense holds near midfield.\n\nGrady will tip his cap, admit it was the best album UTSA has put out all year, and start humming the 2025 score on the walk to the car. Marisol will crack a cascarón over his head, very gently, and hand him a medal of his own, because in San Antonio everybody who comes to the party leaves with something.\n\nMy call: UTSA Roadrunners 33, North Texas Mean Green 32.",
+    "market": {
+     "score_line": "",
+     "spread": "UTSA Roadrunners −4.5",
+     "total": "57.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 5, 2026, 7:40 AM ET",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "North Texas Mean Green vs UTSA Roadrunners: Alamodome Encore",
+    "gambler_headline": "North Texas vs UTSA Pick: Mean Green +4.5, Over 57.5"
+   },
+   "gambler_story": "UTSA is hosting a conference title game at the Alamodome for the third time in six seasons, and the last time North Texas came for one, in 2022, the Roadrunners won 48-27. In North Texas vs UTSA, my side is North Texas Mean Green +4.5, and my total is Over 57.5.\n\nMarisol Ybarra already has a spot cleared on her wall for a new Fiesta medal. \"Birds up, Grady. We just beat you by 19 three weeks ago.\"\n\nGrady Mayhew-Ochoa hears it like a song in an odd time signature. \"Three weeks is a long time in Denton. We had a different drummer that day.\"\n\nThat's both the joke and the problem. North Texas has had a different quarterback lead the team in attempts in each of its last three games: Tayven Jackson in the 35-16 loss at UTSA, Chris Jimerson Jr. at Tulane and James Tyre against UAB. Jackson has 3,005 yards and 23 touchdowns, and nobody has said who starts. I'm pricing North Texas a step below its season numbers because of it, and the Mean Green still score enough to keep this close.\n\nHere's why. North Texas scores 38.8 a game, and Jahiem White has 1,419 rushing yards and 16 touchdowns. Justin Stevenson has 1,030 receiving yards. Even without Jackson leading the way, the Mean Green put up 24 at Tulane and 23 against UAB. And the 2025 meeting went 55-17 the other way.\n\nUTSA is 10-2, but it's not a team that pulls away. The Roadrunners won 19-17 at UAB, 16-14 at Rice and 28-22 over Tulsa last week. Owen McCown threw for 353 yards in that Tulsa win, but he has 15 touchdowns and seven interceptions on the season. UTSA allows 26.9 a game, and it gave up 60 at Florida Atlantic.\n\nDraftKings opened UTSA Roadrunners −7.5 with a 53.5 total. As of 7:40 AM ET Saturday it's UTSA Roadrunners −4.5 and 57.5. That's three points off the side and four on the total since the open. UTSA Roadrunners 33, North Texas Mean Green 32 is a one-point win. That's a long way from four and a half.\n\nThe Over is my favorite number on the card. My total is 65, seven and a half above the posted one. North Texas games have finished above 57.5 eight times this season, and UTSA's defense gives up nearly 27 a game. Even with the quarterback question, this has the look of a game decided by whoever has the ball last.\n\nThe room is together on both. The Formula has North Texas 31-30 and takes North Texas +4.5 with the Over 57.5. Next Man Up has UTSA 37-34 and takes North Texas +4.5 with the Over 57.5. Letdown Watch has North Texas 32-31 and takes North Texas +4.5 with the Over 57.5. In The Trenches has no pick in this game. Follow The Money takes North Texas Mean Green +4.5 and the Over 57.5.\n\nNext Man Up: \"Thirty-seven to thirty-four. UTSA wins it at home, but nobody's stopping White.\"\n\nThe Formula: \"Thirty-one to thirty. Two offenses, one roof, one possession.\"\n\nMy number is UTSA by one with 65 points. The Roadrunners keep the trophy in San Antonio, and the Mean Green make them sweat every second of it.\n\nUTSA Roadrunners 33, North Texas Mean Green 32. North Texas Mean Green cover the 4.5. Over 57.5."
+  },
+  {
+   "game_id": "401869534",
+   "matchup": "Indiana Hoosiers at UCLA Bruins",
+   "away": {
+    "team": "Indiana Hoosiers",
+    "conference": "Big Ten",
+    "record": "10-2",
+    "rank": 14
+   },
+   "home": {
+    "team": "UCLA Bruins",
+    "conference": "Big Ten",
+    "record": "10-2",
+    "rank": 9
+   },
+   "kickoff_et": "8:00 PM ET Sat Dec 5",
+   "kickoff_utc": "2026-12-06T01:00Z",
+   "tv": [
+    "Fox"
+   ],
+   "venue": "Lucas Oil Stadium",
+   "conferences": [
+    "Big Ten"
+   ],
+   "team_ids": [
+    "indiana",
+    "ucla"
+   ],
+   "spread": "Indiana Hoosiers −14",
+   "total_line": 38.5,
+   "prediction": {
+    "away_score": 28,
+    "home_score": 16,
+    "winner": "Indiana Hoosiers",
+    "covers": "UCLA Bruins +14"
+   },
+   "total_pick": "Over",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Indiana Hoosiers 28, UCLA Bruins 16 (Total 44)",
+     "side": "UCLA Bruins +14",
+     "ou": "Over 38.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: UCLA Bruins +14 · Likes this side",
+      "ou_line": "O/U: Over 38.5 · Likes this total",
+      "score_line": "Projected: Indiana Hoosiers 28, UCLA Bruins 19 (Total 47)",
+      "basis_line": "Net ratings Indiana Hoosiers 21.1, UCLA Bruins 10.0 (ESPN Football Power Index, Nov 30, 2026)",
+      "independent": true,
+      "distance_from_spread": 5.0,
+      "distance_from_total": 8.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: UCLA Bruins +14 · Likes this side",
+      "ou_line": "O/U: Over 38.5 · Likes this total",
+      "score_line": "Projected: Indiana Hoosiers 24, UCLA Bruins 17 (Total 41)",
+      "basis_line": "With the players available: projected points Indiana Hoosiers 23.9, UCLA Bruins 17.1 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 7.0,
+      "distance_from_total": 2.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: Indiana Hoosiers −14 · Likes this side",
+      "ou_line": "O/U: Over 38.5 · Likes this total",
+      "score_line": "Projected: Indiana Hoosiers 32, UCLA Bruins 13 (Total 45)",
+      "basis_line": "Rest and travel read: projected points Indiana Hoosiers 31.8, UCLA Bruins 13.1 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 5.0,
+      "distance_from_total": 6.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: no pick",
+      "ou_line": "O/U: no pick",
+      "score_line": "No score of its own.",
+      "basis_line": "Consensus spread opened UCLA Bruins +14 (Dec 2, 8:03 AM ET) and is +14 now. Follow The Money has no side pick. Consensus total opened 38.5 (Nov 30, 11:47 PM ET) and is 38.5 now. Follow The Money has no total pick. Lines are the Action Network consensus as of Dec 5, 7:40 AM ET; the open is the first consensus line posted after the Monday night game ended (Nov 30, 11:15 PM ET). The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: the trench reads split, so no side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "No score this week.",
+      "basis_line": "Indiana Hoosiers 5.0 ypc vs UCLA Bruins allowing 2.9; UCLA Bruins 4.7 ypc vs Indiana Hoosiers allowing 2.8 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     }
+    ],
+    "story_text": "The last Big Ten Championship Game is Saturday night at Lucas Oil Stadium, and Indiana's ticket block for Indianapolis is already sold out. The Indiana vs UCLA calls are UCLA Bruins +14 and Over 38.5, with the Hoosiers winning by less than two touchdowns.\n\nMallory Penhallow is doing the full pageant wave in the Fan Fest hall at the Indiana Convention Center. \"Two tries, Kenzie. Forty-two to thirteen and fifty-six to six. I'm not bragging. I'm reading.\"\n\nKenzie Rhee storyboards it differently. \"Those were the old episodes. Season three has a new lead.\"\n\nThat's the honest case for UCLA. Ty Dieffenbach has been the Bruins' quarterback since mid-October, and with him they beat Wisconsin, Michigan State, Nevada, Minnesota and Illinois before losing 18-16 in overtime at Michigan. They won 17-15 at Oregon before that. Wayne Knight has 890 rushing yards and 13 touchdowns, and Sammy Omosigho has 87 tackles and 5.5 sacks. UCLA allows 17.0 points a game. The Big Ten report lists Nico Iamaleava out, plus receivers Mikey Matthews, Shane Rosenthal, Jonah Smith and Jalen Saint Paul. Dieffenbach has led UCLA in throws in each of its last seven games, so the report doesn't touch the quarterback this number was built on.\n\nThe case against is last week. USC beat UCLA 45-10, and Dieffenbach threw three interceptions. That's why the price climbed.\n\nIndiana is the better team, and the Hoosiers win in my game. Josh Hoover is back as the quarterback with the most throws after Grant Wilson handled the USC and Washington games, and Hoover was 17 of 22 for 284 yards and three touchdowns against Purdue. He has 23 touchdowns and two interceptions. Charlie Becker has 1,246 receiving yards and 13 touchdowns, and Tobi Osunsanmi has 10 sacks. Indiana allows 13.8 a game.\n\nBut a lot of Indiana's Big Ten games have been tight. The Hoosiers beat Nebraska 20-17, Michigan 13-6 in overtime, Minnesota 23-16 in overtime and Northwestern 29-23. They lost 19-15 to Ohio State and 27-24 in overtime at Washington. A 14-point margin in a title game against a 10-2 team is asking a lot.\n\nDraftKings opened Indiana −11.5 with a 39.5 total. At 7:40 AM ET it's still Indiana Hoosiers −14 and 38.5. Indiana Hoosiers 28, UCLA Bruins 16 is a 12-point win, two short of the number.\n\nThe Over is a 44-point game for me, five and a half above. Indiana scored 41 last week, both teams have offenses that score 29 or more a game, and a total under 40 is low for these two.\n\nThe room is split on the side and together on the total. The Formula has Indiana 28-19 and takes UCLA +14 with the Over 38.5. Next Man Up has 24-17 and takes UCLA +14 with the Over 38.5. Letdown Watch has 32-13 and takes Indiana −14 with the Over 38.5. In The Trenches has no pick in this game. Follow The Money has no pick.\n\nLetdown Watch: \"Thirty-two to thirteen. UCLA just gave up 45. That doesn't get fixed in a week.\"\n\nNext Man Up: \"Twenty-four to seventeen. Indiana wins, but Knight keeps UCLA on schedule.\"\n\nMy number is Indiana by 12 with 44 points. The Hoosiers lift the Stagg trophy in Indianapolis, and the Bruins stay inside two touchdowns.\n\nIndiana Hoosiers 28, UCLA Bruins 16. UCLA Bruins cover the 14. Over 38.5.",
+    "fanatic_score_line": "Projected: Indiana Hoosiers 28, UCLA Bruins 16",
+    "line_used": {
+     "home_line": "UCLA Bruins +14",
+     "total": "38.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 5, 2026, 7:40 AM ET",
+     "fetched_at_utc": "2026-12-05T12:40Z"
+    },
+    "injuries": {
+     "away": [
+      {
+       "player": "Bray Lynch",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Joe Brunner",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Drew Clausen",
+       "position": "LS",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "A.J. Harris",
+       "position": "DB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Doubtful"
+      }
+     ],
+     "home": [
+      {
+       "player": "Nico Iamaleava",
+       "position": "QB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Jalen Saint Paul",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Jonah Smith",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Mikey Matthews",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Shane Rosenthal",
+       "position": "WR",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Hall Schmidt",
+       "position": "OL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Ashton Sanders",
+       "position": "DL",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      },
+      {
+       "player": "Ryan McCulloch",
+       "position": "OLB",
+       "injury": "",
+       "practice_status": "",
+       "game_status": "Out"
+      }
+     ],
+     "source": "Official availability report (Update posted Fri Dec 4, 5:00 PM PT), via kickoffstatus.com (https://kickoffstatus.com/games/2026-12-05-indiana-at-ucla/), checked Dec 5, 2026, 7:40 AM ET. Key players only (Out, Doubtful, Questionable).",
+     "fetched_at_utc": "2026-12-05T12:40Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for Indiana and UCLA (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for Indiana (espn.com)",
+     "Trench stats: ESPN team stats for UCLA (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "Indiana Hoosiers vs UCLA Bruins is the 16th and final Big Ten Championship Game, and Indianapolis is ready for it. Indiana's ticket block is sold out, Fan Fest is taking over more than 200,000 square feet of the Indiana Convention Center, and Mallory Penhallow is standing in the middle of it in a rhinestone sash, while Kenzie Rhee flew in from Westwood with a shot list and a very calm face.\n\n\"Welcome to Indiana,\" Mallory says. \"Would you like a tour? I have a laser pointer.\"\n\n\"I'd like a cold open,\" Kenzie says. \"Big title game, last of its kind, two teams that both went 7-2 in the league. Great logline.\"\n\nMallory has a slideshow ready. Indiana has beaten UCLA twice in two years, 42-13 in 2024 and 56-6 last season, and she has both scores on her phone background. The Hoosiers are 10-2 and give up 13.8 points a game. Josh Hoover went 17 of 22 for 284 yards and three touchdowns against Purdue last week, and he has 23 touchdowns against two interceptions this season. Charlie Becker has 1,246 receiving yards and 13 touchdowns, and he caught two of them against the Boilermakers. Tobi Osunsanmi has 10 sacks.\n\n\"It's the explosives, people,\" Mallory says. \"It's always the explosives.\"\n\nKenzie lets her finish, then pulls out her notebook. \"Those were different episodes. Different cast.\"\n\nShe has a point. UCLA changed quarterbacks in the middle of October, and Ty Dieffenbach has been running the show since. Nico Iamaleava, who led UCLA in throws in its first five games, is out on the Big Ten's availability report, and so are four Bruins receivers. The Bruins went on a long run with him, beating Wisconsin, Michigan State, Nevada, Minnesota and Illinois, and they won 17-15 at Oregon before he took over. Wayne Knight has 890 rushing yards and 13 touchdowns. Semaj Morgan caught nine balls for 132 yards last week. Sammy Omosigho leads the team with 87 tackles and 5.5 sacks.\n\n\"Our defense is the quiet hero,\" Kenzie says. \"Every good movie has one.\"\n\n\"Every good movie also has a third act,\" Mallory says, gently. \"Yours was USC.\"\n\nThat stings, and Kenzie admits it. USC beat UCLA 45-10 last Saturday, and Dieffenbach threw three interceptions. The week before that, UCLA lost 18-16 in overtime at Michigan. Two losses in a row isn't how anybody in Westwood drew this up.\n\n\"We call that the dark night of the soul,\" Kenzie says. \"It's right before the hero wins.\"\n\nMallory isn't arguing with the screenwriting, but she knows her own team has lived dangerously, too. Indiana beat Michigan and Minnesota in overtime, beat Nebraska by three and lost 27-24 in overtime at Washington two weeks ago. Grant Wilson played quarterback in that Washington game, and Hoover came back for Purdue.\n\n\"Grace in defeat,\" Mallory says about Washington. \"And then I opened tab 41.\"\n\nBoth of them agree on one thing: a trophy named for Amos Alonzo Stagg deserves a good game, and the last Big Ten title game deserves a great one. Kenzie would like it to be a comeback story. Mallory would like it to be a coronation.\n\nHere's how Saturday night goes. Indiana starts fast, with Hoover hitting Becker on a deep ball in the first quarter, and Lucas Oil gets loud in a hurry. UCLA settles in, and Knight grinds out a long touchdown drive to keep it close. The Hoosiers kick a couple of field goals, and it's a two-score game at halftime. In the third quarter, Dieffenbach finds Morgan for a touchdown, and Kenzie is up and pitching the sequel. But Osunsanmi gets a big sack early in the fourth, Indiana scores off the short field, and the Hoosiers pull away for good.\n\nKenzie will shake Mallory's hand and say the first half was a great pilot. Mallory will hand her the honorary Miss Congeniality sash, because she always gives it to the opponent she teased the most, and Kenzie will wear it to the airport.\n\nMy call: Indiana Hoosiers 28, UCLA Bruins 16.",
+    "market": {
+     "score_line": "",
+     "spread": "Indiana Hoosiers −14",
+     "total": "38.5",
+     "source": "ESPN summary pickcenter (DraftKings), Dec. 5, 2026, 7:40 AM ET",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "Indiana Hoosiers vs UCLA Bruins: Big Ten's Final Show",
+    "gambler_headline": "Indiana vs UCLA Pick: Bruins +14 and the Over 38.5"
+   },
+   "gambler_story": "The last Big Ten Championship Game is Saturday night at Lucas Oil Stadium, and Indiana's ticket block for Indianapolis is already sold out. The Indiana vs UCLA calls are UCLA Bruins +14 and Over 38.5, with the Hoosiers winning by less than two touchdowns.\n\nMallory Penhallow is doing the full pageant wave in the Fan Fest hall at the Indiana Convention Center. \"Two tries, Kenzie. Forty-two to thirteen and fifty-six to six. I'm not bragging. I'm reading.\"\n\nKenzie Rhee storyboards it differently. \"Those were the old episodes. Season three has a new lead.\"\n\nThat's the honest case for UCLA. Ty Dieffenbach has been the Bruins' quarterback since mid-October, and with him they beat Wisconsin, Michigan State, Nevada, Minnesota and Illinois before losing 18-16 in overtime at Michigan. They won 17-15 at Oregon before that. Wayne Knight has 890 rushing yards and 13 touchdowns, and Sammy Omosigho has 87 tackles and 5.5 sacks. UCLA allows 17.0 points a game. The Big Ten report lists Nico Iamaleava out, plus receivers Mikey Matthews, Shane Rosenthal, Jonah Smith and Jalen Saint Paul. Dieffenbach has led UCLA in throws in each of its last seven games, so the report doesn't touch the quarterback this number was built on.\n\nThe case against is last week. USC beat UCLA 45-10, and Dieffenbach threw three interceptions. That's why the price climbed.\n\nIndiana is the better team, and the Hoosiers win in my game. Josh Hoover is back as the quarterback with the most throws after Grant Wilson handled the USC and Washington games, and Hoover was 17 of 22 for 284 yards and three touchdowns against Purdue. He has 23 touchdowns and two interceptions. Charlie Becker has 1,246 receiving yards and 13 touchdowns, and Tobi Osunsanmi has 10 sacks. Indiana allows 13.8 a game.\n\nBut a lot of Indiana's Big Ten games have been tight. The Hoosiers beat Nebraska 20-17, Michigan 13-6 in overtime, Minnesota 23-16 in overtime and Northwestern 29-23. They lost 19-15 to Ohio State and 27-24 in overtime at Washington. A 14-point margin in a title game against a 10-2 team is asking a lot.\n\nDraftKings opened Indiana −11.5 with a 39.5 total. At 7:40 AM ET it's still Indiana Hoosiers −14 and 38.5. Indiana Hoosiers 28, UCLA Bruins 16 is a 12-point win, two short of the number.\n\nThe Over is a 44-point game for me, five and a half above. Indiana scored 41 last week, both teams have offenses that score 29 or more a game, and a total under 40 is low for these two.\n\nThe room is split on the side and together on the total. The Formula has Indiana 28-19 and takes UCLA +14 with the Over 38.5. Next Man Up has 24-17 and takes UCLA +14 with the Over 38.5. Letdown Watch has 32-13 and takes Indiana −14 with the Over 38.5. In The Trenches has no pick in this game. Follow The Money has no pick.\n\nLetdown Watch: \"Thirty-two to thirteen. UCLA just gave up 45. That doesn't get fixed in a week.\"\n\nNext Man Up: \"Twenty-four to seventeen. Indiana wins, but Knight keeps UCLA on schedule.\"\n\nMy number is Indiana by 12 with 44 points. The Hoosiers lift the Stagg trophy in Indianapolis, and the Bruins stay inside two touchdowns.\n\nIndiana Hoosiers 28, UCLA Bruins 16. UCLA Bruins cover the 14. Over 38.5."
+  }
+ ]
+}

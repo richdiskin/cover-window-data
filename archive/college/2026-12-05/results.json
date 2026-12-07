@@ -1,0 +1,132 @@
+{
+ "league": "college",
+ "date": "2026-12-05",
+ "label": "FBS · Week of Tue Dec 1 – Sat Dec 5, 2026",
+ "source": "ESPN scoreboard finals",
+ "graded_at_utc": "2026-12-07T16:25:37Z",
+ "status": "final",
+ "pending_games": [],
+ "cover_writer_ats": "6-4-0",
+ "games": [
+  {
+   "game_id": "401869535",
+   "matchup": "Jacksonville State Gamecocks at Liberty Flames",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "Jacksonville State Gamecocks",
+   "away_score": 20,
+   "home": "Liberty Flames",
+   "home_score": 17,
+   "cover_writer_side": "Liberty Flames −11.5",
+   "cover_writer_ats": "L"
+  },
+  {
+   "game_id": "401869546",
+   "matchup": "Louisiana Tech Bulldogs at Georgia Southern Eagles",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "Louisiana Tech Bulldogs",
+   "away_score": 17,
+   "home": "Georgia Southern Eagles",
+   "home_score": 41,
+   "cover_writer_side": "Georgia Southern Eagles −3.5",
+   "cover_writer_ats": "W"
+  },
+  {
+   "game_id": "401869533",
+   "matchup": "Texas Tech Red Raiders at Utah Utes",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "Texas Tech Red Raiders",
+   "away_score": 33,
+   "home": "Utah Utes",
+   "home_score": 34,
+   "cover_writer_side": "Utah Utes −1.5",
+   "cover_writer_ats": "L"
+  },
+  {
+   "game_id": "401869542",
+   "matchup": "San Diego State Aztecs at Boise State Broncos",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "San Diego State Aztecs",
+   "away_score": 17,
+   "home": "Boise State Broncos",
+   "home_score": 28,
+   "cover_writer_side": "San Diego State Aztecs +17.5",
+   "cover_writer_ats": "W"
+  },
+  {
+   "game_id": "401874049",
+   "matchup": "North Dakota State Bison at New Mexico Lobos",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "North Dakota State Bison",
+   "away_score": 27,
+   "home": "New Mexico Lobos",
+   "home_score": 30,
+   "cover_writer_side": "North Dakota State Bison +9.5",
+   "cover_writer_ats": "W"
+  },
+  {
+   "game_id": "401858318",
+   "matchup": "Wake Forest Demon Deacons at Miami Hurricanes",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "Wake Forest Demon Deacons",
+   "away_score": 34,
+   "home": "Miami Hurricanes",
+   "home_score": 31,
+   "cover_writer_side": "Wake Forest Demon Deacons +3",
+   "cover_writer_ats": "W"
+  },
+  {
+   "game_id": "401869536",
+   "matchup": "Toledo Rockets at Buffalo Bulls",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "Toledo Rockets",
+   "away_score": 17,
+   "home": "Buffalo Bulls",
+   "home_score": 16,
+   "cover_writer_side": "Toledo Rockets −7.5",
+   "cover_writer_ats": "L"
+  },
+  {
+   "game_id": "401869545",
+   "matchup": "Texas Longhorns at Georgia Bulldogs",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "Texas Longhorns",
+   "away_score": 17,
+   "home": "Georgia Bulldogs",
+   "home_score": 34,
+   "cover_writer_side": "Texas Longhorns +8.5",
+   "cover_writer_ats": "L"
+  },
+  {
+   "game_id": "401869532",
+   "matchup": "North Texas Mean Green at UTSA Roadrunners",
+   "status": "final",
+   "espn_status": "Final/OT",
+   "away": "North Texas Mean Green",
+   "away_score": 38,
+   "home": "UTSA Roadrunners",
+   "home_score": 39,
+   "cover_writer_side": "North Texas Mean Green +4.5",
+   "cover_writer_ats": "W"
+  },
+  {
+   "game_id": "401869534",
+   "matchup": "Indiana Hoosiers at UCLA Bruins",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "UCLA Bruins",
+   "away_score": 21,
+   "home": "Indiana Hoosiers",
+   "home_score": 31,
+   "cover_writer_side": "UCLA Bruins +14",
+   "cover_writer_ats": "W"
+  }
+ ]
+}

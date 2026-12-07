@@ -1,6 +1,15 @@
 {
- "updated_utc": "2026-12-05T14:38:48Z",
+ "updated_utc": "2026-12-07T16:25:37Z",
  "weeks": [
+  {
+   "league": "college",
+   "date": "2026-12-05",
+   "label": "FBS · Week of Tue Dec 1 – Sat Dec 5, 2026",
+   "path": "archive/college/2026-12-05/",
+   "games": "archive/college/2026-12-05/games.json",
+   "results": "archive/college/2026-12-05/results.json",
+   "status": "final"
+  },
   {
    "league": "nfl",
    "date": "2026-11-29",
