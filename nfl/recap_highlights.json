@@ -1,67 +1,34 @@
 {
  "status": "published",
  "league": "nfl",
- "date": "2026-11-29",
+ "date": "2026-12-06",
  "title": "Weekly Highlights",
- "header": "Highlights from the Handicap Recap (NFL, Week 12 | graded to the card line at kickoff)",
- "generated_at_utc": "2026-12-05T14:38:24Z",
- "source_note": "Scores and card lines from the graded archive archive/nfl/2026-11-29/; play details from ESPN play-by-play.",
+ "header": "Highlights from the Handicap Recap (NFL, Week 13 | graded to the card line at kickoff)",
+ "generated_at_utc": "2026-12-08T15:04:49Z",
+ "source_note": "Scores and card lines from the graded archive archive/nfl/2026-12-06/; play details from ESPN play-by-play.",
  "sections": [
   {
    "key": "closest_lucky_covers",
    "title": "Closest Lucky Covers",
    "items": [
     {
-     "game_id": "401873087",
-     "text": "Cincinnati Bengals −9.5: covered by 0.5, won by 10 (Cincinnati Bengals 19, New Orleans Saints 9).",
+     "game_id": "401873098",
+     "text": "Detroit Lions −6.5: covered by 1.5, won by 8 (Detroit Lions 20, Atlanta Falcons 12).",
      "colour": []
     },
     {
-     "game_id": "401873088",
-     "text": "Indianapolis Colts +4.5: covered by 0.5, lost by 4 (New York Giants 34, Indianapolis Colts 30).",
-     "colour": [
-      {
-       "text": "New York Giants scored on Xavier Gipson's 67-yard punt-return touchdown with 6:48 left in the fourth quarter.",
-       "espn_page": "https://www.espn.com/nfl/game/_/gameId/401873088",
-       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873088"
-      }
-     ]
-    },
-    {
-     "game_id": "401873081",
-     "text": "Chicago Bears −1.5: covered by 2.5, won by 4 (Chicago Bears 39, Detroit Lions 35).",
-     "colour": [
-      {
-       "text": "Chicago Bears took the lead for good on Caleb Williams's 6-yard touchdown pass to Rome Odunze with 0:03 left in the fourth quarter, which also settled the cover.",
-       "espn_page": "https://www.espn.com/nfl/game/_/gameId/401873081",
-       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873081"
-      }
-     ]
-    },
-    {
-     "game_id": "401873085",
-     "text": "Baltimore Ravens +6.5: covered by 3.5, lost by 3 in overtime (Houston Texans 26, Baltimore Ravens 23).",
-     "colour": [
-      {
-       "text": "Houston Texans won it in overtime on Ka'imi Fairbairn's 57-yard field goal.",
-       "espn_page": "https://www.espn.com/nfl/game/_/gameId/401873085",
-       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873085"
-      }
-     ]
-    },
-    {
-     "game_id": "401873090",
-     "text": "Jacksonville Jaguars −13.5: covered by 3.5, won by 17 (Jacksonville Jaguars 37, Tennessee Titans 20).",
+     "game_id": "401873101",
+     "text": "Tampa Bay Buccaneers −6: covered by 2, won by 8 (Tampa Bay Buccaneers 20, Los Angeles Chargers 12).",
      "colour": []
     },
     {
-     "game_id": "401873092",
-     "text": "Washington Commanders −6.5: covered by 3.5, won by 10 (Washington Commanders 27, Arizona Cardinals 17).",
+     "game_id": "401873095",
+     "text": "San Francisco 49ers −6.5: covered by 3.5, won by 10 (San Francisco 49ers 33, New York Giants 23).",
      "colour": [
       {
-       "text": "Washington Commanders scored on Jordan Magee's 24-yard fumble-return touchdown with 7:15 left in the fourth quarter.",
-       "espn_page": "https://www.espn.com/nfl/game/_/gameId/401873092",
-       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873092"
+       "text": "The cover for San Francisco 49ers was settled by Brock Purdy's 5-yard touchdown pass to Keenan Allen with 3:39 left in the fourth quarter.",
+       "espn_page": "https://www.espn.com/nfl/game/_/gameId/401873095",
+       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873095"
       }
      ]
     }
@@ -72,50 +39,34 @@
    "title": "Heartbreaking Misses & Near-Covers",
    "items": [
     {
-     "game_id": "401873080",
-     "text": "Dallas Cowboys −8.5: lost outright by 1 (Philadelphia Eagles 39, Dallas Cowboys 38), missed by 9.5.",
+     "game_id": "401873105",
+     "text": "Buffalo Bills −8.5: lost outright by 2 (New England Patriots 26, Buffalo Bills 24), missed by 10.5.",
+     "colour": []
+    },
+    {
+     "game_id": "401873097",
+     "text": "Cincinnati Bengals −7: lost outright by 17 (Cleveland Browns 27, Cincinnati Bengals 10), missed by 24.",
+     "colour": []
+    },
+    {
+     "game_id": "401873107",
+     "text": "Houston Texans −2: beaten on the final play, lost by 3 (Pittsburgh Steelers 13, Houston Texans 10), missed by 5.",
      "colour": [
       {
-       "text": "Philadelphia Eagles took the lead for good on Jake Elliott's 59-yard field goal with 0:02 left in the fourth quarter.",
-       "espn_page": "https://www.espn.com/nfl/game/_/gameId/401873080",
-       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873080"
-      },
-      {
-       "text": "Philadelphia Eagles blocked a Dallas Cowboys punt with 13:46 left in the fourth quarter.",
-       "espn_page": "https://www.espn.com/nfl/game/_/gameId/401873080",
-       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873080"
-      },
-      {
-       "text": "Dallas Cowboys led 38-24 with 10:11 left in the fourth quarter and still lost.",
-       "espn_page": "https://www.espn.com/nfl/game/_/gameId/401873080",
-       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873080"
+       "text": "Pittsburgh Steelers won it on Chris Boswell's 32-yard field goal on the final play.",
+       "espn_page": "https://www.espn.com/nfl/game/_/gameId/401873107",
+       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873107"
       }
      ]
     },
     {
-     "game_id": "401873087",
-     "text": "New Orleans Saints +9.5: missed by 0.5, lost by 10 (Cincinnati Bengals 19, New Orleans Saints 9). The other side of a cover listed above.",
+     "game_id": "401873098",
+     "text": "Atlanta Falcons +6.5: missed by 1.5, lost by 8 (Detroit Lions 20, Atlanta Falcons 12). The other side of a cover listed above.",
      "colour": []
     },
     {
-     "game_id": "401873088",
-     "text": "New York Giants −4.5: missed by 0.5, won by 4 (New York Giants 34, Indianapolis Colts 30). The other side of a cover listed above.",
-     "colour": []
-    },
-    {
-     "game_id": "401873082",
-     "text": "Buffalo Bills −3: push, won by 3 (Buffalo Bills 13, Kansas City Chiefs 10).",
-     "colour": [
-      {
-       "text": "Buffalo Bills won it on Tyler Bass's 57-yard field goal on the final play.",
-       "espn_page": "https://www.espn.com/nfl/game/_/gameId/401873082",
-       "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873082"
-      }
-     ]
-    },
-    {
-     "game_id": "401873084",
-     "text": "Atlanta Falcons–Minnesota Vikings: finished with 42 against a total of 41.5, so the Over got there by 0.5.",
+     "game_id": "401873101",
+     "text": "Los Angeles Chargers +6: missed by 2, lost by 8 (Tampa Bay Buccaneers 20, Los Angeles Chargers 12). The other side of a cover listed above.",
      "colour": []
     }
    ]
@@ -125,33 +76,33 @@
    "title": "Wildest Scoring",
    "items": [
     {
-     "game_id": "401873080",
-     "text": "Philadelphia Eagles 39, Dallas Cowboys 38: 77 points (total 48.5; Philadelphia Eagles +8.5 covered by 9.5).",
+     "game_id": "401873104",
+     "text": "Arizona Cardinals 39, Philadelphia Eagles 38: 77 points (total 38; Arizona Cardinals +3.5 covered by 4.5).",
      "colour": []
     },
     {
-     "game_id": "401873081",
-     "text": "Chicago Bears 39, Detroit Lions 35: 74 points (total 55.5; Chicago Bears −1.5 covered by 2.5).",
+     "game_id": "401873095",
+     "text": "San Francisco 49ers 33, New York Giants 23: 56 points (total 46.5; San Francisco 49ers −6.5 covered by 3.5).",
      "colour": []
     },
     {
-     "game_id": "401873088",
-     "text": "New York Giants 34, Indianapolis Colts 30: 64 points (total 41.5; Indianapolis Colts +4.5 covered by 0.5).",
+     "game_id": "401873099",
+     "text": "Green Bay Packers 33, New Orleans Saints 20: 53 points (total 43.5; Green Bay Packers −6 covered by 7).",
      "colour": []
     },
     {
-     "game_id": "401873094",
-     "text": "Carolina Panthers 38, Tampa Bay Buccaneers 20: 58 points (total 43.5; Carolina Panthers +3.5 covered by 21.5).",
+     "game_id": "401873103",
+     "text": "Denver Broncos 41, Miami Dolphins 10: 51 points (total 36.5; Denver Broncos −16.5 covered by 14.5).",
      "colour": []
     },
     {
-     "game_id": "401873090",
-     "text": "Jacksonville Jaguars 37, Tennessee Titans 20: 57 points (total 48.5; Jacksonville Jaguars −13.5 covered by 3.5).",
+     "game_id": "401873105",
+     "text": "New England Patriots 26, Buffalo Bills 24: 50 points (total 44; New England Patriots +8.5 covered by 10.5).",
      "colour": []
     }
    ]
   }
  ],
- "closer": "1 total landed a half point from the number, 1 game went to overtime and 1 was won on the final play of regulation. The only push on the side was Buffalo Bills −3.",
- "archive_path": "archive/nfl/2026-11-29/"
+ "closer": "1 was won on the final play of regulation. No side landed on the number.",
+ "archive_path": "archive/nfl/2026-12-06/"
 }
