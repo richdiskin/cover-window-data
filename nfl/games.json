@@ -1312,24 +1312,82 @@
     "source": "Action Network consensus (book_id 15 \"Consensus\"; open = book_id 30 \"Open\")",
     "source_url": "https://www.actionnetwork.com/nfl/odds",
     "api": "https://api.actionnetwork.com/web/v2/scoreboard/nfl?bookIds=15,30",
-    "fetched_at_utc": "2026-12-08T14:59:00Z",
+    "fetched_at_utc": "2026-12-12T19:04:51Z",
     "action_network_game_id": 291023,
-    "home_line": 3,
+    "home_line": 2.5,
     "total": 42.5,
     "open_home_line": 5.5,
     "open_total": 39.5,
-    "spread_display": "New York Jets +3",
+    "spread_display": "New York Jets +2.5",
     "open_timestamp": ""
    },
    "injuries": {
-    "source": "NFL.com official injury report, https://www.nfl.com/injuries/league/2026/reg14 (not out yet; checked Dec 8, 9:59 AM ET)",
-    "fetched_at_utc": "2026-12-08T14:59:27Z",
-    "away": null,
-    "home": null
+    "source": "NFL.com official injury report, https://www.nfl.com/injuries/league/2026/reg14, and ESPN game summary injuries, event 401873112 (checked Dec 12, 2:04 PM ET). Key players only. No starting quarterback has a designation on either team.",
+    "fetched_at_utc": "2026-12-12T19:04:00Z",
+    "away": [
+     {
+      "team": "DEN",
+      "player": "Eyioma Uwazurike",
+      "position": "DE",
+      "injury": "Shoulder",
+      "practice_status": "Full Participation in Practice",
+      "game_status": "Questionable"
+     }
+    ],
+    "home": [
+     {
+      "team": "NYJ",
+      "player": "Blake Freeland",
+      "position": "T",
+      "injury": "Back",
+      "practice_status": "Did Not Participate In Practice",
+      "game_status": "Out"
+     },
+     {
+      "team": "NYJ",
+      "player": "Anez Cooper",
+      "position": "G",
+      "injury": "Shoulder",
+      "practice_status": "Full Participation in Practice",
+      "game_status": "Questionable"
+     },
+     {
+      "team": "NYJ",
+      "player": "Marcelino McCrary-Ball",
+      "position": "LB",
+      "injury": "Ankle",
+      "practice_status": "Full Participation in Practice",
+      "game_status": "Questionable"
+     },
+     {
+      "team": "NYJ",
+      "player": "Malachi Moore",
+      "position": "S",
+      "injury": "Knee",
+      "practice_status": "Limited Participation in Practice",
+      "game_status": "Questionable"
+     },
+     {
+      "team": "NYJ",
+      "player": "Jamien Sherwood",
+      "position": "LB",
+      "injury": "Toe",
+      "practice_status": "Limited Participation in Practice",
+      "game_status": "Questionable"
+     },
+     {
+      "team": "NYJ",
+      "player": "Omar Cooper Jr.",
+      "position": "WR",
+      "injury": "",
+      "practice_status": "Full Participation in Practice",
+      "game_status": ""
+     }
+    ]
    },
    "schedule_source": "ESPN public scoreboard https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
-   "spread": "New York Jets +3",
-   "story_text": "Broncos 24, Jets 21. That lands exactly on the 3, so the pick goes to the underdog: Jets +3. Over 42.5. The Formula has the Jets winning outright, by 1.3 points.",
+   "spread": "Denver Broncos −3",
+   "story_text": "Broncos 24, Jets 21. The rounded score lands exactly on the 3; the four scoring cards average Denver by 3.25, so the pick is Denver Broncos −3. Over 42.5.",
    "why_this_score": "",
    "betting_text": "",
    "total_pick": "Over",
@@ -1345,7 +1403,7 @@
     "away_score": 24,
     "home_score": 21,
     "winner": "Denver Broncos",
-    "covers": "New York Jets +3"
+    "covers": "Denver Broncos −3"
    },
    "handicappers": [
     {
@@ -1356,7 +1414,7 @@
     },
     {
      "id": "H2",
-     "public_case": "Projected points: New York Jets 19.8, Denver Broncos 24.7. Availability: expected starting quarterbacks Geno Smith (NYJ) and Bo Nix (DEN). NFL.com official Week 14 injury report (checked Dec 8, 9:59 AM ET): not out yet, so no quarterback is ruled out.",
+     "public_case": "Projected points: New York Jets 19.8, Denver Broncos 24.7. Availability: expected starting quarterbacks Geno Smith (NYJ) and Bo Nix (DEN). NFL.com official Week 14 injury report (checked Dec 12, 2:04 PM ET): neither starting quarterback is ruled out.",
      "market": "spread",
      "best_bet": false
     },
@@ -1368,7 +1426,7 @@
     },
     {
      "id": "H4",
-     "public_case": "Spread was Denver Broncos −3 at Dec 8, 12:15 AM ET and is Denver Broncos −3 now (Dec 8, 9:59 AM ET), a 0-point move. Total was 42.5 at Dec 8, 12:15 AM ET and is 42.5 now, a 0-point move. The bets-versus-money split is not published free, so it is not included.",
+     "public_case": "Spread was New York Jets +3 at Dec 8, 5:39 AM ET and is New York Jets +2.5 now (Dec 12, 2:04 PM ET), a 0.5-point move. Follow The Money has no side pick. Total was 42.5 at Dec 8, 12:47 AM ET and is 42.5 now, a 0-point move. Follow The Money has no total pick. Lines are the Action Network consensus; each \"was\" is the first consensus line posted at or after Dec 8, 12:15 AM ET. The bets-versus-money split is not published free, so it is not included.",
      "market": "spread",
      "best_bet": false
     },
@@ -1385,15 +1443,16 @@
    },
    "sourced_reasons": [
     "Schedule, venue, TV: ESPN scoreboard, as of Dec 8, 9:58 AM ET; kickoff also matches Action Network's listed start time.",
-    "Lines: Action Network consensus line as of Dec 8, 9:59 AM ET.",
+    "Lines: Action Network consensus line as of Dec 8, 9:59 AM ET, the line the pick was written on; re-checked Dec 12, 2:04 PM ET: Denver Broncos −2.5, total 42.5.",
     "The Formula ratings: nflverse play-by-play as of Dec 8, 9:59 AM ET, Weeks 1–13 finals.",
     "The Formula total: nflverse game results, 2026 Weeks 1–13 finals.",
-    "Injuries: NFL.com official Week 14 injury report not out yet (checked Dec 8, 9:59 AM ET); Next Man Up uses each team’s last starter.",
+    "Injuries: NFL.com official Week 14 injury report, https://www.nfl.com/injuries/league/2026/reg14 (checked Dec 12, 2:04 PM ET), with ESPN game summary injuries; Next Man Up uses each team’s last starter.",
     "Follow The Money: move from the first consensus line at or after Dec 8, 12:15 AM ET (Action Network line history).",
     "Records and points: ESPN team pages, as of Dec 8, 9:58 AM ET.",
     "Next Man Up: 2026 game scores (nflverse game results); expected starting quarterbacks from nflverse play-by-play, the NFL.com Week 14 injury report and team announcements.",
     "Letdown Watch: rest, travel and back-to-back road trips from nflverse schedules and results.",
-    "In The Trenches: nflverse play-by-play, 2026 through Week 13 plus last season (expected points per play, success rate, designed-run yards per carry, sack rate)."
+    "In The Trenches: nflverse play-by-play, 2026 through Week 13 plus last season (expected points per play, success rate, designed-run yards per carry, sack rate).",
+    "The four scoring cards: Denver Broncos (21+25+25+24)/4 = 23.75, New York Jets (23+20+19+20)/4 = 20.50, so Denver by 3.25; the rounded score Broncos 24, Jets 21 lands exactly on the 3. The Formula alone has the Jets winning outright, by 1.3 (Jets 23, Broncos 21 on its card)."
    ],
    "page_note": "",
    "rule_version": "170",
@@ -1408,7 +1467,7 @@
    "display": {
     "writer": {
      "score_line": "Projected: New York Jets 21, Denver Broncos 24 (Total 45)",
-     "side": "New York Jets +3",
+     "side": "Denver Broncos −3",
      "ou": "Over 42.5",
      "label": ""
     },
@@ -1420,7 +1479,7 @@
       "score_line": "Projected: New York Jets 23, Denver Broncos 21 (Total 44)",
       "basis_line": "Net ratings New York Jets −3.3, Denver Broncos −2.8 (nflverse play-by-play, Dec 8, 2026)",
       "independent": true,
-      "distance_from_spread": 5.0,
+      "distance_from_spread": 5,
       "distance_from_total": 1.5
      },
      {
@@ -1428,9 +1487,9 @@
       "side_line": "Side: Denver Broncos −3",
       "ou_line": "O/U: Over 42.5",
       "score_line": "Projected: New York Jets 20, Denver Broncos 25 (Total 45)",
-      "basis_line": "Projected points: New York Jets 19.8, Denver Broncos 24.7. Availability: expected starting quarterbacks Geno Smith (NYJ) and Bo Nix (DEN). NFL.com official Week 14 injury report (checked Dec 8, 9:59 AM ET): not out yet, so no quarterback is ruled out.",
+      "basis_line": "Projected points: New York Jets 19.8, Denver Broncos 24.7. Availability: expected starting quarterbacks Geno Smith (NYJ) and Bo Nix (DEN). NFL.com official Week 14 injury report (checked Dec 12, 2:04 PM ET): neither starting quarterback is ruled out.",
       "independent": true,
-      "distance_from_spread": 2.0,
+      "distance_from_spread": 2,
       "distance_from_total": 2.5
      },
      {
@@ -1440,7 +1499,7 @@
       "score_line": "Projected: New York Jets 19, Denver Broncos 25 (Total 44)",
       "basis_line": "Rest and travel: Denver Broncos: 7 days since its last game, travels 1624 miles; New York Jets: coming off a bye, plays at home. Projected: Broncos by 6.3, total 43.5.",
       "independent": true,
-      "distance_from_spread": 3.0,
+      "distance_from_spread": 3,
       "distance_from_total": 1.5
      },
      {
@@ -1448,10 +1507,10 @@
       "side_line": "Side: no pick (not enough line movement)",
       "ou_line": "O/U: no pick (not enough total movement)",
       "score_line": "No score of its own — reads the market (see the market line).",
-      "basis_line": "Spread was Denver Broncos −3 at Dec 8, 12:15 AM ET and is Denver Broncos −3 now (Dec 8, 9:59 AM ET), a 0-point move. Total was 42.5 at Dec 8, 12:15 AM ET and is 42.5 now, a 0-point move. The bets-versus-money split is not published free, so it is not included.",
+      "basis_line": "Spread was New York Jets +3 at Dec 8, 5:39 AM ET and is New York Jets +2.5 now (Dec 12, 2:04 PM ET), a 0.5-point move. Follow The Money has no side pick. Total was 42.5 at Dec 8, 12:47 AM ET and is 42.5 now, a 0-point move. Follow The Money has no total pick. Lines are the Action Network consensus; each \"was\" is the first consensus line posted at or after Dec 8, 12:15 AM ET. The bets-versus-money split is not published free, so it is not included.",
       "independent": false,
-      "distance_from_spread": 0.0,
-      "distance_from_total": 0.5
+      "distance_from_spread": 0.5,
+      "distance_from_total": 0.0
      },
      {
       "name": "In The Trenches",
@@ -1460,29 +1519,28 @@
       "score_line": "Projected: New York Jets 20, Denver Broncos 24 (Total 44)",
       "basis_line": "Line-of-scrimmage matchup (nflverse play-by-play through Week 13). Projected points: New York Jets 20.2, Denver Broncos 24.1.",
       "independent": true,
-      "distance_from_spread": 1.0,
+      "distance_from_spread": 1,
       "distance_from_total": 1.5
      }
     ],
     "best_bets": [],
-    "story_text": "The full story for this game is on the way.",
+    "story_text": "A Denver team that played its most complete game of the year last Sunday, a rested Jets team at home, and a field goal of a number that my score lands on exactly: I'm laying the points. Denver Broncos −3 and the Over 42.5 are my plays, and the score I have is Broncos 24, Jets 21.\n\nDenver is 9-3 and 6-0 at home, but only 3-3 on the road, and the last road trip was a 27-5 loss in Pittsburgh on Black Friday. The Broncos answered with a 41-10 win over the Miami Dolphins, playing their first game since defensive line coach Jamar Cain died. Bo Nix completed 23 of 27 for 258 yards and three touchdowns, two of them to Pat Bryant, and Denver's punter never took the field. Nix has been uneven this year, 15 touchdowns against seven interceptions, which is why the number is not bigger.\n\nThe Jets are 4-8, 1-4 at MetLife Stadium, and come off their bye. The surprise has been Geno Smith: 16 touchdowns and three interceptions, and ESPN notes he and Tom Brady are the only quarterbacks since 2000 to pair a passer rating of 100 with a completion rate of at least two-thirds and three or fewer interceptions through at least 12 starts. Rookie David Bailey set the franchise rookie sack record and has 11.5; he hurt his knee in Miami, but an MRI came back fine.\n\nThe official NFL.com Week 14 injury report, which I pulled at 2:04 PM ET on Saturday, has no quarterback with a game designation. Jets tackle Blake Freeland is out and four others are questionable, but Bailey and Omar Cooper Jr. carry no status. Broncos end Eyioma Uwazurike is questionable.\n\nThe Formula likes the Jets 23-21, an outright win, off net ratings of minus 3.3 for New York and minus 2.8 for Denver. Letdown Watch has Denver by 6.3, even with the Jets coming off a week off. The consensus number was Denver Broncos −3 with 42.5 at 9:59 AM ET on Tuesday, the number I wrote against. It is Denver −2.5 with 42.5 as of 2:04 PM ET Saturday, and a single-book cross-check on ESPN still shows Denver −3 with 42.5.\n\nThe room leans to the visitors. Next Man Up, Letdown Watch and In The Trenches take Denver Broncos −3; The Formula takes New York Jets +3. Follow The Money makes no call. All four scoring cards are on the Over 42.5. Combined, the four scoring cards come to Denver 23.75 and New York 20.5, which rounds to Broncos 24, Jets 21: a three-point Denver win, exactly the number.\n\nMy number is 45. The forecast is about 55 degrees and mostly sunny with a light breeze, so weather is not the story. Denver's defense makes Smith work for everything and Nix keeps finding Bryant, so the Broncos get their 24. The Jets get their 21 because Smith does not give the ball away. The rounded score lands exactly on the 3 and I leave it as it is. Denver is ahead by 3.25 unrounded, so the pick is Denver Broncos −3. A matchup built for grinding still clears 42.5 by two and a half.\n\nBroncos 24, Jets 21. The rounded score lands exactly on the 3; the four scoring cards put Denver by 3.25, so the pick is Denver Broncos −3. Over 42.5.",
     "fanatic_score_line": "Projected: New York Jets 21, Denver Broncos 24",
     "market": {
      "score_line": "Market: New York Jets 20, Denver Broncos 23 (Total 43)",
-     "spread": "Denver Broncos −3",
+     "spread": "Denver Broncos −2.5",
      "total": "42.5",
-     "source": "Consensus line as of Dec 8, 9:59 AM ET",
+     "source": "Consensus line as of Dec 12, 2:04 PM ET",
      "note": "The market’s own numbers, shown for comparison only."
-    },
-    "story_pending": true,
-    "fanatic_story": ""
+    }
    },
-   "gambler_story": "The full story for this game is on the way.",
-   "fanatic_story": "",
-   "fanatic_final_sentence": "",
+   "gambler_story": "A Denver team that played its most complete game of the year last Sunday, a rested Jets team at home, and a field goal of a number that my score lands on exactly: I'm laying the points. Denver Broncos −3 and the Over 42.5 are my plays, and the score I have is Broncos 24, Jets 21.\n\nDenver is 9-3 and 6-0 at home, but only 3-3 on the road, and the last road trip was a 27-5 loss in Pittsburgh on Black Friday. The Broncos answered with a 41-10 win over the Miami Dolphins, playing their first game since defensive line coach Jamar Cain died. Bo Nix completed 23 of 27 for 258 yards and three touchdowns, two of them to Pat Bryant, and Denver's punter never took the field. Nix has been uneven this year, 15 touchdowns against seven interceptions, which is why the number is not bigger.\n\nThe Jets are 4-8, 1-4 at MetLife Stadium, and come off their bye. The surprise has been Geno Smith: 16 touchdowns and three interceptions, and ESPN notes he and Tom Brady are the only quarterbacks since 2000 to pair a passer rating of 100 with a completion rate of at least two-thirds and three or fewer interceptions through at least 12 starts. Rookie David Bailey set the franchise rookie sack record and has 11.5; he hurt his knee in Miami, but an MRI came back fine.\n\nThe official NFL.com Week 14 injury report, which I pulled at 2:04 PM ET on Saturday, has no quarterback with a game designation. Jets tackle Blake Freeland is out and four others are questionable, but Bailey and Omar Cooper Jr. carry no status. Broncos end Eyioma Uwazurike is questionable.\n\nThe Formula likes the Jets 23-21, an outright win, off net ratings of minus 3.3 for New York and minus 2.8 for Denver. Letdown Watch has Denver by 6.3, even with the Jets coming off a week off. The consensus number was Denver Broncos −3 with 42.5 at 9:59 AM ET on Tuesday, the number I wrote against. It is Denver −2.5 with 42.5 as of 2:04 PM ET Saturday, and a single-book cross-check on ESPN still shows Denver −3 with 42.5.\n\nThe room leans to the visitors. Next Man Up, Letdown Watch and In The Trenches take Denver Broncos −3; The Formula takes New York Jets +3. Follow The Money makes no call. All four scoring cards are on the Over 42.5. Combined, the four scoring cards come to Denver 23.75 and New York 20.5, which rounds to Broncos 24, Jets 21: a three-point Denver win, exactly the number.\n\nMy number is 45. The forecast is about 55 degrees and mostly sunny with a light breeze, so weather is not the story. Denver's defense makes Smith work for everything and Nix keeps finding Bryant, so the Broncos get their 24. The Jets get their 21 because Smith does not give the ball away. The rounded score lands exactly on the 3 and I leave it as it is. Denver is ahead by 3.25 unrounded, so the pick is Denver Broncos −3. A matchup built for grinding still clears 42.5 by two and a half.\n\nBroncos 24, Jets 21. The rounded score lands exactly on the 3; the four scoring cards put Denver by 3.25, so the pick is Denver Broncos −3. Over 42.5.",
+   "fanatic_story": "Rosalind Tafoya roasts green chile out of a steel drum at a roadside stand outside Pueblo, Colorado, every fall, and every customer who buys a bushel gets a free lecture on John Elway, whether they asked for one or not. Sal Benedetto works the deck on the Staten Island Ferry, has a green Jets tattoo on his left forearm, and still has the voice he used as a drill sergeant. Thirty-one years ago they were privates in the same Army barracks at Fort Carson. They have not agreed on a single thing since, except that the other one is the most stubborn human being alive.\n\nEvery December they make a deal. This year it is simple: the loser ships the winner a year's supply of hometown food. If Denver loses, Sal gets twelve months of Pueblo green chile. If the Jets lose, Roz gets a bagel a week, boiled in New York water, mailed to Colorado, for a full year.\n\n\"Nine and three,\" Roz says on the phone, the roaster cranking behind her. \"Undefeated at home.\"\n\n\"Three and three on the road,\" Sal says. \"And you lost twenty-seven to five in Pittsburgh. Five points, Roz. That's a safety and a field goal. That's what my nephew's flag team scores.\"\n\nRoz takes it, because it is true. But then she tells him about last Sunday, and her voice changes. The Broncos had just lost Jamar Cain, the coach who ran their defensive front, and they spent the week with his initials painted on the practice field. Bo Nix completed 23 of 27 throws for 258 yards and three touchdowns, Pat Bryant caught two of them, and Denver scored on every real possession. The punter never left the sideline. Roz says she cried in the chile smoke and blamed it on the chile.\n\nSal is quiet for a second. Then he does what old soldiers do and gets back to the business of insulting her team.\n\n\"We had a week off,\" he says. \"Rested. Healthy. Geno's having the best year a Jets quarterback has had since Fitzpatrick. Sixteen touchdowns, three interceptions. ESPN put him in a sentence with Tom Brady. Tom Brady, Roz.\"\n\n\"Geno Smith is thirty-six years old.\"\n\n\"So's my truck, and it starts every morning.\"\n\nHe goes on to David Bailey, the rookie who broke Hugh Douglas's franchise record for sacks by a first-year player and has eleven and a half. Bailey hurt his knee in Miami and Sal did not sleep for two nights, until the MRI came back fine. Bailey is not on the official injury report with a game status this week, so Sal has started sleeping again.\n\nRoz has her own list. Alex Singleton has 137 tackles. Nix is finally throwing the ball where he means to. And she reminds Sal that the Jets are one and four at home, which means the people at MetLife Stadium have mostly been booing.\n\n\"They boo because they care,\" Sal says.\n\n\"They boo because they have eyes.\"\n\nThe official league injury report is out, so the two of them have it open on their phones and pretend they are not refreshing it. The Jets have one tackle out and a handful of questionable tags, and Denver has one. The forecast for East Rutherford is mild, around fifty-five degrees and sunny, with a light breeze. Sal says it is perfect football weather. Roz says anything above freezing is a beach day.\n\n\"Start practicing your shipping labels,\" Roz says.\n\n\"You start practicing how to spell Benedetto,\" Sal says. \"Two Ts. You always get it wrong on the birthday card.\"\n\nShe has gotten it wrong for thirty-one years. She does it on purpose.\n\nMy call: Broncos 24, Jets 21.",
+   "fanatic_final_sentence": "Broncos 24, Jets 21.",
    "preview_sources": [],
    "story_sources": [
-    "ESPN team pages https://www.espn.com/nfl/team/_/name/den and https://www.espn.com/nfl/team/_/name/nyj, retrieved Dec 8, 9:58 AM ET"
+    "ESPN team pages https://www.espn.com/nfl/team/_/name/den and https://www.espn.com/nfl/team/_/name/nyj, retrieved Dec 8, 9:58 AM ET",
+    "Action Network consensus line history, pulled Dec 12, 2:04 PM ET (cross-check: ESPN game summary pickcenter DEN -3 (DraftKings, total 42.5), pulled 2:04 PM ET); NFL.com official Week 14 injury report, https://www.nfl.com/injuries/league/2026/reg14, pulled Dec 12, 2:04 PM ET; forecast from the ESPN game summary (AccuWeather)"
    ],
    "locked": false
   },
@@ -3036,40 +3094,122 @@
     "source": "Action Network consensus (book_id 15 \"Consensus\"; open = book_id 30 \"Open\")",
     "source_url": "https://www.actionnetwork.com/nfl/odds",
     "api": "https://api.actionnetwork.com/web/v2/scoreboard/nfl?bookIds=15,30",
-    "fetched_at_utc": "2026-12-08T14:59:00Z",
+    "fetched_at_utc": "2026-12-12T19:04:51Z",
     "action_network_game_id": 291033,
-    "home_line": -7,
+    "home_line": -8.5,
     "total": 40.5,
     "open_home_line": -7.5,
     "open_total": 45.5,
-    "spread_display": "Seattle Seahawks −7",
+    "spread_display": "Seattle Seahawks −8.5",
     "open_timestamp": ""
    },
    "injuries": {
-    "source": "NFL.com official injury report, https://www.nfl.com/injuries/league/2026/reg14 (not out yet; checked Dec 8, 9:59 AM ET)",
-    "fetched_at_utc": "2026-12-08T14:59:27Z",
-    "away": null,
-    "home": null
+    "source": "NFL.com official injury report, https://www.nfl.com/injuries/league/2026/reg14, and ESPN game summary injuries, event 401873121 (checked Dec 12, 2:04 PM ET). Key players only. No starting quarterback has a designation on either team.",
+    "fetched_at_utc": "2026-12-12T19:04:00Z",
+    "away": [
+     {
+      "team": "NYG",
+      "player": "Korie Black",
+      "position": "CB",
+      "injury": "Groin",
+      "practice_status": "Full Participation in Practice",
+      "game_status": "Questionable"
+     },
+     {
+      "team": "NYG",
+      "player": "Tyrone Tracy Jr.",
+      "position": "RB",
+      "injury": "Hamstring",
+      "practice_status": "Limited Participation in Practice",
+      "game_status": "Questionable"
+     },
+     {
+      "team": "NYG",
+      "player": "Cam Skattebo",
+      "position": "RB",
+      "injury": "",
+      "practice_status": "Limited Participation in Practice",
+      "game_status": ""
+     },
+     {
+      "team": "NYG",
+      "player": "Abdul Carter",
+      "position": "LB",
+      "injury": "",
+      "practice_status": "Limited Participation in Practice",
+      "game_status": ""
+     },
+     {
+      "team": "NYG",
+      "player": "Malik Nabers",
+      "position": "WR",
+      "injury": "",
+      "practice_status": "Did Not Participate In Practice",
+      "game_status": ""
+     }
+    ],
+    "home": [
+     {
+      "team": "SEA",
+      "player": "Abraham Lucas",
+      "position": "T",
+      "injury": "Ankle",
+      "practice_status": "Did Not Participate In Practice",
+      "game_status": "Out"
+     },
+     {
+      "team": "SEA",
+      "player": "Nehemiah Pritchett",
+      "position": "CB",
+      "injury": "Hamstring",
+      "practice_status": "Did Not Participate In Practice",
+      "game_status": "Out"
+     },
+     {
+      "team": "SEA",
+      "player": "Jarran Reed",
+      "position": "DT",
+      "injury": "Toe",
+      "practice_status": "Did Not Participate In Practice",
+      "game_status": "Doubtful"
+     },
+     {
+      "team": "SEA",
+      "player": "Quenton Nelson",
+      "position": "G",
+      "injury": "Knee",
+      "practice_status": "Did Not Participate In Practice",
+      "game_status": "Questionable"
+     },
+     {
+      "team": "SEA",
+      "player": "Michael Dickson",
+      "position": "P",
+      "injury": "Not injury related - personal matter",
+      "practice_status": "Did Not Participate In Practice",
+      "game_status": "Questionable"
+     }
+    ]
    },
    "schedule_source": "ESPN public scoreboard https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213",
-   "spread": "New York Giants +7",
-   "story_text": "Seahawks 25, Giants 18. That lands exactly on the 7, so the pick goes to the underdog: Giants +7. Over 40.5. Next Man Up and In The Trenches also side with the Giants.",
+   "spread": "New York Giants +8.5",
+   "story_text": "Seahawks 25, Giants 18. Giants cover the 8.5. Over 40.5. The four scoring cards put Seattle by 7.5, short of the 8.5-point line.",
    "why_this_score": "",
    "betting_text": "",
    "total_pick": "Over",
    "total_reason_public": "",
    "line_used": {
-    "home_line": -7,
+    "home_line": -8.5,
     "total": 40.5,
-    "source": "Consensus line as of Dec 8, 9:59 AM ET",
-    "as_of_utc": "2026-12-08T14:59:00Z"
+    "source": "Consensus line as of Dec 12, 2:04 PM ET",
+    "as_of_utc": "2026-12-12T19:04:51Z"
    },
    "total_line": 40.5,
    "prediction": {
     "away_score": 18,
     "home_score": 25,
     "winner": "Seattle Seahawks",
-    "covers": "New York Giants +7"
+    "covers": "New York Giants +8.5"
    },
    "handicappers": [
     {
@@ -3080,7 +3220,7 @@
     },
     {
      "id": "H2",
-     "public_case": "Projected points: Seattle Seahawks 24.7, New York Giants 18.5. Availability: expected starting quarterbacks Sam Darnold (SEA) and J.J. McCarthy (NYG). NFL.com official Week 14 injury report (checked Dec 8, 9:59 AM ET): not out yet, so no quarterback is ruled out.",
+     "public_case": "Projected points: Seattle Seahawks 24.7, New York Giants 18.5. Availability: expected starting quarterbacks Sam Darnold (SEA) and J.J. McCarthy (NYG). NFL.com official Week 14 injury report (checked Dec 12, 2:04 PM ET): neither starting quarterback is ruled out.",
      "market": "spread",
      "best_bet": false
     },
@@ -3092,7 +3232,7 @@
     },
     {
      "id": "H4",
-     "public_case": "Spread was Seattle Seahawks −7.5 at Dec 8, 12:15 AM ET and is Seattle Seahawks −7 now (Dec 8, 9:59 AM ET), a 0.5-point move. Total was 40.5 at Dec 8, 12:15 AM ET and is 40.5 now, a 0-point move. The bets-versus-money split is not published free, so it is not included.",
+     "public_case": "Spread was Seattle Seahawks −6.5 at Dec 8, 5:37 AM ET and is Seattle Seahawks −8.5 now (Dec 12, 2:04 PM ET), a 2-point move. The side pick quotes the consensus spread now (Seattle Seahawks −8.5). Total was 40.5 at Dec 8, 5:37 AM ET and is 40.5 now, a 0-point move. Follow The Money has no total pick. Lines are the Action Network consensus; each \"was\" is the first consensus line posted at or after Dec 8, 12:15 AM ET. The bets-versus-money split is not published free, so it is not included.",
      "market": "spread",
      "best_bet": false
     },
@@ -3109,15 +3249,16 @@
    },
    "sourced_reasons": [
     "Schedule, venue, TV: ESPN scoreboard, as of Dec 8, 9:58 AM ET; kickoff also matches Action Network's listed start time.",
-    "Lines: Action Network consensus line as of Dec 8, 9:59 AM ET.",
+    "Lines: Action Network consensus line as of Dec 12, 2:04 PM ET, Seattle Seahawks −8.5 with a total of 40.5 (the spread was revisited on this line; the pick was written on Seattle Seahawks −7 at Dec 8, 9:59 AM ET). Cross-check, ESPN game summary pickcenter (single book): Seattle −9.5, total 39.5.",
     "The Formula ratings: nflverse play-by-play as of Dec 8, 9:59 AM ET, Weeks 1–13 finals.",
     "The Formula total: nflverse game results, 2026 Weeks 1–13 finals.",
-    "Injuries: NFL.com official Week 14 injury report not out yet (checked Dec 8, 9:59 AM ET); Next Man Up uses each team’s last starter.",
+    "Injuries: NFL.com official Week 14 injury report, https://www.nfl.com/injuries/league/2026/reg14 (checked Dec 12, 2:04 PM ET), with ESPN game summary injuries; Next Man Up uses each team’s last starter.",
     "Follow The Money: move from the first consensus line at or after Dec 8, 12:15 AM ET (Action Network line history).",
     "Records and points: ESPN team pages, as of Dec 8, 9:58 AM ET.",
     "Next Man Up: 2026 game scores (nflverse game results); expected starting quarterbacks from nflverse play-by-play, the NFL.com Week 14 injury report and team announcements.",
     "Letdown Watch: rest, travel and back-to-back road trips from nflverse schedules and results.",
-    "In The Trenches: nflverse play-by-play, 2026 through Week 13 plus last season (expected points per play, success rate, designed-run yards per carry, sack rate)."
+    "In The Trenches: nflverse play-by-play, 2026 through Week 13 plus last season (expected points per play, success rate, designed-run yards per carry, sack rate).",
+    "The four scoring cards: Seattle Seahawks (27+25+26+23)/4 = 25.25, New York Giants (16+19+18+18)/4 = 17.75, so Seattle by 7.5; the rounded score Seahawks 25, Giants 18 is a 7-point Seattle win, short of the 8.5."
    ],
    "page_note": "",
    "rule_version": "170",
@@ -3132,83 +3273,85 @@
    "display": {
     "writer": {
      "score_line": "Projected: Seattle Seahawks 25, New York Giants 18 (Total 43)",
-     "side": "New York Giants +7",
+     "side": "New York Giants +8.5",
      "ou": "Over 40.5",
      "label": ""
     },
     "handicappers": [
      {
       "name": "The Formula",
-      "side_line": "Side: Seattle Seahawks −7 · Likes this side",
+      "side_line": "Side: Seattle Seahawks −8.5 · Likes this side",
       "ou_line": "O/U: Over 40.5 · Likes this total",
       "score_line": "Projected: Seattle Seahawks 27, New York Giants 16 (Total 43)",
       "basis_line": "Net ratings Seattle Seahawks 3.3, New York Giants −5.3 (nflverse play-by-play, Dec 8, 2026)",
       "independent": true,
-      "distance_from_spread": 4.0,
+      "distance_from_spread": 2.5,
       "distance_from_total": 2.5
      },
      {
       "name": "Next Man Up",
-      "side_line": "Side: New York Giants +7",
+      "side_line": "Side: New York Giants +8.5",
       "ou_line": "O/U: Over 40.5 · Likes this total",
       "score_line": "Projected: Seattle Seahawks 25, New York Giants 19 (Total 44)",
-      "basis_line": "Projected points: Seattle Seahawks 24.7, New York Giants 18.5. Availability: expected starting quarterbacks Sam Darnold (SEA) and J.J. McCarthy (NYG). NFL.com official Week 14 injury report (checked Dec 8, 9:59 AM ET): not out yet, so no quarterback is ruled out.",
+      "basis_line": "Projected points: Seattle Seahawks 24.7, New York Giants 18.5. Availability: expected starting quarterbacks Sam Darnold (SEA) and J.J. McCarthy (NYG). NFL.com official Week 14 injury report (checked Dec 12, 2:04 PM ET): neither starting quarterback is ruled out.",
       "independent": true,
-      "distance_from_spread": 1.0,
+      "distance_from_spread": 2.5,
       "distance_from_total": 3.5
      },
      {
       "name": "Letdown Watch",
-      "side_line": "Side: Seattle Seahawks −7",
+      "side_line": "Side: New York Giants +8.5",
       "ou_line": "O/U: Over 40.5 · Likes this total",
       "score_line": "Projected: Seattle Seahawks 26, New York Giants 18 (Total 44)",
       "basis_line": "Rest and travel: New York Giants: 7 days since its last game, travels 2396 miles; Seattle Seahawks: 6 days since its last game, plays at home. Projected: Seahawks by 8.1, total 44.2.",
       "independent": true,
-      "distance_from_spread": 1.0,
+      "distance_from_spread": 0.5,
       "distance_from_total": 3.5
      },
      {
       "name": "Follow The Money",
-      "side_line": "Side: no pick (not enough line movement)",
+      "side_line": "Side: Seattle Seahawks −8.5 · Likes this side",
       "ou_line": "O/U: no pick (not enough total movement)",
       "score_line": "No score of its own — reads the market (see the market line).",
-      "basis_line": "Spread was Seattle Seahawks −7.5 at Dec 8, 12:15 AM ET and is Seattle Seahawks −7 now (Dec 8, 9:59 AM ET), a 0.5-point move. Total was 40.5 at Dec 8, 12:15 AM ET and is 40.5 now, a 0-point move. The bets-versus-money split is not published free, so it is not included.",
+      "basis_line": "Spread was Seattle Seahawks −6.5 at Dec 8, 5:37 AM ET and is Seattle Seahawks −8.5 now (Dec 12, 2:04 PM ET), a 2-point move. The side pick quotes the consensus spread now (Seattle Seahawks −8.5). Total was 40.5 at Dec 8, 5:37 AM ET and is 40.5 now, a 0-point move. Follow The Money has no total pick. Lines are the Action Network consensus; each \"was\" is the first consensus line posted at or after Dec 8, 12:15 AM ET. The bets-versus-money split is not published free, so it is not included.",
       "independent": false,
-      "distance_from_spread": 0.0,
-      "distance_from_total": 0.5
+      "distance_from_spread": 2.0,
+      "distance_from_total": 0.0
      },
      {
       "name": "In The Trenches",
-      "side_line": "Side: New York Giants +7",
+      "side_line": "Side: New York Giants +8.5 · Likes this side",
       "ou_line": "O/U: Over 40.5",
       "score_line": "Projected: Seattle Seahawks 23, New York Giants 18 (Total 41)",
       "basis_line": "Line-of-scrimmage matchup (nflverse play-by-play through Week 13). Projected points: Seattle Seahawks 23.2, New York Giants 17.4.",
       "independent": true,
-      "distance_from_spread": 2.0,
+      "distance_from_spread": 3.5,
       "distance_from_total": 0.5
      }
     ],
     "best_bets": [],
-    "story_text": "The full story for this game is on the way.",
+    "story_text": "The defending Super Bowl champions at home, coming off a 36-10 Monday night rout, against an NFC East leader that keeps winning close, and a number that has grown from 7 to 8.5 since Tuesday: I'm taking the points. My plays are New York Giants +8.5 and the Over 40.5, with a final of Seahawks 25, Giants 18.\n\nSeattle is 7-5 and 5-2 at Lumen Field. On Monday night it ran Dallas over, with Zach Charbonnet rushing for 111 yards and two touchdowns, 208 rushing yards as a team, and three takeaways from Dak Prescott. Sam Darnold had his first turnover-free game of the season. Jaxon Smith-Njigba has 1,377 receiving yards and 11 touchdowns through 12 games and is chasing Calvin Johnson's record of 1,964. The defense has allowed 205 points.\n\nThe Giants are 7-4-1 and 3-1-1 on the road, but they lost 33-23 to the San Francisco 49ers on Sunday. Malik Nabers was seen yelling on the sideline after a turnover on downs; J.J. McCarthy said Nabers' message was \"just get him the ball as many times as possible,\" and Nabers finished with two catches for 27 yards. McCarthy has six touchdown throws and five interceptions. Cam Skattebo leads them with 583 rushing yards.\n\nThe official NFL.com Week 14 injury report, which I pulled at 2:04 PM ET on Saturday, has no quarterback with a game designation. Seattle tackle Abraham Lucas and cornerback Nehemiah Pritchett are out and defensive tackle Jarran Reed is doubtful. For New York, Skattebo and linebacker Abdul Carter were limited with no game status.\n\nThe Formula likes Seattle 27-16, off net ratings of 3.3 for Seattle and minus 5.3 for New York. Letdown Watch has the Seahawks by 8.1, even with one fewer day of rest after Monday night. The consensus spread was Seattle Seahawks −7 at 9:59 AM ET on Tuesday, with the total at 40.5. It is Seattle −8.5 with 40.5 as of 2:04 PM ET Saturday, so I re-ran every card on the new number. A single-book cross-check on ESPN has Seattle −9.5 and 39.5.\n\nThe room leans to the Giants. Next Man Up, Letdown Watch and In The Trenches take New York Giants +8.5; The Formula takes Seattle Seahawks −8.5. Follow The Money takes Seattle Seahawks −8.5: the consensus spread was Seattle −6.5 at 5:37 AM ET on Tuesday and is −8.5 now. It has no total pick. All four scoring cards are on the Over 40.5. Combined, the four scoring cards come to Seattle 25.25 and New York 17.75, which rounds to Seahawks 25, Giants 18: a seven-point Seattle win, 1.5 points short of the 8.5.\n\nMy number is 43. Seattle has a run game that is finally working and a receiver on a record pace, and the Giants have scored 283 points, so they will get theirs. The forecast is about 47 degrees and cloudy, with about a one-in-two chance of rain. The difference is home field and a defense that has allowed 205 points to New York's 277. A Seattle win by seven leaves the Giants 1.5 points clear of the 8.5, and the same score clears the Over 40.5 by 2.5, so the score stays as it is and the pick goes to the points.\n\nSeahawks 25, Giants 18. Giants cover the 8.5. Over 40.5.",
     "fanatic_score_line": "Projected: Seattle Seahawks 25, New York Giants 18",
     "market": {
-     "score_line": "Market: Seattle Seahawks 24, New York Giants 17 (Total 41)",
-     "spread": "Seattle Seahawks −7",
+     "score_line": "Market: Seattle Seahawks 25, New York Giants 16 (Total 41)",
+     "spread": "Seattle Seahawks −8.5",
      "total": "40.5",
-     "source": "Consensus line as of Dec 8, 9:59 AM ET",
+     "source": "Consensus line as of Dec 12, 2:04 PM ET",
      "note": "The market’s own numbers, shown for comparison only."
-    },
-    "story_pending": true,
-    "fanatic_story": ""
+    }
    },
-   "gambler_story": "The full story for this game is on the way.",
-   "fanatic_story": "",
-   "fanatic_final_sentence": "",
+   "gambler_story": "The defending Super Bowl champions at home, coming off a 36-10 Monday night rout, against an NFC East leader that keeps winning close, and a number that has grown from 7 to 8.5 since Tuesday: I'm taking the points. My plays are New York Giants +8.5 and the Over 40.5, with a final of Seahawks 25, Giants 18.\n\nSeattle is 7-5 and 5-2 at Lumen Field. On Monday night it ran Dallas over, with Zach Charbonnet rushing for 111 yards and two touchdowns, 208 rushing yards as a team, and three takeaways from Dak Prescott. Sam Darnold had his first turnover-free game of the season. Jaxon Smith-Njigba has 1,377 receiving yards and 11 touchdowns through 12 games and is chasing Calvin Johnson's record of 1,964. The defense has allowed 205 points.\n\nThe Giants are 7-4-1 and 3-1-1 on the road, but they lost 33-23 to the San Francisco 49ers on Sunday. Malik Nabers was seen yelling on the sideline after a turnover on downs; J.J. McCarthy said Nabers' message was \"just get him the ball as many times as possible,\" and Nabers finished with two catches for 27 yards. McCarthy has six touchdown throws and five interceptions. Cam Skattebo leads them with 583 rushing yards.\n\nThe official NFL.com Week 14 injury report, which I pulled at 2:04 PM ET on Saturday, has no quarterback with a game designation. Seattle tackle Abraham Lucas and cornerback Nehemiah Pritchett are out and defensive tackle Jarran Reed is doubtful. For New York, Skattebo and linebacker Abdul Carter were limited with no game status.\n\nThe Formula likes Seattle 27-16, off net ratings of 3.3 for Seattle and minus 5.3 for New York. Letdown Watch has the Seahawks by 8.1, even with one fewer day of rest after Monday night. The consensus spread was Seattle Seahawks −7 at 9:59 AM ET on Tuesday, with the total at 40.5. It is Seattle −8.5 with 40.5 as of 2:04 PM ET Saturday, so I re-ran every card on the new number. A single-book cross-check on ESPN has Seattle −9.5 and 39.5.\n\nThe room leans to the Giants. Next Man Up, Letdown Watch and In The Trenches take New York Giants +8.5; The Formula takes Seattle Seahawks −8.5. Follow The Money takes Seattle Seahawks −8.5: the consensus spread was Seattle −6.5 at 5:37 AM ET on Tuesday and is −8.5 now. It has no total pick. All four scoring cards are on the Over 40.5. Combined, the four scoring cards come to Seattle 25.25 and New York 17.75, which rounds to Seahawks 25, Giants 18: a seven-point Seattle win, 1.5 points short of the 8.5.\n\nMy number is 43. Seattle has a run game that is finally working and a receiver on a record pace, and the Giants have scored 283 points, so they will get theirs. The forecast is about 47 degrees and cloudy, with about a one-in-two chance of rain. The difference is home field and a defense that has allowed 205 points to New York's 277. A Seattle win by seven leaves the Giants 1.5 points clear of the 8.5, and the same score clears the Over 40.5 by 2.5, so the score stays as it is and the pick goes to the points.\n\nSeahawks 25, Giants 18. Giants cover the 8.5. Over 40.5.",
+   "fanatic_story": "Gunnar Lindqvist has thrown salmon at a Pike Place fish stand for thirty-four years, can hit a customer in the hands from twenty feet while singing the Seahawks fight song, and has a tattoo of a 12 on his forearm that he got the night of a Super Bowl and does not remember getting. Terry Brennan collected tolls on the New Jersey Turnpike near the Meadowlands for twenty-eight years and claims she can tell a Giants fan from an Eagles fan by how they hand her the cash. Gunnar married her sister. Thanksgiving dinner in their family has been tense since the Clinton administration.\n\nThis year's deal happens at the fish stand. If the Giants lose, Terry flies out, puts on a Seahawks apron and has to catch a whole salmon thrown by Gunnar, with a crowd of tourists watching. If the Seahawks lose, Gunnar works a Saturday at the stand in a Giants jersey and yells \"Big Blue!\" with every throw.\n\n\"You lost by ten to San Francisco,\" Gunnar says on the phone. \"And your best receiver yelled at your quarterback.\"\n\n\"He wanted the ball,\" Terry says. \"J.J. McCarthy said so himself. 'Just get him the ball as many times as possible.' That's not a problem, that's a strategy. And we're still first in the division.\"\n\nGunnar lets her have the division, mostly because he knows she will mail him the standings with the Giants circled in red marker, the way she has done every December since her first year at the toll booth. He has something better. He has the defending champions, and on Monday night they ran Dallas into the ground. Zach Charbonnet had two touchdowns, the team ran for more than two hundred yards, and Sam Darnold played his first game of the season without a turnover. Gunnar threw a celebration salmon so hard the next morning that the customer had to sit down.\n\n\"And Jaxon Smith-Njigba,\" Gunnar says, slowly, the way people say the names of saints. \"Thirteen hundred seventy-seven yards. Eleven touchdowns. He's chasing Calvin Johnson. You have a plan for that?\"\n\n\"Arvell Reese,\" Terry says. \"Rookie. Leads us in sacks and tackles. He'll find him.\"\n\n\"He'll find his jersey number from behind.\"\n\nTerry ignores him. She has heard it all before, mostly at Thanksgiving, mostly from Gunnar, usually while he is carving the turkey with a fillet knife he brought from work and refuses to leave at home. She moves on to her own list. The Giants are three, one and one on the road, and they tied Washington and still found a way to stay on top of the division. Cam Skattebo and Abdul Carter were both limited in practice, and neither has a game status on the official injury report. She checks it every hour on her phone, which she says is the only habit she kept from the toll booth besides counting change in her head.\n\nSeattle has its own injuries. Their backup quarterback is done for the season after elbow surgery, their rookie running back is out after tearing his ACL in practice, and tackle Abraham Lucas is out this week. Gunnar says he lit a candle for both of them at the fish counter, which mostly made the halibut smell like vanilla.\n\nThe official league injury report is out. The forecast for Seattle is about forty-seven degrees and cloudy, with a good chance of rain.\n\n\"Rain,\" Gunnar says. \"Perfect. Slippery salmon. You'll never catch it.\"\n\n\"I caught quarters thrown out of moving cars for twenty-eight years,\" Terry says. \"Throw the fish.\"\n\nMy call: Seahawks 25, Giants 18.",
+   "fanatic_final_sentence": "Seahawks 25, Giants 18.",
    "preview_sources": [],
    "story_sources": [
-    "ESPN team pages https://www.espn.com/nfl/team/_/name/nyg and https://www.espn.com/nfl/team/_/name/sea, retrieved Dec 8, 9:58 AM ET"
+    "ESPN team pages https://www.espn.com/nfl/team/_/name/nyg and https://www.espn.com/nfl/team/_/name/sea, retrieved Dec 8, 9:58 AM ET",
+    "Action Network consensus line history, pulled Dec 12, 2:04 PM ET (cross-check: ESPN game summary pickcenter SEA -9.5 (DraftKings, total 39.5), pulled 2:04 PM ET); NFL.com official Week 14 injury report, https://www.nfl.com/injuries/league/2026/reg14, pulled Dec 12, 2:04 PM ET; forecast from the ESPN game summary (AccuWeather)"
    ],
-   "locked": false
+   "locked": false,
+   "revisit": {
+    "reason": "line moved"
+   }
   },
   {
    "game_id": "401873122",
