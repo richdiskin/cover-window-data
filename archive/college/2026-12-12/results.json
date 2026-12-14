@@ -1,0 +1,24 @@
+{
+ "league": "college",
+ "date": "2026-12-12",
+ "label": "FBS · Week of Tue Dec 8 – Sat Dec 12, 2026",
+ "source": "ESPN scoreboard finals",
+ "graded_at_utc": "2026-12-14T17:54:01Z",
+ "status": "final",
+ "pending_games": [],
+ "cover_writer_ats": "1-0-0",
+ "games": [
+  {
+   "game_id": "401862844",
+   "matchup": "Navy Midshipmen at Army Black Knights",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "Navy Midshipmen",
+   "away_score": 24,
+   "home": "Army Black Knights",
+   "home_score": 27,
+   "cover_writer_side": "Army Black Knights −1.5",
+   "cover_writer_ats": "W"
+  }
+ ]
+}

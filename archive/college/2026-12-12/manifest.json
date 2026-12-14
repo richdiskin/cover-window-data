@@ -1,0 +1,29 @@
+{
+ "league": "college",
+ "date": "2026-12-12",
+ "label": "FBS · Week of Tue Dec 8 – Sat Dec 12, 2026",
+ "status": "final",
+ "archived_utc": "2026-12-14T17:54:01Z",
+ "finalized_utc": "2026-12-14T17:54:01Z",
+ "pending_games": [],
+ "files": {
+  "games.json": {
+   "bytes": 28709,
+   "source": "main@65c3e6f:games.json"
+  },
+  "monday.json": {
+   "bytes": 21208,
+   "source": "main@65c3e6f:college/monday.json"
+  },
+  "results.json": {
+   "bytes": 598,
+   "source": "ESPN scoreboard 20261212"
+  },
+  "standings.json": {
+   "bytes": 124,
+   "source": "main@65c3e6f:college/standings.json"
+  }
+ },
+ "read_only": true,
+ "note": "Archived exactly as it was live. Open with the same game pages, read-only."
+}

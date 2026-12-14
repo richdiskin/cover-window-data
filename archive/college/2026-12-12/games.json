@@ -1,0 +1,924 @@
+{
+ "site": "thecoverwindow.com",
+ "slate": "FBS · Week of Tue Dec 8 – Sat Dec 12, 2026",
+ "week_label": "FBS · Week of Tue Dec 8 – Sat Dec 12, 2026",
+ "slate_dates": [
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-12"
+ ],
+ "tabs": [
+  {
+   "id": "sec",
+   "label": "SEC",
+   "conference": "SEC",
+   "teams": [
+    {
+     "id": "alabama",
+     "label": "Alabama",
+     "report": null
+    },
+    {
+     "id": "arkansas",
+     "label": "Arkansas",
+     "report": null
+    },
+    {
+     "id": "auburn",
+     "label": "Auburn",
+     "report": null
+    },
+    {
+     "id": "florida",
+     "label": "Florida",
+     "report": null
+    },
+    {
+     "id": "georgia",
+     "label": "Georgia",
+     "report": null
+    },
+    {
+     "id": "kentucky",
+     "label": "Kentucky",
+     "report": null
+    },
+    {
+     "id": "lsu",
+     "label": "LSU",
+     "report": null
+    },
+    {
+     "id": "mississippi-state",
+     "label": "Mississippi State",
+     "report": null
+    },
+    {
+     "id": "missouri",
+     "label": "Missouri",
+     "report": null
+    },
+    {
+     "id": "oklahoma",
+     "label": "Oklahoma",
+     "report": null
+    },
+    {
+     "id": "ole-miss",
+     "label": "Ole Miss",
+     "report": null
+    },
+    {
+     "id": "south-carolina",
+     "label": "South Carolina",
+     "report": null
+    },
+    {
+     "id": "tennessee",
+     "label": "Tennessee",
+     "report": null
+    },
+    {
+     "id": "texas",
+     "label": "Texas",
+     "report": null
+    },
+    {
+     "id": "texas-a-m",
+     "label": "Texas A&M",
+     "report": null
+    },
+    {
+     "id": "vanderbilt",
+     "label": "Vanderbilt",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "bigten",
+   "label": "Big Ten",
+   "conference": "Big Ten",
+   "teams": [
+    {
+     "id": "illinois",
+     "label": "Illinois",
+     "report": null
+    },
+    {
+     "id": "indiana",
+     "label": "Indiana",
+     "report": null
+    },
+    {
+     "id": "iowa",
+     "label": "Iowa",
+     "report": null
+    },
+    {
+     "id": "maryland",
+     "label": "Maryland",
+     "report": null
+    },
+    {
+     "id": "michigan",
+     "label": "Michigan",
+     "report": null
+    },
+    {
+     "id": "michigan-state",
+     "label": "Michigan State",
+     "report": null
+    },
+    {
+     "id": "minnesota",
+     "label": "Minnesota",
+     "report": null
+    },
+    {
+     "id": "nebraska",
+     "label": "Nebraska",
+     "report": null
+    },
+    {
+     "id": "northwestern",
+     "label": "Northwestern",
+     "report": null
+    },
+    {
+     "id": "ohio-state",
+     "label": "Ohio State",
+     "report": null
+    },
+    {
+     "id": "oregon",
+     "label": "Oregon",
+     "report": null
+    },
+    {
+     "id": "penn-state",
+     "label": "Penn State",
+     "report": null
+    },
+    {
+     "id": "purdue",
+     "label": "Purdue",
+     "report": null
+    },
+    {
+     "id": "rutgers",
+     "label": "Rutgers",
+     "report": null
+    },
+    {
+     "id": "ucla",
+     "label": "UCLA",
+     "report": null
+    },
+    {
+     "id": "usc",
+     "label": "USC",
+     "report": null
+    },
+    {
+     "id": "washington",
+     "label": "Washington",
+     "report": null
+    },
+    {
+     "id": "wisconsin",
+     "label": "Wisconsin",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "big12",
+   "label": "Big 12",
+   "conference": "Big 12",
+   "teams": [
+    {
+     "id": "arizona",
+     "label": "Arizona",
+     "report": null
+    },
+    {
+     "id": "arizona-state",
+     "label": "Arizona State",
+     "report": null
+    },
+    {
+     "id": "baylor",
+     "label": "Baylor",
+     "report": null
+    },
+    {
+     "id": "byu",
+     "label": "BYU",
+     "report": null
+    },
+    {
+     "id": "cincinnati",
+     "label": "Cincinnati",
+     "report": null
+    },
+    {
+     "id": "colorado",
+     "label": "Colorado",
+     "report": null
+    },
+    {
+     "id": "houston",
+     "label": "Houston",
+     "report": null
+    },
+    {
+     "id": "iowa-state",
+     "label": "Iowa State",
+     "report": null
+    },
+    {
+     "id": "kansas",
+     "label": "Kansas",
+     "report": null
+    },
+    {
+     "id": "kansas-state",
+     "label": "Kansas State",
+     "report": null
+    },
+    {
+     "id": "oklahoma-state",
+     "label": "Oklahoma State",
+     "report": null
+    },
+    {
+     "id": "tcu",
+     "label": "TCU",
+     "report": null
+    },
+    {
+     "id": "texas-tech",
+     "label": "Texas Tech",
+     "report": null
+    },
+    {
+     "id": "ucf",
+     "label": "UCF",
+     "report": null
+    },
+    {
+     "id": "utah",
+     "label": "Utah",
+     "report": null
+    },
+    {
+     "id": "west-virginia",
+     "label": "West Virginia",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "acc",
+   "label": "ACC",
+   "conference": "ACC",
+   "teams": [
+    {
+     "id": "boston-college",
+     "label": "Boston College",
+     "report": null
+    },
+    {
+     "id": "california",
+     "label": "California",
+     "report": null
+    },
+    {
+     "id": "clemson",
+     "label": "Clemson",
+     "report": null
+    },
+    {
+     "id": "duke",
+     "label": "Duke",
+     "report": null
+    },
+    {
+     "id": "florida-state",
+     "label": "Florida State",
+     "report": null
+    },
+    {
+     "id": "georgia-tech",
+     "label": "Georgia Tech",
+     "report": null
+    },
+    {
+     "id": "louisville",
+     "label": "Louisville",
+     "report": null
+    },
+    {
+     "id": "miami",
+     "label": "Miami",
+     "report": null
+    },
+    {
+     "id": "nc-state",
+     "label": "NC State",
+     "report": null
+    },
+    {
+     "id": "north-carolina",
+     "label": "North Carolina",
+     "report": null
+    },
+    {
+     "id": "pittsburgh",
+     "label": "Pittsburgh",
+     "report": null
+    },
+    {
+     "id": "smu",
+     "label": "SMU",
+     "report": null
+    },
+    {
+     "id": "stanford",
+     "label": "Stanford",
+     "report": null
+    },
+    {
+     "id": "syracuse",
+     "label": "Syracuse",
+     "report": null
+    },
+    {
+     "id": "virginia",
+     "label": "Virginia",
+     "report": null
+    },
+    {
+     "id": "virginia-tech",
+     "label": "Virginia Tech",
+     "report": null
+    },
+    {
+     "id": "wake-forest",
+     "label": "Wake Forest",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "aac",
+   "label": "American",
+   "conference": "American",
+   "teams": [
+    {
+     "id": "army",
+     "label": "Army",
+     "report": null
+    },
+    {
+     "id": "charlotte",
+     "label": "Charlotte",
+     "report": null
+    },
+    {
+     "id": "east-carolina",
+     "label": "East Carolina",
+     "report": null
+    },
+    {
+     "id": "florida-atlantic",
+     "label": "Florida Atlantic",
+     "report": null
+    },
+    {
+     "id": "memphis",
+     "label": "Memphis",
+     "report": null
+    },
+    {
+     "id": "navy",
+     "label": "Navy",
+     "report": null
+    },
+    {
+     "id": "north-texas",
+     "label": "North Texas",
+     "report": null
+    },
+    {
+     "id": "rice",
+     "label": "Rice",
+     "report": null
+    },
+    {
+     "id": "south-florida",
+     "label": "South Florida",
+     "report": null
+    },
+    {
+     "id": "temple",
+     "label": "Temple",
+     "report": null
+    },
+    {
+     "id": "tulane",
+     "label": "Tulane",
+     "report": null
+    },
+    {
+     "id": "tulsa",
+     "label": "Tulsa",
+     "report": null
+    },
+    {
+     "id": "uab",
+     "label": "UAB",
+     "report": null
+    },
+    {
+     "id": "utsa",
+     "label": "UTSA",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "mwc",
+   "label": "Mountain West",
+   "conference": "Mountain West",
+   "teams": [
+    {
+     "id": "air-force",
+     "label": "Air Force",
+     "report": null
+    },
+    {
+     "id": "hawai-i",
+     "label": "Hawai'i",
+     "report": null
+    },
+    {
+     "id": "nevada",
+     "label": "Nevada",
+     "report": null
+    },
+    {
+     "id": "new-mexico",
+     "label": "New Mexico",
+     "report": null
+    },
+    {
+     "id": "north-dakota-state",
+     "label": "North Dakota State",
+     "report": null
+    },
+    {
+     "id": "northern-illinois",
+     "label": "Northern Illinois",
+     "report": null
+    },
+    {
+     "id": "san-jose-state",
+     "label": "San José State",
+     "report": null
+    },
+    {
+     "id": "unlv",
+     "label": "UNLV",
+     "report": null
+    },
+    {
+     "id": "utep",
+     "label": "UTEP",
+     "report": null
+    },
+    {
+     "id": "wyoming",
+     "label": "Wyoming",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "sunbelt",
+   "label": "Sun Belt",
+   "conference": "Sun Belt",
+   "teams": [
+    {
+     "id": "app-state",
+     "label": "App State",
+     "report": null
+    },
+    {
+     "id": "arkansas-state",
+     "label": "Arkansas State",
+     "report": null
+    },
+    {
+     "id": "coastal-carolina",
+     "label": "Coastal Carolina",
+     "report": null
+    },
+    {
+     "id": "georgia-southern",
+     "label": "Georgia Southern",
+     "report": null
+    },
+    {
+     "id": "georgia-state",
+     "label": "Georgia State",
+     "report": null
+    },
+    {
+     "id": "james-madison",
+     "label": "James Madison",
+     "report": null
+    },
+    {
+     "id": "louisiana",
+     "label": "Louisiana",
+     "report": null
+    },
+    {
+     "id": "louisiana-tech",
+     "label": "Louisiana Tech",
+     "report": null
+    },
+    {
+     "id": "marshall",
+     "label": "Marshall",
+     "report": null
+    },
+    {
+     "id": "old-dominion",
+     "label": "Old Dominion",
+     "report": null
+    },
+    {
+     "id": "south-alabama",
+     "label": "South Alabama",
+     "report": null
+    },
+    {
+     "id": "southern-miss",
+     "label": "Southern Miss",
+     "report": null
+    },
+    {
+     "id": "troy",
+     "label": "Troy",
+     "report": null
+    },
+    {
+     "id": "ul-monroe",
+     "label": "UL Monroe",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "mac",
+   "label": "MAC",
+   "conference": "MAC",
+   "teams": [
+    {
+     "id": "akron",
+     "label": "Akron",
+     "report": null
+    },
+    {
+     "id": "ball-state",
+     "label": "Ball State",
+     "report": null
+    },
+    {
+     "id": "bowling-green",
+     "label": "Bowling Green",
+     "report": null
+    },
+    {
+     "id": "buffalo",
+     "label": "Buffalo",
+     "report": null
+    },
+    {
+     "id": "central-michigan",
+     "label": "Central Michigan",
+     "report": null
+    },
+    {
+     "id": "eastern-michigan",
+     "label": "Eastern Michigan",
+     "report": null
+    },
+    {
+     "id": "kent-state",
+     "label": "Kent State",
+     "report": null
+    },
+    {
+     "id": "massachusetts",
+     "label": "Massachusetts",
+     "report": null
+    },
+    {
+     "id": "miami-oh",
+     "label": "Miami (OH)",
+     "report": null
+    },
+    {
+     "id": "ohio",
+     "label": "Ohio",
+     "report": null
+    },
+    {
+     "id": "sacramento-state",
+     "label": "Sacramento State",
+     "report": null
+    },
+    {
+     "id": "toledo",
+     "label": "Toledo",
+     "report": null
+    },
+    {
+     "id": "western-michigan",
+     "label": "Western Michigan",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "cusa",
+   "label": "Conference USA",
+   "conference": "Conference USA",
+   "teams": [
+    {
+     "id": "delaware",
+     "label": "Delaware",
+     "report": null
+    },
+    {
+     "id": "florida-international",
+     "label": "Florida International",
+     "report": null
+    },
+    {
+     "id": "jacksonville-state",
+     "label": "Jacksonville State",
+     "report": null
+    },
+    {
+     "id": "kennesaw-state",
+     "label": "Kennesaw State",
+     "report": null
+    },
+    {
+     "id": "liberty",
+     "label": "Liberty",
+     "report": null
+    },
+    {
+     "id": "middle-tennessee",
+     "label": "Middle Tennessee",
+     "report": null
+    },
+    {
+     "id": "missouri-state",
+     "label": "Missouri State",
+     "report": null
+    },
+    {
+     "id": "new-mexico-state",
+     "label": "New Mexico State",
+     "report": null
+    },
+    {
+     "id": "sam-houston",
+     "label": "Sam Houston",
+     "report": null
+    },
+    {
+     "id": "western-kentucky",
+     "label": "Western Kentucky",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "pac12",
+   "label": "Pac-12",
+   "conference": "Pac-12",
+   "teams": [
+    {
+     "id": "boise-state",
+     "label": "Boise State",
+     "report": null
+    },
+    {
+     "id": "colorado-state",
+     "label": "Colorado State",
+     "report": null
+    },
+    {
+     "id": "fresno-state",
+     "label": "Fresno State",
+     "report": null
+    },
+    {
+     "id": "oregon-state",
+     "label": "Oregon State",
+     "report": null
+    },
+    {
+     "id": "san-diego-state",
+     "label": "San Diego State",
+     "report": null
+    },
+    {
+     "id": "texas-state",
+     "label": "Texas State",
+     "report": null
+    },
+    {
+     "id": "utah-state",
+     "label": "Utah State",
+     "report": null
+    },
+    {
+     "id": "washington-state",
+     "label": "Washington State",
+     "report": null
+    }
+   ]
+  },
+  {
+   "id": "ind",
+   "label": "Independents",
+   "conference": "FBS Independent",
+   "teams": [
+    {
+     "id": "notre-dame",
+     "label": "Notre Dame",
+     "report": null
+    },
+    {
+     "id": "uconn",
+     "label": "UConn",
+     "report": null
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "game_id": "401862844",
+   "matchup": "Navy Midshipmen at Army Black Knights",
+   "away": {
+    "team": "Navy Midshipmen",
+    "conference": "American",
+    "record": "5-6",
+    "rank": null
+   },
+   "home": {
+    "team": "Army Black Knights",
+    "conference": "American",
+    "record": "6-5",
+    "rank": null
+   },
+   "kickoff_et": "3:00 PM ET Sat Dec 12",
+   "kickoff_utc": "2026-12-12T20:00Z",
+   "tv": [
+    "CBS"
+   ],
+   "venue": "MetLife Stadium",
+   "conferences": [
+    "American"
+   ],
+   "team_ids": [
+    "navy",
+    "army"
+   ],
+   "spread": "Army Black Knights −1.5",
+   "total_line": 39.5,
+   "prediction": {
+    "away_score": 26,
+    "home_score": 28,
+    "winner": "Army Black Knights",
+    "covers": "Army Black Knights −1.5"
+   },
+   "total_pick": "Over",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Army Black Knights 28, Navy Midshipmen 26 (Total 54)",
+     "side": "Army Black Knights −1.5",
+     "ou": "Over 39.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: Navy Midshipmen +1.5",
+      "ou_line": "O/U: Over 39.5 · Likes this total",
+      "score_line": "Projected: Army Black Knights 29, Navy Midshipmen 28 (Total 57)",
+      "basis_line": "Net ratings Navy Midshipmen −4.3, Army Black Knights −3.1 (ESPN Football Power Index, Dec 7, 2026)",
+      "independent": true,
+      "distance_from_spread": 0.5,
+      "distance_from_total": 17.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: Army Black Knights −1.5 · Likes this side",
+      "ou_line": "O/U: Over 39.5 · Likes this total",
+      "score_line": "Projected: Army Black Knights 29, Navy Midshipmen 24 (Total 53)",
+      "basis_line": "With the players available: projected points Navy Midshipmen 24.0, Army Black Knights 29.0 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 3.5,
+      "distance_from_total": 13.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: Navy Midshipmen +1.5 · Likes this side",
+      "ou_line": "O/U: Over 39.5 · Likes this total",
+      "score_line": "Projected: Navy Midshipmen 28, Army Black Knights 27 (Total 55)",
+      "basis_line": "Rest and travel read: projected points Navy Midshipmen 26.8, Army Black Knights 27.5 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 2.5,
+      "distance_from_total": 15.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: no pick",
+      "ou_line": "O/U: Over 39.5 · Likes this total",
+      "score_line": "No score of its own.",
+      "basis_line": "Consensus spread opened Army Black Knights +2.5 (Dec 8, 6:23 AM ET) and is +3 now. Follow The Money has no side pick. Consensus total opened 37.5 (Dec 8, 2:43 PM ET) and is 39.5 now, a 2-point move: Over. The total pick quotes the consensus total now (39.5). Lines are the Action Network consensus as of Dec 12, 12:24 PM ET; the open is the first consensus line posted after the Monday night game ended (Dec 7, 11:04 PM ET). The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: the trench reads split, so no side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "No score this week.",
+      "basis_line": "Navy Midshipmen 5.4 ypc vs Army Black Knights allowing 5.1; Army Black Knights 5.9 ypc vs Navy Midshipmen allowing 3.9 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     }
+    ],
+    "story_text": "The 127th Army-Navy game is Saturday at 3:00 PM ET at MetLife Stadium. My Army Black Knights −1.5 call stands, my total is revisited and now reads Over 39.5, and my final is still Army Black Knights 28, Navy Midshipmen 26.\n\nDolores Vandenberg, my Army insider, has been up since before sunrise. \"Navy's laying the points now, Hollis.\" Hollis Pemberton, my Navy insider, answers from Annapolis with crab dip. \"Navy's the favorite now, Dolores.\"\n\nHere's the honest part. I wrote this pick on Dec. 7 at Army Black Knights −1.5 and the Over at 37.5. DraftKings opened Navy Midshipmen −2.5 with a 37.5 total, and at 12:24 PM ET ESPN lists Navy Midshipmen −3 (Army Black Knights +3) with a 39.5 total. The spread moved in Army's favor, so that pick stays. The total moved two full points against my Over, which reopens it: my original Over at 37.5 is void and the fresh pick is the Over 39.5. Army by two covers the 1.5 by half a point and would cover +3 by five.\n\nI also took a second look because there's real news. Army safety Stephen Nnadozie, a captain and starter, is out with a right leg injury from the Rice game (CBS Sports, Dec. 9; Army Athletics, Nov. 25). Navy freshman receiver Truman Brasfield, who caught touchdowns of 68 and 58 yards this fall, is out too (Navy Athletics, Dec. 7). None of the cards prices a safety or a freshman receiver, so no score moved.\n\nTwo more names are open. Army guard Paolo Gennarelli and center Brady Small, both first-team all-conference, were listed out on Army's Nov. 28 report at Rice, per Kickoff Status. Their status is unconfirmed this afternoon. The American's official availability report isn't posted yet and usually goes up around 1:00 PM ET. ESPN's injury lists are empty.\n\nThe Over is the louder call. Army Black Knights score 30.1 a game and Navy Midshipmen 29.9, and eight of Army's eleven games and ten of Navy's eleven finished above 39.5. Both teams run first: Army has 576 rushing attempts to 118 throws, Navy 606 to 129. Dolores makes the Under case. \"Only one total in the last twelve went above 40, Hollis. It was 44.\" She's right. But 54 points is ten past that 44, and 14.5 past 39.5, so this is a call on this year's offenses.\n\nThe Formula has Army Black Knights 29, Navy Midshipmen 28, takes Navy Midshipmen +1.5 and likes the Over 39.5. Next Man Up has Army Black Knights 29, Navy Midshipmen 24, likes Army Black Knights −1.5 and the Over 39.5. Letdown Watch has Navy Midshipmen 28, Army Black Knights 27, likes Navy Midshipmen +1.5 and the Over 39.5. In The Trenches takes no side or total. Follow The Money has no side pick and likes the Over. The consensus total opened 37.5 and is 39.5 now. The spread pick was written at Army Black Knights −1.5 and stays there, and at 12:24 PM ET DraftKings lists Navy Midshipmen −3.\n\nThe soft spot is the margin. Navy has won three straight and the last two meetings, 31-13 and 17-16. Army coach Jeff Monken: \"This game is always competitive, and it never seems to disappoint.\"\n\nArmy Black Knights 28, Navy Midshipmen 26. Army Black Knights cover the 1.5. Over 39.5.",
+    "fanatic_score_line": "Projected: Army Black Knights 28, Navy Midshipmen 26",
+    "line_used": {
+     "home_line": "Army Black Knights −1.5",
+     "total": "39.5",
+     "source": "ESPN scoreboard odds (DraftKings). Spread as written Dec 7, 10:44 AM ET. Total revisited Dec 12, 12:24 PM ET.",
+     "fetched_at_utc": "2026-12-12T17:24Z"
+    },
+    "injuries": {
+     "away": [],
+     "home": [],
+     "source": "Not posted yet: the official conference availability report for this game",
+     "fetched_at_utc": "2026-12-07T15:44Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for Navy and Army (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for Navy (espn.com)",
+     "Trench stats: ESPN team stats for Army (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "Dolores Vandenberg left Highland Falls before sunrise with a thermos of coffee and a speech about 17-16. Hollis Pemberton left Annapolis the same hour with a cooler of crab dip and the calm of a man whose team has won two in a row. They meet in the parking lots outside MetLife Stadium in East Rutherford, where the forecast says 50 degrees, no rain and a 9 mph gust. Kickoff is 3:00 PM ET on CBS.\n\n\"Nice day for a third straight,\" Hollis says. \"Nice day for the Black Knights to quit being polite,\" Dolores says.\n\nThis is the 127th Army-Navy game, and Navy leads the series 64-55-7. The Midshipmen won 31-13 in 2024 and 17-16 last December. It is the sixth time the game has come to East Rutherford and the first at MetLife since 2021, when Navy won 17-13. It is also the last time it gets the second Saturday in December. Next season the game shifts up a week and returns to Philadelphia.\n\nNavy started 2-6, then won three straight to reach 5-6, and for the Midshipmen seniors this is the regular-season finale. Army is 6-5 and headed to the Military Bowl against Virginia Tech on Dec. 28, in Annapolis, in Navy's stadium. Dolores brings that up twice. Hollis pretends he can't hear her.\n\nThe quarterbacks are the show. Jackson Gutierrez has 1,571 rushing yards and the most rushing touchdowns in the FBS, 23, plus 10 touchdown throws against two interceptions, and he needs 144 yards today to get past Iowa State's Aiden Flora for the national rushing lead, CBS Sports reports. Cale Hellums has 1,071 yards and 20 touchdowns, and he crossed 1,000 against Rice, the first Army quarterback to do it twice. \"Your guy is a freight train,\" Hollis admits. \"Your guy leads the country in rushing touchdowns,\" Dolores says, and it costs her something to say it.\n\nBoth teams have holes, and the morning reports say so. Army safety Stephen Nnadozie, a team captain, is out with a right leg injury from the Rice game, CBS Sports reported Dec. 9. Army coach Jeff Monken told Army Athletics in November, \"That's why he's a captain. They get to choose.\" Navy freshman receiver Truman Brasfield, who caught touchdowns of 68 and 58 yards this fall, is out too, according to Navy's own game notes.\n\nDolores is watching two other names. Guard Paolo Gennarelli and center Brady Small, both first-team all-conference, were listed out on Army's Nov. 28 report at Rice, per Kickoff Status, and their status for Saturday is unconfirmed this morning. The American's official availability report usually goes up around 1:00 PM ET. \"I'm not saying anything until it posts,\" Dolores says. \"I'm saying a lot of things,\" Hollis says.\n\nThen the traditions arrive, because this is Army-Navy. Before kickoff comes the prisoner exchange, when the cadets and midshipmen who spent the semester at the sister academy swap sides and get to enjoy the game with their own classmates. After the game, each team faces the other's students for both alma maters, and the winner's is always played last. That is where \"sing second\" comes from. Navy has sung second the last two years, and a third straight would be the first three-in-a-row by either side since Army's run from 2016 to 2018. Hollis hums the Navy song just loud enough to hurt.\n\nMonken calls these \"two brotherhoods,\" and for once nobody argues. Here is how it goes: a long Hellums keeper, a Gutierrez answer that eats half the first quarter, and a Navy defense that gets a hand on the quarterback just when Dolores starts to relax. Navy hangs around until the end, and Army has the ball last. The Black Knights win it 28-26 in a game that comes down to the last drive, and the black-and-gold cheer is loud enough to carry down the Hudson.\n\nThen Hollis shakes Dolores's hand and means it. Dolores plans to be back in Annapolis in sixteen days for the Military Bowl, and she has promised to bring the coffee. Hollis has promised the crab dip.\n\nMy call: Army Black Knights 28, Navy Midshipmen 26.",
+    "market": {
+     "score_line": "",
+     "spread": "Navy Midshipmen −3",
+     "total": "39.5",
+     "source": "ESPN scoreboard odds (DraftKings)",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "Navy Midshipmen vs Army Black Knights: Who Sings Second",
+    "gambler_headline": "Navy vs Army Pick: Black Knights −1.5 and the Over 39.5"
+   },
+   "gambler_story": "The 127th Army-Navy game is Saturday at 3:00 PM ET at MetLife Stadium. My Army Black Knights −1.5 call stands, my total is revisited and now reads Over 39.5, and my final is still Army Black Knights 28, Navy Midshipmen 26.\n\nDolores Vandenberg, my Army insider, has been up since before sunrise. \"Navy's laying the points now, Hollis.\" Hollis Pemberton, my Navy insider, answers from Annapolis with crab dip. \"Navy's the favorite now, Dolores.\"\n\nHere's the honest part. I wrote this pick on Dec. 7 at Army Black Knights −1.5 and the Over at 37.5. DraftKings opened Navy Midshipmen −2.5 with a 37.5 total, and at 12:24 PM ET ESPN lists Navy Midshipmen −3 (Army Black Knights +3) with a 39.5 total. The spread moved in Army's favor, so that pick stays. The total moved two full points against my Over, which reopens it: my original Over at 37.5 is void and the fresh pick is the Over 39.5. Army by two covers the 1.5 by half a point and would cover +3 by five.\n\nI also took a second look because there's real news. Army safety Stephen Nnadozie, a captain and starter, is out with a right leg injury from the Rice game (CBS Sports, Dec. 9; Army Athletics, Nov. 25). Navy freshman receiver Truman Brasfield, who caught touchdowns of 68 and 58 yards this fall, is out too (Navy Athletics, Dec. 7). None of the cards prices a safety or a freshman receiver, so no score moved.\n\nTwo more names are open. Army guard Paolo Gennarelli and center Brady Small, both first-team all-conference, were listed out on Army's Nov. 28 report at Rice, per Kickoff Status. Their status is unconfirmed this afternoon. The American's official availability report isn't posted yet and usually goes up around 1:00 PM ET. ESPN's injury lists are empty.\n\nThe Over is the louder call. Army Black Knights score 30.1 a game and Navy Midshipmen 29.9, and eight of Army's eleven games and ten of Navy's eleven finished above 39.5. Both teams run first: Army has 576 rushing attempts to 118 throws, Navy 606 to 129. Dolores makes the Under case. \"Only one total in the last twelve went above 40, Hollis. It was 44.\" She's right. But 54 points is ten past that 44, and 14.5 past 39.5, so this is a call on this year's offenses.\n\nThe Formula has Army Black Knights 29, Navy Midshipmen 28, takes Navy Midshipmen +1.5 and likes the Over 39.5. Next Man Up has Army Black Knights 29, Navy Midshipmen 24, likes Army Black Knights −1.5 and the Over 39.5. Letdown Watch has Navy Midshipmen 28, Army Black Knights 27, likes Navy Midshipmen +1.5 and the Over 39.5. In The Trenches takes no side or total. Follow The Money has no side pick and likes the Over. The consensus total opened 37.5 and is 39.5 now. The spread pick was written at Army Black Knights −1.5 and stays there, and at 12:24 PM ET DraftKings lists Navy Midshipmen −3.\n\nThe soft spot is the margin. Navy has won three straight and the last two meetings, 31-13 and 17-16. Army coach Jeff Monken: \"This game is always competitive, and it never seems to disappoint.\"\n\nArmy Black Knights 28, Navy Midshipmen 26. Army Black Knights cover the 1.5. Over 39.5.",
+   "revisit": {
+    "reason": "line moved"
+   }
+  }
+ ]
+}

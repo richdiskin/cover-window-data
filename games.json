@@ -1,13 +1,13 @@
 {
  "site": "thecoverwindow.com",
- "slate": "FBS · Week of Tue Dec 8 – Sat Dec 12, 2026",
- "week_label": "FBS · Week of Tue Dec 8 – Sat Dec 12, 2026",
+ "slate": "FBS · Week of Tue Dec 15 – Sat Dec 19, 2026",
+ "week_label": "FBS · Week of Tue Dec 15 – Sat Dec 19, 2026",
  "slate_dates": [
-  "2026-12-08",
-  "2026-12-09",
-  "2026-12-10",
-  "2026-12-11",
-  "2026-12-12"
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19"
  ],
  "tabs": [
   {
@@ -780,40 +780,182 @@
  ],
  "games": [
   {
-   "game_id": "401862844",
-   "matchup": "Navy Midshipmen at Army Black Knights",
+   "game_id": "401874403",
+   "matchup": "Kennesaw State Owls at Tulsa Golden Hurricane",
    "away": {
-    "team": "Navy Midshipmen",
-    "conference": "American",
-    "record": "5-6",
+    "team": "Kennesaw State Owls",
+    "conference": "Conference USA",
+    "record": "6-6",
     "rank": null
    },
    "home": {
-    "team": "Army Black Knights",
+    "team": "Tulsa Golden Hurricane",
     "conference": "American",
-    "record": "6-5",
+    "record": "7-5",
     "rank": null
    },
-   "kickoff_et": "3:00 PM ET Sat Dec 12",
-   "kickoff_utc": "2026-12-12T20:00Z",
+   "kickoff_et": "5:30 PM ET Tue Dec 15",
+   "kickoff_utc": "2026-12-15T22:30Z",
    "tv": [
-    "CBS"
+    "ESPN"
    ],
-   "venue": "MetLife Stadium",
+   "venue": "Cramton Bowl",
    "conferences": [
-    "American"
+    "American",
+    "Conference USA"
    ],
    "team_ids": [
-    "navy",
-    "army"
+    "kennesaw-state",
+    "tulsa"
    ],
-   "spread": "Army Black Knights −1.5",
-   "total_line": 39.5,
+   "spread": "Tulsa Golden Hurricane −6",
+   "total_line": 53.5,
    "prediction": {
-    "away_score": 26,
-    "home_score": 28,
-    "winner": "Army Black Knights",
-    "covers": "Army Black Knights −1.5"
+    "away_score": 23,
+    "home_score": 30,
+    "winner": "Tulsa Golden Hurricane",
+    "covers": "Tulsa Golden Hurricane −6"
+   },
+   "total_pick": "Under",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Tulsa Golden Hurricane 30, Kennesaw State Owls 23 (Total 53)",
+     "side": "Tulsa Golden Hurricane −6",
+     "ou": "Under 53.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: Tulsa Golden Hurricane −6 · Likes this side",
+      "ou_line": "O/U: Under 53.5",
+      "score_line": "Projected: Tulsa Golden Hurricane 31, Kennesaw State Owls 22 (Total 53)",
+      "basis_line": "Net ratings Kennesaw State Owls −10.2, Tulsa Golden Hurricane −0.1 (ESPN Football Power Index, Dec 14, 2026)",
+      "independent": true,
+      "distance_from_spread": 3.0,
+      "distance_from_total": 0.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: Tulsa Golden Hurricane −6 · Likes this side",
+      "ou_line": "O/U: Under 53.5",
+      "score_line": "Projected: Tulsa Golden Hurricane 31, Kennesaw State Owls 22 (Total 53)",
+      "basis_line": "With the players available: projected points Kennesaw State Owls 21.8, Tulsa Golden Hurricane 30.7 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 3.0,
+      "distance_from_total": 0.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: Tulsa Golden Hurricane −6",
+      "ou_line": "O/U: Under 53.5",
+      "score_line": "Projected: Tulsa Golden Hurricane 30, Kennesaw State Owls 22 (Total 52)",
+      "basis_line": "Rest and travel read: projected points Kennesaw State Owls 22.2, Tulsa Golden Hurricane 30.0 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 2.0,
+      "distance_from_total": 1.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: pending (no consensus spread posted since Monday night yet)",
+      "ou_line": "O/U: pending (no consensus total posted since Monday night yet)",
+      "score_line": "No score of its own.",
+      "basis_line": "The Monday night game has not ended yet, so no consensus spread has been posted since and the side is pending. The Monday night game has not ended yet, so no consensus total has been posted since and the total is pending. Lines are the Action Network consensus as of Dec 14, 10:39 AM ET; the open is the first consensus line posted after the Monday night game ends. The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: Kennesaw State Owls +6 · Likes this side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "Projected: Tulsa Golden Hurricane 27, Kennesaw State Owls 25 (Total 52)",
+      "basis_line": "This read points to a side only. Kennesaw State Owls 4.2 ypc vs Tulsa Golden Hurricane allowing 4.2; Tulsa Golden Hurricane 4.8 ypc vs Kennesaw State Owls allowing 4.0 (2026 season). Tulsa Golden Hurricane run game 0.7 ypc above what the opponent allows. The projected score is Tulsa Golden Hurricane 27, Kennesaw State Owls 25, which does not cover Tulsa Golden Hurricane −6. Side: Kennesaw State Owls +6.",
+      "independent": true,
+      "distance_from_spread": 4.0,
+      "distance_from_total": 1.5,
+      "landed_on_number": []
+     }
+    ],
+    "story_text": "The full story for this game is on the way.",
+    "fanatic_score_line": "Projected: Tulsa Golden Hurricane 30, Kennesaw State Owls 23",
+    "line_used": {
+     "home_line": "Tulsa Golden Hurricane −6",
+     "total": "53.5",
+     "source": "ESPN scoreboard odds (DraftKings)",
+     "fetched_at_utc": "2026-12-14T15:41Z"
+    },
+    "injuries": {
+     "away": [],
+     "home": [],
+     "source": "Not posted yet: the official conference availability report for this game",
+     "fetched_at_utc": "2026-12-14T15:41Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for Kennesaw State and Tulsa (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for Kennesaw State (espn.com)",
+     "Trench stats: ESPN team stats for Tulsa (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "",
+    "market": {
+     "score_line": "",
+     "spread": "Tulsa Golden Hurricane −6",
+     "total": "53.5",
+     "source": "ESPN scoreboard odds (DraftKings)",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "",
+    "gambler_headline": "",
+    "story_pending": true
+   },
+   "gambler_story": "The full story for this game is on the way."
+  },
+  {
+   "game_id": "401874405",
+   "matchup": "UConn Huskies at Florida Atlantic Owls",
+   "away": {
+    "team": "UConn Huskies",
+    "conference": "FBS Independent",
+    "record": "7-5",
+    "rank": null
+   },
+   "home": {
+    "team": "Florida Atlantic Owls",
+    "conference": "American",
+    "record": "8-4",
+    "rank": null
+   },
+   "kickoff_et": "11:00 AM ET Fri Dec 18",
+   "kickoff_utc": "2026-12-18T16:00Z",
+   "tv": [
+    "ESPN"
+   ],
+   "venue": "Flagler Credit Union Stadium",
+   "conferences": [
+    "American",
+    "FBS Independent"
+   ],
+   "team_ids": [
+    "uconn",
+    "florida-atlantic"
+   ],
+   "spread": "UConn Huskies −2.5",
+   "total_line": 65.5,
+   "prediction": {
+    "away_score": 32,
+    "home_score": 34,
+    "winner": "Florida Atlantic Owls",
+    "covers": "Florida Atlantic Owls +2.5"
    },
    "total_pick": "Over",
    "status_at_build": {
@@ -821,51 +963,332 @@
    },
    "display": {
     "writer": {
-     "score_line": "Projected: Army Black Knights 28, Navy Midshipmen 26 (Total 54)",
-     "side": "Army Black Knights −1.5",
-     "ou": "Over 39.5",
+     "score_line": "Projected: Florida Atlantic Owls 34, UConn Huskies 32 (Total 66)",
+     "side": "Florida Atlantic Owls +2.5",
+     "ou": "Over 65.5",
      "label": ""
     },
     "handicappers": [
      {
       "name": "The Formula",
-      "side_line": "Side: Navy Midshipmen +1.5",
-      "ou_line": "O/U: Over 39.5 · Likes this total",
-      "score_line": "Projected: Army Black Knights 29, Navy Midshipmen 28 (Total 57)",
-      "basis_line": "Net ratings Navy Midshipmen −4.3, Army Black Knights −3.1 (ESPN Football Power Index, Dec 7, 2026)",
+      "side_line": "Side: Florida Atlantic Owls +2.5 · Likes this side",
+      "ou_line": "O/U: Under 65.5 · Likes this total",
+      "score_line": "Projected: Florida Atlantic Owls 31, UConn Huskies 30 (Total 61)",
+      "basis_line": "Net ratings UConn Huskies −3.8, Florida Atlantic Owls −4.6 (ESPN Football Power Index, Dec 14, 2026)",
       "independent": true,
-      "distance_from_spread": 0.5,
-      "distance_from_total": 17.5,
+      "distance_from_spread": 3.5,
+      "distance_from_total": 4.5,
       "landed_on_number": []
      },
      {
       "name": "Next Man Up",
-      "side_line": "Side: Army Black Knights −1.5 · Likes this side",
-      "ou_line": "O/U: Over 39.5 · Likes this total",
-      "score_line": "Projected: Army Black Knights 29, Navy Midshipmen 24 (Total 53)",
-      "basis_line": "With the players available: projected points Navy Midshipmen 24.0, Army Black Knights 29.0 (neutral site).",
+      "side_line": "Side: Florida Atlantic Owls +2.5 · Likes this side",
+      "ou_line": "O/U: Over 65.5 · Likes this total",
+      "score_line": "Projected: Florida Atlantic Owls 39, UConn Huskies 36 (Total 75)",
+      "basis_line": "With the players available: projected points UConn Huskies 36.0, Florida Atlantic Owls 39.1.",
       "independent": true,
-      "distance_from_spread": 3.5,
-      "distance_from_total": 13.5,
+      "distance_from_spread": 5.5,
+      "distance_from_total": 9.5,
       "landed_on_number": []
      },
      {
       "name": "Letdown Watch",
-      "side_line": "Side: Navy Midshipmen +1.5 · Likes this side",
-      "ou_line": "O/U: Over 39.5 · Likes this total",
-      "score_line": "Projected: Navy Midshipmen 28, Army Black Knights 27 (Total 55)",
-      "basis_line": "Rest and travel read: projected points Navy Midshipmen 26.8, Army Black Knights 27.5 (neutral site).",
+      "side_line": "Side: Florida Atlantic Owls +2.5 · Likes this side",
+      "ou_line": "O/U: Under 65.5 · Likes this total",
+      "score_line": "Projected: Florida Atlantic Owls 33, UConn Huskies 30 (Total 63)",
+      "basis_line": "Rest and travel read: projected points UConn Huskies 29.8, Florida Atlantic Owls 32.6.",
       "independent": true,
-      "distance_from_spread": 2.5,
-      "distance_from_total": 15.5,
+      "distance_from_spread": 5.5,
+      "distance_from_total": 2.5,
       "landed_on_number": []
      },
      {
       "name": "Follow The Money",
-      "side_line": "Side: no pick",
-      "ou_line": "O/U: Over 39.5 · Likes this total",
+      "side_line": "Side: pending (no consensus spread posted since Monday night yet)",
+      "ou_line": "O/U: pending (no consensus total posted since Monday night yet)",
       "score_line": "No score of its own.",
-      "basis_line": "Consensus spread opened Army Black Knights +2.5 (Dec 8, 6:23 AM ET) and is +3 now. Follow The Money has no side pick. Consensus total opened 37.5 (Dec 8, 2:43 PM ET) and is 39.5 now, a 2-point move: Over. The total pick quotes the consensus total now (39.5). Lines are the Action Network consensus as of Dec 12, 12:24 PM ET; the open is the first consensus line posted after the Monday night game ended (Dec 7, 11:04 PM ET). The bets-versus-money split is not published free, so it is not included.",
+      "basis_line": "The Monday night game has not ended yet, so no consensus spread has been posted since and the side is pending. The Monday night game has not ended yet, so no consensus total has been posted since and the total is pending. Lines are the Action Network consensus as of Dec 14, 10:39 AM ET; the open is the first consensus line posted after the Monday night game ends. The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: the trenches look even, so no side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "No score this week.",
+      "basis_line": "UConn Huskies 5.2 ypc vs Florida Atlantic Owls allowing 5.5; Florida Atlantic Owls 3.6 ypc vs UConn Huskies allowing 3.7 (2026 season). In The Trenches has no pick.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     }
+    ],
+    "story_text": "The full story for this game is on the way.",
+    "fanatic_score_line": "Projected: Florida Atlantic Owls 34, UConn Huskies 32",
+    "line_used": {
+     "home_line": "Florida Atlantic Owls +2.5",
+     "total": "65.5",
+     "source": "ESPN scoreboard odds (DraftKings)",
+     "fetched_at_utc": "2026-12-14T15:41Z"
+    },
+    "injuries": {
+     "away": [],
+     "home": [],
+     "source": "Not posted yet: the official conference availability report for this game",
+     "fetched_at_utc": "2026-12-14T15:41Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for UConn and Florida Atlantic (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for UConn (espn.com)",
+     "Trench stats: ESPN team stats for Florida Atlantic (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "",
+    "market": {
+     "score_line": "",
+     "spread": "UConn Huskies −2.5",
+     "total": "65.5",
+     "source": "ESPN scoreboard odds (DraftKings)",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "",
+    "gambler_headline": "",
+    "story_pending": true
+   },
+   "gambler_story": "The full story for this game is on the way."
+  },
+  {
+   "game_id": "401874406",
+   "matchup": "Cincinnati Bearcats at Alabama Crimson Tide",
+   "away": {
+    "team": "Cincinnati Bearcats",
+    "conference": "Big 12",
+    "record": "6-6",
+    "rank": null
+   },
+   "home": {
+    "team": "Alabama Crimson Tide",
+    "conference": "SEC",
+    "record": "9-3",
+    "rank": 13
+   },
+   "kickoff_et": "2:30 PM ET Fri Dec 18",
+   "kickoff_utc": "2026-12-18T19:30Z",
+   "tv": [
+    "ESPN"
+   ],
+   "venue": "Raymond James Stadium",
+   "conferences": [
+    "Big 12",
+    "SEC"
+   ],
+   "team_ids": [
+    "cincinnati",
+    "alabama"
+   ],
+   "spread": "Alabama Crimson Tide −14",
+   "total_line": 54.5,
+   "prediction": {
+    "away_score": 20,
+    "home_score": 36,
+    "winner": "Alabama Crimson Tide",
+    "covers": "Alabama Crimson Tide −14"
+   },
+   "total_pick": "Over",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Alabama Crimson Tide 36, Cincinnati Bearcats 20 (Total 56)",
+     "side": "Alabama Crimson Tide −14",
+     "ou": "Over 54.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: Alabama Crimson Tide −14 · Likes this side",
+      "ou_line": "O/U: Over 54.5",
+      "score_line": "Projected: Alabama Crimson Tide 37, Cincinnati Bearcats 19 (Total 56)",
+      "basis_line": "Net ratings Cincinnati Bearcats 1.5, Alabama Crimson Tide 22.7 (ESPN Football Power Index, Dec 14, 2026)",
+      "independent": true,
+      "distance_from_spread": 4.0,
+      "distance_from_total": 1.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: Alabama Crimson Tide −14 · Likes this side",
+      "ou_line": "O/U: Over 54.5 · Likes this total",
+      "score_line": "Projected: Alabama Crimson Tide 40, Cincinnati Bearcats 22 (Total 62)",
+      "basis_line": "With the players available: projected points Cincinnati Bearcats 21.7, Alabama Crimson Tide 39.9 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 4.0,
+      "distance_from_total": 7.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: Alabama Crimson Tide −14 · Likes this side",
+      "ou_line": "O/U: Over 54.5",
+      "score_line": "Projected: Alabama Crimson Tide 40, Cincinnati Bearcats 15 (Total 55)",
+      "basis_line": "Rest and travel read: projected points Cincinnati Bearcats 15.5, Alabama Crimson Tide 39.5 (neutral site).",
+      "independent": true,
+      "distance_from_spread": 11.0,
+      "distance_from_total": 0.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: pending (no consensus spread posted since Monday night yet)",
+      "ou_line": "O/U: pending (no consensus total posted since Monday night yet)",
+      "score_line": "No score of its own.",
+      "basis_line": "The Monday night game has not ended yet, so no consensus spread has been posted since and the side is pending. The Monday night game has not ended yet, so no consensus total has been posted since and the total is pending. Lines are the Action Network consensus as of Dec 14, 10:39 AM ET; the open is the first consensus line posted after the Monday night game ends. The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: Cincinnati Bearcats +14 · Likes this side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "Projected: Alabama Crimson Tide 29, Cincinnati Bearcats 24 (Total 53)",
+      "basis_line": "This read points to a side only. Cincinnati Bearcats 5.6 ypc vs Alabama Crimson Tide allowing 2.9; Alabama Crimson Tide 4.4 ypc vs Cincinnati Bearcats allowing 5.0 (2026 season). Cincinnati Bearcats run game 2.8 ypc above what the opponent allows; Alabama Crimson Tide run game 0.6 ypc below what the opponent allows, which favours Cincinnati Bearcats. Side: Cincinnati Bearcats +14.",
+      "independent": true,
+      "distance_from_spread": 9.0,
+      "distance_from_total": 1.5,
+      "landed_on_number": []
+     }
+    ],
+    "story_text": "The full story for this game is on the way.",
+    "fanatic_score_line": "Projected: Alabama Crimson Tide 36, Cincinnati Bearcats 20",
+    "line_used": {
+     "home_line": "Alabama Crimson Tide −14",
+     "total": "54.5",
+     "source": "ESPN scoreboard odds (DraftKings)",
+     "fetched_at_utc": "2026-12-14T15:41Z"
+    },
+    "injuries": {
+     "away": [],
+     "home": [],
+     "source": "Not posted yet: the official conference availability report for this game",
+     "fetched_at_utc": "2026-12-14T15:41Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for Cincinnati and Alabama (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for Cincinnati (espn.com)",
+     "Trench stats: ESPN team stats for Alabama (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "",
+    "market": {
+     "score_line": "",
+     "spread": "Alabama Crimson Tide −14",
+     "total": "54.5",
+     "source": "ESPN scoreboard odds (DraftKings)",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "",
+    "gambler_headline": "",
+    "story_pending": true
+   },
+   "gambler_story": "The full story for this game is on the way."
+  },
+  {
+   "game_id": "401874295",
+   "matchup": "Indiana Hoosiers at BYU Cougars",
+   "away": {
+    "team": "Indiana Hoosiers",
+    "conference": "Big Ten",
+    "record": "11-2",
+    "rank": 9
+   },
+   "home": {
+    "team": "BYU Cougars",
+    "conference": "Big 12",
+    "record": "10-2",
+    "rank": 8
+   },
+   "kickoff_et": "8:00 PM ET Fri Dec 18",
+   "kickoff_utc": "2026-12-19T01:00Z",
+   "tv": [
+    "ESPN"
+   ],
+   "venue": "LaVell Edwards Stadium",
+   "conferences": [
+    "Big 12",
+    "Big Ten"
+   ],
+   "team_ids": [
+    "indiana",
+    "byu"
+   ],
+   "spread": "BYU Cougars −1.5",
+   "total_line": 44.5,
+   "prediction": {
+    "away_score": 24,
+    "home_score": 22,
+    "winner": "Indiana Hoosiers",
+    "covers": "Indiana Hoosiers +1.5"
+   },
+   "total_pick": "Over",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Indiana Hoosiers 24, BYU Cougars 22 (Total 46)",
+     "side": "Indiana Hoosiers +1.5",
+     "ou": "Over 44.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: Indiana Hoosiers +1.5 · Likes this side",
+      "ou_line": "O/U: Over 44.5 · Likes this total",
+      "score_line": "Projected: Indiana Hoosiers 25, BYU Cougars 24 (Total 49)",
+      "basis_line": "Net ratings Indiana Hoosiers 21.0, BYU Cougars 16.7 (ESPN Football Power Index, Dec 14, 2026)",
+      "independent": true,
+      "distance_from_spread": 2.5,
+      "distance_from_total": 4.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: BYU Cougars −1.5",
+      "ou_line": "O/U: Under 44.5 · Likes this total",
+      "score_line": "Projected: BYU Cougars 22, Indiana Hoosiers 19 (Total 41)",
+      "basis_line": "With the players available: projected points Indiana Hoosiers 19.0, BYU Cougars 22.0.",
+      "independent": true,
+      "distance_from_spread": 1.5,
+      "distance_from_total": 3.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: Indiana Hoosiers +1.5 · Likes this side",
+      "ou_line": "O/U: Over 44.5",
+      "score_line": "Projected: Indiana Hoosiers 26, BYU Cougars 20 (Total 46)",
+      "basis_line": "Rest and travel read: projected points Indiana Hoosiers 26.4, BYU Cougars 20.4.",
+      "independent": true,
+      "distance_from_spread": 7.5,
+      "distance_from_total": 1.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: pending (no consensus spread posted since Monday night yet)",
+      "ou_line": "O/U: pending (no consensus total posted since Monday night yet)",
+      "score_line": "No score of its own.",
+      "basis_line": "The Monday night game has not ended yet, so no consensus spread has been posted since and the side is pending. The Monday night game has not ended yet, so no consensus total has been posted since and the total is pending. Lines are the Action Network consensus as of Dec 14, 10:39 AM ET; the open is the first consensus line posted after the Monday night game ends. The bets-versus-money split is not published free, so it is not included.",
       "independent": false,
       "distance_from_spread": null,
       "distance_from_total": null
@@ -875,50 +1298,469 @@
       "side_line": "Side: the trench reads split, so no side",
       "ou_line": "O/U: this card reads sides only",
       "score_line": "No score this week.",
-      "basis_line": "Navy Midshipmen 5.4 ypc vs Army Black Knights allowing 5.1; Army Black Knights 5.9 ypc vs Navy Midshipmen allowing 3.9 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
+      "basis_line": "Indiana Hoosiers 4.9 ypc vs BYU Cougars allowing 3.6; BYU Cougars 4.8 ypc vs Indiana Hoosiers allowing 3.0 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
       "independent": false,
       "distance_from_spread": null,
       "distance_from_total": null
      }
     ],
-    "story_text": "The 127th Army-Navy game is Saturday at 3:00 PM ET at MetLife Stadium. My Army Black Knights −1.5 call stands, my total is revisited and now reads Over 39.5, and my final is still Army Black Knights 28, Navy Midshipmen 26.\n\nDolores Vandenberg, my Army insider, has been up since before sunrise. \"Navy's laying the points now, Hollis.\" Hollis Pemberton, my Navy insider, answers from Annapolis with crab dip. \"Navy's the favorite now, Dolores.\"\n\nHere's the honest part. I wrote this pick on Dec. 7 at Army Black Knights −1.5 and the Over at 37.5. DraftKings opened Navy Midshipmen −2.5 with a 37.5 total, and at 12:24 PM ET ESPN lists Navy Midshipmen −3 (Army Black Knights +3) with a 39.5 total. The spread moved in Army's favor, so that pick stays. The total moved two full points against my Over, which reopens it: my original Over at 37.5 is void and the fresh pick is the Over 39.5. Army by two covers the 1.5 by half a point and would cover +3 by five.\n\nI also took a second look because there's real news. Army safety Stephen Nnadozie, a captain and starter, is out with a right leg injury from the Rice game (CBS Sports, Dec. 9; Army Athletics, Nov. 25). Navy freshman receiver Truman Brasfield, who caught touchdowns of 68 and 58 yards this fall, is out too (Navy Athletics, Dec. 7). None of the cards prices a safety or a freshman receiver, so no score moved.\n\nTwo more names are open. Army guard Paolo Gennarelli and center Brady Small, both first-team all-conference, were listed out on Army's Nov. 28 report at Rice, per Kickoff Status. Their status is unconfirmed this afternoon. The American's official availability report isn't posted yet and usually goes up around 1:00 PM ET. ESPN's injury lists are empty.\n\nThe Over is the louder call. Army Black Knights score 30.1 a game and Navy Midshipmen 29.9, and eight of Army's eleven games and ten of Navy's eleven finished above 39.5. Both teams run first: Army has 576 rushing attempts to 118 throws, Navy 606 to 129. Dolores makes the Under case. \"Only one total in the last twelve went above 40, Hollis. It was 44.\" She's right. But 54 points is ten past that 44, and 14.5 past 39.5, so this is a call on this year's offenses.\n\nThe Formula has Army Black Knights 29, Navy Midshipmen 28, takes Navy Midshipmen +1.5 and likes the Over 39.5. Next Man Up has Army Black Knights 29, Navy Midshipmen 24, likes Army Black Knights −1.5 and the Over 39.5. Letdown Watch has Navy Midshipmen 28, Army Black Knights 27, likes Navy Midshipmen +1.5 and the Over 39.5. In The Trenches takes no side or total. Follow The Money has no side pick and likes the Over. The consensus total opened 37.5 and is 39.5 now. The spread pick was written at Army Black Knights −1.5 and stays there, and at 12:24 PM ET DraftKings lists Navy Midshipmen −3.\n\nThe soft spot is the margin. Navy has won three straight and the last two meetings, 31-13 and 17-16. Army coach Jeff Monken: \"This game is always competitive, and it never seems to disappoint.\"\n\nArmy Black Knights 28, Navy Midshipmen 26. Army Black Knights cover the 1.5. Over 39.5.",
-    "fanatic_score_line": "Projected: Army Black Knights 28, Navy Midshipmen 26",
+    "story_text": "The full story for this game is on the way.",
+    "fanatic_score_line": "Projected: Indiana Hoosiers 24, BYU Cougars 22",
     "line_used": {
-     "home_line": "Army Black Knights −1.5",
-     "total": "39.5",
-     "source": "ESPN scoreboard odds (DraftKings). Spread as written Dec 7, 10:44 AM ET. Total revisited Dec 12, 12:24 PM ET.",
-     "fetched_at_utc": "2026-12-12T17:24Z"
+     "home_line": "BYU Cougars −1.5",
+     "total": "44.5",
+     "source": "ESPN scoreboard odds (DraftKings)",
+     "fetched_at_utc": "2026-12-14T15:41Z"
     },
     "injuries": {
      "away": [],
      "home": [],
      "source": "Not posted yet: the official conference availability report for this game",
-     "fetched_at_utc": "2026-12-07T15:44Z"
+     "fetched_at_utc": "2026-12-14T15:41Z"
     },
     "sourced_reasons": [
      "Lines and kickoff: ESPN scoreboard (espn.com)",
      "ESPN Football Power Index",
-     "Points: ESPN team pages for Navy and Army (espn.com)",
+     "Points: ESPN team pages for Indiana and BYU (espn.com)",
      "Market moves: Action Network consensus line history (actionnetwork.com)",
-     "Trench stats: ESPN team stats for Navy (espn.com)",
-     "Trench stats: ESPN team stats for Army (espn.com)",
+     "Trench stats: ESPN team stats for Indiana (espn.com)",
+     "Trench stats: ESPN team stats for BYU (espn.com)",
      "Schedule history: collegefootballdata.com 2018–2025"
     ],
-    "fanatic_story": "Dolores Vandenberg left Highland Falls before sunrise with a thermos of coffee and a speech about 17-16. Hollis Pemberton left Annapolis the same hour with a cooler of crab dip and the calm of a man whose team has won two in a row. They meet in the parking lots outside MetLife Stadium in East Rutherford, where the forecast says 50 degrees, no rain and a 9 mph gust. Kickoff is 3:00 PM ET on CBS.\n\n\"Nice day for a third straight,\" Hollis says. \"Nice day for the Black Knights to quit being polite,\" Dolores says.\n\nThis is the 127th Army-Navy game, and Navy leads the series 64-55-7. The Midshipmen won 31-13 in 2024 and 17-16 last December. It is the sixth time the game has come to East Rutherford and the first at MetLife since 2021, when Navy won 17-13. It is also the last time it gets the second Saturday in December. Next season the game shifts up a week and returns to Philadelphia.\n\nNavy started 2-6, then won three straight to reach 5-6, and for the Midshipmen seniors this is the regular-season finale. Army is 6-5 and headed to the Military Bowl against Virginia Tech on Dec. 28, in Annapolis, in Navy's stadium. Dolores brings that up twice. Hollis pretends he can't hear her.\n\nThe quarterbacks are the show. Jackson Gutierrez has 1,571 rushing yards and the most rushing touchdowns in the FBS, 23, plus 10 touchdown throws against two interceptions, and he needs 144 yards today to get past Iowa State's Aiden Flora for the national rushing lead, CBS Sports reports. Cale Hellums has 1,071 yards and 20 touchdowns, and he crossed 1,000 against Rice, the first Army quarterback to do it twice. \"Your guy is a freight train,\" Hollis admits. \"Your guy leads the country in rushing touchdowns,\" Dolores says, and it costs her something to say it.\n\nBoth teams have holes, and the morning reports say so. Army safety Stephen Nnadozie, a team captain, is out with a right leg injury from the Rice game, CBS Sports reported Dec. 9. Army coach Jeff Monken told Army Athletics in November, \"That's why he's a captain. They get to choose.\" Navy freshman receiver Truman Brasfield, who caught touchdowns of 68 and 58 yards this fall, is out too, according to Navy's own game notes.\n\nDolores is watching two other names. Guard Paolo Gennarelli and center Brady Small, both first-team all-conference, were listed out on Army's Nov. 28 report at Rice, per Kickoff Status, and their status for Saturday is unconfirmed this morning. The American's official availability report usually goes up around 1:00 PM ET. \"I'm not saying anything until it posts,\" Dolores says. \"I'm saying a lot of things,\" Hollis says.\n\nThen the traditions arrive, because this is Army-Navy. Before kickoff comes the prisoner exchange, when the cadets and midshipmen who spent the semester at the sister academy swap sides and get to enjoy the game with their own classmates. After the game, each team faces the other's students for both alma maters, and the winner's is always played last. That is where \"sing second\" comes from. Navy has sung second the last two years, and a third straight would be the first three-in-a-row by either side since Army's run from 2016 to 2018. Hollis hums the Navy song just loud enough to hurt.\n\nMonken calls these \"two brotherhoods,\" and for once nobody argues. Here is how it goes: a long Hellums keeper, a Gutierrez answer that eats half the first quarter, and a Navy defense that gets a hand on the quarterback just when Dolores starts to relax. Navy hangs around until the end, and Army has the ball last. The Black Knights win it 28-26 in a game that comes down to the last drive, and the black-and-gold cheer is loud enough to carry down the Hudson.\n\nThen Hollis shakes Dolores's hand and means it. Dolores plans to be back in Annapolis in sixteen days for the Military Bowl, and she has promised to bring the coffee. Hollis has promised the crab dip.\n\nMy call: Army Black Knights 28, Navy Midshipmen 26.",
+    "fanatic_story": "",
     "market": {
      "score_line": "",
-     "spread": "Navy Midshipmen −3",
-     "total": "39.5",
+     "spread": "BYU Cougars −1.5",
+     "total": "44.5",
      "source": "ESPN scoreboard odds (DraftKings)",
      "note": "The market’s own numbers, shown for comparison only."
     },
-    "fanatic_headline": "Navy Midshipmen vs Army Black Knights: Who Sings Second",
-    "gambler_headline": "Navy vs Army Pick: Black Knights −1.5 and the Over 39.5"
+    "fanatic_headline": "",
+    "gambler_headline": "",
+    "story_pending": true
    },
-   "gambler_story": "The 127th Army-Navy game is Saturday at 3:00 PM ET at MetLife Stadium. My Army Black Knights −1.5 call stands, my total is revisited and now reads Over 39.5, and my final is still Army Black Knights 28, Navy Midshipmen 26.\n\nDolores Vandenberg, my Army insider, has been up since before sunrise. \"Navy's laying the points now, Hollis.\" Hollis Pemberton, my Navy insider, answers from Annapolis with crab dip. \"Navy's the favorite now, Dolores.\"\n\nHere's the honest part. I wrote this pick on Dec. 7 at Army Black Knights −1.5 and the Over at 37.5. DraftKings opened Navy Midshipmen −2.5 with a 37.5 total, and at 12:24 PM ET ESPN lists Navy Midshipmen −3 (Army Black Knights +3) with a 39.5 total. The spread moved in Army's favor, so that pick stays. The total moved two full points against my Over, which reopens it: my original Over at 37.5 is void and the fresh pick is the Over 39.5. Army by two covers the 1.5 by half a point and would cover +3 by five.\n\nI also took a second look because there's real news. Army safety Stephen Nnadozie, a captain and starter, is out with a right leg injury from the Rice game (CBS Sports, Dec. 9; Army Athletics, Nov. 25). Navy freshman receiver Truman Brasfield, who caught touchdowns of 68 and 58 yards this fall, is out too (Navy Athletics, Dec. 7). None of the cards prices a safety or a freshman receiver, so no score moved.\n\nTwo more names are open. Army guard Paolo Gennarelli and center Brady Small, both first-team all-conference, were listed out on Army's Nov. 28 report at Rice, per Kickoff Status. Their status is unconfirmed this afternoon. The American's official availability report isn't posted yet and usually goes up around 1:00 PM ET. ESPN's injury lists are empty.\n\nThe Over is the louder call. Army Black Knights score 30.1 a game and Navy Midshipmen 29.9, and eight of Army's eleven games and ten of Navy's eleven finished above 39.5. Both teams run first: Army has 576 rushing attempts to 118 throws, Navy 606 to 129. Dolores makes the Under case. \"Only one total in the last twelve went above 40, Hollis. It was 44.\" She's right. But 54 points is ten past that 44, and 14.5 past 39.5, so this is a call on this year's offenses.\n\nThe Formula has Army Black Knights 29, Navy Midshipmen 28, takes Navy Midshipmen +1.5 and likes the Over 39.5. Next Man Up has Army Black Knights 29, Navy Midshipmen 24, likes Army Black Knights −1.5 and the Over 39.5. Letdown Watch has Navy Midshipmen 28, Army Black Knights 27, likes Navy Midshipmen +1.5 and the Over 39.5. In The Trenches takes no side or total. Follow The Money has no side pick and likes the Over. The consensus total opened 37.5 and is 39.5 now. The spread pick was written at Army Black Knights −1.5 and stays there, and at 12:24 PM ET DraftKings lists Navy Midshipmen −3.\n\nThe soft spot is the margin. Navy has won three straight and the last two meetings, 31-13 and 17-16. Army coach Jeff Monken: \"This game is always competitive, and it never seems to disappoint.\"\n\nArmy Black Knights 28, Navy Midshipmen 26. Army Black Knights cover the 1.5. Over 39.5.",
-   "revisit": {
-    "reason": "line moved"
-   }
+   "gambler_story": "The full story for this game is on the way."
+  },
+  {
+   "game_id": "401874296",
+   "matchup": "Iowa Hawkeyes at Tennessee Volunteers",
+   "away": {
+    "team": "Iowa Hawkeyes",
+    "conference": "Big Ten",
+    "record": "10-2",
+    "rank": 11
+   },
+   "home": {
+    "team": "Tennessee Volunteers",
+    "conference": "SEC",
+    "record": "10-2",
+    "rank": 6
+   },
+   "kickoff_et": "12:00 PM ET Sat Dec 19",
+   "kickoff_utc": "2026-12-19T17:00Z",
+   "tv": [
+    "ABC",
+    "ESPN"
+   ],
+   "venue": "Neyland Stadium",
+   "conferences": [
+    "Big Ten",
+    "SEC"
+   ],
+   "team_ids": [
+    "iowa",
+    "tennessee"
+   ],
+   "spread": "Tennessee Volunteers −4",
+   "total_line": 36.5,
+   "prediction": {
+    "away_score": 19,
+    "home_score": 22,
+    "winner": "Tennessee Volunteers",
+    "covers": "Iowa Hawkeyes +4"
+   },
+   "total_pick": "Over",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Tennessee Volunteers 22, Iowa Hawkeyes 19 (Total 41)",
+     "side": "Iowa Hawkeyes +4",
+     "ou": "Over 36.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: Iowa Hawkeyes +4",
+      "ou_line": "O/U: Over 36.5 · Likes this total",
+      "score_line": "Projected: Tennessee Volunteers 24, Iowa Hawkeyes 21 (Total 45)",
+      "basis_line": "Net ratings Iowa Hawkeyes 17.3, Tennessee Volunteers 18.9 (ESPN Football Power Index, Dec 14, 2026)",
+      "independent": true,
+      "distance_from_spread": 1.0,
+      "distance_from_total": 8.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: Tennessee Volunteers −4",
+      "ou_line": "O/U: Over 36.5 · Likes this total",
+      "score_line": "Projected: Tennessee Volunteers 22, Iowa Hawkeyes 17 (Total 39)",
+      "basis_line": "With the players available: projected points Iowa Hawkeyes 16.6, Tennessee Volunteers 20.9.",
+      "independent": true,
+      "distance_from_spread": 1.0,
+      "distance_from_total": 2.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: Iowa Hawkeyes +4 · Likes this side",
+      "ou_line": "O/U: Over 36.5 · Likes this total",
+      "score_line": "Projected: Tennessee Volunteers 22, Iowa Hawkeyes 21 (Total 43)",
+      "basis_line": "Rest and travel read: projected points Iowa Hawkeyes 21.0, Tennessee Volunteers 21.7.",
+      "independent": true,
+      "distance_from_spread": 3.0,
+      "distance_from_total": 6.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: pending (no consensus spread posted since Monday night yet)",
+      "ou_line": "O/U: pending (no consensus total posted since Monday night yet)",
+      "score_line": "No score of its own.",
+      "basis_line": "The Monday night game has not ended yet, so no consensus spread has been posted since and the side is pending. The Monday night game has not ended yet, so no consensus total has been posted since and the total is pending. Lines are the Action Network consensus as of Dec 14, 10:39 AM ET; the open is the first consensus line posted after the Monday night game ends. The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: the trench reads split, so no side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "No score this week.",
+      "basis_line": "Iowa Hawkeyes 5.1 ypc vs Tennessee Volunteers allowing 3.5; Tennessee Volunteers 4.8 ypc vs Iowa Hawkeyes allowing 2.6 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     }
+    ],
+    "story_text": "The full story for this game is on the way.",
+    "fanatic_score_line": "Projected: Tennessee Volunteers 22, Iowa Hawkeyes 19",
+    "line_used": {
+     "home_line": "Tennessee Volunteers −4",
+     "total": "36.5",
+     "source": "ESPN scoreboard odds (DraftKings)",
+     "fetched_at_utc": "2026-12-14T15:41Z"
+    },
+    "injuries": {
+     "away": [],
+     "home": [],
+     "source": "Not posted yet: the official conference availability report for this game",
+     "fetched_at_utc": "2026-12-14T15:41Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for Iowa and Tennessee (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for Iowa (espn.com)",
+     "Trench stats: ESPN team stats for Tennessee (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "",
+    "market": {
+     "score_line": "",
+     "spread": "Tennessee Volunteers −4",
+     "total": "36.5",
+     "source": "ESPN scoreboard odds (DraftKings)",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "",
+    "gambler_headline": "",
+    "story_pending": true
+   },
+   "gambler_story": "The full story for this game is on the way."
+  },
+  {
+   "game_id": "401874297",
+   "matchup": "Boise State Broncos at Texas Longhorns",
+   "away": {
+    "team": "Boise State Broncos",
+    "conference": "Pac-12",
+    "record": "11-2",
+    "rank": 12
+   },
+   "home": {
+    "team": "Texas Longhorns",
+    "conference": "SEC",
+    "record": "10-3",
+    "rank": 5
+   },
+   "kickoff_et": "3:30 PM ET Sat Dec 19",
+   "kickoff_utc": "2026-12-19T20:30Z",
+   "tv": [
+    "TNT"
+   ],
+   "venue": "DKR-Texas Memorial Stadium",
+   "conferences": [
+    "Pac-12",
+    "SEC"
+   ],
+   "team_ids": [
+    "boise-state",
+    "texas"
+   ],
+   "spread": "Texas Longhorns −18.5",
+   "total_line": 51.5,
+   "prediction": {
+    "away_score": 19,
+    "home_score": 34,
+    "winner": "Texas Longhorns",
+    "covers": "Boise State Broncos +18.5"
+   },
+   "total_pick": "Over",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Texas Longhorns 34, Boise State Broncos 19 (Total 53)",
+     "side": "Boise State Broncos +18.5",
+     "ou": "Over 51.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: Boise State Broncos +18.5 · Likes this side",
+      "ou_line": "O/U: Over 51.5 · Likes this total",
+      "score_line": "Projected: Texas Longhorns 35, Boise State Broncos 20 (Total 55)",
+      "basis_line": "Net ratings Boise State Broncos 9.0, Texas Longhorns 24.4 (ESPN Football Power Index, Dec 14, 2026)",
+      "independent": true,
+      "distance_from_spread": 3.5,
+      "distance_from_total": 3.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: Boise State Broncos +18.5 · Likes this side",
+      "ou_line": "O/U: Over 51.5",
+      "score_line": "Projected: Texas Longhorns 33, Boise State Broncos 19 (Total 52)",
+      "basis_line": "With the players available: projected points Boise State Broncos 19.1, Texas Longhorns 33.0.",
+      "independent": true,
+      "distance_from_spread": 4.5,
+      "distance_from_total": 0.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: Boise State Broncos +18.5",
+      "ou_line": "O/U: Over 51.5",
+      "score_line": "Projected: Texas Longhorns 35, Boise State Broncos 18 (Total 53)",
+      "basis_line": "Rest and travel read: projected points Boise State Broncos 17.5, Texas Longhorns 35.3.",
+      "independent": true,
+      "distance_from_spread": 1.5,
+      "distance_from_total": 1.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: pending (no consensus spread posted since Monday night yet)",
+      "ou_line": "O/U: pending (no consensus total posted since Monday night yet)",
+      "score_line": "No score of its own.",
+      "basis_line": "The Monday night game has not ended yet, so no consensus spread has been posted since and the side is pending. The Monday night game has not ended yet, so no consensus total has been posted since and the total is pending. Lines are the Action Network consensus as of Dec 14, 10:40 AM ET; the open is the first consensus line posted after the Monday night game ends. The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: the trench reads split, so no side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "No score this week.",
+      "basis_line": "Boise State Broncos 5.3 ypc vs Texas Longhorns allowing 3.0; Texas Longhorns 3.5 ypc vs Boise State Broncos allowing 4.5 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     }
+    ],
+    "story_text": "The full story for this game is on the way.",
+    "fanatic_score_line": "Projected: Texas Longhorns 34, Boise State Broncos 19",
+    "line_used": {
+     "home_line": "Texas Longhorns −18.5",
+     "total": "51.5",
+     "source": "ESPN scoreboard odds (DraftKings)",
+     "fetched_at_utc": "2026-12-14T15:41Z"
+    },
+    "injuries": {
+     "away": [],
+     "home": [],
+     "source": "Not posted yet: the official conference availability report for this game",
+     "fetched_at_utc": "2026-12-14T15:41Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for Boise State and Texas (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for Boise State (espn.com)",
+     "Trench stats: ESPN team stats for Texas (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "",
+    "market": {
+     "score_line": "",
+     "spread": "Texas Longhorns −18.5",
+     "total": "51.5",
+     "source": "ESPN scoreboard odds (DraftKings)",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "",
+    "gambler_headline": "",
+    "story_pending": true
+   },
+   "gambler_story": "The full story for this game is on the way."
+  },
+  {
+   "game_id": "401874298",
+   "matchup": "Texas Tech Red Raiders at Miami Hurricanes",
+   "away": {
+    "team": "Texas Tech Red Raiders",
+    "conference": "Big 12",
+    "record": "11-2",
+    "rank": 10
+   },
+   "home": {
+    "team": "Miami Hurricanes",
+    "conference": "ACC",
+    "record": "11-2",
+    "rank": 7
+   },
+   "kickoff_et": "7:30 PM ET Sat Dec 19",
+   "kickoff_utc": "2026-12-20T00:30Z",
+   "tv": [
+    "TNT"
+   ],
+   "venue": "Hard Rock Stadium",
+   "conferences": [
+    "ACC",
+    "Big 12"
+   ],
+   "team_ids": [
+    "texas-tech",
+    "miami"
+   ],
+   "spread": "Miami Hurricanes −7",
+   "total_line": 64.5,
+   "prediction": {
+    "away_score": 27,
+    "home_score": 35,
+    "winner": "Miami Hurricanes",
+    "covers": "Miami Hurricanes −7"
+   },
+   "total_pick": "Under",
+   "status_at_build": {
+    "state": "pre"
+   },
+   "display": {
+    "writer": {
+     "score_line": "Projected: Miami Hurricanes 35, Texas Tech Red Raiders 27 (Total 62)",
+     "side": "Miami Hurricanes −7",
+     "ou": "Under 64.5",
+     "label": ""
+    },
+    "handicappers": [
+     {
+      "name": "The Formula",
+      "side_line": "Side: Miami Hurricanes −7",
+      "ou_line": "O/U: Under 64.5 · Likes this total",
+      "score_line": "Projected: Miami Hurricanes 34, Texas Tech Red Raiders 26 (Total 60)",
+      "basis_line": "Net ratings Texas Tech Red Raiders 17.7, Miami Hurricanes 24.0 (ESPN Football Power Index, Dec 14, 2026)",
+      "independent": true,
+      "distance_from_spread": 1.0,
+      "distance_from_total": 4.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Next Man Up",
+      "side_line": "Side: Miami Hurricanes −7",
+      "ou_line": "O/U: Over 64.5 · Likes this total",
+      "score_line": "Projected: Miami Hurricanes 39, Texas Tech Red Raiders 31 (Total 70)",
+      "basis_line": "With the players available: projected points Texas Tech Red Raiders 30.5, Miami Hurricanes 38.3.",
+      "independent": true,
+      "distance_from_spread": 1.0,
+      "distance_from_total": 5.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Letdown Watch",
+      "side_line": "Side: Miami Hurricanes −7",
+      "ou_line": "O/U: Under 64.5 · Likes this total",
+      "score_line": "Projected: Miami Hurricanes 34, Texas Tech Red Raiders 25 (Total 59)",
+      "basis_line": "Rest and travel read: projected points Texas Tech Red Raiders 24.6, Miami Hurricanes 33.7.",
+      "independent": true,
+      "distance_from_spread": 2.0,
+      "distance_from_total": 5.5,
+      "landed_on_number": []
+     },
+     {
+      "name": "Follow The Money",
+      "side_line": "Side: pending (no consensus spread posted since Monday night yet)",
+      "ou_line": "O/U: pending (no consensus total posted since Monday night yet)",
+      "score_line": "No score of its own.",
+      "basis_line": "The Monday night game has not ended yet, so no consensus spread has been posted since and the side is pending. The Monday night game has not ended yet, so no consensus total has been posted since and the total is pending. Lines are the Action Network consensus as of Dec 14, 10:40 AM ET; the open is the first consensus line posted after the Monday night game ends. The bets-versus-money split is not published free, so it is not included.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     },
+     {
+      "name": "In The Trenches",
+      "side_line": "Side: the trench reads split, so no side",
+      "ou_line": "O/U: this card reads sides only",
+      "score_line": "No score this week.",
+      "basis_line": "Texas Tech Red Raiders 5.0 ypc vs Miami Hurricanes allowing 2.8; Miami Hurricanes 4.9 ypc vs Texas Tech Red Raiders allowing 3.6 (2026 season). The run-game reads favour different teams. In The Trenches has no pick.",
+      "independent": false,
+      "distance_from_spread": null,
+      "distance_from_total": null
+     }
+    ],
+    "story_text": "The full story for this game is on the way.",
+    "fanatic_score_line": "Projected: Miami Hurricanes 35, Texas Tech Red Raiders 27",
+    "line_used": {
+     "home_line": "Miami Hurricanes −7",
+     "total": "64.5",
+     "source": "ESPN scoreboard odds (DraftKings)",
+     "fetched_at_utc": "2026-12-14T15:41Z"
+    },
+    "injuries": {
+     "away": [],
+     "home": [],
+     "source": "Not posted yet: the official conference availability report for this game",
+     "fetched_at_utc": "2026-12-14T15:41Z"
+    },
+    "sourced_reasons": [
+     "Lines and kickoff: ESPN scoreboard (espn.com)",
+     "ESPN Football Power Index",
+     "Points: ESPN team pages for Texas Tech and Miami (espn.com)",
+     "Market moves: Action Network consensus line history (actionnetwork.com)",
+     "Trench stats: ESPN team stats for Texas Tech (espn.com)",
+     "Trench stats: ESPN team stats for Miami (espn.com)",
+     "Schedule history: collegefootballdata.com 2018–2025"
+    ],
+    "fanatic_story": "",
+    "market": {
+     "score_line": "",
+     "spread": "Miami Hurricanes −7",
+     "total": "64.5",
+     "source": "ESPN scoreboard odds (DraftKings)",
+     "note": "The market’s own numbers, shown for comparison only."
+    },
+    "fanatic_headline": "",
+    "gambler_headline": "",
+    "story_pending": true
+   },
+   "gambler_story": "The full story for this game is on the way."
   }
  ]
 }
