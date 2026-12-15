@@ -9,6 +9,20 @@
   {
    "league": "nfl",
    "season": 2026,
+   "week": 15,
+   "label": "NFL Week 15",
+   "slate_date": "2026-12-20",
+   "file": "changes/nfl/2026-w15.json",
+   "updated_iso": "2026-12-15T09:52:43-05:00",
+   "change_count": 0,
+   "changes_file": "nfl/pick_changes.json",
+   "games": [],
+   "status": "no_changes_yet",
+   "note": "No NFL Week 15 Lock It Up changes yet. games is empty, so the app hides What Changed and Why; the file is not fetched and not created until changes exist. Week 14 stays below as the archive (changes/nfl/2026-w14.json)."
+  },
+  {
+   "league": "nfl",
+   "season": 2026,
    "week": 14,
    "label": "NFL Week 14",
    "slate_date": "2026-12-13",
