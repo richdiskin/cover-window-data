@@ -1,0 +1,29 @@
+{
+ "league": "nfl",
+ "date": "2026-12-13",
+ "label": "NFL, Week 14",
+ "status": "final",
+ "archived_utc": "2026-12-15T14:53:11Z",
+ "finalized_utc": "2026-12-15T14:53:11Z",
+ "pending_games": [],
+ "files": {
+  "games.json": {
+   "bytes": 309413,
+   "source": "main@6eae61f:nfl/games.json"
+  },
+  "monday.json": {
+   "bytes": 58410,
+   "source": "main@6eae61f:nfl/monday.json"
+  },
+  "results.json": {
+   "bytes": 5080,
+   "source": "ESPN scoreboard 20261210,20261213,20261214"
+  },
+  "standings.json": {
+   "bytes": 266,
+   "source": "main@6eae61f:nfl/standings.json"
+  }
+ },
+ "read_only": true,
+ "note": "Archived exactly as it was live. Open with the same game pages, read-only."
+}
