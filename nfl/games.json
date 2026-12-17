@@ -82,40 +82,154 @@
     "source": "Action Network consensus (book_id 15 \"Consensus\"; open = book_id 30 \"Open\")",
     "source_url": "https://www.actionnetwork.com/nfl/odds",
     "api": "https://api.actionnetwork.com/web/v2/scoreboard/nfl?bookIds=15,30",
-    "fetched_at_utc": "2026-12-15T14:50:37Z",
+    "fetched_at_utc": "2026-12-17T12:15:40Z",
     "action_network_game_id": 291037,
-    "home_line": 11.5,
-    "total": 49.5,
+    "home_line": 10.5,
+    "total": 50.5,
     "open_home_line": -2.5,
     "open_total": 47.5,
-    "spread_display": "Los Angeles Chargers +11.5",
+    "spread_display": "Los Angeles Chargers +10.5",
     "open_timestamp": ""
    },
    "injuries": {
-    "source": "NFL.com official injury report, https://www.nfl.com/injuries/league/2026/reg15 (not out yet; checked Dec 15, 9:51 AM ET)",
-    "fetched_at_utc": "2026-12-15T14:51:00Z",
-    "away": null,
-    "home": null
+    "source": "NFL.com official injury report, https://www.nfl.com/injuries/league/2026/REG15 (checked Thu Dec 17, 7:16 AM ET). Key players and listed players only. Neither starting quarterback is listed.",
+    "fetched_at_utc": "2026-12-17T12:16:43Z",
+    "away": [
+     {
+      "team": "SF",
+      "player": "Deommodore Lenoir",
+      "position": "CB",
+      "injury": "Knee",
+      "practice_status": "Did Not Participate In Practice",
+      "game_status": "Out"
+     },
+     {
+      "team": "SF",
+      "player": "Dre Greenlaw",
+      "position": "LB",
+      "injury": "Neck",
+      "practice_status": "Limited Participation in Practice",
+      "game_status": "Questionable"
+     },
+     {
+      "team": "SF",
+      "player": "Dominick Puni",
+      "position": "G",
+      "injury": "Knee",
+      "practice_status": "Limited Participation in Practice",
+      "game_status": "Questionable"
+     },
+     {
+      "team": "SF",
+      "player": "Mike Evans",
+      "position": "WR",
+      "injury": "Achilles",
+      "practice_status": "Limited Participation in Practice",
+      "game_status": "Questionable"
+     },
+     {
+      "team": "SF",
+      "player": "Deebo Samuel Sr.",
+      "position": "WR",
+      "injury": "Shoulder",
+      "practice_status": "Limited Participation in Practice",
+      "game_status": "Questionable"
+     },
+     {
+      "team": "SF",
+      "player": "Upton Stout",
+      "position": "CB",
+      "injury": "",
+      "practice_status": "Limited Participation in Practice",
+      "game_status": ""
+     },
+     {
+      "team": "SF",
+      "player": "Siran Neal",
+      "position": "S",
+      "injury": "",
+      "practice_status": "Limited Participation in Practice",
+      "game_status": ""
+     },
+     {
+      "team": "SF",
+      "player": "Mac Jones",
+      "position": "QB",
+      "injury": "",
+      "practice_status": "Full Participation in Practice",
+      "game_status": ""
+     }
+    ],
+    "home": [
+     {
+      "team": "LAC",
+      "player": "Kimani Vidal",
+      "position": "RB",
+      "injury": "Knee",
+      "practice_status": "Did Not Participate In Practice",
+      "game_status": "Out"
+     },
+     {
+      "team": "LAC",
+      "player": "Daiyan Henley",
+      "position": "LB",
+      "injury": "Knee",
+      "practice_status": "Did Not Participate In Practice",
+      "game_status": "Out"
+     },
+     {
+      "team": "LAC",
+      "player": "Derwin James",
+      "position": "S",
+      "injury": "Hamstring",
+      "practice_status": "Limited Participation in Practice",
+      "game_status": "Questionable"
+     },
+     {
+      "team": "LAC",
+      "player": "Tre' Harris",
+      "position": "WR",
+      "injury": "Back",
+      "practice_status": "Did Not Participate In Practice",
+      "game_status": "Questionable"
+     },
+     {
+      "team": "LAC",
+      "player": "Travis Burke",
+      "position": "T",
+      "injury": "Shoulder",
+      "practice_status": "Full Participation in Practice",
+      "game_status": "Questionable"
+     },
+     {
+      "team": "LAC",
+      "player": "David Njoku",
+      "position": "TE",
+      "injury": "",
+      "practice_status": "Limited Participation in Practice",
+      "game_status": ""
+     }
+    ]
    },
    "schedule_source": "ESPN public scoreboard https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261217",
-   "spread": "Los Angeles Chargers +11.5",
-   "story_text": "49ers 29, Chargers 19. Chargers cover the 11.5. Under 49.5. Combined, the four scoring cards land on the Chargers +11.5.",
+   "spread": "Los Angeles Chargers +10.5",
+   "story_text": "49ers 29, Chargers 19. Chargers cover the 10.5. Under 50.5. Combined, the four scoring cards land on the Chargers +10.5.",
    "why_this_score": "",
    "betting_text": "",
    "total_pick": "Under",
    "total_reason_public": "",
    "line_used": {
-    "home_line": 11.5,
-    "total": 49.5,
-    "source": "Consensus line as of Dec 15, 9:50 AM ET",
-    "as_of_utc": "2026-12-15T14:50:37Z"
+    "home_line": 10.5,
+    "total": 50.5,
+    "source": "Consensus line as of Dec 17, 7:15 AM ET",
+    "as_of_utc": "2026-12-17T12:15:40Z"
    },
-   "total_line": 49.5,
+   "total_line": 50.5,
    "prediction": {
     "away_score": 29,
     "home_score": 19,
     "winner": "San Francisco 49ers",
-    "covers": "Los Angeles Chargers +11.5"
+    "covers": "Los Angeles Chargers +10.5"
    },
    "handicappers": [
     {
@@ -126,7 +240,7 @@
     },
     {
      "id": "H2",
-     "public_case": "Projected points: Los Angeles Chargers 19.6, San Francisco 49ers 27.4. Availability: expected starting quarterbacks Justin Herbert (LAC) and Brock Purdy (SF). NFL.com official Week 15 injury report (checked Dec 15, 9:51 AM ET): not out yet, so no quarterback is ruled out.",
+     "public_case": "Projected points: Los Angeles Chargers 19.6, San Francisco 49ers 27.4. Availability: expected starting quarterbacks Justin Herbert (LAC) and Brock Purdy (SF). NFL.com official Week 15 injury report (checked Dec 17, 7:16 AM ET): neither starting quarterback is listed.",
      "market": "spread",
      "best_bet": false
     },
@@ -138,7 +252,7 @@
     },
     {
      "id": "H4",
-     "public_case": "Spread was San Francisco 49ers −11.5 at Dec 15, 12:15 AM ET and is San Francisco 49ers −11.5 now (Dec 15, 9:50 AM ET), a 0-point move. Total opened 49.5 (Dec 15, 2:06 AM ET) and is 49.5 now, a 0-point move. The bets-versus-money split is not published free, so it is not included.",
+     "public_case": "Spread was San Francisco 49ers −11.5 at Dec 15, 12:15 AM ET and is San Francisco 49ers −10.5 now (Dec 17, 7:26 AM ET), a 1-point move. Total was 49.5 at Dec 15, 12:15 AM ET and is 50.5 now, a 1-point move. The bets-versus-money split is not published free, so it is not included.",
      "market": "spread",
      "best_bet": false
     },
@@ -155,15 +269,16 @@
    },
    "sourced_reasons": [
     "Schedule, venue, TV: ESPN scoreboard, as of Dec 15, 9:50 AM ET; kickoff also matches Action Network's listed start time.",
-    "Lines: Action Network consensus line as of Dec 15, 9:50 AM ET.",
+    "Lines: Action Network consensus line as of Dec 17, 7:15 AM ET, San Francisco 49ers −10.5 with a total of 50.5 (the spread was revisited on this line; the pick was written on Los Angeles Chargers +11.5 with a total of 49.5 at Dec 15, 9:50 AM ET). Cross-check, ESPN game summary pickcenter (single book): SF -10.5, total 50.5.",
     "The Formula ratings: nflverse play-by-play as of Dec 15, 9:50 AM ET, Weeks 1–14 finals.",
     "The Formula total: nflverse game results, 2026 Weeks 1–14 finals.",
-    "Injuries: NFL.com official Week 15 injury report not out yet (checked Dec 15, 9:51 AM ET); Next Man Up uses each team’s last starter.",
-    "Follow The Money: move from the first consensus line at or after Dec 15, 12:15 AM ET (Action Network line history).",
+    "Injuries: NFL.com official Week 15 injury report, https://www.nfl.com/injuries/league/2026/REG15 (checked Dec 17, 7:16 AM ET); Next Man Up uses each team’s last starter.",
+    "Follow The Money: move from the first consensus line at or after Dec 15, 12:15 AM ET (Action Network line history), refreshed Thu Dec 17, 7:26 AM ET: spread San Francisco 49ers −11.5 to −10.5 (1 point toward Los Angeles Chargers), total 49.5 to 50.5 (1 point toward the Over). DraftKings cross-check (ESPN pickcenter): SF -10.5, total 50.5.",
     "Records and points: ESPN team pages, as of Dec 15, 9:50 AM ET.",
     "Next Man Up: 2026 game scores (nflverse game results); expected starting quarterbacks from nflverse play-by-play, the NFL.com Week 15 injury report and team announcements.",
     "Letdown Watch: rest, travel and back-to-back road trips from nflverse schedules and results.",
-    "In The Trenches: nflverse play-by-play, 2026 through Week 14 plus last season (expected points per play, success rate, designed-run yards per carry, sack rate)."
+    "In The Trenches: nflverse play-by-play, 2026 through Week 14 plus last season (expected points per play, success rate, designed-run yards per carry, sack rate).",
+    "Revisit: the consensus spread moved from Los Angeles Chargers +11.5 to +10.5, 1 point against the written pick, so the pick was re-issued on the new line (Rule 41). The four scoring cards: San Francisco 49ers (30+27+30+29)/4 = 29, Los Angeles Chargers (17+20+19+20)/4 = 19, so San Francisco by 10, short of the 10.5."
    ],
    "page_note": "",
    "rule_version": "170",
@@ -171,89 +286,94 @@
     "label": "",
     "source": "Cover Writer",
     "projected_total": 48,
-    "market_total": 49.5,
+    "market_total": 50.5,
     "pick": "Under",
-    "text": "Under 49.5"
+    "text": "Under 50.5"
    },
    "display": {
     "writer": {
      "score_line": "Projected: Los Angeles Chargers 19, San Francisco 49ers 29 (Total 48)",
-     "side": "Los Angeles Chargers +11.5",
-     "ou": "Under 49.5",
+     "side": "Los Angeles Chargers +10.5",
+     "ou": "Under 50.5",
      "label": ""
     },
     "handicappers": [
      {
       "name": "The Formula",
-      "side_line": "Side: San Francisco 49ers −11.5",
-      "ou_line": "O/U: Under 49.5",
+      "side_line": "Side: San Francisco 49ers −10.5 · Likes this side",
+      "ou_line": "O/U: Under 50.5",
       "score_line": "Projected: Los Angeles Chargers 17, San Francisco 49ers 30 (Total 47)",
       "basis_line": "Net ratings Los Angeles Chargers −8.7, San Francisco 49ers 6.5 (nflverse play-by-play, Dec 15, 2026)",
       "independent": true,
-      "distance_from_spread": 1.5,
-      "distance_from_total": 2.5
+      "distance_from_spread": 3.0,
+      "distance_from_total": 3.5
      },
      {
       "name": "Next Man Up",
-      "side_line": "Side: Los Angeles Chargers +11.5 · Likes this side",
-      "ou_line": "O/U: Under 49.5",
+      "side_line": "Side: Los Angeles Chargers +10.5 · Likes this side",
+      "ou_line": "O/U: Under 50.5",
       "score_line": "Projected: Los Angeles Chargers 20, San Francisco 49ers 27 (Total 47)",
-      "basis_line": "Projected points: Los Angeles Chargers 19.6, San Francisco 49ers 27.4. Availability: expected starting quarterbacks Justin Herbert (LAC) and Brock Purdy (SF). NFL.com official Week 15 injury report (checked Dec 15, 9:51 AM ET): not out yet, so no quarterback is ruled out.",
+      "basis_line": "Projected points: Los Angeles Chargers 19.6, San Francisco 49ers 27.4. Availability: expected starting quarterbacks Justin Herbert (LAC) and Brock Purdy (SF). NFL.com official Week 15 injury report (checked Dec 17, 7:16 AM ET): neither starting quarterback is listed.",
       "independent": true,
-      "distance_from_spread": 4.5,
-      "distance_from_total": 2.5
+      "distance_from_spread": 3.5,
+      "distance_from_total": 3.5
      },
      {
       "name": "Letdown Watch",
-      "side_line": "Side: Los Angeles Chargers +11.5",
-      "ou_line": "O/U: Under 49.5",
+      "side_line": "Side: San Francisco 49ers −10.5",
+      "ou_line": "O/U: Under 50.5",
       "score_line": "Projected: Los Angeles Chargers 19, San Francisco 49ers 30 (Total 49)",
       "basis_line": "Rest and travel: San Francisco 49ers: 4 days since its last game, travels 314 miles; Los Angeles Chargers: 4 days since its last game, plays at home. Projected: 49ers by 11.3, total 48.5.",
       "independent": true,
       "distance_from_spread": 0.5,
-      "distance_from_total": 0.5
+      "distance_from_total": 1.5
      },
      {
       "name": "Follow The Money",
-      "side_line": "Side: no pick (not enough line movement)",
-      "ou_line": "O/U: no pick (not enough total movement)",
+      "side_line": "Side: Los Angeles Chargers +10.5 · Likes this side",
+      "ou_line": "O/U: Over 50.5 · Likes this total",
       "score_line": "No score of its own — reads the market (see the market line).",
-      "basis_line": "Spread was San Francisco 49ers −11.5 at Dec 15, 12:15 AM ET and is San Francisco 49ers −11.5 now (Dec 15, 9:50 AM ET), a 0-point move. Total opened 49.5 (Dec 15, 2:06 AM ET) and is 49.5 now, a 0-point move. The bets-versus-money split is not published free, so it is not included.",
+      "basis_line": "Spread was San Francisco 49ers −11.5 at Dec 15, 12:15 AM ET and is San Francisco 49ers −10.5 now (Dec 17, 7:26 AM ET), a 1-point move. Total was 49.5 at Dec 15, 12:15 AM ET and is 50.5 now, a 1-point move. The bets-versus-money split is not published free, so it is not included.",
       "independent": false,
       "distance_from_spread": 0.5,
       "distance_from_total": 0.5
      },
      {
       "name": "In The Trenches",
-      "side_line": "Side: Los Angeles Chargers +11.5",
-      "ou_line": "O/U: Under 49.5",
+      "side_line": "Side: Los Angeles Chargers +10.5",
+      "ou_line": "O/U: Under 50.5",
       "score_line": "Projected: Los Angeles Chargers 20, San Francisco 49ers 29 (Total 49)",
       "basis_line": "Line-of-scrimmage matchup (nflverse play-by-play through Week 14). Projected points: Los Angeles Chargers 20, San Francisco 49ers 29.",
       "independent": true,
-      "distance_from_spread": 2.5,
-      "distance_from_total": 0.5
+      "distance_from_spread": 1.5,
+      "distance_from_total": 1.5
      }
     ],
     "best_bets": [],
-    "story_text": "Thursday night at SoFi Stadium: a short week for both teams, a 49ers team that has already clinched its division, and a Chargers team coming off its best game of the season. I'm taking the points. Give me Los Angeles Chargers +11.5 with the Under 49.5, and my final is 49ers 29, Chargers 19.\n\nSan Francisco is 12-1 and has won six straight. The 49ers beat the Rams 27-12 on Sunday to clinch the NFC West, the earliest they have wrapped up the division since 2011, and they became the first team to clinch a playoff berth. They are 8-0 at home and 4-1 on the road, and they score 30.5 points a game while allowing 19.8. Brock Purdy has thrown 29 touchdown passes against five interceptions, and his passer rating is 120.3. He was 20 of 28 for 217 yards and two touchdowns against the Rams, with touchdown passes to George Kittle and Kyle Juszczyk, and rookie Kaelon Black added a 24-yard touchdown run. Kittle has 10 touchdown catches, and Christian McCaffrey has 787 rushing yards and 11 rushing touchdowns.\n\nThe Chargers are 2-11, but they are coming off a 41-18 rout of the Raiders, their first game since firing offensive coordinator Mike McDaniel. Shane Day called the plays, and the Chargers scored touchdowns on their first three drives. They were 10 of 13 on third down. Herbert threw for a season-high 272 yards, with three touchdown passes, and ran for 57 yards and a touchdown. The problem is the rest of the season: Herbert has 11 touchdown passes and 14 interceptions, the Chargers have allowed 46 sacks, and they are 0-6 at home.\n\nThe official NFL.com Week 15 injury report is not published yet. ESPN lists 49ers cornerback Deommodore Lenoir as questionable with a knee injury, and the recap said the team is concerned it could be an MCL. Linebacker Dre Greenlaw is questionable with a neck injury, and guard Dominick Puni and cornerback Upton Stout are questionable, as are receivers Mike Evans and Deebo Samuel Sr. For the Chargers, running back Kimani Vidal is doubtful, and receiver Tre' Harris, linebacker Daiyan Henley and tight end David Njoku are questionable. Safety Derwin James Jr. is on injured reserve, and ESPN says he was designated to return from injured reserve Monday.\n\nThe Formula projects San Francisco by 13.5 against an 11.5-point line, off net ratings of 6.5 for the 49ers and minus 8.7 for the Chargers. The consensus number was San Francisco 49ers −11.5 with a total of 49.5 at 12:15 AM ET on Tuesday, and it was still there at 9:50 AM ET.\n\nThe room leans to the home team on the side. Next Man Up, Letdown Watch and In The Trenches take Los Angeles Chargers +11.5. The Formula takes San Francisco 49ers −11.5. Follow The Money makes no call. On the total, all four scoring cards are on the Under 49.5.\n\nI'll take the Under 49.5. My number is 48. The 49ers have the better offense, but a 10-point win is still a Chargers cover at this number, and the Chargers' defense just held the Raiders to 18 points and sacked their quarterback five times. The forecast is about 69 degrees with a light breeze.\n\n49ers 29, Chargers 19. Chargers cover the 11.5. Under 49.5.",
+    "story_text": "Thursday night at SoFi Stadium: a short week for both teams, a 49ers team that has already clinched its division, and a Chargers team coming off its best game of the season. I'm taking the points. Give me Los Angeles Chargers +10.5 with the Under 50.5, and my final is 49ers 29, Chargers 19.\n\nSan Francisco is 12-1 and has won six straight. The 49ers beat the Rams 27-12 on Sunday to clinch the NFC West, the earliest they have wrapped up the division since 2011, and they became the first team to clinch a playoff berth. They are 8-0 at home and 4-1 on the road, and they score 30.5 points a game while allowing 19.8. Brock Purdy has thrown 29 touchdown passes against five interceptions, and his passer rating is 120.3. He was 20 of 28 for 217 yards and two touchdowns against the Rams, with touchdown passes to George Kittle and Kyle Juszczyk, and rookie Kaelon Black added a 24-yard touchdown run. Kittle has 10 touchdown catches, and Christian McCaffrey has 787 rushing yards and 11 rushing touchdowns.\n\nThe Chargers are 2-11, but they are coming off a 41-18 rout of the Raiders, their first game since firing offensive coordinator Mike McDaniel. Shane Day called the plays, and the Chargers scored touchdowns on their first three drives. They were 10 of 13 on third down. Herbert threw for a season-high 272 yards, with three touchdown passes, and ran for 57 yards and a touchdown. The problem is the rest of the season: Herbert has 11 touchdown passes and 14 interceptions, the Chargers have allowed 46 sacks, and they are 0-6 at home.\n\nThe official NFL.com Week 15 injury report lists 49ers cornerback Deommodore Lenoir as out with a knee injury. Linebacker Dre Greenlaw is questionable with a neck injury, and guard Dominick Puni is questionable, as are receivers Mike Evans and Deebo Samuel Sr. For the Chargers, running back Kimani Vidal and linebacker Daiyan Henley are out, and receiver Tre' Harris is questionable. Safety Derwin James Jr. is questionable with a hamstring injury.\n\nThe Formula projects San Francisco by 13.5 against a 10.5-point line, off net ratings of 6.5 for the 49ers and minus 8.7 for the Chargers. The consensus number was San Francisco 49ers −11.5 with a total of 49.5 at 9:50 AM ET on Tuesday. It is San Francisco 49ers −10.5 with a total of 50.5 at 7:15 AM ET on Thursday.\n\nThe room is split on the side. Next Man Up and In The Trenches take Los Angeles Chargers +10.5. The Formula and Letdown Watch take San Francisco 49ers −10.5. Follow The Money is on Los Angeles Chargers +10.5 and the Over 50.5: the consensus spread moved from San Francisco 49ers −11.5 at 12:15 AM ET on Tuesday to −10.5 at 7:26 AM ET on Thursday, and the total moved from 49.5 to 50.5. On the total, all four scoring cards are on the Under 50.5.\n\nI'll take the Under 50.5. My number is 48. The 49ers have the better offense, but a 10-point win is still a Chargers cover at this number, and the Chargers' defense just held the Raiders to 18 points and sacked their quarterback five times. The forecast is about 69 degrees with a light breeze.\n\n49ers 29, Chargers 19. Chargers cover the 10.5. Under 50.5.",
     "fanatic_score_line": "Projected: Los Angeles Chargers 19, San Francisco 49ers 29",
     "market": {
-     "score_line": "Market: Los Angeles Chargers 19, San Francisco 49ers 31 (Total 50)",
-     "spread": "San Francisco 49ers −11.5",
-     "total": "49.5",
-     "source": "Consensus line as of Dec 15, 9:50 AM ET",
+     "score_line": "Market: Los Angeles Chargers 20, San Francisco 49ers 31 (Total 51)",
+     "spread": "San Francisco 49ers −10.5",
+     "total": "50.5",
+     "source": "Consensus line as of Dec 17, 7:15 AM ET",
      "note": "The market’s own numbers, shown for comparison only."
     },
-    "fanatic_story": "Rufus Delgado has driven a forklift at the Port of Oakland for twenty-nine years, and he owns forty-one 49ers jerseys, one for every season since he was nine. His bowling partner is Bix Hollander, who grew up in Chula Vista selling churros outside Qualcomm Stadium, still calls it Qualcomm Stadium, and has a Chargers lightning bolt tattooed on his left calf, which he shows to strangers unasked. They have bowled together every Tuesday for eleven years, and neither has ever let the other win.\n\nThis Thursday they bowl a special match, the Thursday Night Showdown, with a trophy Bix made himself out of a bowling pin and a lot of gold spray paint. The loser carries the winner's bowling bag from the car to the lanes and back for a month.\n\n\"Twelve and one,\" Rufus says, chalking his fingers. \"Say it with me.\"\n\n\"Two and eleven,\" Bix says. \"And one of those two came Sunday, forty-one to eighteen, in your division, against the Raiders.\"\n\nHe knows that the Chargers scored touchdowns on their first three drives with Shane Day calling the plays, his first game doing it after the team fired offensive coordinator Mike McDaniel. He knows they went 10 of 13 on third down. He knows Johnston caught five passes for 136 yards, one of them a 70-yard touchdown.\n\n\"One good Sunday,\" Rufus says. \"My guys have won six in a row. They clinched the NFC West on Sunday, the earliest they have wrapped it up since 2011, and they are the first team in the league to clinch a playoff spot. Twelve and one is the best start since 1990.\"\n\n\"And they did it against the Rams without a touchdown from the Rams,\" Bix says, because he wants Rufus to know he did his homework. \"Purdy threw two touchdown passes, one to Kittle and one to Juszczyk, and the rookie, Kaelon Black, ran one in from 24 yards.\"\n\nBix knows the 49ers well. He can tell you that Purdy has thrown 29 touchdown passes against five interceptions, that McCaffrey has 787 rushing yards and 11 rushing touchdowns, and that Kittle has 10 touchdown catches. He knows the 49ers score 30.5 points a game and allow 19.8.\n\nRufus knows the Chargers, too. He knows Herbert has thrown 11 touchdown passes and 14 interceptions this season, and that the Chargers have allowed 46 sacks. He knows they are 0-6 at home, and he brings it up anyway.\n\n\"Zero and six at home,\" Rufus says.\n\n\"We beat the Raiders on the road,\" Bix says. \"Home is a state of mind.\"\n\nThe injury news is on both of their phones. ESPN lists 49ers cornerback Deommodore Lenoir as questionable with a knee injury, and the recap of Sunday's game said the team is concerned it could be an MCL. Linebacker Dre Greenlaw is questionable with a neck injury, and guard Dominick Puni and cornerback Upton Stout are questionable too. Receivers Mike Evans and Deebo Samuel Sr. are questionable as well. For the Chargers, running back Kimani Vidal is doubtful with a knee sprain, and receiver Tre' Harris, linebacker Daiyan Henley and tight end David Njoku are questionable. Safety Derwin James Jr. is on injured reserve, and ESPN says he was designated to return from injured reserve Monday. The official league injury report for this week is not published yet, and both men refresh the page between frames.\n\n\"Herbert threw for 272 yards on Sunday,\" Bix says. \"Best game of his season. Three touchdown passes, and he ran for 57 yards and a touchdown. Mack had two sacks. We sacked their rookie quarterback five times.\"\n\n\"Purdy was 20 of 28 for 217 yards and two touchdowns,\" Rufus says. \"And Stafford threw two interceptions.\"\n\nRufus throws a strike in the seventh frame and does a dance that the front counter has asked him to stop doing. Bix answers with a strike of his own and points at his calf. By the tenth frame the match is close enough that both men are sweating through their league shirts.\n\n\"Thursday night,\" Bix says. \"Prime time. My building. Sixty-nine degrees and a light breeze, if the forecast holds.\"\n\n\"Your building has not seen a home win all year,\" Rufus says.\n\n\"Then it is due,\" Bix says, and rolls the ball.\n\nMy call: 49ers 29, Chargers 19."
+    "fanatic_story": "Rufus Delgado has driven a forklift at the Port of Oakland for twenty-nine years, and he owns forty-one 49ers jerseys, one for every season since he was nine. His bowling partner is Bix Hollander, who grew up in Chula Vista selling churros outside Qualcomm Stadium, still calls it Qualcomm Stadium, and has a Chargers lightning bolt tattooed on his left calf, which he shows to strangers unasked. They have bowled together every Tuesday for eleven years, and neither has ever let the other win.\n\nThis Thursday they bowl a special match, the Thursday Night Showdown, with a trophy Bix made himself out of a bowling pin and a lot of gold spray paint. The loser carries the winner's bowling bag from the car to the lanes and back for a month.\n\n\"Twelve and one,\" Rufus says, chalking his fingers. \"Say it with me.\"\n\n\"Two and eleven,\" Bix says. \"And one of those two came Sunday, forty-one to eighteen, in your division, against the Raiders.\"\n\nHe knows that the Chargers scored touchdowns on their first three drives with Shane Day calling the plays, his first game doing it after the team fired offensive coordinator Mike McDaniel. He knows they went 10 of 13 on third down. He knows Johnston caught five passes for 136 yards, one of them a 70-yard touchdown.\n\n\"One good Sunday,\" Rufus says. \"My guys have won six in a row. They clinched the NFC West on Sunday, the earliest they have wrapped it up since 2011, and they are the first team in the league to clinch a playoff spot. Twelve and one is the best start since 1990.\"\n\n\"And they did it against the Rams without a touchdown from the Rams,\" Bix says, because he wants Rufus to know he did his homework. \"Purdy threw two touchdown passes, one to Kittle and one to Juszczyk, and the rookie, Kaelon Black, ran one in from 24 yards.\"\n\nBix knows the 49ers well. He can tell you that Purdy has thrown 29 touchdown passes against five interceptions, that McCaffrey has 787 rushing yards and 11 rushing touchdowns, and that Kittle has 10 touchdown catches. He knows the 49ers score 30.5 points a game and allow 19.8.\n\nRufus knows the Chargers, too. He knows Herbert has thrown 11 touchdown passes and 14 interceptions this season, and that the Chargers have allowed 46 sacks. He knows they are 0-6 at home, and he brings it up anyway.\n\n\"Zero and six at home,\" Rufus says.\n\n\"We beat the Raiders on the road,\" Bix says. \"Home is a state of mind.\"\n\nThe injury news is on both of their phones. The official NFL.com Week 15 injury report lists 49ers cornerback Deommodore Lenoir as out with a knee injury. Linebacker Dre Greenlaw is questionable with a neck injury, and guard Dominick Puni is questionable too. Receivers Mike Evans and Deebo Samuel Sr. are questionable as well. For the Chargers, running back Kimani Vidal and linebacker Daiyan Henley are out with knee injuries, and receiver Tre' Harris is questionable. Safety Derwin James Jr. is questionable with a hamstring injury. Both men refresh the page between frames.\n\n\"Herbert threw for 272 yards on Sunday,\" Bix says. \"Best game of his season. Three touchdown passes, and he ran for 57 yards and a touchdown. Mack had two sacks. We sacked their rookie quarterback five times.\"\n\n\"Purdy was 20 of 28 for 217 yards and two touchdowns,\" Rufus says. \"And Stafford threw two interceptions.\"\n\nRufus throws a strike in the seventh frame and does a dance that the front counter has asked him to stop doing. Bix answers with a strike of his own and points at his calf. By the tenth frame the match is close enough that both men are sweating through their league shirts.\n\n\"Thursday night,\" Bix says. \"Prime time. My building. Sixty-nine degrees and a light breeze, if the forecast holds.\"\n\n\"Your building has not seen a home win all year,\" Rufus says.\n\n\"Then it is due,\" Bix says, and rolls the ball.\n\nMy call: 49ers 29, Chargers 19."
    },
-   "gambler_story": "Thursday night at SoFi Stadium: a short week for both teams, a 49ers team that has already clinched its division, and a Chargers team coming off its best game of the season. I'm taking the points. Give me Los Angeles Chargers +11.5 with the Under 49.5, and my final is 49ers 29, Chargers 19.\n\nSan Francisco is 12-1 and has won six straight. The 49ers beat the Rams 27-12 on Sunday to clinch the NFC West, the earliest they have wrapped up the division since 2011, and they became the first team to clinch a playoff berth. They are 8-0 at home and 4-1 on the road, and they score 30.5 points a game while allowing 19.8. Brock Purdy has thrown 29 touchdown passes against five interceptions, and his passer rating is 120.3. He was 20 of 28 for 217 yards and two touchdowns against the Rams, with touchdown passes to George Kittle and Kyle Juszczyk, and rookie Kaelon Black added a 24-yard touchdown run. Kittle has 10 touchdown catches, and Christian McCaffrey has 787 rushing yards and 11 rushing touchdowns.\n\nThe Chargers are 2-11, but they are coming off a 41-18 rout of the Raiders, their first game since firing offensive coordinator Mike McDaniel. Shane Day called the plays, and the Chargers scored touchdowns on their first three drives. They were 10 of 13 on third down. Herbert threw for a season-high 272 yards, with three touchdown passes, and ran for 57 yards and a touchdown. The problem is the rest of the season: Herbert has 11 touchdown passes and 14 interceptions, the Chargers have allowed 46 sacks, and they are 0-6 at home.\n\nThe official NFL.com Week 15 injury report is not published yet. ESPN lists 49ers cornerback Deommodore Lenoir as questionable with a knee injury, and the recap said the team is concerned it could be an MCL. Linebacker Dre Greenlaw is questionable with a neck injury, and guard Dominick Puni and cornerback Upton Stout are questionable, as are receivers Mike Evans and Deebo Samuel Sr. For the Chargers, running back Kimani Vidal is doubtful, and receiver Tre' Harris, linebacker Daiyan Henley and tight end David Njoku are questionable. Safety Derwin James Jr. is on injured reserve, and ESPN says he was designated to return from injured reserve Monday.\n\nThe Formula projects San Francisco by 13.5 against an 11.5-point line, off net ratings of 6.5 for the 49ers and minus 8.7 for the Chargers. The consensus number was San Francisco 49ers −11.5 with a total of 49.5 at 12:15 AM ET on Tuesday, and it was still there at 9:50 AM ET.\n\nThe room leans to the home team on the side. Next Man Up, Letdown Watch and In The Trenches take Los Angeles Chargers +11.5. The Formula takes San Francisco 49ers −11.5. Follow The Money makes no call. On the total, all four scoring cards are on the Under 49.5.\n\nI'll take the Under 49.5. My number is 48. The 49ers have the better offense, but a 10-point win is still a Chargers cover at this number, and the Chargers' defense just held the Raiders to 18 points and sacked their quarterback five times. The forecast is about 69 degrees with a light breeze.\n\n49ers 29, Chargers 19. Chargers cover the 11.5. Under 49.5.",
-   "fanatic_story": "Rufus Delgado has driven a forklift at the Port of Oakland for twenty-nine years, and he owns forty-one 49ers jerseys, one for every season since he was nine. His bowling partner is Bix Hollander, who grew up in Chula Vista selling churros outside Qualcomm Stadium, still calls it Qualcomm Stadium, and has a Chargers lightning bolt tattooed on his left calf, which he shows to strangers unasked. They have bowled together every Tuesday for eleven years, and neither has ever let the other win.\n\nThis Thursday they bowl a special match, the Thursday Night Showdown, with a trophy Bix made himself out of a bowling pin and a lot of gold spray paint. The loser carries the winner's bowling bag from the car to the lanes and back for a month.\n\n\"Twelve and one,\" Rufus says, chalking his fingers. \"Say it with me.\"\n\n\"Two and eleven,\" Bix says. \"And one of those two came Sunday, forty-one to eighteen, in your division, against the Raiders.\"\n\nHe knows that the Chargers scored touchdowns on their first three drives with Shane Day calling the plays, his first game doing it after the team fired offensive coordinator Mike McDaniel. He knows they went 10 of 13 on third down. He knows Johnston caught five passes for 136 yards, one of them a 70-yard touchdown.\n\n\"One good Sunday,\" Rufus says. \"My guys have won six in a row. They clinched the NFC West on Sunday, the earliest they have wrapped it up since 2011, and they are the first team in the league to clinch a playoff spot. Twelve and one is the best start since 1990.\"\n\n\"And they did it against the Rams without a touchdown from the Rams,\" Bix says, because he wants Rufus to know he did his homework. \"Purdy threw two touchdown passes, one to Kittle and one to Juszczyk, and the rookie, Kaelon Black, ran one in from 24 yards.\"\n\nBix knows the 49ers well. He can tell you that Purdy has thrown 29 touchdown passes against five interceptions, that McCaffrey has 787 rushing yards and 11 rushing touchdowns, and that Kittle has 10 touchdown catches. He knows the 49ers score 30.5 points a game and allow 19.8.\n\nRufus knows the Chargers, too. He knows Herbert has thrown 11 touchdown passes and 14 interceptions this season, and that the Chargers have allowed 46 sacks. He knows they are 0-6 at home, and he brings it up anyway.\n\n\"Zero and six at home,\" Rufus says.\n\n\"We beat the Raiders on the road,\" Bix says. \"Home is a state of mind.\"\n\nThe injury news is on both of their phones. ESPN lists 49ers cornerback Deommodore Lenoir as questionable with a knee injury, and the recap of Sunday's game said the team is concerned it could be an MCL. Linebacker Dre Greenlaw is questionable with a neck injury, and guard Dominick Puni and cornerback Upton Stout are questionable too. Receivers Mike Evans and Deebo Samuel Sr. are questionable as well. For the Chargers, running back Kimani Vidal is doubtful with a knee sprain, and receiver Tre' Harris, linebacker Daiyan Henley and tight end David Njoku are questionable. Safety Derwin James Jr. is on injured reserve, and ESPN says he was designated to return from injured reserve Monday. The official league injury report for this week is not published yet, and both men refresh the page between frames.\n\n\"Herbert threw for 272 yards on Sunday,\" Bix says. \"Best game of his season. Three touchdown passes, and he ran for 57 yards and a touchdown. Mack had two sacks. We sacked their rookie quarterback five times.\"\n\n\"Purdy was 20 of 28 for 217 yards and two touchdowns,\" Rufus says. \"And Stafford threw two interceptions.\"\n\nRufus throws a strike in the seventh frame and does a dance that the front counter has asked him to stop doing. Bix answers with a strike of his own and points at his calf. By the tenth frame the match is close enough that both men are sweating through their league shirts.\n\n\"Thursday night,\" Bix says. \"Prime time. My building. Sixty-nine degrees and a light breeze, if the forecast holds.\"\n\n\"Your building has not seen a home win all year,\" Rufus says.\n\n\"Then it is due,\" Bix says, and rolls the ball.\n\nMy call: 49ers 29, Chargers 19.",
+   "gambler_story": "Thursday night at SoFi Stadium: a short week for both teams, a 49ers team that has already clinched its division, and a Chargers team coming off its best game of the season. I'm taking the points. Give me Los Angeles Chargers +10.5 with the Under 50.5, and my final is 49ers 29, Chargers 19.\n\nSan Francisco is 12-1 and has won six straight. The 49ers beat the Rams 27-12 on Sunday to clinch the NFC West, the earliest they have wrapped up the division since 2011, and they became the first team to clinch a playoff berth. They are 8-0 at home and 4-1 on the road, and they score 30.5 points a game while allowing 19.8. Brock Purdy has thrown 29 touchdown passes against five interceptions, and his passer rating is 120.3. He was 20 of 28 for 217 yards and two touchdowns against the Rams, with touchdown passes to George Kittle and Kyle Juszczyk, and rookie Kaelon Black added a 24-yard touchdown run. Kittle has 10 touchdown catches, and Christian McCaffrey has 787 rushing yards and 11 rushing touchdowns.\n\nThe Chargers are 2-11, but they are coming off a 41-18 rout of the Raiders, their first game since firing offensive coordinator Mike McDaniel. Shane Day called the plays, and the Chargers scored touchdowns on their first three drives. They were 10 of 13 on third down. Herbert threw for a season-high 272 yards, with three touchdown passes, and ran for 57 yards and a touchdown. The problem is the rest of the season: Herbert has 11 touchdown passes and 14 interceptions, the Chargers have allowed 46 sacks, and they are 0-6 at home.\n\nThe official NFL.com Week 15 injury report lists 49ers cornerback Deommodore Lenoir as out with a knee injury. Linebacker Dre Greenlaw is questionable with a neck injury, and guard Dominick Puni is questionable, as are receivers Mike Evans and Deebo Samuel Sr. For the Chargers, running back Kimani Vidal and linebacker Daiyan Henley are out, and receiver Tre' Harris is questionable. Safety Derwin James Jr. is questionable with a hamstring injury.\n\nThe Formula projects San Francisco by 13.5 against a 10.5-point line, off net ratings of 6.5 for the 49ers and minus 8.7 for the Chargers. The consensus number was San Francisco 49ers −11.5 with a total of 49.5 at 9:50 AM ET on Tuesday. It is San Francisco 49ers −10.5 with a total of 50.5 at 7:15 AM ET on Thursday.\n\nThe room is split on the side. Next Man Up and In The Trenches take Los Angeles Chargers +10.5. The Formula and Letdown Watch take San Francisco 49ers −10.5. Follow The Money is on Los Angeles Chargers +10.5 and the Over 50.5: the consensus spread moved from San Francisco 49ers −11.5 at 12:15 AM ET on Tuesday to −10.5 at 7:26 AM ET on Thursday, and the total moved from 49.5 to 50.5. On the total, all four scoring cards are on the Under 50.5.\n\nI'll take the Under 50.5. My number is 48. The 49ers have the better offense, but a 10-point win is still a Chargers cover at this number, and the Chargers' defense just held the Raiders to 18 points and sacked their quarterback five times. The forecast is about 69 degrees with a light breeze.\n\n49ers 29, Chargers 19. Chargers cover the 10.5. Under 50.5.",
+   "fanatic_story": "Rufus Delgado has driven a forklift at the Port of Oakland for twenty-nine years, and he owns forty-one 49ers jerseys, one for every season since he was nine. His bowling partner is Bix Hollander, who grew up in Chula Vista selling churros outside Qualcomm Stadium, still calls it Qualcomm Stadium, and has a Chargers lightning bolt tattooed on his left calf, which he shows to strangers unasked. They have bowled together every Tuesday for eleven years, and neither has ever let the other win.\n\nThis Thursday they bowl a special match, the Thursday Night Showdown, with a trophy Bix made himself out of a bowling pin and a lot of gold spray paint. The loser carries the winner's bowling bag from the car to the lanes and back for a month.\n\n\"Twelve and one,\" Rufus says, chalking his fingers. \"Say it with me.\"\n\n\"Two and eleven,\" Bix says. \"And one of those two came Sunday, forty-one to eighteen, in your division, against the Raiders.\"\n\nHe knows that the Chargers scored touchdowns on their first three drives with Shane Day calling the plays, his first game doing it after the team fired offensive coordinator Mike McDaniel. He knows they went 10 of 13 on third down. He knows Johnston caught five passes for 136 yards, one of them a 70-yard touchdown.\n\n\"One good Sunday,\" Rufus says. \"My guys have won six in a row. They clinched the NFC West on Sunday, the earliest they have wrapped it up since 2011, and they are the first team in the league to clinch a playoff spot. Twelve and one is the best start since 1990.\"\n\n\"And they did it against the Rams without a touchdown from the Rams,\" Bix says, because he wants Rufus to know he did his homework. \"Purdy threw two touchdown passes, one to Kittle and one to Juszczyk, and the rookie, Kaelon Black, ran one in from 24 yards.\"\n\nBix knows the 49ers well. He can tell you that Purdy has thrown 29 touchdown passes against five interceptions, that McCaffrey has 787 rushing yards and 11 rushing touchdowns, and that Kittle has 10 touchdown catches. He knows the 49ers score 30.5 points a game and allow 19.8.\n\nRufus knows the Chargers, too. He knows Herbert has thrown 11 touchdown passes and 14 interceptions this season, and that the Chargers have allowed 46 sacks. He knows they are 0-6 at home, and he brings it up anyway.\n\n\"Zero and six at home,\" Rufus says.\n\n\"We beat the Raiders on the road,\" Bix says. \"Home is a state of mind.\"\n\nThe injury news is on both of their phones. The official NFL.com Week 15 injury report lists 49ers cornerback Deommodore Lenoir as out with a knee injury. Linebacker Dre Greenlaw is questionable with a neck injury, and guard Dominick Puni is questionable too. Receivers Mike Evans and Deebo Samuel Sr. are questionable as well. For the Chargers, running back Kimani Vidal and linebacker Daiyan Henley are out with knee injuries, and receiver Tre' Harris is questionable. Safety Derwin James Jr. is questionable with a hamstring injury. Both men refresh the page between frames.\n\n\"Herbert threw for 272 yards on Sunday,\" Bix says. \"Best game of his season. Three touchdown passes, and he ran for 57 yards and a touchdown. Mack had two sacks. We sacked their rookie quarterback five times.\"\n\n\"Purdy was 20 of 28 for 217 yards and two touchdowns,\" Rufus says. \"And Stafford threw two interceptions.\"\n\nRufus throws a strike in the seventh frame and does a dance that the front counter has asked him to stop doing. Bix answers with a strike of his own and points at his calf. By the tenth frame the match is close enough that both men are sweating through their league shirts.\n\n\"Thursday night,\" Bix says. \"Prime time. My building. Sixty-nine degrees and a light breeze, if the forecast holds.\"\n\n\"Your building has not seen a home win all year,\" Rufus says.\n\n\"Then it is due,\" Bix says, and rolls the ball.\n\nMy call: 49ers 29, Chargers 19.",
    "fanatic_final_sentence": "49ers 29, Chargers 19.",
    "preview_sources": [],
    "story_sources": [
-    "ESPN team pages https://www.espn.com/nfl/team/_/name/sf and https://www.espn.com/nfl/team/_/name/lac, retrieved Dec 15, 9:50 AM ET"
+    "ESPN team pages https://www.espn.com/nfl/team/_/name/sf and https://www.espn.com/nfl/team/_/name/lac, retrieved Dec 15, 9:50 AM ET",
+    "Action Network consensus, pulled Dec 17, 7:15 AM ET (cross-check: ESPN game summary pickcenter SF -10.5, total 50.5); NFL.com official Week 15 injury report, https://www.nfl.com/injuries/league/2026/REG15, checked Dec 17, 7:16 AM ET",
+    "Follow The Money refresh: Action Network consensus and line history, pulled Dec 17, 7:26 AM ET (cross-check: ESPN game summary pickcenter SF -10.5, total 50.5)"
    ],
-   "locked": false
+   "locked": false,
+   "revisit": {
+    "reason": "line moved"
+   }
   },
   {
    "game_id": "401873125",
