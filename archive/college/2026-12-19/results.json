@@ -1,0 +1,96 @@
+{
+ "league": "college",
+ "date": "2026-12-19",
+ "label": "FBS · Week of Tue Dec 15 – Sat Dec 19, 2026",
+ "source": "ESPN scoreboard finals",
+ "graded_at_utc": "2026-12-21T16:19:48Z",
+ "status": "final",
+ "pending_games": [],
+ "cover_writer_ats": "2-4-1",
+ "games": [
+  {
+   "game_id": "401874403",
+   "matchup": "Kennesaw State Owls at Tulsa Golden Hurricane",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "Kennesaw State Owls",
+   "away_score": 23,
+   "home": "Tulsa Golden Hurricane",
+   "home_score": 29,
+   "cover_writer_side": "Tulsa Golden Hurricane −6",
+   "cover_writer_ats": "P"
+  },
+  {
+   "game_id": "401874405",
+   "matchup": "UConn Huskies at Florida Atlantic Owls",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "UConn Huskies",
+   "away_score": 42,
+   "home": "Florida Atlantic Owls",
+   "home_score": 17,
+   "cover_writer_side": "Florida Atlantic Owls +1.5",
+   "cover_writer_ats": "L"
+  },
+  {
+   "game_id": "401874406",
+   "matchup": "Cincinnati Bearcats at Alabama Crimson Tide",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "Cincinnati Bearcats",
+   "away_score": 27,
+   "home": "Alabama Crimson Tide",
+   "home_score": 37,
+   "cover_writer_side": "Cincinnati Bearcats +16.5",
+   "cover_writer_ats": "W"
+  },
+  {
+   "game_id": "401874295",
+   "matchup": "Indiana Hoosiers at BYU Cougars",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "Indiana Hoosiers",
+   "away_score": 21,
+   "home": "BYU Cougars",
+   "home_score": 31,
+   "cover_writer_side": "Indiana Hoosiers −1.5",
+   "cover_writer_ats": "L"
+  },
+  {
+   "game_id": "401874296",
+   "matchup": "Iowa Hawkeyes at Tennessee Volunteers",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "Iowa Hawkeyes",
+   "away_score": 25,
+   "home": "Tennessee Volunteers",
+   "home_score": 24,
+   "cover_writer_side": "Iowa Hawkeyes +4",
+   "cover_writer_ats": "W"
+  },
+  {
+   "game_id": "401874297",
+   "matchup": "Boise State Broncos at Texas Longhorns",
+   "status": "final",
+   "espn_status": "Final",
+   "away": "Boise State Broncos",
+   "away_score": 18,
+   "home": "Texas Longhorns",
+   "home_score": 44,
+   "cover_writer_side": "Boise State Broncos +17.5",
+   "cover_writer_ats": "L"
+  },
+  {
+   "game_id": "401874298",
+   "matchup": "Texas Tech Red Raiders at Miami Hurricanes",
+   "status": "final",
+   "espn_status": "Final/2OT",
+   "away": "Texas Tech Red Raiders",
+   "away_score": 33,
+   "home": "Miami Hurricanes",
+   "home_score": 35,
+   "cover_writer_side": "Miami Hurricanes −7",
+   "cover_writer_ats": "L"
+  }
+ ]
+}
