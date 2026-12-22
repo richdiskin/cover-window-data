@@ -1,6 +1,15 @@
 {
- "updated_utc": "2026-12-21T16:19:48Z",
+ "updated_utc": "2026-12-22T14:58:44Z",
  "weeks": [
+  {
+   "league": "nfl",
+   "date": "2026-12-20",
+   "label": "NFL, Week 15",
+   "path": "archive/nfl/2026-12-20/",
+   "games": "archive/nfl/2026-12-20/games.json",
+   "results": "archive/nfl/2026-12-20/results.json",
+   "status": "final"
+  },
   {
    "league": "college",
    "date": "2026-12-19",

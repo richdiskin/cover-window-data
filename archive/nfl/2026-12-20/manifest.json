@@ -1,0 +1,29 @@
+{
+ "league": "nfl",
+ "date": "2026-12-20",
+ "label": "NFL, Week 15",
+ "status": "final",
+ "archived_utc": "2026-12-22T14:58:44Z",
+ "finalized_utc": "2026-12-22T14:58:44Z",
+ "pending_games": [],
+ "files": {
+  "games.json": {
+   "bytes": 384177,
+   "source": "main@8582817:nfl/games.json"
+  },
+  "monday.json": {
+   "bytes": 58410,
+   "source": "main@8582817:nfl/monday.json"
+  },
+  "results.json": {
+   "bytes": 5408,
+   "source": "ESPN scoreboard 20261217,20261219,20261220,20261221"
+  },
+  "standings.json": {
+   "bytes": 266,
+   "source": "main@8582817:nfl/standings.json"
+  }
+ },
+ "read_only": true,
+ "note": "Archived exactly as it was live. Open with the same game pages, read-only."
+}
