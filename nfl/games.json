@@ -3858,13 +3858,13 @@
        "team": "New England Patriots",
        "label": "Share as a Patriots fan",
        "image_url": "https://raw.githubusercontent.com/richdiskin/tcw-share/main/x/v5/new-england-patriots-at-kansas-city-chiefs__gambler__new-england-patriots.png",
-       "caption": "Our final: Chiefs 25, Patriots 19. Deron Cherry and Will Shields are not walking through that door; Cherry was a 3-time first-team All-Pro: https://www.thecoverwindow.com/nfl/gambler/new-england-patriots-at-kansas-city-chiefs"
+       "caption": "Our final: Chiefs 20, Patriots 14. Deron Cherry and Will Shields are not walking through that door; Cherry was a 3-time first-team All-Pro: https://www.thecoverwindow.com/nfl/gambler/new-england-patriots-at-kansas-city-chiefs"
       },
       {
        "team": "Kansas City Chiefs",
        "label": "Share as a Chiefs fan",
        "image_url": "https://raw.githubusercontent.com/richdiskin/tcw-share/main/x/v5/new-england-patriots-at-kansas-city-chiefs__gambler__kansas-city-chiefs.png",
-       "caption": "Our final: Chiefs 25, Patriots 19. Troy Brown and Stanley Morgan are not walking through that door; Brown won three Super Bowl rings: https://www.thecoverwindow.com/nfl/gambler/new-england-patriots-at-kansas-city-chiefs"
+       "caption": "Our final: Chiefs 20, Patriots 14. Troy Brown and Stanley Morgan are not walking through that door; Brown won three Super Bowl rings: https://www.thecoverwindow.com/nfl/gambler/new-england-patriots-at-kansas-city-chiefs"
       }
      ]
     }
@@ -3908,69 +3908,151 @@
     "source": "Action Network consensus (book_id 15 \"Consensus\"; open = book_id 30 \"Open\")",
     "source_url": "https://www.actionnetwork.com/nfl/odds",
     "api": "https://api.actionnetwork.com/web/v2/scoreboard/nfl?bookIds=15,30",
-    "fetched_at_utc": "2026-12-15T14:50:37Z",
+    "fetched_at_utc": "2026-12-22T00:50:00Z",
     "action_network_game_id": 291052,
     "home_line": -10.5,
-    "total": 38.5,
+    "total": 36.5,
     "open_home_line": -2.5,
     "open_total": 45.5,
     "spread_display": "Kansas City Chiefs −10.5",
     "open_timestamp": ""
    },
    "injuries": {
-    "source": "NFL.com official injury report, https://www.nfl.com/injuries/league/2026/reg15 (not out yet; checked Dec 15, 9:51 AM ET)",
-    "fetched_at_utc": "2026-12-15T14:51:00Z",
-    "away": null,
-    "home": null
+    "source": "ESPN official Monday night inactives (event 401873139) and NFL.com official Week 15 injury report, https://www.nfl.com/injuries/league/2026/REG15 (checked Mon Dec 21, 7:50 PM ET).",
+    "fetched_at_utc": "2026-12-22T00:50:00Z",
+    "away": [
+     {
+      "team": "NE",
+      "player": "Drake Maye",
+      "position": "QB",
+      "injury": "Lower Leg",
+      "practice_status": "Did Not Participate In Practice",
+      "game_status": "Out"
+     },
+     {
+      "team": "NE",
+      "player": "Dametrious Crownover",
+      "position": "OT",
+      "injury": "Coach's Decision",
+      "practice_status": "",
+      "game_status": "Out"
+     },
+     {
+      "team": "NE",
+      "player": "Caleb Lomu",
+      "position": "OT",
+      "injury": "Knee",
+      "practice_status": "Did Not Participate In Practice",
+      "game_status": "Injured Reserve"
+     },
+     {
+      "team": "NE",
+      "player": "Karon Prunty",
+      "position": "CB",
+      "injury": "Coach's Decision",
+      "practice_status": "",
+      "game_status": "Out"
+     },
+     {
+      "team": "NE",
+      "player": "Channing Canada",
+      "position": "CB",
+      "injury": "Coach's Decision",
+      "practice_status": "",
+      "game_status": "Out"
+     }
+    ],
+    "home": [
+     {
+      "team": "KC",
+      "player": "Harrison Butker",
+      "position": "PK",
+      "injury": "Coach's Decision",
+      "practice_status": "",
+      "game_status": "Out"
+     },
+     {
+      "team": "KC",
+      "player": "Omarr Norman-Lott",
+      "position": "DT",
+      "injury": "Knee",
+      "practice_status": "",
+      "game_status": "Out"
+     },
+     {
+      "team": "KC",
+      "player": "Bryson Eason",
+      "position": "DT",
+      "injury": "Illness",
+      "practice_status": "Did Not Participate In Practice",
+      "game_status": "Out"
+     },
+     {
+      "team": "KC",
+      "player": "Jaylon Moore",
+      "position": "OT",
+      "injury": "Ankle",
+      "practice_status": "",
+      "game_status": "Out"
+     },
+     {
+      "team": "KC",
+      "player": "Garrett Nussmeier",
+      "position": "QB",
+      "injury": "Coach's Decision",
+      "practice_status": "",
+      "game_status": "Out"
+     }
+    ]
    },
    "schedule_source": "ESPN public scoreboard https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221",
    "spread": "New England Patriots +10.5",
-   "story_text": "Chiefs 25, Patriots 19. Patriots cover the 10.5. Over 38.5. The Formula projects Kansas City by 9.5 against a 10.5-point line.",
+   "story_text": "Chiefs 20, Patriots 14. Patriots cover the 10.5. Under 36.5. All four wind-adjusted scoring cards land on Patriots +10.5 and Under 36.5.",
    "why_this_score": "",
    "betting_text": "",
-   "total_pick": "Over",
+   "total_pick": "Under",
    "total_reason_public": "",
    "line_used": {
     "home_line": -10.5,
-    "total": 38.5,
-    "source": "Consensus line as of Dec 15, 9:50 AM ET",
-    "as_of_utc": "2026-12-15T14:50:37Z"
+    "total": 36.5,
+    "source": "Consensus line as of Dec 21, 7:50 PM ET",
+    "as_of_utc": "2026-12-22T00:50:00Z"
    },
-   "total_line": 38.5,
+   "total_line": 36.5,
    "prediction": {
-    "away_score": 19,
-    "home_score": 25,
+    "away_score": 14,
+    "home_score": 20,
     "winner": "Kansas City Chiefs",
     "covers": "New England Patriots +10.5"
    },
    "handicappers": [
     {
      "id": "H1",
-     "public_case": "Net ratings Kansas City Chiefs 4.6, New England Patriots −3.1 (nflverse play-by-play, Dec 15, 2026)",
+     "public_case": "Net ratings Kansas City Chiefs 4.6, New England Patriots −3.1 (nflverse play-by-play, Dec 15, 2026), wind-adjusted for 20 mph sustained Arrowhead winds and Harrison Butker ruled out (Dec 21, 7:50 PM ET).",
      "market": "spread",
      "best_bet": false
     },
     {
      "id": "H2",
-     "public_case": "Projected points: Kansas City Chiefs 23, New England Patriots 17.6. Availability: expected starting quarterbacks Patrick Mahomes (KC) and Tommy DeVito (NE). NFL.com official Week 15 injury report (checked Dec 15, 9:51 AM ET): not out yet, so no quarterback is ruled out. Tommy DeVito is not NE’s main starter this season (Drake Maye).",
+     "public_case": "Projected points: Kansas City Chiefs 19, New England Patriots 13 (wind- and inactive-adjusted). Official Mon Dec 21 inactives (ESPN / NFL.com, checked Dec 21, 7:50 PM ET): Patriots QB Drake Maye Out (Tommy DeVito starts), OT Dametrious Crownover Out, OT Caleb Lomu IR, CBs Karon Prunty and Channing Canada Out; Chiefs PK Harrison Butker Out, DTs Omarr Norman-Lott and Bryson Eason Out, OT Jaylon Moore Out, QB Garrett Nussmeier Out; Patrick Mahomes active.",
      "market": "spread",
      "best_bet": false
     },
     {
      "id": "H3",
-     "public_case": "Rest and travel: New England Patriots: 11 days since its last game, travels 1233 miles; Kansas City Chiefs: 8 days since its last game, plays at home. Projected: Chiefs by 2.9, total 43.4.",
+     "public_case": "Rest and travel: New England Patriots: 11 days since its last game, travels 1233 miles; Kansas City Chiefs: 8 days since its last game, plays at home. Arrowhead Stadium conditions (NWS hourly + KMKC obs + ESPN, Dec 21, 7:50 PM ET): 56 degrees, dry, 20 mph sustained S/SSW winds with 21 to 36 mph gusts. Wind-adjusted projection: Chiefs by 4, total 34.",
      "market": "spread",
      "best_bet": false
     },
     {
      "id": "H4",
-     "public_case": "Spread opened Kansas City Chiefs −10.5 (Dec 15, 12:59 AM ET) and is Kansas City Chiefs −10.5 now (Dec 15, 9:50 AM ET), a 0-point move. No consensus total posted since then, so no total move is measured. The bets-versus-money split is not published free, so it is not included.",
+     "public_case": "Spread was Kansas City Chiefs −10.5 at Dec 15, 12:15 AM ET and is Kansas City Chiefs −10.5 now (Dec 21, 7:50 PM ET), a 0-point move. Total was 38.5 at Dec 15, 12:15 AM ET and is 36.5 now, a 2-point move. The bets-versus-money split is not published free, so it is not included.",
      "market": "spread",
      "best_bet": false
     },
     {
      "id": "H5",
-     "public_case": "Line-of-scrimmage matchup (nflverse play-by-play through Week 14). Projected points: Kansas City Chiefs 26.9, New England Patriots 21.1.",
+     "public_case": "Line-of-scrimmage matchup (nflverse play-by-play through Week 14), wind-adjusted for 20 mph sustained winds and Harrison Butker out. Projected points: Kansas City Chiefs 21, New England Patriots 15.",
      "market": "spread",
      "best_bet": false
     }
@@ -3981,70 +4063,71 @@
    },
    "sourced_reasons": [
     "Schedule, venue, TV: ESPN scoreboard, as of Dec 15, 9:50 AM ET; kickoff also matches Action Network's listed start time.",
-    "Lines: Action Network consensus line as of Dec 15, 9:50 AM ET.",
+    "Lines: Action Network consensus line as of Dec 21, 7:50 PM ET, Kansas City Chiefs −10.5 with a total of 36.5 (the call was revisited on this line and live wind conditions; Tuesday call was Over 38.5 / 25-19 at Dec 15, 9:50 AM ET). Cross-check, ESPN game summary pickcenter (single book): KC -10.5, total 37.5.",
     "The Formula ratings: nflverse play-by-play as of Dec 15, 9:50 AM ET, Weeks 1–14 finals.",
     "The Formula total: nflverse game results, 2026 Weeks 1–14 finals.",
-    "Injuries: NFL.com official Week 15 injury report not out yet (checked Dec 15, 9:51 AM ET); Next Man Up uses each team’s last starter.",
-    "Follow The Money: move from the first consensus line at or after Dec 15, 12:15 AM ET (Action Network line history).",
+    "Injuries: ESPN official Monday night inactives (event 401873139) and NFL.com official Week 15 injury report, https://www.nfl.com/injuries/league/2026/REG15 (checked Dec 21, 7:50 PM ET): Drake Maye Out (Tommy DeVito starts), Harrison Butker Out, Patrick Mahomes active.",
+    "Follow The Money: move from Dec 15, 12:15 AM ET to Dec 21, 7:50 PM ET (Action Network line history): spread KC −10.5 to −10.5 (0-point move, no side); total 38.5 to 36.5 (2-point move toward the Under).",
     "Records and points: ESPN team pages, as of Dec 15, 9:50 AM ET.",
     "Next Man Up: 2026 game scores (nflverse game results); expected starting quarterbacks from nflverse play-by-play, the NFL.com Week 15 injury report and team announcements.",
     "Letdown Watch: rest, travel and back-to-back road trips from nflverse schedules and results.",
-    "In The Trenches: nflverse play-by-play, 2026 through Week 14 plus last season (expected points per play, success rate, designed-run yards per carry, sack rate)."
+    "In The Trenches: nflverse play-by-play, 2026 through Week 14 plus last season (expected points per play, success rate, designed-run yards per carry, sack rate).",
+    "Weather and Revisit (Dec 21, 7:50 PM ET): NWS hourly forecast for Arrowhead Stadium (National Weather Service, Kansas City / Pleasant Hill) shows 56 to 57 degrees, dry, 20 mph sustained S/SSW winds 8:00 to 11:30 PM ET; KMKC obs 12.7 mph gusting 20.7 mph at 7:05 PM ET; ESPN summary gusts to 36 mph. Four wind-adjusted scoring cards: Chiefs (21+19+19+21)/4 = 20, Patriots (13+13+15+15)/4 = 14 (Total 34), so Patriots +10.5 and Under 36.5."
    ],
    "page_note": "",
    "rule_version": "170",
    "writer_total": {
     "label": "",
     "source": "Cover Writer",
-    "projected_total": 44,
-    "market_total": 38.5,
-    "pick": "Over",
-    "text": "Over 38.5"
+    "projected_total": 34,
+    "market_total": 36.5,
+    "pick": "Under",
+    "text": "Under 36.5"
    },
    "display": {
     "writer": {
-     "score_line": "Projected: Kansas City Chiefs 25, New England Patriots 19 (Total 44)",
+     "score_line": "Projected: Kansas City Chiefs 20, New England Patriots 14 (Total 34)",
      "side": "New England Patriots +10.5",
-     "ou": "Over 38.5",
+     "ou": "Under 36.5",
      "label": ""
     },
     "handicappers": [
      {
       "name": "The Formula",
-      "side_line": "Side: New England Patriots +10.5",
-      "ou_line": "O/U: Over 38.5 · Likes this total",
-      "score_line": "Projected: Kansas City Chiefs 26, New England Patriots 17 (Total 43)",
-      "basis_line": "Net ratings Kansas City Chiefs 4.6, New England Patriots −3.1 (nflverse play-by-play, Dec 15, 2026)",
+      "side_line": "Side: New England Patriots +10.5 · Likes this side",
+      "ou_line": "O/U: Under 36.5 · Likes this total",
+      "score_line": "Projected: Kansas City Chiefs 21, New England Patriots 13 (Total 34)",
+      "basis_line": "Net ratings Kansas City Chiefs 4.6, New England Patriots −3.1 (nflverse play-by-play, Dec 15, 2026), wind-adjusted for 20 mph sustained Arrowhead winds and Harrison Butker ruled out (Dec 21, 7:50 PM ET).",
       "independent": true,
-      "distance_from_spread": 1.5,
-      "distance_from_total": 4.5
+      "distance_from_spread": 2.5,
+      "distance_from_total": 2.5
      },
      {
       "name": "Next Man Up",
       "side_line": "Side: New England Patriots +10.5 · Likes this side",
-      "ou_line": "O/U: Over 38.5",
-      "score_line": "Projected: Kansas City Chiefs 23, New England Patriots 18 (Total 41)",
-      "basis_line": "Projected points: Kansas City Chiefs 23, New England Patriots 17.6. Availability: expected starting quarterbacks Patrick Mahomes (KC) and Tommy DeVito (NE). NFL.com official Week 15 injury report (checked Dec 15, 9:51 AM ET): not out yet, so no quarterback is ruled out. Tommy DeVito is not NE’s main starter this season (Drake Maye).",
+      "ou_line": "O/U: Under 36.5 · Likes this total",
+      "score_line": "Projected: Kansas City Chiefs 19, New England Patriots 13 (Total 32)",
+      "basis_line": "Projected points: Kansas City Chiefs 19, New England Patriots 13 (wind- and inactive-adjusted). Official Mon Dec 21 inactives (ESPN / NFL.com, checked Dec 21, 7:50 PM ET): Patriots QB Drake Maye Out (Tommy DeVito starts), OT Dametrious Crownover Out, OT Caleb Lomu IR, CBs Karon Prunty and Channing Canada Out; Chiefs PK Harrison Butker Out, DTs Omarr Norman-Lott and Bryson Eason Out, OT Jaylon Moore Out, QB Garrett Nussmeier Out; Patrick Mahomes active.",
       "independent": true,
-      "distance_from_spread": 5.5,
-      "distance_from_total": 2.5
+      "distance_from_spread": 4.5,
+      "distance_from_total": 4.5
      },
      {
       "name": "Letdown Watch",
       "side_line": "Side: New England Patriots +10.5 · Likes this side",
-      "ou_line": "O/U: Over 38.5 · Likes this total",
-      "score_line": "Projected: Kansas City Chiefs 23, New England Patriots 20 (Total 43)",
-      "basis_line": "Rest and travel: New England Patriots: 11 days since its last game, travels 1233 miles; Kansas City Chiefs: 8 days since its last game, plays at home. Projected: Chiefs by 2.9, total 43.4.",
+      "ou_line": "O/U: Under 36.5 · Likes this total",
+      "score_line": "Projected: Kansas City Chiefs 19, New England Patriots 15 (Total 34)",
+      "basis_line": "Rest and travel: New England Patriots: 11 days since its last game, travels 1233 miles; Kansas City Chiefs: 8 days since its last game, plays at home. Arrowhead Stadium conditions (NWS hourly + KMKC obs + ESPN, Dec 21, 7:50 PM ET): 56 degrees, dry, 20 mph sustained S/SSW winds with 21 to 36 mph gusts. Wind-adjusted projection: Chiefs by 4, total 34.",
       "independent": true,
-      "distance_from_spread": 7.5,
-      "distance_from_total": 4.5
+      "distance_from_spread": 6.5,
+      "distance_from_total": 2.5
      },
      {
       "name": "Follow The Money",
       "side_line": "Side: no pick (not enough line movement)",
-      "ou_line": "O/U: no pick (no total move measured)",
+      "ou_line": "O/U: Under 36.5 · Likes this total",
       "score_line": "No score of its own — reads the market (see the market line).",
-      "basis_line": "Spread opened Kansas City Chiefs −10.5 (Dec 15, 12:59 AM ET) and is Kansas City Chiefs −10.5 now (Dec 15, 9:50 AM ET), a 0-point move. No consensus total posted since then, so no total move is measured. The bets-versus-money split is not published free, so it is not included.",
+      "basis_line": "Spread was Kansas City Chiefs −10.5 at Dec 15, 12:15 AM ET and is Kansas City Chiefs −10.5 now (Dec 21, 7:50 PM ET), a 0-point move. Total was 38.5 at Dec 15, 12:15 AM ET and is 36.5 now, a 2-point move. The bets-versus-money split is not published free, so it is not included.",
       "independent": false,
       "distance_from_spread": 0.5,
       "distance_from_total": 0.5
@@ -4052,34 +4135,38 @@
      {
       "name": "In The Trenches",
       "side_line": "Side: New England Patriots +10.5 · Likes this side",
-      "ou_line": "O/U: Over 38.5 · Likes this total",
-      "score_line": "Projected: Kansas City Chiefs 27, New England Patriots 21 (Total 48)",
-      "basis_line": "Line-of-scrimmage matchup (nflverse play-by-play through Week 14). Projected points: Kansas City Chiefs 26.9, New England Patriots 21.1.",
+      "ou_line": "O/U: Under 36.5",
+      "score_line": "Projected: Kansas City Chiefs 21, New England Patriots 15 (Total 36)",
+      "basis_line": "Line-of-scrimmage matchup (nflverse play-by-play through Week 14), wind-adjusted for 20 mph sustained winds and Harrison Butker out. Projected points: Kansas City Chiefs 21, New England Patriots 15.",
       "independent": true,
       "distance_from_spread": 4.5,
-      "distance_from_total": 9.5
+      "distance_from_total": 0.5
      }
     ],
     "best_bets": [],
-    "story_text": "Monday night at Arrowhead Stadium: the Chiefs are 9-4 and 5-0 at home, and the Patriots are 7-6 with questions at quarterback. I'm taking the road points: New England Patriots +10.5 with the Over 38.5, and my final is Chiefs 25, Patriots 19.\n\nKansas City lost 30-20 at Cincinnati on Sunday. Mahomes went 19 of 34 for 243 yards with two touchdowns and two interceptions, and Kelce caught seven passes for 100 yards and a touchdown. Mahomes is questionable with a hamstring injury. The Chiefs are 5-0 at home and 4-4 on the road, and they have allowed 216 points. Mahomes has 3,441 yards passing with 24 touchdowns and eight interceptions, and Walker III has 991 rushing yards.\n\nNew England lost 10-9 to Minnesota on Thursday night of Week 14. DeVito was 16 of 33 for 163 yards with two interceptions, and he was intercepted with 47 seconds left. The Patriots have gone six quarters without reaching the end zone, and Maye is out with a lower leg injury. New England is 4-2 at home and 3-4 on the road, with 11 days of rest before Monday. Stevenson has 638 rushing yards.\n\nThe official NFL.com Week 15 injury report is not published yet. ESPN lists Patriots quarterback Drake Maye as out, tackle Caleb Lomu as doubtful, and quarterback Tommy DeVito as questionable with a rib injury. For Kansas City, defensive tackle Omarr Norman-Lott and quarterback Patrick Mahomes are questionable.\n\nThe room agrees on both sides. The Formula, Next Man Up, Letdown Watch and In The Trenches all take New England Patriots +10.5, and all four take the Over 38.5. Follow The Money makes no call. The consensus spread was Kansas City Chiefs −10.5 at 9:50 AM ET on Tuesday. Letdown Watch projects Kansas City by 2.9, with a total of 43.4.\n\nI'll side with the Over 38.5. My number is 44. Letdown Watch sees a total of 43.4, and a six-point Chiefs win still lands on the Patriots at 10.5. The forecast is about 51 degrees.\n\nKansas City has scored 318 points and allowed 216, and New England has scored 291 and allowed 286. The Patriots had 11 days of rest after Minnesota, and the Chiefs had eight after Cincinnati. New England's offense has struggled to reach the end zone, and Kansas City is unbeaten at home, but 10.5 points is a wide cushion for a six-point game.\n\nChiefs 25, Patriots 19. Patriots cover the 10.5. Over 38.5.",
-    "fanatic_score_line": "Projected: Kansas City Chiefs 25, New England Patriots 19",
+    "story_text": "Monday night at Arrowhead Stadium has turned into a wind game, and we are voiding our Tuesday Over 38.5 and 25-19 call to re-issue fresh before kickoff. Give me New England Patriots +10.5 with the Under 36.5, and my new final is Chiefs 20, Patriots 14.\n\nTuesday's projection was built blind to three late developments: the National Weather Service hourly forecast now calls for sustained 20 mph south-southwest winds from 8:00 to 11:30 PM ET with 56-degree dry skies, nearby KMKC already logged 13 mph gusts to 21 mph and ESPN lists gusts to 36 mph; Kansas City ruled starting kicker Harrison Butker out on the official Monday inactive list; and the consensus total dropped two full points from 38.5 on Tuesday to 36.5 at 7:50 PM ET on Monday.\n\nKansas City is 9-4 and 5-0 at home after losing 30-20 at Cincinnati, where Patrick Mahomes went 19 of 34 for 243 yards with two touchdowns and two interceptions and Travis Kelce caught seven passes for 100 yards and a touchdown. Mahomes practiced in full and is active, bringing 3,441 passing yards, 24 touchdowns and eight interceptions, while Kenneth Walker III has 991 rushing yards. The Chiefs have scored 318 points and allowed 216.\n\nNew England is 7-6 after a 10-9 Thursday loss to Minnesota in Week 14, with 11 days of rest compared to eight for Kansas City. Tommy DeVito starts again with Drake Maye ruled out; DeVito went 16 of 33 for 163 yards with two interceptions against the Vikings, and the Patriots have gone six quarters without a touchdown. New England has scored 291 points and allowed 286, with Rhamondre Stevenson at 638 rushing yards.\n\nOfficial Monday inactives from ESPN and NFL.com confirm Kansas City is without Harrison Butker, defensive tackles Omarr Norman-Lott and Bryson Eason, tackle Jaylon Moore and backup quarterback Garrett Nussmeier. New England is without Drake Maye, tackle Dametrious Crownover and cornerbacks Karon Prunty and Channing Canada, with tackle Caleb Lomu on injured reserve.\n\nWith 20 mph sustained winds and Butker out, all four wind-adjusted scoring cards agree on both markets: The Formula (21-13), Next Man Up (19-13), Letdown Watch (19-15) and In The Trenches (21-15) all take New England Patriots +10.5 and the Under 36.5, landing on Chiefs 20, Patriots 14. Follow The Money is on the Under 36.5 after the consensus total moved from 38.5 at 12:15 AM ET on Tuesday to 36.5 at 7:50 PM ET on Monday, with no side call because the spread stayed at Kansas City Chiefs −10.5.\n\nMy number is 34, clearly below 36.5 and the 37.5 single-book cross-check. Heavy wind and no Butker compress scoring and keep a six-point Chiefs win well inside the 10.5-point cushion for New England.\n\nChiefs 20, Patriots 14. Patriots cover the 10.5. Under 36.5.",
+    "fanatic_score_line": "Projected: Kansas City Chiefs 20, New England Patriots 14",
     "market": {
-     "score_line": "Market: Kansas City Chiefs 25, New England Patriots 14 (Total 39)",
+     "score_line": "Market: Kansas City Chiefs 24, New England Patriots 13 (Total 37)",
      "spread": "Kansas City Chiefs −10.5",
-     "total": "38.5",
-     "source": "Consensus line as of Dec 15, 9:50 AM ET",
+     "total": "36.5",
+     "source": "Consensus line as of Dec 21, 7:50 PM ET",
      "note": "The market’s own numbers, shown for comparison only."
     },
-    "fanatic_story": "Hollis \"Hoy\" Prentiss runs a lobster boat out of Gloucester, and he paints a Patriots flying Elvis on the wheelhouse door, which his crew repaints every spring because the salt eats it. His old friend is Earl \"Smoke\" Dunlap of Kansas City, who runs a barbecue pit behind his house and serves burnt ends to the whole block on game days, whether the Chiefs win or lose. They met at a fishing tournament in nineteen eighty-nine and have argued about football ever since. This Monday night New England visits Kansas City.\n\n\"Ten to nine,\" Hoy says. \"That's how we lost to Minnesota. Nine points, all field goals.\"\n\n\"Twenty to thirty,\" Smoke says. \"That's how we lost to Cincinnati. And we're still 5-0 at home.\"\n\nHoy knows the Patriots are 7-6 and have lost six quarters without reaching the end zone, a stretch that dates to the second half of the 26-24 win against Buffalo. He knows DeVito went 16 of 33 for 163 yards with two interceptions against the Vikings, and was intercepted with 47 seconds left. He knows Maye is out with a lower leg injury, and that Maye is the team's passing leader for the season with 2,330 yards, 18 touchdowns and 11 interceptions.\n\nSmoke knows the Chiefs are 9-4 and lost 30-20 at Cincinnati on Sunday. He knows Mahomes went 19 of 34 for 243 yards with two touchdowns and two interceptions, and that Kelce caught seven passes for 100 yards and a touchdown. He knows Mahomes is questionable with a hamstring injury. He knows Mahomes has 3,441 yards passing, 24 touchdowns and eight interceptions, and that Walker III has 991 rushing yards.\n\n\"Your quarterback is questionable,\" Hoy says.\n\n\"Your quarterback is out,\" Smoke says.\n\nNew England lost 13-10 at Seattle, beat Pittsburgh 20-3, lost 35-6 at Jacksonville, won 29-26 at Buffalo, beat the Raiders 45-17 and the Jets 26-19, lost 30-24 at Chicago, won 24-19 at Miami, lost 45-27 to Green Bay and 35-10 at Detroit, won 35-10 at the Chargers, beat Buffalo 26-24, and lost to Minnesota. The Patriots are 4-2 at home and 3-4 on the road, and they have 11 days of rest before Monday.\n\nKansas City beat Denver 31-10, beat Indianapolis 33-30, won 24-10 at Miami, won 30-27 at the Raiders, beat the Chargers 22-6, lost 20-3 at Seattle, lost 28-24 at Denver, beat the Jets 35-12, won 35-13 at Atlanta, beat Arizona 34-7, lost 13-10 at Buffalo, won 17-10 at the Rams, and lost at Cincinnati. The Chiefs are 5-0 at home and 4-4 on the road.\n\nESPN lists Patriots quarterback Drake Maye as out, tackle Caleb Lomu as doubtful, and quarterback Tommy DeVito as questionable with a rib injury, with cornerback Marcus Jones questionable and running back TreVeyon Henderson on injured reserve. For Kansas City, defensive tackle Omarr Norman-Lott and quarterback Patrick Mahomes are questionable, and cornerback L'Jarius Sneed and receivers Tyquan Thornton and Jalen Royals are on injured reserve. The official league injury report for this week is not published yet. The forecast is about 51 degrees.\n\n\"Eleven days of rest,\" Hoy says. \"We'll be ready.\"\n\n\"Five and oh at home,\" Smoke says. \"We'll be ready too.\"\n\nHoy keeps a Patriots cap in the wheelhouse, salt-crusted and bent, and he wears it only on game days. Smoke has a Chiefs apron that has survived three grease fires and one divorce. They have watched this league change a dozen times, and they have never changed teams.\n\nHoy will be back at the dock Monday night, if the weather allows. Smoke will have the pit going. Both of them will be watching.\n\nMy call: Chiefs 25, Patriots 19."
+    "fanatic_story": "Hollis \"Hoy\" Prentiss runs a lobster boat out of Gloucester, and he paints a Patriots flying Elvis on the wheelhouse door, which his crew repaints every spring because the salt eats it. His old friend is Earl \"Smoke\" Dunlap of Kansas City, who runs a barbecue pit behind his house and serves burnt ends to the whole block on game days, whether the Chiefs win or lose. They met at a fishing tournament in nineteen eighty-nine and have argued about football ever since. This Monday night New England visits Kansas City.\n\n\"Ten to nine,\" Hoy says. \"That's how we lost to Minnesota. Nine points, all field goals.\"\n\n\"Twenty to thirty,\" Smoke says. \"That's how we lost to Cincinnati. And we're still 5-0 at home.\"\n\nHoy knows the Patriots are 7-6 and have gone six quarters without reaching the end zone, a stretch that dates to the second half of the 26-24 win against Buffalo. He knows Tommy DeVito went 16 of 33 for 163 yards with two interceptions against the Vikings, and was intercepted with 47 seconds left. He knows Drake Maye is out with a lower leg injury, and that Maye is the team's passing leader for the season with 2,330 yards, 18 touchdowns and 11 interceptions.\n\nSmoke knows the Chiefs are 9-4 and lost 30-20 at Cincinnati on Sunday. He knows Patrick Mahomes went 19 of 34 for 243 yards with two touchdowns and two interceptions, and that Travis Kelce caught seven passes for 100 yards and a touchdown. He knows Mahomes practiced in full and is active for Monday night, with 3,441 yards passing, 24 touchdowns and eight interceptions, and that Kenneth Walker III has 991 rushing yards.\n\n\"Twenty miles an hour straight down the field,\" Hoy says, checking the National Weather Service forecast on his phone. \"And gusts up to 36. That's Gloucester harbor weather.\"\n\n\"And Harrison Butker is out,\" Smoke says, shaking his head at the inactive list. \"No Butker in this wind means nobody is trotting out for long kicks.\"\n\nNew England lost 13-10 at Seattle, beat Pittsburgh 20-3, lost 35-6 at Jacksonville, won 29-26 at Buffalo, beat the Raiders 45-17 and the Jets 26-19, lost 30-24 at Chicago, won 24-19 at Miami, lost 45-27 to Green Bay and 35-10 at Detroit, won 35-10 at the Chargers, beat Buffalo 26-24, and lost to Minnesota. The Patriots are 4-2 at home and 3-4 on the road, and they have 11 days of rest before Monday.\n\nKansas City beat Denver 31-10, beat Indianapolis 33-30, won 24-10 at Miami, won 30-27 at the Raiders, beat the Chargers 22-6, lost 20-3 at Seattle, lost 28-24 at Denver, beat the Jets 35-12, won 35-13 at Atlanta, beat Arizona 34-7, lost 13-10 at Buffalo, won 17-10 at the Rams, and lost at Cincinnati. The Chiefs are 5-0 at home and 4-4 on the road.\n\nThe official Monday night inactive lists are out on ESPN and NFL.com. For New England, quarterback Drake Maye is out and Tommy DeVito starts, with tackle Dametrious Crownover and cornerbacks Karon Prunty and Channing Canada inactive and tackle Caleb Lomu on injured reserve. For Kansas City, kicker Harrison Butker is out, along with defensive tackles Omarr Norman-Lott and Bryson Eason, tackle Jaylon Moore and backup quarterback Garrett Nussmeier. The National Weather Service calls for 56 degrees and dry skies at Arrowhead Stadium, with sustained 20 mph south-southwest winds through the night and gusts between 21 and 36 mph.\n\n\"Eleven days of rest and a gale at your back,\" Hoy says. \"We'll grind it out.\"\n\n\"Five and oh at home,\" Smoke says. \"We'll grind it out too.\"\n\nHoy keeps a Patriots cap in the wheelhouse, salt-crusted and bent, and he wears it only on game days. Smoke has a Chiefs apron that has survived three grease fires and one divorce. They have watched this league change a dozen times, and they have never changed teams.\n\nHoy will be back at the dock Monday night, if the weather allows. Smoke will have the pit going. Both of them will be watching.\n\nMy call: Chiefs 20, Patriots 14."
    },
-   "gambler_story": "Monday night at Arrowhead Stadium: the Chiefs are 9-4 and 5-0 at home, and the Patriots are 7-6 with questions at quarterback. I'm taking the road points: New England Patriots +10.5 with the Over 38.5, and my final is Chiefs 25, Patriots 19.\n\nKansas City lost 30-20 at Cincinnati on Sunday. Mahomes went 19 of 34 for 243 yards with two touchdowns and two interceptions, and Kelce caught seven passes for 100 yards and a touchdown. Mahomes is questionable with a hamstring injury. The Chiefs are 5-0 at home and 4-4 on the road, and they have allowed 216 points. Mahomes has 3,441 yards passing with 24 touchdowns and eight interceptions, and Walker III has 991 rushing yards.\n\nNew England lost 10-9 to Minnesota on Thursday night of Week 14. DeVito was 16 of 33 for 163 yards with two interceptions, and he was intercepted with 47 seconds left. The Patriots have gone six quarters without reaching the end zone, and Maye is out with a lower leg injury. New England is 4-2 at home and 3-4 on the road, with 11 days of rest before Monday. Stevenson has 638 rushing yards.\n\nThe official NFL.com Week 15 injury report is not published yet. ESPN lists Patriots quarterback Drake Maye as out, tackle Caleb Lomu as doubtful, and quarterback Tommy DeVito as questionable with a rib injury. For Kansas City, defensive tackle Omarr Norman-Lott and quarterback Patrick Mahomes are questionable.\n\nThe room agrees on both sides. The Formula, Next Man Up, Letdown Watch and In The Trenches all take New England Patriots +10.5, and all four take the Over 38.5. Follow The Money makes no call. The consensus spread was Kansas City Chiefs −10.5 at 9:50 AM ET on Tuesday. Letdown Watch projects Kansas City by 2.9, with a total of 43.4.\n\nI'll side with the Over 38.5. My number is 44. Letdown Watch sees a total of 43.4, and a six-point Chiefs win still lands on the Patriots at 10.5. The forecast is about 51 degrees.\n\nKansas City has scored 318 points and allowed 216, and New England has scored 291 and allowed 286. The Patriots had 11 days of rest after Minnesota, and the Chiefs had eight after Cincinnati. New England's offense has struggled to reach the end zone, and Kansas City is unbeaten at home, but 10.5 points is a wide cushion for a six-point game.\n\nChiefs 25, Patriots 19. Patriots cover the 10.5. Over 38.5.",
-   "fanatic_story": "Hollis \"Hoy\" Prentiss runs a lobster boat out of Gloucester, and he paints a Patriots flying Elvis on the wheelhouse door, which his crew repaints every spring because the salt eats it. His old friend is Earl \"Smoke\" Dunlap of Kansas City, who runs a barbecue pit behind his house and serves burnt ends to the whole block on game days, whether the Chiefs win or lose. They met at a fishing tournament in nineteen eighty-nine and have argued about football ever since. This Monday night New England visits Kansas City.\n\n\"Ten to nine,\" Hoy says. \"That's how we lost to Minnesota. Nine points, all field goals.\"\n\n\"Twenty to thirty,\" Smoke says. \"That's how we lost to Cincinnati. And we're still 5-0 at home.\"\n\nHoy knows the Patriots are 7-6 and have lost six quarters without reaching the end zone, a stretch that dates to the second half of the 26-24 win against Buffalo. He knows DeVito went 16 of 33 for 163 yards with two interceptions against the Vikings, and was intercepted with 47 seconds left. He knows Maye is out with a lower leg injury, and that Maye is the team's passing leader for the season with 2,330 yards, 18 touchdowns and 11 interceptions.\n\nSmoke knows the Chiefs are 9-4 and lost 30-20 at Cincinnati on Sunday. He knows Mahomes went 19 of 34 for 243 yards with two touchdowns and two interceptions, and that Kelce caught seven passes for 100 yards and a touchdown. He knows Mahomes is questionable with a hamstring injury. He knows Mahomes has 3,441 yards passing, 24 touchdowns and eight interceptions, and that Walker III has 991 rushing yards.\n\n\"Your quarterback is questionable,\" Hoy says.\n\n\"Your quarterback is out,\" Smoke says.\n\nNew England lost 13-10 at Seattle, beat Pittsburgh 20-3, lost 35-6 at Jacksonville, won 29-26 at Buffalo, beat the Raiders 45-17 and the Jets 26-19, lost 30-24 at Chicago, won 24-19 at Miami, lost 45-27 to Green Bay and 35-10 at Detroit, won 35-10 at the Chargers, beat Buffalo 26-24, and lost to Minnesota. The Patriots are 4-2 at home and 3-4 on the road, and they have 11 days of rest before Monday.\n\nKansas City beat Denver 31-10, beat Indianapolis 33-30, won 24-10 at Miami, won 30-27 at the Raiders, beat the Chargers 22-6, lost 20-3 at Seattle, lost 28-24 at Denver, beat the Jets 35-12, won 35-13 at Atlanta, beat Arizona 34-7, lost 13-10 at Buffalo, won 17-10 at the Rams, and lost at Cincinnati. The Chiefs are 5-0 at home and 4-4 on the road.\n\nESPN lists Patriots quarterback Drake Maye as out, tackle Caleb Lomu as doubtful, and quarterback Tommy DeVito as questionable with a rib injury, with cornerback Marcus Jones questionable and running back TreVeyon Henderson on injured reserve. For Kansas City, defensive tackle Omarr Norman-Lott and quarterback Patrick Mahomes are questionable, and cornerback L'Jarius Sneed and receivers Tyquan Thornton and Jalen Royals are on injured reserve. The official league injury report for this week is not published yet. The forecast is about 51 degrees.\n\n\"Eleven days of rest,\" Hoy says. \"We'll be ready.\"\n\n\"Five and oh at home,\" Smoke says. \"We'll be ready too.\"\n\nHoy keeps a Patriots cap in the wheelhouse, salt-crusted and bent, and he wears it only on game days. Smoke has a Chiefs apron that has survived three grease fires and one divorce. They have watched this league change a dozen times, and they have never changed teams.\n\nHoy will be back at the dock Monday night, if the weather allows. Smoke will have the pit going. Both of them will be watching.\n\nMy call: Chiefs 25, Patriots 19.",
-   "fanatic_final_sentence": "Chiefs 25, Patriots 19.",
+   "gambler_story": "Monday night at Arrowhead Stadium has turned into a wind game, and we are voiding our Tuesday Over 38.5 and 25-19 call to re-issue fresh before kickoff. Give me New England Patriots +10.5 with the Under 36.5, and my new final is Chiefs 20, Patriots 14.\n\nTuesday's projection was built blind to three late developments: the National Weather Service hourly forecast now calls for sustained 20 mph south-southwest winds from 8:00 to 11:30 PM ET with 56-degree dry skies, nearby KMKC already logged 13 mph gusts to 21 mph and ESPN lists gusts to 36 mph; Kansas City ruled starting kicker Harrison Butker out on the official Monday inactive list; and the consensus total dropped two full points from 38.5 on Tuesday to 36.5 at 7:50 PM ET on Monday.\n\nKansas City is 9-4 and 5-0 at home after losing 30-20 at Cincinnati, where Patrick Mahomes went 19 of 34 for 243 yards with two touchdowns and two interceptions and Travis Kelce caught seven passes for 100 yards and a touchdown. Mahomes practiced in full and is active, bringing 3,441 passing yards, 24 touchdowns and eight interceptions, while Kenneth Walker III has 991 rushing yards. The Chiefs have scored 318 points and allowed 216.\n\nNew England is 7-6 after a 10-9 Thursday loss to Minnesota in Week 14, with 11 days of rest compared to eight for Kansas City. Tommy DeVito starts again with Drake Maye ruled out; DeVito went 16 of 33 for 163 yards with two interceptions against the Vikings, and the Patriots have gone six quarters without a touchdown. New England has scored 291 points and allowed 286, with Rhamondre Stevenson at 638 rushing yards.\n\nOfficial Monday inactives from ESPN and NFL.com confirm Kansas City is without Harrison Butker, defensive tackles Omarr Norman-Lott and Bryson Eason, tackle Jaylon Moore and backup quarterback Garrett Nussmeier. New England is without Drake Maye, tackle Dametrious Crownover and cornerbacks Karon Prunty and Channing Canada, with tackle Caleb Lomu on injured reserve.\n\nWith 20 mph sustained winds and Butker out, all four wind-adjusted scoring cards agree on both markets: The Formula (21-13), Next Man Up (19-13), Letdown Watch (19-15) and In The Trenches (21-15) all take New England Patriots +10.5 and the Under 36.5, landing on Chiefs 20, Patriots 14. Follow The Money is on the Under 36.5 after the consensus total moved from 38.5 at 12:15 AM ET on Tuesday to 36.5 at 7:50 PM ET on Monday, with no side call because the spread stayed at Kansas City Chiefs −10.5.\n\nMy number is 34, clearly below 36.5 and the 37.5 single-book cross-check. Heavy wind and no Butker compress scoring and keep a six-point Chiefs win well inside the 10.5-point cushion for New England.\n\nChiefs 20, Patriots 14. Patriots cover the 10.5. Under 36.5.",
+   "fanatic_story": "Hollis \"Hoy\" Prentiss runs a lobster boat out of Gloucester, and he paints a Patriots flying Elvis on the wheelhouse door, which his crew repaints every spring because the salt eats it. His old friend is Earl \"Smoke\" Dunlap of Kansas City, who runs a barbecue pit behind his house and serves burnt ends to the whole block on game days, whether the Chiefs win or lose. They met at a fishing tournament in nineteen eighty-nine and have argued about football ever since. This Monday night New England visits Kansas City.\n\n\"Ten to nine,\" Hoy says. \"That's how we lost to Minnesota. Nine points, all field goals.\"\n\n\"Twenty to thirty,\" Smoke says. \"That's how we lost to Cincinnati. And we're still 5-0 at home.\"\n\nHoy knows the Patriots are 7-6 and have gone six quarters without reaching the end zone, a stretch that dates to the second half of the 26-24 win against Buffalo. He knows Tommy DeVito went 16 of 33 for 163 yards with two interceptions against the Vikings, and was intercepted with 47 seconds left. He knows Drake Maye is out with a lower leg injury, and that Maye is the team's passing leader for the season with 2,330 yards, 18 touchdowns and 11 interceptions.\n\nSmoke knows the Chiefs are 9-4 and lost 30-20 at Cincinnati on Sunday. He knows Patrick Mahomes went 19 of 34 for 243 yards with two touchdowns and two interceptions, and that Travis Kelce caught seven passes for 100 yards and a touchdown. He knows Mahomes practiced in full and is active for Monday night, with 3,441 yards passing, 24 touchdowns and eight interceptions, and that Kenneth Walker III has 991 rushing yards.\n\n\"Twenty miles an hour straight down the field,\" Hoy says, checking the National Weather Service forecast on his phone. \"And gusts up to 36. That's Gloucester harbor weather.\"\n\n\"And Harrison Butker is out,\" Smoke says, shaking his head at the inactive list. \"No Butker in this wind means nobody is trotting out for long kicks.\"\n\nNew England lost 13-10 at Seattle, beat Pittsburgh 20-3, lost 35-6 at Jacksonville, won 29-26 at Buffalo, beat the Raiders 45-17 and the Jets 26-19, lost 30-24 at Chicago, won 24-19 at Miami, lost 45-27 to Green Bay and 35-10 at Detroit, won 35-10 at the Chargers, beat Buffalo 26-24, and lost to Minnesota. The Patriots are 4-2 at home and 3-4 on the road, and they have 11 days of rest before Monday.\n\nKansas City beat Denver 31-10, beat Indianapolis 33-30, won 24-10 at Miami, won 30-27 at the Raiders, beat the Chargers 22-6, lost 20-3 at Seattle, lost 28-24 at Denver, beat the Jets 35-12, won 35-13 at Atlanta, beat Arizona 34-7, lost 13-10 at Buffalo, won 17-10 at the Rams, and lost at Cincinnati. The Chiefs are 5-0 at home and 4-4 on the road.\n\nThe official Monday night inactive lists are out on ESPN and NFL.com. For New England, quarterback Drake Maye is out and Tommy DeVito starts, with tackle Dametrious Crownover and cornerbacks Karon Prunty and Channing Canada inactive and tackle Caleb Lomu on injured reserve. For Kansas City, kicker Harrison Butker is out, along with defensive tackles Omarr Norman-Lott and Bryson Eason, tackle Jaylon Moore and backup quarterback Garrett Nussmeier. The National Weather Service calls for 56 degrees and dry skies at Arrowhead Stadium, with sustained 20 mph south-southwest winds through the night and gusts between 21 and 36 mph.\n\n\"Eleven days of rest and a gale at your back,\" Hoy says. \"We'll grind it out.\"\n\n\"Five and oh at home,\" Smoke says. \"We'll grind it out too.\"\n\nHoy keeps a Patriots cap in the wheelhouse, salt-crusted and bent, and he wears it only on game days. Smoke has a Chiefs apron that has survived three grease fires and one divorce. They have watched this league change a dozen times, and they have never changed teams.\n\nHoy will be back at the dock Monday night, if the weather allows. Smoke will have the pit going. Both of them will be watching.\n\nMy call: Chiefs 20, Patriots 14.",
+   "fanatic_final_sentence": "Chiefs 20, Patriots 14.",
    "preview_sources": [],
    "story_sources": [
-    "ESPN team pages https://www.espn.com/nfl/team/_/name/ne and https://www.espn.com/nfl/team/_/name/kc, retrieved Dec 15, 9:50 AM ET"
+    "ESPN team pages https://www.espn.com/nfl/team/_/name/ne and https://www.espn.com/nfl/team/_/name/kc, retrieved Dec 15, 9:50 AM ET",
+    "Revisit sources (Dec 21, 7:50 PM ET): Action Network consensus; ESPN game summary and official inactives (single-book cross-check KC -10.5 / 37.5); National Weather Service hourly forecast for Arrowhead Stadium and KMKC station observation; NFL.com official Week 15 injury report (https://www.nfl.com/injuries/league/2026/REG15)"
    ],
-   "locked": false
+   "locked": false,
+   "revisit": {
+    "reason": "wind and line moved"
+   }
   }
  ],
  "variant": "A"
