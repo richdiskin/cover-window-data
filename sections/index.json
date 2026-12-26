@@ -11,7 +11,14 @@
    "counts": {
     "today": 8,
     "tomorrow": 12
-   }
+   },
+   "articles_feed": "sections/nba_articles.json",
+   "article_counts": {
+    "total": 6,
+    "fanatic": 3,
+    "gambler": 3
+   },
+   "articles_feed_sha256": "3add6f38536a54b5993c6eaa42dda3888ecee9f6d69c949a7cc43c4eb432094e"
   },
   {
    "slug": "college-basketball",
@@ -21,7 +28,14 @@
    "counts": {
     "today": 0,
     "tomorrow": 4
-   }
+   },
+   "articles_feed": "sections/college-basketball_articles.json",
+   "article_counts": {
+    "total": 4,
+    "fanatic": 2,
+    "gambler": 2
+   },
+   "articles_feed_sha256": "e3c0f966b08f974a4d4dec1a89580976e2399dc6cf41b7d6ad97648ea61af302"
   },
   {
    "slug": "nhl",
@@ -31,7 +45,14 @@
    "counts": {
     "today": 11,
     "tomorrow": 7
-   }
+   },
+   "articles_feed": "sections/nhl_articles.json",
+   "article_counts": {
+    "total": 6,
+    "fanatic": 3,
+    "gambler": 3
+   },
+   "articles_feed_sha256": "2d6a51fc3afbfa1ba34f059f89fb5e7a53cac7603c316fa4e301466bde012bb5"
   },
   {
    "slug": "ufc",
@@ -41,7 +62,14 @@
    "counts": {
     "events": 10,
     "bouts": 67
-   }
+   },
+   "articles_feed": "sections/ufc_articles.json",
+   "article_counts": {
+    "total": 2,
+    "fanatic": 1,
+    "gambler": 1
+   },
+   "articles_feed_sha256": "177ca44ddb8567b6495870c3b5e6bc4affb268ce305bf1e226df00c835ce2623"
   },
   {
    "slug": "mlb",
@@ -52,7 +80,14 @@
     "spring_games": 469,
     "first_day_games": 16,
     "days_until_spring_start": 55
-   }
+   },
+   "articles_feed": "sections/mlb_articles.json",
+   "article_counts": {
+    "total": 2,
+    "fanatic": 1,
+    "gambler": 1
+   },
+   "articles_feed_sha256": "e92e4801790e3adb92dff32ce33f0d3fa635c0e64060c6d9de0b66a652818575"
   }
  ],
  "sources": [
@@ -136,5 +171,7 @@
    "sha256": "63e26254e645a43f8ef03c8265d68cf2003d2c922b98cc2a187a4a29846b9ff1",
    "bytes": 83930
   }
- ]
+ ],
+ "articles_total": 20,
+ "articles_updated_at_et": "2026-12-26T15:24:36-05:00"
 }
