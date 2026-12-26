@@ -1,0 +1,140 @@
+{
+ "generated_at_et": "2026-12-26T14:59:27-05:00",
+ "today_et": "2026-12-26",
+ "tomorrow_et": "2026-12-27",
+ "sections": [
+  {
+   "slug": "nba",
+   "path": "/nba/",
+   "label": "NBA",
+   "data": "sections/nba.json",
+   "counts": {
+    "today": 8,
+    "tomorrow": 12
+   }
+  },
+  {
+   "slug": "college-basketball",
+   "path": "/college-basketball/",
+   "label": "College Basketball",
+   "data": "sections/college-basketball.json",
+   "counts": {
+    "today": 0,
+    "tomorrow": 4
+   }
+  },
+  {
+   "slug": "nhl",
+   "path": "/nhl/",
+   "label": "NHL",
+   "data": "sections/nhl.json",
+   "counts": {
+    "today": 11,
+    "tomorrow": 7
+   }
+  },
+  {
+   "slug": "ufc",
+   "path": "/ufc/",
+   "label": "UFC",
+   "data": "sections/ufc.json",
+   "counts": {
+    "events": 10,
+    "bouts": 67
+   }
+  },
+  {
+   "slug": "mlb",
+   "path": "/mlb/",
+   "label": "Baseball",
+   "data": "sections/mlb.json",
+   "counts": {
+    "spring_games": 469,
+    "first_day_games": 16,
+    "days_until_spring_start": 55
+   }
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261226",
+   "http_status": 200,
+   "saved_as": "/workspace/coverwindow/staging/2026-12-26_winter_baseball_sections/sources/basketball_nba_20261226.json",
+   "fetched_at_et": "2026-12-26T14:59:27-05:00",
+   "sha256": "28c80ddb7e305d481d6e6858ae44ca3c6ea02ff246cad749dd2327118e2f9121",
+   "bytes": 154439
+  },
+  {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227",
+   "http_status": 200,
+   "saved_as": "/workspace/coverwindow/staging/2026-12-26_winter_baseball_sections/sources/basketball_nba_20261227.json",
+   "fetched_at_et": "2026-12-26T14:59:28-05:00",
+   "sha256": "25f9c4db7c889c831fd225e7ff935b52973200b8355711f921b434d51e51ca20",
+   "bytes": 163122
+  },
+  {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261226&groups=50&limit=400",
+   "http_status": 200,
+   "saved_as": "/workspace/coverwindow/staging/2026-12-26_winter_baseball_sections/sources/basketball_mens-college-basketball_20261226.json",
+   "fetched_at_et": "2026-12-26T14:59:28-05:00",
+   "sha256": "76761d556e42af8d60c03ec13a7f4b6a71e52dda6c845ee511e440ef4674a51a",
+   "bytes": 3748
+  },
+  {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261227&groups=50&limit=400",
+   "http_status": 200,
+   "saved_as": "/workspace/coverwindow/staging/2026-12-26_winter_baseball_sections/sources/basketball_mens-college-basketball_20261227.json",
+   "fetched_at_et": "2026-12-26T14:59:28-05:00",
+   "sha256": "390647cfe4c2d288bafc0c0983d5bf03f563d1d28a1480b72786433be8ae187d",
+   "bytes": 45963
+  },
+  {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261226",
+   "http_status": 200,
+   "saved_as": "/workspace/coverwindow/staging/2026-12-26_winter_baseball_sections/sources/hockey_nhl_20261226.json",
+   "fetched_at_et": "2026-12-26T14:59:28-05:00",
+   "sha256": "56e318558ef8cd6df1ee2afb13beeea7e861044359b643708263dd9e08c5423c",
+   "bytes": 227687
+  },
+  {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261227",
+   "http_status": 200,
+   "saved_as": "/workspace/coverwindow/staging/2026-12-26_winter_baseball_sections/sources/hockey_nhl_20261227.json",
+   "fetched_at_et": "2026-12-26T14:59:28-05:00",
+   "sha256": "3e6a02ab605e94c2ed09dfa48d2906e4787876aeb8d2703b05629ef5cd89d809",
+   "bytes": 146902
+  },
+  {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=2027",
+   "http_status": 200,
+   "saved_as": "/workspace/coverwindow/staging/2026-12-26_winter_baseball_sections/sources/mma_ufc_2027.json",
+   "fetched_at_et": "2026-12-26T14:59:28-05:00",
+   "sha256": "1d691a3632246bc2bc79b7f0f4c5bc75a661ab18b7a5714ec91f6f60ca3b4a56",
+   "bytes": 136961
+  },
+  {
+   "url": "https://statsapi.mlb.com/api/v1/seasons?sportId=1&season=2027",
+   "http_status": 200,
+   "saved_as": "/workspace/coverwindow/staging/2026-12-26_winter_baseball_sections/sources/mlb_seasons_2027.json",
+   "fetched_at_et": "2026-12-26T14:59:28-05:00",
+   "sha256": "13a8adbe2da77b6751c8b5d4dd0e6dbe9c1a6e756a8277dc171cf88e3180923c",
+   "bytes": 830
+  },
+  {
+   "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2027&gameType=S",
+   "http_status": 200,
+   "saved_as": "/workspace/coverwindow/staging/2026-12-26_winter_baseball_sections/sources/mlb_schedule_2027_spring.json",
+   "fetched_at_et": "2026-12-26T14:59:28-05:00",
+   "sha256": "62ab0a4b1328c083aa39ed1460aca37550e232a020b4f7e82f04be887c4940b6",
+   "bytes": 586351
+  },
+  {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard",
+   "http_status": 200,
+   "saved_as": "/workspace/coverwindow/staging/2026-12-26_winter_baseball_sections/sources/espn_mlb_default.json",
+   "fetched_at_et": "2026-12-26T14:59:28-05:00",
+   "sha256": "63e26254e645a43f8ef03c8265d68cf2003d2c922b98cc2a187a4a29846b9ff1",
+   "bytes": 83930
+  }
+ ]
+}

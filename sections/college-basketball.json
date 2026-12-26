@@ -1,0 +1,141 @@
+{
+ "generated_at_et": "2026-12-26T14:59:27-05:00",
+ "today_et": "2026-12-26",
+ "tomorrow_et": "2026-12-27",
+ "section": "college-basketball",
+ "label": "College Basketball",
+ "source": "ESPN public JSON basketball/mens-college-basketball scoreboard (groups=50, Division I)",
+ "counts": {
+  "today": 0,
+  "tomorrow": 4,
+  "top25_today": 0,
+  "top25_tomorrow": 0
+ },
+ "days": {
+  "today": [],
+  "tomorrow": [
+   {
+    "id": "401925784",
+    "day": "tomorrow",
+    "start_iso": "2026-12-27T19:00Z",
+    "start_et": "2:00 PM ET",
+    "start_et_iso": "2026-12-27T14:00-05:00",
+    "state": "pre",
+    "status": "12/27 - 2:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Cleary University Cougars",
+     "abbr": "CLRY",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Duquesne Dukes",
+     "abbr": "DUQ",
+     "record": "8-5",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "UPMC Cooper Fieldhouse",
+    "venue_city": "Pittsburgh",
+    "venue_state": "PA",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401911260",
+    "day": "tomorrow",
+    "start_iso": "2026-12-27T20:00Z",
+    "start_et": "3:00 PM ET",
+    "start_et_iso": "2026-12-27T15:00-05:00",
+    "state": "pre",
+    "status": "12/27 - 3:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Missouri Baptist Spartans",
+     "abbr": "MOBU",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Saint Louis Billikens",
+     "abbr": "SLU",
+     "record": "9-4",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Chaifetz Arena",
+    "venue_city": "St. Louis",
+    "venue_state": "MO",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401928799",
+    "day": "tomorrow",
+    "start_iso": "2026-12-27T20:30Z",
+    "start_et": "3:30 PM ET",
+    "start_et_iso": "2026-12-27T15:30-05:00",
+    "state": "pre",
+    "status": "12/27 - 3:30 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Our Lady of the Lake Saints",
+     "abbr": "OLLU",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Sam Houston Bearkats",
+     "abbr": "SHSU",
+     "record": "7-6",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Bernard G. Johnson Coliseum",
+    "venue_city": "Huntsville",
+    "venue_state": "TX",
+    "broadcasts": [],
+    "odds": []
+   },
+   {
+    "id": "401920083",
+    "day": "tomorrow",
+    "start_iso": "2026-12-27T21:00Z",
+    "start_et": "4:00 PM ET",
+    "start_et_iso": "2026-12-27T16:00-05:00",
+    "state": "pre",
+    "status": "12/27 - 4:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "McDaniel Green Terror",
+     "abbr": "MCD",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "George Mason Patriots",
+     "abbr": "GMU",
+     "record": "11-2",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "EagleBank Arena",
+    "venue_city": "Fairfax",
+    "venue_state": "VA",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,1644 @@
+{
+ "generated_at_et": "2026-12-26T14:59:27-05:00",
+ "today_et": "2026-12-26",
+ "tomorrow_et": "2026-12-27",
+ "section": "ufc",
+ "label": "UFC",
+ "source": "ESPN public JSON mma/ufc scoreboard (dates=2027)",
+ "counts": {
+  "events": 10,
+  "bouts": 67
+ },
+ "events": [
+  {
+   "id": "600062421",
+   "name": "UFC Fight Night: Rodriguez vs. Garcia",
+   "start_iso": "2027-01-16T22:00Z",
+   "date_et": "Sat Jan 16, 2027",
+   "start_et": "5:00 PM ET",
+   "venue": "American Airlines Center",
+   "city": "Dallas",
+   "state": "TX",
+   "country": "USA",
+   "status": "Scheduled",
+   "bouts": [
+    {
+     "id": "401936039",
+     "weight_class": "Bantamweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "John Garza",
+       "record": "6-2-0",
+       "country": "USA"
+      },
+      {
+       "name": "Toshiomi Kazama",
+       "record": "11-5-0",
+       "country": "Japan"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-16T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401936041",
+     "weight_class": "Women's Strawweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Sam Hughes",
+       "record": "11-7-0",
+       "country": "USA"
+      },
+      {
+       "name": "Karolina Kowalkiewicz",
+       "record": "16-10-0",
+       "country": "Poland"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-16T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401932035",
+     "weight_class": "Heavyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Kennedy Nzechukwu",
+       "record": "14-7-1",
+       "country": "Nigeria"
+      },
+      {
+       "name": "Elisha Ellison",
+       "record": "5-3-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-16T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401936036",
+     "weight_class": "Flyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Alden Coria",
+       "record": "13-4-0",
+       "country": "USA"
+      },
+      {
+       "name": "Michael Aljarouj",
+       "record": "13-4-0",
+       "country": "France"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-16T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401936034",
+     "weight_class": "Heavyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Ryan Spann",
+       "record": "24-12-0",
+       "country": "USA"
+      },
+      {
+       "name": "Louie Sutherland",
+       "record": "11-6-0",
+       "country": "England"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-16T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401936035",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Gilbert Urbina",
+       "record": "8-5-0",
+       "country": "USA"
+      },
+      {
+       "name": "Robert Valentin",
+       "record": "13-6-0",
+       "country": "Switzerland"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-16T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401936040",
+     "weight_class": "Heavyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Steven Asplund",
+       "record": "8-2-0",
+       "country": "USA"
+      },
+      {
+       "name": "Gokhan Saricam",
+       "record": "12-2-0",
+       "country": "Türkiye"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-16T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401936038",
+     "weight_class": "Lightweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Magomed Zaynukov",
+       "record": "9-0-0",
+       "country": "Russia"
+      },
+      {
+       "name": "Piero Guaylupo",
+       "record": "12-0-0",
+       "country": "Peru"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-17T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
+     "id": "401936037",
+     "weight_class": "Lightweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Diego Ferreira",
+       "record": "20-7-0",
+       "country": "Brazil"
+      },
+      {
+       "name": "MarQuel Mederos",
+       "record": "12-1-1",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-17T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
+     "id": "401936033",
+     "weight_class": "Welterweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Geoff Neal",
+       "record": "16-8-0",
+       "country": "USA"
+      },
+      {
+       "name": "Chris Curtis",
+       "record": "32-13-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-17T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
+     "id": "401934436",
+     "weight_class": "Welterweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Chidi Njokuani",
+       "record": "26-12-0",
+       "country": "USA"
+      },
+      {
+       "name": "Ignacio Bahamondes",
+       "record": "18-7-0",
+       "country": "Chile"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-17T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
+     "id": "401934435",
+     "weight_class": "Welterweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Daniel Rodriguez",
+       "record": "20-6-0",
+       "country": "USA"
+      },
+      {
+       "name": "Roberto Soldić",
+       "record": "22-4-0",
+       "country": "Croatia"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-17T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
+     "id": "401932014",
+     "weight_class": "Featherweight",
+     "rounds": 5,
+     "fighters": [
+      {
+       "name": "Yair Rodriguez",
+       "record": "21-5-0",
+       "country": "Mexico"
+      },
+      {
+       "name": "Steve Garcia",
+       "record": "19-6-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-17T01:00Z",
+     "start_et": "8:00 PM ET"
+    }
+   ],
+   "bout_count": 13,
+   "card_pending": false
+  },
+  {
+   "id": "600062900",
+   "name": "UFC Fight Night: Brady vs. Bonfim",
+   "start_iso": "2027-01-23T22:00Z",
+   "date_et": "Sat Jan 23, 2027",
+   "start_et": "5:00 PM ET",
+   "venue": "Meta APEX",
+   "city": "Las Vegas",
+   "state": "NV",
+   "country": "USA",
+   "status": "Scheduled",
+   "bouts": [
+    {
+     "id": "401945366",
+     "weight_class": "Light Heavyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Damian Piwowarczyk",
+       "record": "12-4-0",
+       "country": "Poland"
+      },
+      {
+       "name": "Felipe Franco",
+       "record": "11-3-0",
+       "country": "Brazil"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-23T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401934438",
+     "weight_class": "Women's Bantamweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Smilla Sundell",
+       "record": "3-0-0",
+       "country": "Sweden"
+      },
+      {
+       "name": "Melissa Mullins",
+       "record": "7-3-0",
+       "country": "England"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-23T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401937501",
+     "weight_class": "Welterweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Ty Miller",
+       "record": "8-0-0",
+       "country": "USA"
+      },
+      {
+       "name": "Christopher Alvidrez",
+       "record": "7-1-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-23T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401937500",
+     "weight_class": "Women's Strawweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Anna Melisano",
+       "record": "6-2-0",
+       "country": "USA"
+      },
+      {
+       "name": "Marina Spasić",
+       "record": "7-2-0",
+       "country": "Serbia"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-23T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401937499",
+     "weight_class": "Featherweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Jamall Emmers",
+       "record": "23-8-0",
+       "country": "USA"
+      },
+      {
+       "name": "Ramiro Jimenez",
+       "record": "11-0-0",
+       "country": "Mexico"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-23T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401937498",
+     "weight_class": "Featherweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Ramon Taveras",
+       "record": "10-4-0",
+       "country": "USA"
+      },
+      {
+       "name": "Roman Puga",
+       "record": "6-1-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-23T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401937497",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Trent Miller",
+       "record": "10-3-0",
+       "country": "USA"
+      },
+      {
+       "name": "Nick Klein",
+       "record": "6-4-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-23T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401937496",
+     "weight_class": "Featherweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Yadier del Valle",
+       "record": "11-1-0",
+       "country": "Cuba"
+      },
+      {
+       "name": "Ezra Elliott",
+       "record": "8-0-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-24T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
+     "id": "401937495",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Azamat Bekoev",
+       "record": "20-5-0",
+       "country": "Russia"
+      },
+      {
+       "name": "Eric McConico",
+       "record": "11-5-1",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-24T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
+     "id": "401937494",
+     "weight_class": "Welterweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Neil Magny",
+       "record": "32-15-0",
+       "country": "USA"
+      },
+      {
+       "name": "Daniil Donchenko",
+       "record": "16-2-0",
+       "country": "Ukraine"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-24T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
+     "id": "401937493",
+     "weight_class": "Featherweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Pat Sabatini",
+       "record": "22-5-0",
+       "country": "USA"
+      },
+      {
+       "name": "Vinicius Oliveira",
+       "record": "24-4-0",
+       "country": "Brazil"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-24T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
+     "id": "401934437",
+     "weight_class": "Welterweight",
+     "rounds": 5,
+     "fighters": [
+      {
+       "name": "Sean Brady",
+       "record": "19-2-0",
+       "country": "USA"
+      },
+      {
+       "name": "Gabriel Bonfim",
+       "record": "20-1-0",
+       "country": "Brazil"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-24T01:00Z",
+     "start_et": "8:00 PM ET"
+    }
+   ],
+   "bout_count": 12,
+   "card_pending": false
+  },
+  {
+   "id": "600062191",
+   "name": "UFC 336: Van vs. Kape",
+   "start_iso": "2027-01-30T21:00Z",
+   "date_et": "Sat Jan 30, 2027",
+   "start_et": "4:00 PM ET",
+   "venue": "Scotiabank Arena",
+   "city": "Toronto",
+   "state": "ON",
+   "country": "Canada",
+   "status": "Scheduled",
+   "bouts": [
+    {
+     "id": "401936460",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Julien LeBlanc",
+       "record": "10-4-0",
+       "country": "Canada"
+      },
+      {
+       "name": "Vlasto Čepo",
+       "record": "14-4-0",
+       "country": "Serbia"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-31T00:00Z",
+     "start_et": "7:00 PM ET"
+    },
+    {
+     "id": "401936459",
+     "weight_class": "Heavyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Tanner Boser",
+       "record": "23-11-1",
+       "country": "Canada"
+      },
+      {
+       "name": "José Montanha",
+       "record": "7-1-0",
+       "country": "Brazil"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-31T00:00Z",
+     "start_et": "7:00 PM ET"
+    },
+    {
+     "id": "401936141",
+     "weight_class": "Welterweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Cam Nelson",
+       "record": "8-1-0",
+       "country": "Canada"
+      },
+      {
+       "name": "Sean Clancy Jr.",
+       "record": "9-0-0",
+       "country": "Scotland"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-31T00:00Z",
+     "start_et": "7:00 PM ET"
+    },
+    {
+     "id": "401930623",
+     "weight_class": "Bantamweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Serhiy Sidey",
+       "record": "12-2-0",
+       "country": "Ukraine"
+      },
+      {
+       "name": "Louis Lee Scott",
+       "record": "10-0-0",
+       "country": "England"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-31T00:00Z",
+     "start_et": "7:00 PM ET"
+    },
+    {
+     "id": "401936293",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Marc-Andre Barriault",
+       "record": "18-11-0",
+       "country": "Canada"
+      },
+      {
+       "name": "Tresean Gore",
+       "record": "8-4-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-31T02:00Z",
+     "start_et": "9:00 PM ET"
+    },
+    {
+     "id": "401930621",
+     "weight_class": "Lightweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Lance Gibson Jr.",
+       "record": "10-2-0",
+       "country": "Canada"
+      },
+      {
+       "name": "Michael Johnson",
+       "record": "25-20-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-31T02:00Z",
+     "start_et": "9:00 PM ET"
+    },
+    {
+     "id": "401936458",
+     "weight_class": "Heavyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Gable Steveson",
+       "record": "4-1-0",
+       "country": "USA"
+      },
+      {
+       "name": "Terrance Chatman",
+       "record": "5-2-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-31T02:00Z",
+     "start_et": "9:00 PM ET"
+    },
+    {
+     "id": "401930620",
+     "weight_class": "Welterweight",
+     "rounds": 5,
+     "fighters": [
+      {
+       "name": "Carlos Prates",
+       "record": "24-7-0",
+       "country": "Brazil"
+      },
+      {
+       "name": "Michael Morales",
+       "record": "19-0-0",
+       "country": "Ecuador"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-31T02:00Z",
+     "start_et": "9:00 PM ET"
+    },
+    {
+     "id": "401931631",
+     "weight_class": "Flyweight",
+     "rounds": 5,
+     "fighters": [
+      {
+       "name": "Joshua Van",
+       "record": "18-2-0",
+       "country": "Myanmar"
+      },
+      {
+       "name": "Manel Kape",
+       "record": "23-7-0",
+       "country": "Portugal"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-31T02:00Z",
+     "start_et": "9:00 PM ET"
+    }
+   ],
+   "bout_count": 9,
+   "card_pending": false
+  },
+  {
+   "id": "600062420",
+   "name": "UFC Fight Night: Salkilld vs. Saint Denis",
+   "start_iso": "2027-02-06T19:00Z",
+   "date_et": "Sat Feb 6, 2027",
+   "start_et": "2:00 PM ET",
+   "venue": "Afterpay Arena",
+   "city": "Sydney",
+   "state": "NSW",
+   "country": "Australia",
+   "status": "Scheduled",
+   "bouts": [
+    {
+     "id": "401945368",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Cam Rowston",
+       "record": "15-4-0",
+       "country": "Australia"
+      },
+      {
+       "name": "Ismail Naurdiev",
+       "record": "26-8-0",
+       "country": "Morocco"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-06T19:00Z",
+     "start_et": "2:00 PM ET"
+    },
+    {
+     "id": "401945367",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Ben Johnston",
+       "record": "5-2-0",
+       "country": "Australia"
+      },
+      {
+       "name": "Preston LaGrange",
+       "record": "7-1-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-06T19:00Z",
+     "start_et": "2:00 PM ET"
+    },
+    {
+     "id": "401938993",
+     "weight_class": "Light Heavyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Modestas Bukauskas",
+       "record": "21-7-0",
+       "country": "Lithuania"
+      },
+      {
+       "name": "Jimmy Crute",
+       "record": "14-4-2",
+       "country": "Australia"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-06T19:00Z",
+     "start_et": "2:00 PM ET"
+    },
+    {
+     "id": "401938992",
+     "weight_class": "Women's Bantamweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Nina Milošević",
+       "record": "10-1-0",
+       "country": "Serbia"
+      },
+      {
+       "name": "Josiane Nunes",
+       "record": "10-4-0",
+       "country": "Brazil"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-06T19:00Z",
+     "start_et": "2:00 PM ET"
+    },
+    {
+     "id": "401936142",
+     "weight_class": "Welterweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Jonathan Micallef",
+       "record": "10-1-0",
+       "country": "Australia"
+      },
+      {
+       "name": "Sam Patterson",
+       "record": "15-3-1",
+       "country": "England"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-06T19:00Z",
+     "start_et": "2:00 PM ET"
+    },
+    {
+     "id": "401934079",
+     "weight_class": "Women's Strawweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Meng Bo",
+       "record": "23-8-0",
+       "country": "China"
+      },
+      {
+       "name": "Bo Hyun Park",
+       "record": "10-3-0",
+       "country": "South Korea"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-06T19:00Z",
+     "start_et": "2:00 PM ET"
+    },
+    {
+     "id": "401932037",
+     "weight_class": "Flyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Jiniushiyue",
+       "record": "13-4-0",
+       "country": "China"
+      },
+      {
+       "name": "Takaya Suzuki",
+       "record": "8-1-0",
+       "country": "Japan"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-06T19:00Z",
+     "start_et": "2:00 PM ET"
+    },
+    {
+     "id": "401934078",
+     "weight_class": "Bantamweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Rabindra Dhant",
+       "record": "10-1-0",
+       "country": "Nepal"
+      },
+      {
+       "name": "Ryo Tajima",
+       "record": "12-3-0",
+       "country": "Japan"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-06T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401934077",
+     "weight_class": "Featherweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "George Mangos",
+       "record": "7-1-0",
+       "country": "Australia"
+      },
+      {
+       "name": "Dagiisuren Chagnaadorj",
+       "record": "11-2-0",
+       "country": "Mongolia"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-06T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401933122",
+     "weight_class": "Featherweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Kaan Ofli",
+       "record": "15-4-1",
+       "country": "Australia"
+      },
+      {
+       "name": "Joanderson Brito",
+       "record": "20-5-1",
+       "country": "Brazil"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-06T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401933123",
+     "weight_class": "Featherweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Marwan Rahiki",
+       "record": "9-1-0",
+       "country": "Morocco"
+      },
+      {
+       "name": "JooSang Yoo",
+       "record": "9-2-0",
+       "country": "South Korea"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-06T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401932975",
+     "weight_class": "Light Heavyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Bogdan Guskov",
+       "record": "18-4-1",
+       "country": "Uzbekistan"
+      },
+      {
+       "name": "Robert Whittaker",
+       "record": "28-9-0",
+       "country": "Australia"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-06T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401932036",
+     "weight_class": "Lightweight",
+     "rounds": 5,
+     "fighters": [
+      {
+       "name": "Quillan Salkilld",
+       "record": "13-1-0",
+       "country": "Australia"
+      },
+      {
+       "name": "Benoît Saint Denis",
+       "record": "17-4-0",
+       "country": "France"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-06T22:00Z",
+     "start_et": "5:00 PM ET"
+    }
+   ],
+   "bout_count": 13,
+   "card_pending": false
+  },
+  {
+   "id": "600062901",
+   "name": "UFC Fight Night: Pyfer vs. Nickal",
+   "start_iso": "2027-02-13T22:00Z",
+   "date_et": "Sat Feb 13, 2027",
+   "start_et": "5:00 PM ET",
+   "venue": "Rocket Arena",
+   "city": "Cleveland",
+   "state": "OH",
+   "country": "USA",
+   "status": "Scheduled",
+   "bouts": [
+    {
+     "id": "401946505",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Michal Oleksiejczuk",
+       "record": "22-10-0",
+       "country": "Poland"
+      },
+      {
+       "name": "Vicente Luque",
+       "record": "24-13-1",
+       "country": "Brazil"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-13T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401934440",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Cezary Oleksiejczuk",
+       "record": "17-3-0",
+       "country": "Poland"
+      },
+      {
+       "name": "Ryan Loder",
+       "record": "8-3-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-13T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401940411",
+     "weight_class": "Featherweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Sean King III",
+       "record": "7-0-0",
+       "country": "USA"
+      },
+      {
+       "name": "Ollie Schmid",
+       "record": "5-3-0",
+       "country": "Hungary"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-14T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
+     "id": "401940410",
+     "weight_class": "Flyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Mitch Raposo",
+       "record": "12-3-0",
+       "country": "USA"
+      },
+      {
+       "name": "Alex Perez",
+       "record": "26-11-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-14T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
+     "id": "401940409",
+     "weight_class": "Featherweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Taner Trembley",
+       "record": "7-1-0",
+       "country": "USA"
+      },
+      {
+       "name": "Manolo Zecchini",
+       "record": "11-5-0",
+       "country": "Italy"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-13T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401944368",
+     "weight_class": "Women's Flyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Manon Fiorot",
+       "record": "13-3-0",
+       "country": "France"
+      },
+      {
+       "name": "Wang Cong",
+       "record": "10-2-0",
+       "country": "China"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-14T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
+     "id": "401940408",
+     "weight_class": "Heavyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Jovan Leka",
+       "record": "14-2-0",
+       "country": "Serbia"
+      },
+      {
+       "name": "Thomas Petersen",
+       "record": "12-5-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-14T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
+     "id": "401940407",
+     "weight_class": "Bantamweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Cody Garbrandt",
+       "record": "15-8-0",
+       "country": "USA"
+      },
+      {
+       "name": "Carlos Vera",
+       "record": "12-4-0",
+       "country": "Ecuador"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-14T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
+     "id": "401934439",
+     "weight_class": "Middleweight",
+     "rounds": 5,
+     "fighters": [
+      {
+       "name": "Joe Pyfer",
+       "record": "16-3-0",
+       "country": "USA"
+      },
+      {
+       "name": "Bo Nickal",
+       "record": "9-1-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-14T01:00Z",
+     "start_et": "8:00 PM ET"
+    }
+   ],
+   "bout_count": 9,
+   "card_pending": false
+  },
+  {
+   "id": "600062902",
+   "name": "UFC 337: Strickland vs. Imavov 2",
+   "start_iso": "2027-02-20T22:00Z",
+   "date_et": "Sat Feb 20, 2027",
+   "start_et": "5:00 PM ET",
+   "venue": "Kia Center",
+   "city": "Orlando",
+   "state": "FL",
+   "country": "USA",
+   "status": "Scheduled",
+   "bouts": [
+    {
+     "id": "401945394",
+     "weight_class": "Lightweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Mike Davis",
+       "record": "12-4-0",
+       "country": "USA"
+      },
+      {
+       "name": "Richie Miranda",
+       "record": "13-2-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-20T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401945373",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Luis Hernandez",
+       "record": "9-0-0",
+       "country": "USA"
+      },
+      {
+       "name": "Mickey Gall",
+       "record": "7-8-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-21T00:00Z",
+     "start_et": "7:00 PM ET"
+    },
+    {
+     "id": "401945372",
+     "weight_class": "Women's Strawweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Jessica Andrade",
+       "record": "26-15-0",
+       "country": "Brazil"
+      },
+      {
+       "name": "Tina Black",
+       "record": "16-4-0",
+       "country": "Brazil"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-21T00:00Z",
+     "start_et": "7:00 PM ET"
+    },
+    {
+     "id": "401945371",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Ryan Gandra",
+       "record": "11-1-0",
+       "country": "Brazil"
+      },
+      {
+       "name": "Brunno Ferreira",
+       "record": "15-5-0",
+       "country": "Brazil"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-21T00:00Z",
+     "start_et": "7:00 PM ET"
+    },
+    {
+     "id": "401934443",
+     "weight_class": "Lightweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Billy Quarantillo",
+       "record": "18-8-0",
+       "country": "USA"
+      },
+      {
+       "name": "Adam Livingston",
+       "record": "8-1-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-20T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
+    {
+     "id": "401945370",
+     "weight_class": "Heavyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Anthony Wint",
+       "record": "9-0-0",
+       "country": "USA"
+      },
+      {
+       "name": "Allen Frye Jr.",
+       "record": "7-1-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-21T02:00Z",
+     "start_et": "9:00 PM ET"
+    },
+    {
+     "id": "401934442",
+     "weight_class": "Women's Flyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Maycee Barber",
+       "record": "15-3-0",
+       "country": "USA"
+      },
+      {
+       "name": "Carli Judice",
+       "record": "7-2-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-21T00:00Z",
+     "start_et": "7:00 PM ET"
+    },
+    {
+     "id": "401945369",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Caio Borralho",
+       "record": "19-2-0",
+       "country": "Brazil"
+      },
+      {
+       "name": "Gregory Rodrigues",
+       "record": "20-6-0",
+       "country": "Brazil"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-21T02:00Z",
+     "start_et": "9:00 PM ET"
+    },
+    {
+     "id": "401944367",
+     "weight_class": "Bantamweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Charles Jourdain",
+       "record": "18-9-1",
+       "country": "Canada"
+      },
+      {
+       "name": "Rob Font",
+       "record": "22-10-0",
+       "country": "Puerto Rico"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-21T02:00Z",
+     "start_et": "9:00 PM ET"
+    },
+    {
+     "id": "401942241",
+     "weight_class": "Welterweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Jorge Masvidal",
+       "record": "35-17-0",
+       "country": "USA"
+      },
+      {
+       "name": "Mike Perry",
+       "record": "15-9-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-21T02:00Z",
+     "start_et": "9:00 PM ET"
+    },
+    {
+     "id": "401934441",
+     "weight_class": "Middleweight",
+     "rounds": 5,
+     "fighters": [
+      {
+       "name": "Sean Strickland",
+       "record": "31-7-0",
+       "country": "USA"
+      },
+      {
+       "name": "Nassourdine Imavov",
+       "record": "17-4-0",
+       "country": "France"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-21T02:00Z",
+     "start_et": "9:00 PM ET"
+    }
+   ],
+   "bout_count": 11,
+   "card_pending": false
+  },
+  {
+   "id": "600063620",
+   "name": "UFC Fight Night: Vegas",
+   "start_iso": "2027-02-27T22:00Z",
+   "date_et": "Sat Feb 27, 2027",
+   "start_et": "5:00 PM ET",
+   "venue": "Meta APEX",
+   "city": "Las Vegas",
+   "state": "NV",
+   "country": "USA",
+   "status": "Scheduled",
+   "bouts": [],
+   "bout_count": 0,
+   "card_pending": true
+  },
+  {
+   "id": "600064100",
+   "name": "UFC Fight Night: Vegas",
+   "start_iso": "2027-03-06T22:00Z",
+   "date_et": "Sat Mar 6, 2027",
+   "start_et": "5:00 PM ET",
+   "venue": "Meta APEX",
+   "city": "Las Vegas",
+   "state": "NV",
+   "country": "USA",
+   "status": "Scheduled",
+   "bouts": [],
+   "bout_count": 0,
+   "card_pending": true
+  },
+  {
+   "id": "600063764",
+   "name": "UFC Fight Night: London",
+   "start_iso": "2027-03-20T17:00Z",
+   "date_et": "Sat Mar 20, 2027",
+   "start_et": "1:00 PM ET",
+   "venue": "The O2",
+   "city": "London",
+   "state": null,
+   "country": "England",
+   "status": "Scheduled",
+   "bouts": [],
+   "bout_count": 0,
+   "card_pending": true
+  },
+  {
+   "id": "600063640",
+   "name": "UFC Fight Night: Japan",
+   "start_iso": "2027-03-27T12:00Z",
+   "date_et": "Sat Mar 27, 2027",
+   "start_et": "8:00 AM ET",
+   "venue": "IG Arena",
+   "city": "Nagoya",
+   "state": null,
+   "country": "Japan",
+   "status": "Scheduled",
+   "bouts": [],
+   "bout_count": 0,
+   "card_pending": true
+  }
+ ]
+}

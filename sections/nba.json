@@ -1,0 +1,740 @@
+{
+ "generated_at_et": "2026-12-26T14:59:27-05:00",
+ "today_et": "2026-12-26",
+ "tomorrow_et": "2026-12-27",
+ "section": "nba",
+ "label": "NBA",
+ "source": "ESPN public JSON basketball/nba scoreboard",
+ "counts": {
+  "today": 8,
+  "tomorrow": 12
+ },
+ "days": {
+  "today": [
+   {
+    "id": "401910187",
+    "day": "today",
+    "start_iso": "2026-12-26T18:00Z",
+    "start_et": "1:00 PM ET",
+    "start_et_iso": "2026-12-26T13:00-05:00",
+    "state": "in",
+    "status": "11:50 - 4th",
+    "neutral_site": false,
+    "away": {
+     "name": "Portland Trail Blazers",
+     "abbr": "POR",
+     "record": "17-13",
+     "rank": null,
+     "score": "84"
+    },
+    "home": {
+     "name": "Washington Wizards",
+     "abbr": "WSH",
+     "record": "11-20",
+     "rank": null,
+     "score": "95"
+    },
+    "venue": "Capital One Arena",
+    "venue_city": "Washington",
+    "venue_state": "DC",
+    "broadcasts": [
+     "NBA League Pass",
+     "KUNP 16",
+     "BlazerVision",
+     "MNMT"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401910188",
+    "day": "today",
+    "start_iso": "2026-12-26T20:30Z",
+    "start_et": "3:30 PM ET",
+    "start_et_iso": "2026-12-26T15:30-05:00",
+    "state": "pre",
+    "status": "12/26 - 3:30 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Charlotte Hornets",
+     "abbr": "CHA",
+     "record": "11-18",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Atlanta Hawks",
+     "abbr": "ATL",
+     "record": "18-11",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "State Farm Arena",
+    "venue_city": "Atlanta",
+    "venue_state": "GA",
+    "broadcasts": [
+     "NBA League Pass"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "ATL -5.5",
+      "details_kind": "spread",
+      "details_display": "Atlanta Hawks -5.5",
+      "over_under": 211.5,
+      "moneyline_away": "+180",
+      "moneyline_home": "-216"
+     }
+    ]
+   },
+   {
+    "id": "401910189",
+    "day": "today",
+    "start_iso": "2026-12-26T22:00Z",
+    "start_et": "5:00 PM ET",
+    "start_et_iso": "2026-12-26T17:00-05:00",
+    "state": "pre",
+    "status": "12/26 - 5:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Indiana Pacers",
+     "abbr": "IND",
+     "record": "13-17",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Utah Jazz",
+     "abbr": "UTAH",
+     "record": "8-23",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Delta Center",
+    "venue_city": "Salt Lake City",
+    "venue_state": "UT",
+    "broadcasts": [
+     "NBA League Pass",
+     "DAZN IND",
+     "KJZZ-TV",
+     "Jazz+"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "IND -2.5",
+      "details_kind": "spread",
+      "details_display": "Indiana Pacers -2.5",
+      "over_under": 232.5,
+      "moneyline_away": "-148",
+      "moneyline_home": "+125"
+     }
+    ]
+   },
+   {
+    "id": "401910190",
+    "day": "today",
+    "start_iso": "2026-12-26T23:00Z",
+    "start_et": "6:00 PM ET",
+    "start_et_iso": "2026-12-26T18:00-05:00",
+    "state": "pre",
+    "status": "12/26 - 6:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "New Orleans Pelicans",
+     "abbr": "NO",
+     "record": "8-24",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Brooklyn Nets",
+     "abbr": "BKN",
+     "record": "11-19",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Barclays Center",
+    "venue_city": "Brooklyn",
+    "venue_state": "NY",
+    "broadcasts": [
+     "NBA League Pass",
+     "GCSEN",
+     "Pelicans.com",
+     "DAZN (YES)"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "BKN -2.5",
+      "details_kind": "spread",
+      "details_display": "Brooklyn Nets -2.5",
+      "over_under": 223.5,
+      "moneyline_away": "+110",
+      "moneyline_home": "-130"
+     }
+    ]
+   },
+   {
+    "id": "401910191",
+    "day": "today",
+    "start_iso": "2026-12-27T00:00Z",
+    "start_et": "7:00 PM ET",
+    "start_et_iso": "2026-12-26T19:00-05:00",
+    "state": "pre",
+    "status": "12/26 - 7:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Toronto Raptors",
+     "abbr": "TOR",
+     "record": "12-18",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Orlando Magic",
+     "abbr": "ORL",
+     "record": "15-14",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Kia Center",
+    "venue_city": "Orlando",
+    "venue_state": "FL",
+    "broadcasts": [
+     "NBA League Pass"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "ORL -3.5",
+      "details_kind": "spread",
+      "details_display": "Orlando Magic -3.5",
+      "over_under": 215.5,
+      "moneyline_away": "+136",
+      "moneyline_home": "-161"
+     }
+    ]
+   },
+   {
+    "id": "401910192",
+    "day": "today",
+    "start_iso": "2026-12-27T01:00Z",
+    "start_et": "8:00 PM ET",
+    "start_et_iso": "2026-12-26T20:00-05:00",
+    "state": "pre",
+    "status": "12/26 - 8:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Detroit Pistons",
+     "abbr": "DET",
+     "record": "17-13",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Chicago Bulls",
+     "abbr": "CHI",
+     "record": "13-17",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "United Center",
+    "venue_city": "Chicago",
+    "venue_state": "IL",
+    "broadcasts": [
+     "NBA League Pass"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "DET -4.5",
+      "details_kind": "spread",
+      "details_display": "Detroit Pistons -4.5",
+      "over_under": 225.5,
+      "moneyline_away": "-185",
+      "moneyline_home": "+155"
+     }
+    ]
+   },
+   {
+    "id": "401910193",
+    "day": "today",
+    "start_iso": "2026-12-27T01:00Z",
+    "start_et": "8:00 PM ET",
+    "start_et_iso": "2026-12-26T20:00-05:00",
+    "state": "pre",
+    "status": "12/26 - 8:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Phoenix Suns",
+     "abbr": "PHX",
+     "record": "15-15",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Dallas Mavericks",
+     "abbr": "DAL",
+     "record": "18-11",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "American Airlines Center",
+    "venue_city": "Dallas",
+    "venue_state": "TX",
+    "broadcasts": [
+     "NBA TV",
+     "KFAA-TV",
+     "MavsTV",
+     "Suns Live",
+     "Arizona's Family CBS5"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "DAL -2.5",
+      "details_kind": "spread",
+      "details_display": "Dallas Mavericks -2.5",
+      "over_under": 220.5,
+      "moneyline_away": "+119",
+      "moneyline_home": "-140"
+     }
+    ]
+   },
+   {
+    "id": "401910194",
+    "day": "today",
+    "start_iso": "2026-12-27T03:30Z",
+    "start_et": "10:30 PM ET",
+    "start_et_iso": "2026-12-26T22:30-05:00",
+    "state": "pre",
+    "status": "12/26 - 10:30 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Memphis Grizzlies",
+     "abbr": "MEM",
+     "record": "21-11",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "LA Clippers",
+     "abbr": "LAC",
+     "record": "6-23",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Intuit Dome",
+    "venue_city": "Inglewood",
+    "venue_state": "CA",
+    "broadcasts": [
+     "NBA League Pass",
+     "DAZN MEM",
+     "ClipperVision"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "MEM -9.5",
+      "details_kind": "spread",
+      "details_display": "Memphis Grizzlies -9.5",
+      "over_under": 221.5,
+      "moneyline_away": "-372",
+      "moneyline_home": "+295"
+     }
+    ]
+   }
+  ],
+  "tomorrow": [
+   {
+    "id": "401910195",
+    "day": "tomorrow",
+    "start_iso": "2026-12-27T20:30Z",
+    "start_et": "3:30 PM ET",
+    "start_et_iso": "2026-12-27T15:30-05:00",
+    "state": "pre",
+    "status": "12/27 - 3:30 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Oklahoma City Thunder",
+     "abbr": "OKC",
+     "record": "17-14",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Houston Rockets",
+     "abbr": "HOU",
+     "record": "22-8",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Toyota Center (Houston)",
+    "venue_city": "Houston",
+    "venue_state": "TX",
+    "broadcasts": [
+     "NBA League Pass",
+     "KSBI",
+     "Thunder App"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401910196",
+    "day": "tomorrow",
+    "start_iso": "2026-12-27T23:00Z",
+    "start_et": "6:00 PM ET",
+    "start_et_iso": "2026-12-27T18:00-05:00",
+    "state": "pre",
+    "status": "12/27 - 6:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Washington Wizards",
+     "abbr": "WSH",
+     "record": "11-20",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Cleveland Cavaliers",
+     "abbr": "CLE",
+     "record": "14-17",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Rocket Arena",
+    "venue_city": "Cleveland",
+    "venue_state": "OH",
+    "broadcasts": [
+     "NBA League Pass",
+     "MNMT",
+     "DAZN CLE"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401910197",
+    "day": "tomorrow",
+    "start_iso": "2026-12-27T23:00Z",
+    "start_et": "6:00 PM ET",
+    "start_et_iso": "2026-12-27T18:00-05:00",
+    "state": "pre",
+    "status": "12/27 - 6:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Charlotte Hornets",
+     "abbr": "CHA",
+     "record": "11-18",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Miami Heat",
+     "abbr": "MIA",
+     "record": "20-11",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Kaseya Center",
+    "venue_city": "Miami",
+    "venue_state": "FL",
+    "broadcasts": [
+     "NBA League Pass"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401910198",
+    "day": "tomorrow",
+    "start_iso": "2026-12-27T23:00Z",
+    "start_et": "6:00 PM ET",
+    "start_et_iso": "2026-12-27T18:00-05:00",
+    "state": "pre",
+    "status": "12/27 - 6:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Brooklyn Nets",
+     "abbr": "BKN",
+     "record": "11-19",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "New York Knicks",
+     "abbr": "NY",
+     "record": "15-16",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Madison Square Garden",
+    "venue_city": "New York",
+    "venue_state": "NY",
+    "broadcasts": [
+     "NBA League Pass",
+     "DAZN (YES)"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401910199",
+    "day": "tomorrow",
+    "start_iso": "2026-12-27T23:00Z",
+    "start_et": "6:00 PM ET",
+    "start_et_iso": "2026-12-27T18:00-05:00",
+    "state": "pre",
+    "status": "12/27 - 6:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Milwaukee Bucks",
+     "abbr": "MIL",
+     "record": "5-27",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Orlando Magic",
+     "abbr": "ORL",
+     "record": "15-14",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Kia Center",
+    "venue_city": "Orlando",
+    "venue_state": "FL",
+    "broadcasts": [
+     "NBA League Pass",
+     "MyMi",
+     "Bucks App"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401910200",
+    "day": "tomorrow",
+    "start_iso": "2026-12-27T23:00Z",
+    "start_et": "6:00 PM ET",
+    "start_et_iso": "2026-12-27T18:00-05:00",
+    "state": "pre",
+    "status": "12/27 - 6:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Utah Jazz",
+     "abbr": "UTAH",
+     "record": "8-23",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Sacramento Kings",
+     "abbr": "SAC",
+     "record": "4-25",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Golden 1 Center",
+    "venue_city": "Sacramento",
+    "venue_state": "CA",
+    "broadcasts": [
+     "NBA League Pass",
+     "KJZZ-TV",
+     "Jazz+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401910201",
+    "day": "tomorrow",
+    "start_iso": "2026-12-28T00:00Z",
+    "start_et": "7:00 PM ET",
+    "start_et_iso": "2026-12-27T19:00-05:00",
+    "state": "pre",
+    "status": "12/27 - 7:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Portland Trail Blazers",
+     "abbr": "POR",
+     "record": "17-13",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Detroit Pistons",
+     "abbr": "DET",
+     "record": "17-13",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Little Caesars Arena",
+    "venue_city": "Detroit",
+    "venue_state": "MI",
+    "broadcasts": [
+     "NBA League Pass",
+     "BlazerVision"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401910202",
+    "day": "tomorrow",
+    "start_iso": "2026-12-28T00:00Z",
+    "start_et": "7:00 PM ET",
+    "start_et_iso": "2026-12-27T19:00-05:00",
+    "state": "pre",
+    "status": "12/27 - 7:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Atlanta Hawks",
+     "abbr": "ATL",
+     "record": "18-11",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "San Antonio Spurs",
+     "abbr": "SA",
+     "record": "27-6",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Frost Bank Center",
+    "venue_city": "San Antonio",
+    "venue_state": "TX",
+    "broadcasts": [
+     "NBA League Pass",
+     "DAZN SAS"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401910203",
+    "day": "tomorrow",
+    "start_iso": "2026-12-28T01:00Z",
+    "start_et": "8:00 PM ET",
+    "start_et_iso": "2026-12-27T20:00-05:00",
+    "state": "pre",
+    "status": "12/27 - 8:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Indiana Pacers",
+     "abbr": "IND",
+     "record": "13-17",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Denver Nuggets",
+     "abbr": "DEN",
+     "record": "17-12",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Ball Arena",
+    "venue_city": "Denver",
+    "venue_state": "CO",
+    "broadcasts": [
+     "NBA League Pass",
+     "DAZN IND"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401910204",
+    "day": "tomorrow",
+    "start_iso": "2026-12-28T01:30Z",
+    "start_et": "8:30 PM ET",
+    "start_et_iso": "2026-12-27T20:30-05:00",
+    "state": "pre",
+    "status": "12/27 - 8:30 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Minnesota Timberwolves",
+     "abbr": "MIN",
+     "record": "21-11",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Golden State Warriors",
+     "abbr": "GS",
+     "record": "15-16",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Chase Center",
+    "venue_city": "San Francisco",
+    "venue_state": "CA",
+    "broadcasts": [
+     "NBA League Pass",
+     "DAZN MIN"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401910205",
+    "day": "tomorrow",
+    "start_iso": "2026-12-28T02:00Z",
+    "start_et": "9:00 PM ET",
+    "start_et_iso": "2026-12-27T21:00-05:00",
+    "state": "pre",
+    "status": "12/27 - 9:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Philadelphia 76ers",
+     "abbr": "PHI",
+     "record": "20-11",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "LA Clippers",
+     "abbr": "LAC",
+     "record": "6-23",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Intuit Dome",
+    "venue_city": "Inglewood",
+    "venue_state": "CA",
+    "broadcasts": [
+     "NBA League Pass",
+     "ClipperVision"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401910206",
+    "day": "tomorrow",
+    "start_iso": "2026-12-28T02:00Z",
+    "start_et": "9:00 PM ET",
+    "start_et_iso": "2026-12-27T21:00-05:00",
+    "state": "pre",
+    "status": "12/27 - 9:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Memphis Grizzlies",
+     "abbr": "MEM",
+     "record": "21-11",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Los Angeles Lakers",
+     "abbr": "LAL",
+     "record": "23-8",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "crypto.com Arena",
+    "venue_city": "Los Angeles",
+    "venue_state": "CA",
+    "broadcasts": [
+     "NBA TV",
+     "Spectrum Sports Net",
+     "Spectrum Sports Net +",
+     "DAZN MEM"
+    ],
+    "odds": []
+   }
+  ]
+ }
+}
