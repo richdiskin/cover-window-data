@@ -1,13 +1,15 @@
 {
- "generated_at_et": "2026-12-26T14:59:27-05:00",
+ "generated_at_et": "2026-12-26T20:18:17-05:00",
  "today_et": "2026-12-26",
  "tomorrow_et": "2026-12-27",
+ "day_after_et": "2026-12-28",
  "section": "college-basketball",
  "label": "College Basketball",
  "source": "ESPN public JSON basketball/mens-college-basketball scoreboard (groups=50, Division I)",
  "counts": {
   "today": 0,
   "tomorrow": 4,
+  "day_after": 36,
   "top25_today": 0,
   "top25_tomorrow": 0
  },
@@ -135,6 +137,1210 @@
      "ESPN+"
     ],
     "odds": []
+   }
+  ],
+  "day_after": [
+   {
+    "id": "401921041",
+    "day": "day_after",
+    "start_iso": "2026-12-29T00:00Z",
+    "start_et": "7:00 PM ET",
+    "start_et_iso": "2026-12-28T19:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 7:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Jackson State Tigers",
+     "abbr": "JKST",
+     "record": "2-11",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Ole Miss Rebels",
+     "abbr": "MISS",
+     "record": "12-1",
+     "rank": 19,
+     "score": "0"
+    },
+    "venue": "The Sandy and John Black Pavilion at Ole Miss",
+    "venue_city": "Oxford",
+    "venue_state": "MS",
+    "broadcasts": [
+     "SECN+"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "MISS -33.5",
+      "details_kind": "spread",
+      "details_display": "Ole Miss Rebels -33.5",
+      "over_under": 142.5,
+      "moneyline_away": "OFF",
+      "moneyline_home": "OFF"
+     }
+    ]
+   },
+   {
+    "id": "401911400",
+    "day": "day_after",
+    "start_iso": "2026-12-29T00:00Z",
+    "start_et": "7:00 PM ET",
+    "start_et_iso": "2026-12-28T19:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 7:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Gardner-Webb Runnin' Bulldogs",
+     "abbr": "GWEB",
+     "record": "4-10",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Kentucky Wildcats",
+     "abbr": "UK",
+     "record": "10-3",
+     "rank": 25,
+     "score": "0"
+    },
+    "venue": "Rupp Arena",
+    "venue_city": "Lexington",
+    "venue_state": "KY",
+    "broadcasts": [
+     "SEC Network"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "UK -32.5",
+      "details_kind": "spread",
+      "details_display": "Kentucky Wildcats -32.5",
+      "over_under": 148.5,
+      "moneyline_away": "OFF",
+      "moneyline_home": "OFF"
+     }
+    ]
+   },
+   {
+    "id": "401921138",
+    "day": "day_after",
+    "start_iso": "2026-12-29T00:30Z",
+    "start_et": "7:30 PM ET",
+    "start_et_iso": "2026-12-28T19:30-05:00",
+    "state": "pre",
+    "status": "12/28 - 7:30 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Mississippi Valley State Delta Devils",
+     "abbr": "MVSU",
+     "record": "0-12",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Texas Tech Red Raiders",
+     "abbr": "TTU",
+     "record": "9-3",
+     "rank": 16,
+     "score": "0"
+    },
+    "venue": "United Supermarkets Arena",
+    "venue_city": "Lubbock",
+    "venue_state": "TX",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401921814",
+    "day": "day_after",
+    "start_iso": "2026-12-29T01:00Z",
+    "start_et": "8:00 PM ET",
+    "start_et_iso": "2026-12-28T20:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 8:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Washington State Cougars",
+     "abbr": "WSU",
+     "record": "6-9",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "LSU Tigers",
+     "abbr": "LSU",
+     "record": "12-0",
+     "rank": 4,
+     "score": "0"
+    },
+    "venue": "Pete Maravich Assembly Center",
+    "venue_city": "Baton Rouge",
+    "venue_state": "LA",
+    "broadcasts": [
+     "SECN+"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "LSU -20.5",
+      "details_kind": "spread",
+      "details_display": "LSU Tigers -20.5",
+      "over_under": 152.5,
+      "moneyline_away": "OFF",
+      "moneyline_home": "OFF"
+     }
+    ]
+   },
+   {
+    "id": "401909749",
+    "day": "day_after",
+    "start_iso": "2026-12-29T02:00Z",
+    "start_et": "9:00 PM ET",
+    "start_et_iso": "2026-12-28T21:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 9:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Incarnate Word Cardinals",
+     "abbr": "UIW",
+     "record": "2-12",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Arizona Wildcats",
+     "abbr": "ARIZ",
+     "record": "11-2",
+     "rank": 11,
+     "score": "0"
+    },
+    "venue": "McKale Center at ALKEME Arena",
+    "venue_city": "Tucson",
+    "venue_state": "AZ",
+    "broadcasts": [
+     "truTV"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "ARIZ -38.5",
+      "details_kind": "spread",
+      "details_display": "Arizona Wildcats -38.5",
+      "over_under": 148.5,
+      "moneyline_away": "OFF",
+      "moneyline_home": "OFF"
+     }
+    ]
+   },
+   {
+    "id": "401926823",
+    "day": "day_after",
+    "start_iso": "2026-12-28T17:00Z",
+    "start_et": "12:00 PM ET",
+    "start_et_iso": "2026-12-28T12:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 12:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Cairn Highlanders",
+     "abbr": "CAIR",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Drexel Dragons",
+     "abbr": "DREX",
+     "record": "7-6",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Daskalakis Athletic Center",
+    "venue_city": "Philadelphia",
+    "venue_state": "PA",
+    "broadcasts": [
+     "FloSports"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401919767",
+    "day": "day_after",
+    "start_iso": "2026-12-28T17:00Z",
+    "start_et": "12:00 PM ET",
+    "start_et_iso": "2026-12-28T12:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 12:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Manhattanville Valiants",
+     "abbr": "MNHV",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Fairleigh Dickinson Knights",
+     "abbr": "FDU",
+     "record": "8-6",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Bogota Savings Bank Center",
+    "venue_city": "Hackensack",
+    "venue_state": "NJ",
+    "broadcasts": [
+     "NEC Front Row"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401923267",
+    "day": "day_after",
+    "start_iso": "2026-12-28T18:00Z",
+    "start_et": "1:00 PM ET",
+    "start_et_iso": "2026-12-28T13:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 1:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "St. Thomas (FL) Bobcats",
+     "abbr": "STFL",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Florida Atlantic Owls",
+     "abbr": "FAU",
+     "record": "7-6",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
+    "venue_city": "Boca Raton",
+    "venue_state": "FL",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401927356",
+    "day": "day_after",
+    "start_iso": "2026-12-28T19:00Z",
+    "start_et": "2:00 PM ET",
+    "start_et_iso": "2026-12-28T14:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 2:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Truett McConnell Bears",
+     "abbr": "TMCN",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "North Carolina Central Eagles",
+     "abbr": "NCCU",
+     "record": "3-12",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "McDougald-McLendon Arena",
+    "venue_city": "Durham",
+    "venue_state": "NC",
+    "broadcasts": [],
+    "odds": []
+   },
+   {
+    "id": "401922289",
+    "day": "day_after",
+    "start_iso": "2026-12-28T19:00Z",
+    "start_et": "2:00 PM ET",
+    "start_et_iso": "2026-12-28T14:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 2:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Virginia Lynchburg Dragons",
+     "abbr": "VUL",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "South Carolina Upstate Spartans",
+     "abbr": "UPST",
+     "record": "5-10",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "G.B. Hodge Center",
+    "venue_city": "Spartanburg",
+    "venue_state": "SC",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401922216",
+    "day": "day_after",
+    "start_iso": "2026-12-28T19:00Z",
+    "start_et": "2:00 PM ET",
+    "start_et_iso": "2026-12-28T14:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 2:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Florida Tech Panthers",
+     "abbr": "FIT",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Florida Gulf Coast Eagles",
+     "abbr": "FGCU",
+     "record": "6-8",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Alico Arena",
+    "venue_city": "Fort Myers",
+    "venue_state": "FL",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401920884",
+    "day": "day_after",
+    "start_iso": "2026-12-28T19:00Z",
+    "start_et": "2:00 PM ET",
+    "start_et_iso": "2026-12-28T14:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 2:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Fort Lauderdale Eagles",
+     "abbr": "UFTL",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Jacksonville Dolphins",
+     "abbr": "JAX",
+     "record": "4-10",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Swisher Gymnasium",
+    "venue_city": "Jacksonville",
+    "venue_state": "FL",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401911269",
+    "day": "day_after",
+    "start_iso": "2026-12-28T19:00Z",
+    "start_et": "2:00 PM ET",
+    "start_et_iso": "2026-12-28T14:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 2:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Roberts Wesleyan Redhawks",
+     "abbr": "RWC",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "St. Bonaventure Bonnies",
+     "abbr": "SBU",
+     "record": "9-4",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Reilly Center",
+    "venue_city": "Saint Bonaventure",
+    "venue_state": "NY",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401928393",
+    "day": "day_after",
+    "start_iso": "2026-12-28T20:00Z",
+    "start_et": "3:00 PM ET",
+    "start_et_iso": "2026-12-28T15:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 3:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "College of Biblical Studies Ambassadors",
+     "abbr": "CBS",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Grambling Tigers",
+     "abbr": "GRAM",
+     "record": "7-6",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Fredrick C. Hobdy Assembly Center",
+    "venue_city": "Grambling",
+    "venue_state": "LA",
+    "broadcasts": [],
+    "odds": []
+   },
+   {
+    "id": "401928363",
+    "day": "day_after",
+    "start_iso": "2026-12-28T20:00Z",
+    "start_et": "3:00 PM ET",
+    "start_et_iso": "2026-12-28T15:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 3:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Southern New Orleans Knights",
+     "abbr": "SUNO",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Southern Jaguars",
+     "abbr": "SOU",
+     "record": "2-11",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "F.G. Clark Activity Center",
+    "venue_city": "Baton Rouge",
+    "venue_state": "LA",
+    "broadcasts": [
+     "SWAC TV"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401925716",
+    "day": "day_after",
+    "start_iso": "2026-12-28T20:00Z",
+    "start_et": "3:00 PM ET",
+    "start_et_iso": "2026-12-28T15:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 3:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Morris Hornets",
+     "abbr": "MRRS",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Winthrop Eagles",
+     "abbr": "WIN",
+     "record": "4-11",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Winthrop Coliseum",
+    "venue_city": "Rock Hill",
+    "venue_state": "SC",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401926866",
+    "day": "day_after",
+    "start_iso": "2026-12-28T22:00Z",
+    "start_et": "5:00 PM ET",
+    "start_et_iso": "2026-12-28T17:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 5:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Columbia (SC) Fighting Koalas",
+     "abbr": "CCSC",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "UNC Wilmington Seahawks",
+     "abbr": "UNCW",
+     "record": "12-1",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Trask Coliseum",
+    "venue_city": "Wilmington",
+    "venue_state": "NC",
+    "broadcasts": [
+     "FloSports"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401922053",
+    "day": "day_after",
+    "start_iso": "2026-12-28T22:00Z",
+    "start_et": "5:00 PM ET",
+    "start_et_iso": "2026-12-28T17:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 5:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Lynchburg Hornets",
+     "abbr": "LYBG",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Longwood Lancers",
+     "abbr": "LONG",
+     "record": "8-7",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Joan Perry Brock Center",
+    "venue_city": "Farmville",
+    "venue_state": "VA",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401917590",
+    "day": "day_after",
+    "start_iso": "2026-12-28T22:00Z",
+    "start_et": "5:00 PM ET",
+    "start_et_iso": "2026-12-28T17:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 5:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Evergreen State Geoducks",
+     "abbr": "ESC",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Portland Pilots",
+     "abbr": "PORT",
+     "record": "7-8",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Chiles Center",
+    "venue_city": "Portland",
+    "venue_state": "OR",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401911388",
+    "day": "day_after",
+    "start_iso": "2026-12-28T22:00Z",
+    "start_et": "5:00 PM ET",
+    "start_et_iso": "2026-12-28T17:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 5:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Charleston Southern Buccaneers",
+     "abbr": "CHSO",
+     "record": "7-8",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Old Dominion Monarchs",
+     "abbr": "ODU",
+     "record": "10-4",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Chartway Arena",
+    "venue_city": "Norfolk",
+    "venue_state": "VA",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "ODU -16.5",
+      "details_kind": "spread",
+      "details_display": "Old Dominion Monarchs -16.5",
+      "over_under": 144.5,
+      "moneyline_away": "OFF",
+      "moneyline_home": "OFF"
+     }
+    ]
+   },
+   {
+    "id": "401926861",
+    "day": "day_after",
+    "start_iso": "2026-12-28T23:00Z",
+    "start_et": "6:00 PM ET",
+    "start_et_iso": "2026-12-28T18:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 6:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Johns Hopkins Blue Jays",
+     "abbr": "JHU",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Towson Tigers",
+     "abbr": "TOW",
+     "record": "7-6",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "SECU Arena",
+    "venue_city": "Towson",
+    "venue_state": "MD",
+    "broadcasts": [
+     "FloSports"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401929454",
+    "day": "day_after",
+    "start_iso": "2026-12-29T00:00Z",
+    "start_et": "7:00 PM ET",
+    "start_et_iso": "2026-12-28T19:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 7:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Notre Dame (MD) Gators",
+     "abbr": "NDMD",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "James Madison Dukes",
+     "abbr": "JMU",
+     "record": "10-4",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Atlantic Union Bank Center",
+    "venue_city": "Harrisonburg",
+    "venue_state": "VA",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401928350",
+    "day": "day_after",
+    "start_iso": "2026-12-29T00:00Z",
+    "start_et": "7:00 PM ET",
+    "start_et_iso": "2026-12-28T19:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 7:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Columbia International Rams",
+     "abbr": "CIU",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Presbyterian Blue Hose",
+     "abbr": "PRES",
+     "record": "6-8",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Templeton Center",
+    "venue_city": "Clinton",
+    "venue_state": "SC",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401920421",
+    "day": "day_after",
+    "start_iso": "2026-12-29T00:00Z",
+    "start_et": "7:00 PM ET",
+    "start_et_iso": "2026-12-28T19:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 7:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Pfeiffer Falcons",
+     "abbr": "PFEI",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "High Point Panthers",
+     "abbr": "HPU",
+     "record": "14-1",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Qubein Center",
+    "venue_city": "High Point",
+    "venue_state": "NC",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401928803",
+    "day": "day_after",
+    "start_iso": "2026-12-29T00:30Z",
+    "start_et": "7:30 PM ET",
+    "start_et_iso": "2026-12-28T19:30-05:00",
+    "state": "pre",
+    "status": "12/28 - 7:30 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Bethel (TN) Wildcats",
+     "abbr": "BTTN",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Western Kentucky Hilltoppers",
+     "abbr": "WKU",
+     "record": "9-4",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "E.A. Diddle Arena",
+    "venue_city": "Bowling Green",
+    "venue_state": "KY",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401917946",
+    "day": "day_after",
+    "start_iso": "2026-12-29T00:30Z",
+    "start_et": "7:30 PM ET",
+    "start_et_iso": "2026-12-28T19:30-05:00",
+    "state": "pre",
+    "status": "12/28 - 7:30 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Stetson Hatters",
+     "abbr": "STET",
+     "record": "4-10",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Central Arkansas Bears",
+     "abbr": "CARK",
+     "record": "10-4",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Farris Center",
+    "venue_city": "Conway",
+    "venue_state": "AR",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401906799",
+    "day": "day_after",
+    "start_iso": "2026-12-29T00:30Z",
+    "start_et": "7:30 PM ET",
+    "start_et_iso": "2026-12-28T19:30-05:00",
+    "state": "pre",
+    "status": "12/28 - 7:30 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Campbell Fighting Camels",
+     "abbr": "CAM",
+     "record": "6-7",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Mississippi State Bulldogs",
+     "abbr": "MSST",
+     "record": "9-4",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Humphrey Coliseum",
+    "venue_city": "Starkville",
+    "venue_state": "MS",
+    "broadcasts": [
+     "SECN+"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "MSST -16.5",
+      "details_kind": "spread",
+      "details_display": "Mississippi State Bulldogs -16.5",
+      "over_under": 153.5,
+      "moneyline_away": "OFF",
+      "moneyline_home": "OFF"
+     }
+    ]
+   },
+   {
+    "id": "401930569",
+    "day": "day_after",
+    "start_iso": "2026-12-29T01:00Z",
+    "start_et": "8:00 PM ET",
+    "start_et_iso": "2026-12-28T20:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 8:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Mobile Rams",
+     "abbr": "MOBL",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "South Alabama Jaguars",
+     "abbr": "USA",
+     "record": "7-7",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Mitchell Center",
+    "venue_city": "Mobile",
+    "venue_state": "AL",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401927870",
+    "day": "day_after",
+    "start_iso": "2026-12-29T01:00Z",
+    "start_et": "8:00 PM ET",
+    "start_et_iso": "2026-12-28T20:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 8:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Benedictine Mesa Redhawks",
+     "abbr": "BENU",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Northern Arizona Lumberjacks",
+     "abbr": "NAU",
+     "record": "5-8",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Rolle Activity Center",
+    "venue_city": "Flagstaff",
+    "venue_state": "AZ",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401923398",
+    "day": "day_after",
+    "start_iso": "2026-12-29T01:00Z",
+    "start_et": "8:00 PM ET",
+    "start_et_iso": "2026-12-28T20:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 8:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Brescia Bearcats",
+     "abbr": "BRES",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Southern Indiana Screaming Eagles",
+     "abbr": "USI",
+     "record": "5-9",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Liberty Arena (IN)",
+    "venue_city": "Evansville",
+    "venue_state": "IN",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401922258",
+    "day": "day_after",
+    "start_iso": "2026-12-29T01:00Z",
+    "start_et": "8:00 PM ET",
+    "start_et_iso": "2026-12-28T20:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 8:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "West Florida Argonauts",
+     "abbr": "UWF",
+     "record": "4-11",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Tarleton State Texans",
+     "abbr": "TAR",
+     "record": "9-5",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "EECU Center",
+    "venue_city": "Stephenville",
+    "venue_state": "TX",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "TAR -8.5",
+      "details_kind": "spread",
+      "details_display": "Tarleton State Texans -8.5",
+      "over_under": 143.5,
+      "moneyline_away": "OFF",
+      "moneyline_home": "OFF"
+     }
+    ]
+   },
+   {
+    "id": "401917959",
+    "day": "day_after",
+    "start_iso": "2026-12-29T01:00Z",
+    "start_et": "8:00 PM ET",
+    "start_et_iso": "2026-12-28T20:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 8:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "UT Southern Firehawks",
+     "abbr": "UTSO",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Austin Peay Governors",
+     "abbr": "APSU",
+     "record": "5-8",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "F&M Bank Arena",
+    "venue_city": "Clarksville",
+    "venue_state": "TN",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401906814",
+    "day": "day_after",
+    "start_iso": "2026-12-29T01:00Z",
+    "start_et": "8:00 PM ET",
+    "start_et_iso": "2026-12-28T20:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 8:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "UL Monroe Warhawks",
+     "abbr": "ULM",
+     "record": "3-11",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Oklahoma Sooners",
+     "abbr": "OU",
+     "record": "8-5",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Lloyd Noble Center",
+    "venue_city": "Norman",
+    "venue_state": "OK",
+    "broadcasts": [
+     "SECN+"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "OU -25.5",
+      "details_kind": "spread",
+      "details_display": "Oklahoma Sooners -25.5",
+      "over_under": 144.5,
+      "moneyline_away": "OFF",
+      "moneyline_home": "OFF"
+     }
+    ]
+   },
+   {
+    "id": "401922027",
+    "day": "day_after",
+    "start_iso": "2026-12-29T02:00Z",
+    "start_et": "9:00 PM ET",
+    "start_et_iso": "2026-12-28T21:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 9:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Northwest Indian RedHawks",
+     "abbr": "NWIC",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Idaho State Bengals",
+     "abbr": "IDST",
+     "record": "4-9",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Reed Gym",
+    "venue_city": "Pocatello",
+    "venue_state": "ID",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401911530",
+    "day": "day_after",
+    "start_iso": "2026-12-29T02:00Z",
+    "start_et": "9:00 PM ET",
+    "start_et_iso": "2026-12-28T21:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 9:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Pacific Union Pioneers",
+     "abbr": "PUC",
+     "record": null,
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "UC Davis Aggies",
+     "abbr": "UCD",
+     "record": "8-5",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "University Credit Union Center",
+    "venue_city": "Davis",
+    "venue_state": "CA",
+    "broadcasts": [
+     "MW+"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401924726",
+    "day": "day_after",
+    "start_iso": "2026-12-29T03:00Z",
+    "start_et": "10:00 PM ET",
+    "start_et_iso": "2026-12-28T22:00-05:00",
+    "state": "pre",
+    "status": "12/28 - 10:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Cornell Big Red",
+     "abbr": "COR",
+     "record": "8-5",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Washington Huskies",
+     "abbr": "WASH",
+     "record": "7-6",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Alaska Airlines Arena",
+    "venue_city": "Seattle",
+    "venue_state": "WA",
+    "broadcasts": [
+     "NBCSN"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "WASH -13.5",
+      "details_kind": "spread",
+      "details_display": "Washington Huskies -13.5",
+      "over_under": 159.5,
+      "moneyline_away": "OFF",
+      "moneyline_home": "OFF"
+     }
+    ]
    }
   ]
  }

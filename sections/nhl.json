@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2026-12-26T14:59:27-05:00",
+ "generated_at_et": "2026-12-26T20:18:17-05:00",
  "today_et": "2026-12-26",
  "tomorrow_et": "2026-12-27",
  "section": "nhl",
@@ -17,22 +17,22 @@
     "start_iso": "2026-12-26T23:00Z",
     "start_et": "6:00 PM ET",
     "start_et_iso": "2026-12-26T18:00-05:00",
-    "state": "pre",
-    "status": "12/26 - 6:00 PM EST",
+    "state": "in",
+    "status": "11:12 - 3rd",
     "neutral_site": false,
     "away": {
      "name": "Tampa Bay Lightning",
      "abbr": "TB",
      "record": "20-12-5",
      "rank": null,
-     "score": "0"
+     "score": "1"
     },
     "home": {
      "name": "Florida Panthers",
      "abbr": "FLA",
      "record": "21-11-5",
      "rank": null,
-     "score": "0"
+     "score": "4"
     },
     "venue": "Amerant Bank Arena",
     "venue_city": "Sunrise",
@@ -42,17 +42,7 @@
      "Scripps Sports",
      "The Spot - MTN"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "FLA -110",
-      "details_kind": "moneyline",
-      "details_display": "Florida Panthers -110",
-      "over_under": 6.5,
-      "moneyline_away": "-110",
-      "moneyline_home": "-110"
-     }
-    ]
+    "odds": []
    },
    {
     "id": "401892995",
@@ -60,22 +50,22 @@
     "start_iso": "2026-12-27T00:00Z",
     "start_et": "7:00 PM ET",
     "start_et_iso": "2026-12-26T19:00-05:00",
-    "state": "pre",
-    "status": "12/26 - 7:00 PM EST",
+    "state": "in",
+    "status": "13:38 - 2nd",
     "neutral_site": false,
     "away": {
      "name": "New York Islanders",
      "abbr": "NYI",
      "record": "18-12-7",
      "rank": null,
-     "score": "0"
+     "score": "1"
     },
     "home": {
      "name": "Boston Bruins",
      "abbr": "BOS",
      "record": "19-17-1",
      "rank": null,
-     "score": "0"
+     "score": "2"
     },
     "venue": "TD Garden",
     "venue_city": "Boston",
@@ -85,17 +75,7 @@
      "MSGSN",
      "NESN"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "BOS -130",
-      "details_kind": "moneyline",
-      "details_display": "Boston Bruins -130",
-      "over_under": 6.5,
-      "moneyline_away": "+110",
-      "moneyline_home": "-130"
-     }
-    ]
+    "odds": []
    },
    {
     "id": "401892996",
@@ -103,22 +83,22 @@
     "start_iso": "2026-12-27T00:00Z",
     "start_et": "7:00 PM ET",
     "start_et_iso": "2026-12-26T19:00-05:00",
-    "state": "pre",
-    "status": "12/26 - 7:00 PM EST",
+    "state": "in",
+    "status": "9:05 - 2nd",
     "neutral_site": false,
     "away": {
      "name": "New Jersey Devils",
      "abbr": "NJ",
      "record": "27-11-0",
      "rank": null,
-     "score": "0"
+     "score": "1"
     },
     "home": {
      "name": "Buffalo Sabres",
      "abbr": "BUF",
      "record": "19-13-5",
      "rank": null,
-     "score": "0"
+     "score": "2"
     },
     "venue": "KeyBank Center",
     "venue_city": "Buffalo",
@@ -128,17 +108,7 @@
      "MSG",
      "MSGB"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "NJ -142",
-      "details_kind": "moneyline",
-      "details_display": "New Jersey Devils -142",
-      "over_under": 6.5,
-      "moneyline_away": "-142",
-      "moneyline_home": "+120"
-     }
-    ]
+    "odds": []
    },
    {
     "id": "401892997",
@@ -146,22 +116,22 @@
     "start_iso": "2026-12-27T00:00Z",
     "start_et": "7:00 PM ET",
     "start_et_iso": "2026-12-26T19:00-05:00",
-    "state": "pre",
-    "status": "12/26 - 7:00 PM EST",
+    "state": "in",
+    "status": "End of 1st",
     "neutral_site": false,
     "away": {
      "name": "Toronto Maple Leafs",
      "abbr": "TOR",
      "record": "12-21-6",
      "rank": null,
-     "score": "0"
+     "score": "1"
     },
     "home": {
      "name": "Montreal Canadiens",
      "abbr": "MTL",
      "record": "18-12-8",
      "rank": null,
-     "score": "0"
+     "score": "1"
     },
     "venue": "Bell Centre",
     "venue_city": "Montreal",
@@ -169,17 +139,7 @@
     "broadcasts": [
      "ESPN+"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "MTL -155",
-      "details_kind": "moneyline",
-      "details_display": "Montreal Canadiens -155",
-      "over_under": 6.5,
-      "moneyline_away": "+130",
-      "moneyline_home": "-155"
-     }
-    ]
+    "odds": []
    },
    {
     "id": "401892999",
@@ -187,22 +147,22 @@
     "start_iso": "2026-12-27T00:00Z",
     "start_et": "7:00 PM ET",
     "start_et_iso": "2026-12-26T19:00-05:00",
-    "state": "pre",
-    "status": "12/26 - 7:00 PM EST",
+    "state": "in",
+    "status": "10:07 - 2nd",
     "neutral_site": false,
     "away": {
      "name": "Pittsburgh Penguins",
      "abbr": "PIT",
      "record": "15-19-3",
      "rank": null,
-     "score": "0"
+     "score": "1"
     },
     "home": {
      "name": "Carolina Hurricanes",
      "abbr": "CAR",
      "record": "27-6-3",
      "rank": null,
-     "score": "0"
+     "score": "1"
     },
     "venue": "Lenovo Center",
     "venue_city": "Raleigh",
@@ -212,17 +172,7 @@
      "CARNHL",
      "WRAL-TV"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "CAR -360",
-      "details_kind": "moneyline",
-      "details_display": "Carolina Hurricanes -360",
-      "over_under": 6.5,
-      "moneyline_away": "+285",
-      "moneyline_home": "-360"
-     }
-    ]
+    "odds": []
    },
    {
     "id": "401893000",
@@ -230,8 +180,8 @@
     "start_iso": "2026-12-27T00:00Z",
     "start_et": "7:00 PM ET",
     "start_et_iso": "2026-12-26T19:00-05:00",
-    "state": "pre",
-    "status": "12/26 - 7:00 PM EST",
+    "state": "in",
+    "status": "9:12 - 2nd",
     "neutral_site": false,
     "away": {
      "name": "Detroit Red Wings",
@@ -255,17 +205,7 @@
      "Scripps Sports",
      "DSN"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "NSH -135",
-      "details_kind": "moneyline",
-      "details_display": "Nashville Predators -135",
-      "over_under": 6.5,
-      "moneyline_away": "+114",
-      "moneyline_home": "-135"
-     }
-    ]
+    "odds": []
    },
    {
     "id": "401893001",
@@ -273,15 +213,15 @@
     "start_iso": "2026-12-27T00:00Z",
     "start_et": "7:00 PM ET",
     "start_et_iso": "2026-12-26T19:00-05:00",
-    "state": "pre",
-    "status": "12/26 - 7:00 PM EST",
+    "state": "in",
+    "status": "18:33 - 2nd",
     "neutral_site": false,
     "away": {
      "name": "Winnipeg Jets",
      "abbr": "WPG",
      "record": "19-15-5",
      "rank": null,
-     "score": "0"
+     "score": "2"
     },
     "home": {
      "name": "Minnesota Wild",
@@ -297,17 +237,7 @@
      "ESPN+",
      "MINNHL"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "MIN -218",
-      "details_kind": "moneyline",
-      "details_display": "Minnesota Wild -218",
-      "over_under": 6.5,
-      "moneyline_away": "+180",
-      "moneyline_home": "-218"
-     }
-    ]
+    "odds": []
    },
    {
     "id": "401892998",
@@ -315,22 +245,22 @@
     "start_iso": "2026-12-27T01:00Z",
     "start_et": "8:00 PM ET",
     "start_et_iso": "2026-12-26T20:00-05:00",
-    "state": "pre",
-    "status": "12/26 - 8:00 PM EST",
+    "state": "in",
+    "status": "15:05 - 1st",
     "neutral_site": false,
     "away": {
      "name": "Columbus Blue Jackets",
      "abbr": "CBJ",
      "record": "18-17-1",
      "rank": null,
-     "score": "0"
+     "score": "1"
     },
     "home": {
      "name": "Washington Capitals",
      "abbr": "WSH",
      "record": "19-15-0",
      "rank": null,
-     "score": "0"
+     "score": "1"
     },
     "venue": "Capital One Arena",
     "venue_city": "Washington",
@@ -340,17 +270,7 @@
      "CBJNHL",
      "MNMT"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "WSH -192",
-      "details_kind": "moneyline",
-      "details_display": "Washington Capitals -192",
-      "over_under": 6.5,
-      "moneyline_away": "+160",
-      "moneyline_home": "-192"
-     }
-    ]
+    "odds": []
    },
    {
     "id": "401893002",
@@ -644,12 +564,12 @@
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "DAL -112",
+      "details": "DAL -105",
       "details_kind": "moneyline",
-      "details_display": "Dallas Stars -112",
+      "details_display": "Dallas Stars -105",
       "over_under": 5.5,
-      "moneyline_away": "-112",
-      "moneyline_home": "-108"
+      "moneyline_away": "-105",
+      "moneyline_home": "-115"
      }
     ]
    },
@@ -729,12 +649,12 @@
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "OTT -180",
+      "details": "OTT -198",
       "details_kind": "moneyline",
-      "details_display": "Ottawa Senators -180",
+      "details_display": "Ottawa Senators -198",
       "over_under": 5.5,
-      "moneyline_away": "-180",
-      "moneyline_home": "+150"
+      "moneyline_away": "-198",
+      "moneyline_home": "+164"
      }
     ]
    },

@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2026-12-26T14:59:27-05:00",
+ "generated_at_et": "2026-12-26T20:18:17-05:00",
  "today_et": "2026-12-26",
  "tomorrow_et": "2026-12-27",
  "section": "ufc",
@@ -7,7 +7,7 @@
  "source": "ESPN public JSON mma/ufc scoreboard (dates=2027)",
  "counts": {
   "events": 10,
-  "bouts": 67
+  "bouts": 69
  },
  "events": [
   {
@@ -22,6 +22,28 @@
    "country": "USA",
    "status": "Scheduled",
    "bouts": [
+    {
+     "id": "401954298",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Douglas da Lapa",
+       "record": "7-0-0",
+       "country": "Brazil"
+      },
+      {
+       "name": "Jackson McVey",
+       "record": "8-2-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-16T22:00Z",
+     "start_et": "5:00 PM ET"
+    },
     {
      "id": "401936039",
      "weight_class": "Bantamweight",
@@ -309,7 +331,7 @@
      "start_et": "8:00 PM ET"
     }
    ],
-   "bout_count": 13,
+   "bout_count": 14,
    "card_pending": false
   },
   {
@@ -523,6 +545,28 @@
      "start_et": "8:00 PM ET"
     },
     {
+     "id": "401954268",
+     "weight_class": "Heavyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Curtis Blaydes",
+       "record": "20-6-0",
+       "country": "USA"
+      },
+      {
+       "name": "Tyrell Fortune",
+       "record": "18-4-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-24T01:00Z",
+     "start_et": "8:00 PM ET"
+    },
+    {
      "id": "401937494",
      "weight_class": "Welterweight",
      "rounds": 3,
@@ -589,7 +633,7 @@
      "start_et": "8:00 PM ET"
     }
    ],
-   "bout_count": 12,
+   "bout_count": 13,
    "card_pending": false
   },
   {

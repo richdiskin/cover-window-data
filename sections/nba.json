@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2026-12-26T14:59:27-05:00",
+ "generated_at_et": "2026-12-26T20:18:17-05:00",
  "today_et": "2026-12-26",
  "tomorrow_et": "2026-12-27",
  "section": "nba",
@@ -17,22 +17,22 @@
     "start_iso": "2026-12-26T18:00Z",
     "start_et": "1:00 PM ET",
     "start_et_iso": "2026-12-26T13:00-05:00",
-    "state": "in",
-    "status": "11:50 - 4th",
+    "state": "post",
+    "status": "Final",
     "neutral_site": false,
     "away": {
      "name": "Portland Trail Blazers",
      "abbr": "POR",
-     "record": "17-13",
+     "record": "17-14",
      "rank": null,
-     "score": "84"
+     "score": "113"
     },
     "home": {
      "name": "Washington Wizards",
      "abbr": "WSH",
-     "record": "11-20",
+     "record": "12-20",
      "rank": null,
-     "score": "95"
+     "score": "123"
     },
     "venue": "Capital One Arena",
     "venue_city": "Washington",
@@ -51,22 +51,22 @@
     "start_iso": "2026-12-26T20:30Z",
     "start_et": "3:30 PM ET",
     "start_et_iso": "2026-12-26T15:30-05:00",
-    "state": "pre",
-    "status": "12/26 - 3:30 PM EST",
+    "state": "post",
+    "status": "Final",
     "neutral_site": false,
     "away": {
      "name": "Charlotte Hornets",
      "abbr": "CHA",
-     "record": "11-18",
+     "record": "12-18",
      "rank": null,
-     "score": "0"
+     "score": "111"
     },
     "home": {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "record": "18-11",
+     "record": "18-12",
      "rank": null,
-     "score": "0"
+     "score": "107"
     },
     "venue": "State Farm Arena",
     "venue_city": "Atlanta",
@@ -74,17 +74,7 @@
     "broadcasts": [
      "NBA League Pass"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "ATL -5.5",
-      "details_kind": "spread",
-      "details_display": "Atlanta Hawks -5.5",
-      "over_under": 211.5,
-      "moneyline_away": "+180",
-      "moneyline_home": "-216"
-     }
-    ]
+    "odds": []
    },
    {
     "id": "401910189",
@@ -92,22 +82,22 @@
     "start_iso": "2026-12-26T22:00Z",
     "start_et": "5:00 PM ET",
     "start_et_iso": "2026-12-26T17:00-05:00",
-    "state": "pre",
-    "status": "12/26 - 5:00 PM EST",
+    "state": "post",
+    "status": "Final",
     "neutral_site": false,
     "away": {
      "name": "Indiana Pacers",
      "abbr": "IND",
-     "record": "13-17",
+     "record": "14-17",
      "rank": null,
-     "score": "0"
+     "score": "118"
     },
     "home": {
      "name": "Utah Jazz",
      "abbr": "UTAH",
-     "record": "8-23",
+     "record": "8-24",
      "rank": null,
-     "score": "0"
+     "score": "114"
     },
     "venue": "Delta Center",
     "venue_city": "Salt Lake City",
@@ -118,17 +108,7 @@
      "KJZZ-TV",
      "Jazz+"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "IND -2.5",
-      "details_kind": "spread",
-      "details_display": "Indiana Pacers -2.5",
-      "over_under": 232.5,
-      "moneyline_away": "-148",
-      "moneyline_home": "+125"
-     }
-    ]
+    "odds": []
    },
    {
     "id": "401910190",
@@ -136,22 +116,22 @@
     "start_iso": "2026-12-26T23:00Z",
     "start_et": "6:00 PM ET",
     "start_et_iso": "2026-12-26T18:00-05:00",
-    "state": "pre",
-    "status": "12/26 - 6:00 PM EST",
+    "state": "in",
+    "status": "3:20 - 4th",
     "neutral_site": false,
     "away": {
      "name": "New Orleans Pelicans",
      "abbr": "NO",
      "record": "8-24",
      "rank": null,
-     "score": "0"
+     "score": "101"
     },
     "home": {
      "name": "Brooklyn Nets",
      "abbr": "BKN",
      "record": "11-19",
      "rank": null,
-     "score": "0"
+     "score": "101"
     },
     "venue": "Barclays Center",
     "venue_city": "Brooklyn",
@@ -162,17 +142,7 @@
      "Pelicans.com",
      "DAZN (YES)"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "BKN -2.5",
-      "details_kind": "spread",
-      "details_display": "Brooklyn Nets -2.5",
-      "over_under": 223.5,
-      "moneyline_away": "+110",
-      "moneyline_home": "-130"
-     }
-    ]
+    "odds": []
    },
    {
     "id": "401910191",
@@ -180,22 +150,22 @@
     "start_iso": "2026-12-27T00:00Z",
     "start_et": "7:00 PM ET",
     "start_et_iso": "2026-12-26T19:00-05:00",
-    "state": "pre",
-    "status": "12/26 - 7:00 PM EST",
+    "state": "in",
+    "status": "Halftime",
     "neutral_site": false,
     "away": {
      "name": "Toronto Raptors",
      "abbr": "TOR",
      "record": "12-18",
      "rank": null,
-     "score": "0"
+     "score": "53"
     },
     "home": {
      "name": "Orlando Magic",
      "abbr": "ORL",
      "record": "15-14",
      "rank": null,
-     "score": "0"
+     "score": "43"
     },
     "venue": "Kia Center",
     "venue_city": "Orlando",
@@ -203,17 +173,7 @@
     "broadcasts": [
      "NBA League Pass"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "ORL -3.5",
-      "details_kind": "spread",
-      "details_display": "Orlando Magic -3.5",
-      "over_under": 215.5,
-      "moneyline_away": "+136",
-      "moneyline_home": "-161"
-     }
-    ]
+    "odds": []
    },
    {
     "id": "401910192",
@@ -221,22 +181,22 @@
     "start_iso": "2026-12-27T01:00Z",
     "start_et": "8:00 PM ET",
     "start_et_iso": "2026-12-26T20:00-05:00",
-    "state": "pre",
-    "status": "12/26 - 8:00 PM EST",
+    "state": "in",
+    "status": "8:09 - 1st",
     "neutral_site": false,
     "away": {
      "name": "Detroit Pistons",
      "abbr": "DET",
      "record": "17-13",
      "rank": null,
-     "score": "0"
+     "score": "10"
     },
     "home": {
      "name": "Chicago Bulls",
      "abbr": "CHI",
      "record": "13-17",
      "rank": null,
-     "score": "0"
+     "score": "10"
     },
     "venue": "United Center",
     "venue_city": "Chicago",
@@ -244,17 +204,7 @@
     "broadcasts": [
      "NBA League Pass"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "DET -4.5",
-      "details_kind": "spread",
-      "details_display": "Detroit Pistons -4.5",
-      "over_under": 225.5,
-      "moneyline_away": "-185",
-      "moneyline_home": "+155"
-     }
-    ]
+    "odds": []
    },
    {
     "id": "401910193",
@@ -262,22 +212,22 @@
     "start_iso": "2026-12-27T01:00Z",
     "start_et": "8:00 PM ET",
     "start_et_iso": "2026-12-26T20:00-05:00",
-    "state": "pre",
-    "status": "12/26 - 8:00 PM EST",
+    "state": "in",
+    "status": "7:46 - 1st",
     "neutral_site": false,
     "away": {
      "name": "Phoenix Suns",
      "abbr": "PHX",
      "record": "15-15",
      "rank": null,
-     "score": "0"
+     "score": "4"
     },
     "home": {
      "name": "Dallas Mavericks",
      "abbr": "DAL",
      "record": "18-11",
      "rank": null,
-     "score": "0"
+     "score": "8"
     },
     "venue": "American Airlines Center",
     "venue_city": "Dallas",
@@ -289,17 +239,7 @@
      "Suns Live",
      "Arizona's Family CBS5"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "DAL -2.5",
-      "details_kind": "spread",
-      "details_display": "Dallas Mavericks -2.5",
-      "over_under": 220.5,
-      "moneyline_away": "+119",
-      "moneyline_home": "-140"
-     }
-    ]
+    "odds": []
    },
    {
     "id": "401910194",
@@ -338,9 +278,9 @@
       "details": "MEM -9.5",
       "details_kind": "spread",
       "details_display": "Memphis Grizzlies -9.5",
-      "over_under": 221.5,
-      "moneyline_away": "-372",
-      "moneyline_home": "+295"
+      "over_under": 222.5,
+      "moneyline_away": "-394",
+      "moneyline_home": "+311"
      }
     ]
    }
@@ -377,7 +317,17 @@
      "KSBI",
      "Thunder App"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "HOU -13.5",
+      "details_kind": "spread",
+      "details_display": "Houston Rockets -13.5",
+      "over_under": 216.5,
+      "moneyline_away": "+640",
+      "moneyline_home": "-970"
+     }
+    ]
    },
    {
     "id": "401910196",
@@ -391,7 +341,7 @@
     "away": {
      "name": "Washington Wizards",
      "abbr": "WSH",
-     "record": "11-20",
+     "record": "12-20",
      "rank": null,
      "score": "0"
     },
@@ -410,7 +360,17 @@
      "MNMT",
      "DAZN CLE"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "CLE -11.5",
+      "details_kind": "spread",
+      "details_display": "Cleveland Cavaliers -11.5",
+      "over_under": 228.5,
+      "moneyline_away": "+389",
+      "moneyline_home": "-511"
+     }
+    ]
    },
    {
     "id": "401910197",
@@ -424,7 +384,7 @@
     "away": {
      "name": "Charlotte Hornets",
      "abbr": "CHA",
-     "record": "11-18",
+     "record": "12-18",
      "rank": null,
      "score": "0"
     },
@@ -441,7 +401,17 @@
     "broadcasts": [
      "NBA League Pass"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "MIA -9.5",
+      "details_kind": "spread",
+      "details_display": "Miami Heat -9.5",
+      "over_under": 220.5,
+      "moneyline_away": "+334",
+      "moneyline_home": "-427"
+     }
+    ]
    },
    {
     "id": "401910198",
@@ -473,7 +443,17 @@
      "NBA League Pass",
      "DAZN (YES)"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "NY -10.5",
+      "details_kind": "spread",
+      "details_display": "New York Knicks -10.5",
+      "over_under": 214.5,
+      "moneyline_away": "+365",
+      "moneyline_home": "-473"
+     }
+    ]
    },
    {
     "id": "401910199",
@@ -520,7 +500,7 @@
     "away": {
      "name": "Utah Jazz",
      "abbr": "UTAH",
-     "record": "8-23",
+     "record": "8-24",
      "rank": null,
      "score": "0"
     },
@@ -553,7 +533,7 @@
     "away": {
      "name": "Portland Trail Blazers",
      "abbr": "POR",
-     "record": "17-13",
+     "record": "17-14",
      "rank": null,
      "score": "0"
     },
@@ -585,7 +565,7 @@
     "away": {
      "name": "Atlanta Hawks",
      "abbr": "ATL",
-     "record": "18-11",
+     "record": "18-12",
      "rank": null,
      "score": "0"
     },
@@ -617,7 +597,7 @@
     "away": {
      "name": "Indiana Pacers",
      "abbr": "IND",
-     "record": "13-17",
+     "record": "14-17",
      "rank": null,
      "score": "0"
     },
