@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2026-12-26T20:18:17-05:00",
+ "generated_at_et": "2026-12-26T22:50:57-05:00",
  "today_et": "2026-12-26",
  "tomorrow_et": "2026-12-27",
  "day_after_et": "2026-12-28",
@@ -172,9 +172,9 @@
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "MISS -33.5",
+      "details": "MISS -34.5",
       "details_kind": "spread",
-      "details_display": "Ole Miss Rebels -33.5",
+      "details_display": "Ole Miss Rebels -34.5",
       "over_under": 142.5,
       "moneyline_away": "OFF",
       "moneyline_home": "OFF"
@@ -213,9 +213,9 @@
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "UK -32.5",
+      "details": "UK -31.5",
       "details_kind": "spread",
-      "details_display": "Kentucky Wildcats -32.5",
+      "details_display": "Kentucky Wildcats -31.5",
       "over_under": 148.5,
       "moneyline_away": "OFF",
       "moneyline_home": "OFF"
@@ -251,7 +251,17 @@
     "broadcasts": [
      "ESPN+"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "TTU -36.5",
+      "details_kind": "spread",
+      "details_display": "Texas Tech Red Raiders -36.5",
+      "over_under": 135.5,
+      "moneyline_away": "OFF",
+      "moneyline_home": "OFF"
+     }
+    ]
    },
    {
     "id": "401921814",
@@ -797,10 +807,10 @@
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "ODU -16.5",
+      "details": "ODU -15.5",
       "details_kind": "spread",
-      "details_display": "Old Dominion Monarchs -16.5",
-      "over_under": 144.5,
+      "details_display": "Old Dominion Monarchs -15.5",
+      "over_under": 145.5,
       "moneyline_away": "OFF",
       "moneyline_home": "OFF"
      }
@@ -1158,9 +1168,9 @@
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "TAR -8.5",
+      "details": "TAR -7.5",
       "details_kind": "spread",
-      "details_display": "Tarleton State Texans -8.5",
+      "details_display": "Tarleton State Texans -7.5",
       "over_under": 143.5,
       "moneyline_away": "OFF",
       "moneyline_home": "OFF"
@@ -1333,9 +1343,9 @@
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "WASH -13.5",
+      "details": "WASH -14.5",
       "details_kind": "spread",
-      "details_display": "Washington Huskies -13.5",
+      "details_display": "Washington Huskies -14.5",
       "over_under": 159.5,
       "moneyline_away": "OFF",
       "moneyline_home": "OFF"

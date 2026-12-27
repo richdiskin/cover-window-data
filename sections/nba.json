@@ -1,5 +1,5 @@
 {
- "generated_at_et": "2026-12-26T20:18:17-05:00",
+ "generated_at_et": "2026-12-26T22:50:57-05:00",
  "today_et": "2026-12-26",
  "tomorrow_et": "2026-12-27",
  "section": "nba",
@@ -116,22 +116,22 @@
     "start_iso": "2026-12-26T23:00Z",
     "start_et": "6:00 PM ET",
     "start_et_iso": "2026-12-26T18:00-05:00",
-    "state": "in",
-    "status": "3:20 - 4th",
+    "state": "post",
+    "status": "Final",
     "neutral_site": false,
     "away": {
      "name": "New Orleans Pelicans",
      "abbr": "NO",
-     "record": "8-24",
+     "record": "8-25",
      "rank": null,
-     "score": "101"
+     "score": "110"
     },
     "home": {
      "name": "Brooklyn Nets",
      "abbr": "BKN",
-     "record": "11-19",
+     "record": "12-19",
      "rank": null,
-     "score": "101"
+     "score": "113"
     },
     "venue": "Barclays Center",
     "venue_city": "Brooklyn",
@@ -150,22 +150,22 @@
     "start_iso": "2026-12-27T00:00Z",
     "start_et": "7:00 PM ET",
     "start_et_iso": "2026-12-26T19:00-05:00",
-    "state": "in",
-    "status": "Halftime",
+    "state": "post",
+    "status": "Final",
     "neutral_site": false,
     "away": {
      "name": "Toronto Raptors",
      "abbr": "TOR",
-     "record": "12-18",
+     "record": "12-19",
      "rank": null,
-     "score": "53"
+     "score": "84"
     },
     "home": {
      "name": "Orlando Magic",
      "abbr": "ORL",
-     "record": "15-14",
+     "record": "16-14",
      "rank": null,
-     "score": "43"
+     "score": "94"
     },
     "venue": "Kia Center",
     "venue_city": "Orlando",
@@ -181,22 +181,22 @@
     "start_iso": "2026-12-27T01:00Z",
     "start_et": "8:00 PM ET",
     "start_et_iso": "2026-12-26T20:00-05:00",
-    "state": "in",
-    "status": "8:09 - 1st",
+    "state": "post",
+    "status": "Final",
     "neutral_site": false,
     "away": {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "record": "17-13",
+     "record": "18-13",
      "rank": null,
-     "score": "10"
+     "score": "115"
     },
     "home": {
      "name": "Chicago Bulls",
      "abbr": "CHI",
-     "record": "13-17",
+     "record": "13-18",
      "rank": null,
-     "score": "10"
+     "score": "106"
     },
     "venue": "United Center",
     "venue_city": "Chicago",
@@ -212,22 +212,22 @@
     "start_iso": "2026-12-27T01:00Z",
     "start_et": "8:00 PM ET",
     "start_et_iso": "2026-12-26T20:00-05:00",
-    "state": "in",
-    "status": "7:46 - 1st",
+    "state": "post",
+    "status": "Final",
     "neutral_site": false,
     "away": {
      "name": "Phoenix Suns",
      "abbr": "PHX",
-     "record": "15-15",
+     "record": "15-16",
      "rank": null,
-     "score": "4"
+     "score": "109"
     },
     "home": {
      "name": "Dallas Mavericks",
      "abbr": "DAL",
-     "record": "18-11",
+     "record": "19-11",
      "rank": null,
-     "score": "8"
+     "score": "117"
     },
     "venue": "American Airlines Center",
     "venue_city": "Dallas",
@@ -247,22 +247,22 @@
     "start_iso": "2026-12-27T03:30Z",
     "start_et": "10:30 PM ET",
     "start_et_iso": "2026-12-26T22:30-05:00",
-    "state": "pre",
-    "status": "12/26 - 10:30 PM EST",
+    "state": "in",
+    "status": "7:44 - 1st",
     "neutral_site": false,
     "away": {
      "name": "Memphis Grizzlies",
      "abbr": "MEM",
      "record": "21-11",
      "rank": null,
-     "score": "0"
+     "score": "18"
     },
     "home": {
      "name": "LA Clippers",
      "abbr": "LAC",
      "record": "6-23",
      "rank": null,
-     "score": "0"
+     "score": "8"
     },
     "venue": "Intuit Dome",
     "venue_city": "Inglewood",
@@ -272,17 +272,7 @@
      "DAZN MEM",
      "ClipperVision"
     ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "MEM -9.5",
-      "details_kind": "spread",
-      "details_display": "Memphis Grizzlies -9.5",
-      "over_under": 222.5,
-      "moneyline_away": "-394",
-      "moneyline_home": "+311"
-     }
-    ]
+    "odds": []
    }
   ],
   "tomorrow": [
@@ -320,12 +310,12 @@
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "HOU -13.5",
+      "details": "HOU -15.5",
       "details_kind": "spread",
-      "details_display": "Houston Rockets -13.5",
-      "over_under": 216.5,
-      "moneyline_away": "+640",
-      "moneyline_home": "-970"
+      "details_display": "Houston Rockets -15.5",
+      "over_under": 217.5,
+      "moneyline_away": "+620",
+      "moneyline_home": "-920"
      }
     ]
    },
@@ -407,9 +397,9 @@
       "details": "MIA -9.5",
       "details_kind": "spread",
       "details_display": "Miami Heat -9.5",
-      "over_under": 220.5,
-      "moneyline_away": "+334",
-      "moneyline_home": "-427"
+      "over_under": 218.5,
+      "moneyline_away": "+311",
+      "moneyline_home": "-393"
      }
     ]
    },
@@ -425,7 +415,7 @@
     "away": {
      "name": "Brooklyn Nets",
      "abbr": "BKN",
-     "record": "11-19",
+     "record": "12-19",
      "rank": null,
      "score": "0"
     },
@@ -446,12 +436,12 @@
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "NY -10.5",
+      "details": "NY -11.5",
       "details_kind": "spread",
-      "details_display": "New York Knicks -10.5",
-      "over_under": 214.5,
-      "moneyline_away": "+365",
-      "moneyline_home": "-473"
+      "details_display": "New York Knicks -11.5",
+      "over_under": 213.5,
+      "moneyline_away": "+396",
+      "moneyline_home": "-522"
      }
     ]
    },
@@ -474,7 +464,7 @@
     "home": {
      "name": "Orlando Magic",
      "abbr": "ORL",
-     "record": "15-14",
+     "record": "16-14",
      "rank": null,
      "score": "0"
     },
@@ -486,7 +476,17 @@
      "MyMi",
      "Bucks App"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "ORL -7.5",
+      "details_kind": "spread",
+      "details_display": "Orlando Magic -7.5",
+      "over_under": 220.5,
+      "moneyline_away": "+250",
+      "moneyline_home": "-309"
+     }
+    ]
    },
    {
     "id": "401910200",
@@ -519,7 +519,17 @@
      "KJZZ-TV",
      "Jazz+"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "UTAH -2.5",
+      "details_kind": "spread",
+      "details_display": "Utah Jazz -2.5",
+      "over_under": 233.5,
+      "moneyline_away": "-137",
+      "moneyline_home": "+116"
+     }
+    ]
    },
    {
     "id": "401910201",
@@ -540,7 +550,7 @@
     "home": {
      "name": "Detroit Pistons",
      "abbr": "DET",
-     "record": "17-13",
+     "record": "18-13",
      "rank": null,
      "score": "0"
     },
@@ -551,7 +561,17 @@
      "NBA League Pass",
      "BlazerVision"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "DET -3.5",
+      "details_kind": "spread",
+      "details_display": "Detroit Pistons -3.5",
+      "over_under": 217.5,
+      "moneyline_away": "+127",
+      "moneyline_home": "-151"
+     }
+    ]
    },
    {
     "id": "401910202",
@@ -583,7 +603,17 @@
      "NBA League Pass",
      "DAZN SAS"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "SA -5.5",
+      "details_kind": "spread",
+      "details_display": "San Antonio Spurs -5.5",
+      "over_under": 219.5,
+      "moneyline_away": "+196",
+      "moneyline_home": "-237"
+     }
+    ]
    },
    {
     "id": "401910203",
@@ -615,7 +645,17 @@
      "NBA League Pass",
      "DAZN IND"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "DEN -9.5",
+      "details_kind": "spread",
+      "details_display": "Denver Nuggets -9.5",
+      "over_under": 232.5,
+      "moneyline_away": "+306",
+      "moneyline_home": "-387"
+     }
+    ]
    },
    {
     "id": "401910204",
@@ -647,7 +687,17 @@
      "NBA League Pass",
      "DAZN MIN"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "MIN -2.5",
+      "details_kind": "spread",
+      "details_display": "Minnesota Timberwolves -2.5",
+      "over_under": 226.5,
+      "moneyline_away": "-130",
+      "moneyline_home": "+110"
+     }
+    ]
    },
    {
     "id": "401910205",
@@ -679,7 +729,17 @@
      "NBA League Pass",
      "ClipperVision"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "PHI -8.5",
+      "details_kind": "spread",
+      "details_display": "Philadelphia 76ers -8.5",
+      "over_under": 220.5,
+      "moneyline_away": "-366",
+      "moneyline_home": "+291"
+     }
+    ]
    },
    {
     "id": "401910206",
@@ -713,7 +773,17 @@
      "Spectrum Sports Net +",
      "DAZN MEM"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "LAL -2.5",
+      "details_kind": "spread",
+      "details_display": "Los Angeles Lakers -2.5",
+      "over_under": 221.5,
+      "moneyline_away": "+111",
+      "moneyline_home": "-131"
+     }
+    ]
    }
   ]
  }
