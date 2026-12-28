@@ -4,8 +4,8 @@
   "week": "2026-12-21",
   "theme": "mmqb",
   "theme_label": "Monday Morning Quarterback",
-  "published_at": "2026-12-27T08:58:12Z",
-  "count": 10,
+  "published_at": "2026-12-28T06:01:58Z",
+  "count": 14,
   "lead_id": null,
   "articles": [
     {
@@ -871,6 +871,338 @@
         {
           "label": "ESPN game page, Virginia at Northwestern (Dec. 26, 2026)",
           "url": "https://www.espn.com/college-football/game/_/gameId/401874417"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-min",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "min",
+      "team_ids": [
+        "min"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873147",
+      "title": "Minnesota Vikings vs Washington Commanders Week 16: Second-Half Stall Costs Vikes, 10-17",
+      "byline": "",
+      "matchup": "Final: Washington Commanders (7-7-1) 17, Minnesota Vikings (10-5) 10, Sat., Dec. 26, U.S. Bank Stadium, Minneapolis. Next: at New York Jets, Sun., Jan. 3, 1:00 PM ET, MetLife Stadium, East Rutherford",
+      "date": "2026-12-26",
+      "word_count": 342,
+      "text": "Well, that felt like stepping out of U.S. Bank Stadium into a subzero January wind without a parka. In Saturday night's Week 16 Minnesota Vikings vs Washington Commanders matchup, our Vikings jumped out 10-0, held the ball for 32:04, and then watched the offense freeze completely after halftime in a frustrating 17-10 loss that drops us to 10-5. Skol Nation deserved a warmer post-Christmas finish than zero second-half points.\n\nEarly on, everything hummed like a crisp drive down Hennepin Avenue. Kirk Cousins capped an opening march with a 1-yard quarterback keeper, and Will Reichard boomed a 55-yard field goal in the second quarter to make it 10-0. Aaron Jones Sr. ran hard for 71 yards on 13 carries, and Jordan Mason added 52 yards on 10 totes as Minnesota piled up 124 rushing yards. Our pass rush brought real heat, too: Ivan Pace Jr., Jalen Redmond, Dallas Turner, and Tyrion Ingram-Dawkins each sacked Jayden Daniels once, while Blake Cashman flew around for 13 tackles and two tackles for loss.\n\nSo how on earth did we lose? Two costly turnovers and a ground defense that wore down when it mattered most. Kirk Cousins went 27 of 36 for 231 yards with zero touchdowns and an interception by K'Lavon Chaisson, while T.J. Hockenson—who caught six balls for 54 yards—lost a painful fumble recovered by Daniel Ekuale. Justin Jefferson had six catches for 59 yards and Jordan Addison had five for 24, yet we went 3 of 11 on third down and could never punch the ball back into the end zone.\n\nMeanwhile, Washington's Jacory Croskey-Merritt churned out 128 rushing yards and a tying score, and Antonio Williams burned us for 103 receiving yards including the 22-yard winner with 6:25 to play. Losing by a touchdown when overall yardage finished 336 to 335 stings like crazy.\n\nTake a deep breath, say a prayer for sharper red-zone execution, and pack for New Jersey. Next Sunday we visit the New York Jets at MetLife Stadium with 10 wins already banked and plenty left to play for. Skol!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Well, that felt like stepping out of U.S. Bank Stadium into a subzero January wind without a parka. In Saturday night's Week 16 Minnesota Vikings vs Washington Commanders matchup, our Vikings jumped out 10-0, held the ball for 32:04, and then watched the offense freeze completely after halftime in a frustrating 17-10 loss that drops us to 10-5. Skol Nation deserved a warmer post-Christmas finish than zero second-half points."
+        },
+        {
+          "type": "paragraph",
+          "text": "Early on, everything hummed like a crisp drive down Hennepin Avenue. Kirk Cousins capped an opening march with a 1-yard quarterback keeper, and Will Reichard boomed a 55-yard field goal in the second quarter to make it 10-0. Aaron Jones Sr. ran hard for 71 yards on 13 carries, and Jordan Mason added 52 yards on 10 totes as Minnesota piled up 124 rushing yards. Our pass rush brought real heat, too: Ivan Pace Jr., Jalen Redmond, Dallas Turner, and Tyrion Ingram-Dawkins each sacked Jayden Daniels once, while Blake Cashman flew around for 13 tackles and two tackles for loss."
+        },
+        {
+          "type": "paragraph",
+          "text": "So how on earth did we lose? Two costly turnovers and a ground defense that wore down when it mattered most. Kirk Cousins went 27 of 36 for 231 yards with zero touchdowns and an interception by K'Lavon Chaisson, while T.J. Hockenson—who caught six balls for 54 yards—lost a painful fumble recovered by Daniel Ekuale. Justin Jefferson had six catches for 59 yards and Jordan Addison had five for 24, yet we went 3 of 11 on third down and could never punch the ball back into the end zone."
+        },
+        {
+          "type": "paragraph",
+          "text": "Meanwhile, Washington's Jacory Croskey-Merritt churned out 128 rushing yards and a tying score, and Antonio Williams burned us for 103 receiving yards including the 22-yard winner with 6:25 to play. Losing by a touchdown when overall yardage finished 336 to 335 stings like crazy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Take a deep breath, say a prayer for sharper red-zone execution, and pack for New Jersey. Next Sunday we visit the New York Jets at MetLife Stadium with 10 wins already banked and plenty left to play for. Skol!"
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Minnesota Vikings lost 17-10 to the Washington Commanders on Saturday, Dec. 26, at U.S. Bank Stadium, falling to 10-5."
+        },
+        {
+          "type": "fact",
+          "text": "Minnesota led 10-0 after a Kirk Cousins 1-yard rushing touchdown and a Will Reichard 55-yard field goal, then went scoreless in the second half."
+        },
+        {
+          "type": "fact",
+          "text": "Kirk Cousins went 27 of 36 for 231 yards with one interception, and T.J. Hockenson lost a fumble as Minnesota committed two turnovers to zero."
+        },
+        {
+          "type": "fact",
+          "text": "Blake Cashman led the defense with 13 tackles, and four Vikings recorded sacks of Jayden Daniels."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at New York Jets, Sunday, Jan. 3, 1:00 PM ET, MetLife Stadium, East Rutherford."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Commanders 17, Vikings 10 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873147"
+        },
+        {
+          "label": "ESPN play-by-play, Commanders at Vikings (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873147"
+        },
+        {
+          "label": "ESPN game page, Commanders at Vikings (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873147"
+        },
+        {
+          "label": "ESPN game recap, Commanders 17, Vikings 10 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873147"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-wsh",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "wsh",
+      "team_ids": [
+        "wsh"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873147",
+      "title": "Washington Commanders vs Minnesota Vikings Week 16: 17 Unanswered in Minneapolis, 17-10",
+      "byline": "",
+      "matchup": "Final: Washington Commanders (7-7-1) 17, Minnesota Vikings (10-5) 10, Sat., Dec. 26, U.S. Bank Stadium, Minneapolis. Next: at Jacksonville Jaguars, Sat., Jan. 2, 4:30 PM ET, EverBank Stadium, Jacksonville",
+      "date": "2026-12-26",
+      "word_count": 345,
+      "text": "Hail to the burgundy and gold, because we just marched into the loudest purple spaceship in the Midwest and hushed the horn! In Saturday night's Week 16 Washington Commanders vs Minnesota Vikings battle at U.S. Bank Stadium, our Commanders shook off an early 10-0 hole, scored 17 unanswered points, and walked out with a gritty 17-10 road victory that pushes us back to 7-7-1. Grab a half-smoke on U Street and celebrate, Washington faithful!\n\nThis win had grit written all over it. Jayden Daniels stayed cool under heavy pressure—Minnesota got to him four times for 26 yards—yet he went 13 of 19 for 218 yards, one touchdown, and zero interceptions. His fourth-quarter strike to Antonio Williams from 22 yards out with 6:25 left was pure poetry, capping a breakout night for Williams, who finished with five catches for 103 yards including a 47-yard bomb. Meanwhile, Jacory Croskey-Merritt channeled the old Hogs spirit, grinding out 128 rushing yards on 23 carries and bulldozing across from 1 yard out in the third quarter to knot the score at 10-10.\n\nAnd thank the good Lord for this defense after halftime. Minnesota did not score a single point in the third or fourth quarter! K'Lavon Chaisson snatched a crucial interception off Kirk Cousins, Daniel Ekuale pounced on a T.J. Hockenson fumble, and Frankie Luvu and Odafe Oweh each dropped Cousins for a sack. Nick Cross led the charge with 10 tackles, Sonny Styles added nine, and Jeremy Reaves chipped in eight as Washington held Justin Jefferson to 59 yards and zero touchdowns.\n\nOkay, Riley Patterson did miss one of his two field goal tries before nailing a 33-yarder just before halftime, and four sacks allowed is a reminder to tighten up pass protection. Still, winning the turnover battle by two takeaways to zero on the road against a 10-5 playoff contender shows exactly what this locker room is made of.\n\nNext Saturday afternoon we fly south to EverBank Stadium to tangle with the Jacksonville Jaguars. Keep that poise, keep feeding Jacory Croskey-Merritt, and let Jayden Daniels cook. Raise Hail!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hail to the burgundy and gold, because we just marched into the loudest purple spaceship in the Midwest and hushed the horn! In Saturday night's Week 16 Washington Commanders vs Minnesota Vikings battle at U.S. Bank Stadium, our Commanders shook off an early 10-0 hole, scored 17 unanswered points, and walked out with a gritty 17-10 road victory that pushes us back to 7-7-1. Grab a half-smoke on U Street and celebrate, Washington faithful!"
+        },
+        {
+          "type": "paragraph",
+          "text": "This win had grit written all over it. Jayden Daniels stayed cool under heavy pressure—Minnesota got to him four times for 26 yards—yet he went 13 of 19 for 218 yards, one touchdown, and zero interceptions. His fourth-quarter strike to Antonio Williams from 22 yards out with 6:25 left was pure poetry, capping a breakout night for Williams, who finished with five catches for 103 yards including a 47-yard bomb. Meanwhile, Jacory Croskey-Merritt channeled the old Hogs spirit, grinding out 128 rushing yards on 23 carries and bulldozing across from 1 yard out in the third quarter to knot the score at 10-10."
+        },
+        {
+          "type": "paragraph",
+          "text": "And thank the good Lord for this defense after halftime. Minnesota did not score a single point in the third or fourth quarter! K'Lavon Chaisson snatched a crucial interception off Kirk Cousins, Daniel Ekuale pounced on a T.J. Hockenson fumble, and Frankie Luvu and Odafe Oweh each dropped Cousins for a sack. Nick Cross led the charge with 10 tackles, Sonny Styles added nine, and Jeremy Reaves chipped in eight as Washington held Justin Jefferson to 59 yards and zero touchdowns."
+        },
+        {
+          "type": "paragraph",
+          "text": "Okay, Riley Patterson did miss one of his two field goal tries before nailing a 33-yarder just before halftime, and four sacks allowed is a reminder to tighten up pass protection. Still, winning the turnover battle by two takeaways to zero on the road against a 10-5 playoff contender shows exactly what this locker room is made of."
+        },
+        {
+          "type": "paragraph",
+          "text": "Next Saturday afternoon we fly south to EverBank Stadium to tangle with the Jacksonville Jaguars. Keep that poise, keep feeding Jacory Croskey-Merritt, and let Jayden Daniels cook. Raise Hail!"
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Washington Commanders rallied from a 10-0 deficit to beat the Minnesota Vikings 17-10 on Saturday, Dec. 26, at U.S. Bank Stadium, moving to 7-7-1."
+        },
+        {
+          "type": "fact",
+          "text": "Jayden Daniels completed 13 of 19 passes for 218 yards and the go-ahead 22-yard touchdown to Antonio Williams (five catches, 103 yards)."
+        },
+        {
+          "type": "fact",
+          "text": "Jacory Croskey-Merritt carried 23 times for 128 yards and a third-quarter touchdown."
+        },
+        {
+          "type": "jab",
+          "text": "Minnesota's Gjallarhorn went completely silent after halftime while Washington scored 17 unanswered points."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at Jacksonville Jaguars, Saturday, Jan. 2, 4:30 PM ET, EverBank Stadium, Jacksonville."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Commanders 17, Vikings 10 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873147"
+        },
+        {
+          "label": "ESPN play-by-play, Commanders at Vikings (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873147"
+        },
+        {
+          "label": "ESPN game page, Commanders at Vikings (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873147"
+        },
+        {
+          "label": "ESPN game recap, Commanders 17, Vikings 10 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873147"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-ind",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "ind",
+      "team_ids": [
+        "ind"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873145",
+      "title": "Indianapolis Colts vs Cincinnati Bengals Week 16: Five Turnovers Doom Indy, 23-41",
+      "byline": "",
+      "matchup": "Final: Cincinnati Bengals (10-5) 41, Indianapolis Colts (4-11) 23, Sat., Dec. 26, Lucas Oil Stadium, Indianapolis. Next: at Cleveland Browns, Sun., Jan. 3, 1:00 PM ET, Huntington Bank Field, Cleveland",
+      "date": "2026-12-26",
+      "word_count": 356,
+      "text": "Somebody check the roof at Lucas Oil Stadium, because it felt like the sky fell straight onto the horseshoe in the second half. In the Week 16 Indianapolis Colts vs Cincinnati Bengals showdown on Saturday afternoon, our Colts actually outgained Cincinnati 383 yards to 299 and still walked off the turf staring at a 41-23 defeat that drops us to 4-11. You do not need a math degree from Purdue to solve that riddle: five turnovers to zero will sink any football team on God's green earth.\n\nThe maddening part is how competitive this looked through two quarters. Jonathan Taylor punched in an 8-yard touchdown run on his way to 62 rushing yards, Anthony Richardson Sr. powered in from 1 yard out while dashing for 83 yards on 10 carries, and Spencer Shrader drilled a 31-yard field goal as the first half expired to keep us within 20-16. Tight end Tyler Warren looked like a future cornerstone, hauling in seven catches for 83 yards and a 12-yard fourth-quarter touchdown, while Anthony Gould chipped in five grabs for 53 yards.\n\nThen the giveaway avalanche buried us. Anthony Richardson Sr. finished 18 of 33 for 203 yards and a touchdown, yet threw four interceptions—two to Jordan Battle, one to Bryan Cook, and one to DJ Turner II—and lost a fumble recovered by Dax Hill. Handing Joe Burrow short fields all afternoon is like inviting a lion into your living room; Burrow needed only 117 passing yards to throw four touchdowns, and Samaje Perine gashed our front for 137 rushing yards including a 58-yard gallop.\n\nGive credit to West Weeks with 11 tackles, Bryce Boettcher with 10, A.J. Haulcy with nine, and Adetomiwa Adebawore for our lone sack. They battled until the horn, even with seven penalties costing us 79 yards and a missed extra point early from Spencer Shrader. Yet at 4-11, moral victories taste like stale tenderloin on Meridian Street.\n\nNext Sunday we head north to Huntington Bank Field to face the Cleveland Browns. Protect the football, feed Jonathan Taylor and Tyler Warren, and finish with pride. Go Colts, and Lord grant us clean hands in January.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Somebody check the roof at Lucas Oil Stadium, because it felt like the sky fell straight onto the horseshoe in the second half. In the Week 16 Indianapolis Colts vs Cincinnati Bengals showdown on Saturday afternoon, our Colts actually outgained Cincinnati 383 yards to 299 and still walked off the turf staring at a 41-23 defeat that drops us to 4-11. You do not need a math degree from Purdue to solve that riddle: five turnovers to zero will sink any football team on God's green earth."
+        },
+        {
+          "type": "paragraph",
+          "text": "The maddening part is how competitive this looked through two quarters. Jonathan Taylor punched in an 8-yard touchdown run on his way to 62 rushing yards, Anthony Richardson Sr. powered in from 1 yard out while dashing for 83 yards on 10 carries, and Spencer Shrader drilled a 31-yard field goal as the first half expired to keep us within 20-16. Tight end Tyler Warren looked like a future cornerstone, hauling in seven catches for 83 yards and a 12-yard fourth-quarter touchdown, while Anthony Gould chipped in five grabs for 53 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then the giveaway avalanche buried us. Anthony Richardson Sr. finished 18 of 33 for 203 yards and a touchdown, yet threw four interceptions—two to Jordan Battle, one to Bryan Cook, and one to DJ Turner II—and lost a fumble recovered by Dax Hill. Handing Joe Burrow short fields all afternoon is like inviting a lion into your living room; Burrow needed only 117 passing yards to throw four touchdowns, and Samaje Perine gashed our front for 137 rushing yards including a 58-yard gallop."
+        },
+        {
+          "type": "paragraph",
+          "text": "Give credit to West Weeks with 11 tackles, Bryce Boettcher with 10, A.J. Haulcy with nine, and Adetomiwa Adebawore for our lone sack. They battled until the horn, even with seven penalties costing us 79 yards and a missed extra point early from Spencer Shrader. Yet at 4-11, moral victories taste like stale tenderloin on Meridian Street."
+        },
+        {
+          "type": "paragraph",
+          "text": "Next Sunday we head north to Huntington Bank Field to face the Cleveland Browns. Protect the football, feed Jonathan Taylor and Tyler Warren, and finish with pride. Go Colts, and Lord grant us clean hands in January."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Indianapolis Colts fell to the Cincinnati Bengals 41-23 on Saturday, Dec. 26, at Lucas Oil Stadium, dropping to 4-11."
+        },
+        {
+          "type": "fact",
+          "text": "Indianapolis outgained Cincinnati 383 yards to 299 but committed five turnovers while forcing zero."
+        },
+        {
+          "type": "fact",
+          "text": "Anthony Richardson Sr. threw for 203 yards and a touchdown with four interceptions and a lost fumble, while rushing for 83 yards and a score."
+        },
+        {
+          "type": "fact",
+          "text": "Tyler Warren led Colts receivers with seven catches for 83 yards and a touchdown, and Jonathan Taylor ran for 62 yards and a score."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at Cleveland Browns, Sunday, Jan. 3, 1:00 PM ET, Huntington Bank Field, Cleveland."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Bengals 41, Colts 23 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873145"
+        },
+        {
+          "label": "ESPN play-by-play, Bengals at Colts (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873145"
+        },
+        {
+          "label": "ESPN game page, Bengals at Colts (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873145"
+        },
+        {
+          "label": "ESPN game recap, Bengals 41, Colts 23 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873145"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-cin",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "cin",
+      "team_ids": [
+        "cin"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873145",
+      "title": "Cincinnati Bengals vs Indianapolis Colts Week 16: Burrow's Four Touchdowns, 41-23",
+      "byline": "",
+      "matchup": "Final: Cincinnati Bengals (10-5) 41, Indianapolis Colts (4-11) 23, Sat., Dec. 26, Lucas Oil Stadium, Indianapolis. Next: vs. Baltimore Ravens, Thu., Dec. 31, 8:15 PM ET, Paycor Stadium, Cincinnati",
+      "date": "2026-12-26",
+      "word_count": 363,
+      "text": "Pour a fresh bowl of three-way chili and ring every bell from Over-the-Rhine to the banks of the Ohio River, because the Cincinnati Bengals just walked into Lucas Oil Stadium and hung 41 points on the Indianapolis Colts! In this Week 16 Cincinnati Bengals vs Indianapolis Colts Saturday showcase, Joe Burrow and Samaje Perine turned a brisk December afternoon into a 41-23 jungle celebration that lifts our squad to 10-5 and keeps the AFC North crown right in our sights.\n\nHonestly, you have to admire how surgical Joe Burrow looked when the field shrank. He finished 17 of 23 for 117 yards and four touchdowns with zero interceptions, tossing scoring strikes to Mike Gesicki from 11 yards out, Ja'Marr Chase from 6 yards, Tee Higgins from 3 yards, and Samaje Perine from 3 yards. When Chase Brown was out, Perine stepped into the feature role like a bowling ball blessed by heaven, rumbling 20 times for 137 yards and a touchdown—including a 58-yard burst—plus three catches for 29 yards and another score.\n\nThen our defense decided to crash the Colts' holiday party and steal every present under the tree. Cincinnati forced five turnovers and gave away zero! Jordan Battle hauled in two interceptions, Bryan Cook grabbed another while piling up 10 tackles, DJ Turner II snagged another interception off Anthony Richardson Sr., and Dax Hill pounced on a fumble. Josh Newton added a sack and two tackles for loss, while Evan McPherson stayed automatic with field goals from 35 and 56 yards plus five extra points.\n\nIf we need one small nit to inspect before Thursday, Indianapolis still moved the ball for 383 yards, including 83 rushing yards from Anthony Richardson Sr. and 83 receiving yards from Tyler Warren. We cannot hand out that much yardage against Baltimore and expect five gifts every week. Still, dominating possession for 32:40 and scoring 21 unanswered points after halftime? That is championship football, Who Dey style.\n\nNow the stakes get loud. The Baltimore Ravens roll into Paycor Stadium on New Year's Eve, Thursday night, under the downtown lights. Rest those legs, praise the Lord for a healthy Joe Burrow, and get ready to roar. Who Dey!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pour a fresh bowl of three-way chili and ring every bell from Over-the-Rhine to the banks of the Ohio River, because the Cincinnati Bengals just walked into Lucas Oil Stadium and hung 41 points on the Indianapolis Colts! In this Week 16 Cincinnati Bengals vs Indianapolis Colts Saturday showcase, Joe Burrow and Samaje Perine turned a brisk December afternoon into a 41-23 jungle celebration that lifts our squad to 10-5 and keeps the AFC North crown right in our sights."
+        },
+        {
+          "type": "paragraph",
+          "text": "Honestly, you have to admire how surgical Joe Burrow looked when the field shrank. He finished 17 of 23 for 117 yards and four touchdowns with zero interceptions, tossing scoring strikes to Mike Gesicki from 11 yards out, Ja'Marr Chase from 6 yards, Tee Higgins from 3 yards, and Samaje Perine from 3 yards. When Chase Brown was out, Perine stepped into the feature role like a bowling ball blessed by heaven, rumbling 20 times for 137 yards and a touchdown—including a 58-yard burst—plus three catches for 29 yards and another score."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then our defense decided to crash the Colts' holiday party and steal every present under the tree. Cincinnati forced five turnovers and gave away zero! Jordan Battle hauled in two interceptions, Bryan Cook grabbed another while piling up 10 tackles, DJ Turner II snagged another interception off Anthony Richardson Sr., and Dax Hill pounced on a fumble. Josh Newton added a sack and two tackles for loss, while Evan McPherson stayed automatic with field goals from 35 and 56 yards plus five extra points."
+        },
+        {
+          "type": "paragraph",
+          "text": "If we need one small nit to inspect before Thursday, Indianapolis still moved the ball for 383 yards, including 83 rushing yards from Anthony Richardson Sr. and 83 receiving yards from Tyler Warren. We cannot hand out that much yardage against Baltimore and expect five gifts every week. Still, dominating possession for 32:40 and scoring 21 unanswered points after halftime? That is championship football, Who Dey style."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the stakes get loud. The Baltimore Ravens roll into Paycor Stadium on New Year's Eve, Thursday night, under the downtown lights. Rest those legs, praise the Lord for a healthy Joe Burrow, and get ready to roar. Who Dey!"
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Cincinnati Bengals defeated the Indianapolis Colts 41-23 on Saturday, Dec. 26, at Lucas Oil Stadium to improve to 10-5."
+        },
+        {
+          "type": "fact",
+          "text": "Joe Burrow went 17 of 23 for 117 yards and four touchdowns with zero interceptions."
+        },
+        {
+          "type": "fact",
+          "text": "Samaje Perine rushed 20 times for 137 yards and a touchdown and caught three passes for 29 yards and a score."
+        },
+        {
+          "type": "jab",
+          "text": "Indianapolis gained 383 yards and still handed Cincinnati five turnovers like an early New Year's gift."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs. Baltimore Ravens, Thursday, Dec. 31, 8:15 PM ET, Paycor Stadium, Cincinnati."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Bengals 41, Colts 23 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873145"
+        },
+        {
+          "label": "ESPN play-by-play, Bengals at Colts (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873145"
+        },
+        {
+          "label": "ESPN game page, Bengals at Colts (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873145"
+        },
+        {
+          "label": "ESPN game recap, Bengals 41, Colts 23 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873145"
         }
       ],
       "sources_display": "button",
