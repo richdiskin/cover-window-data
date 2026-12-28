@@ -1,0 +1,1213 @@
+{
+  "schema": 1,
+  "date": "2026-12-26",
+  "theme": "mmqb",
+  "theme_label": "Monday Morning Quarterback",
+  "published_at": "2026-12-28T06:02:08Z",
+  "count": 14,
+  "lead_id": "fanatic_team-ucf",
+  "articles": [
+    {
+      "id": "fanatic_team-ucf",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "ucf",
+      "team_ids": [
+        "ucf"
+      ],
+      "tab_id": "big12",
+      "game_id": "401874422",
+      "title": "UCF vs Minnesota: Marriott Throws a Touchdown, Knights End a Nine-Game Bowl Streak, 24-3",
+      "byline": "Knox Brevard-Stiles, The UCF Fanatic",
+      "matchup": "Final: UCF Knights (7-6) 24, Minnesota Golden Gophers (6-7) 3, Sat., Dec. 26, Mountain America Stadium, Tempe, Ariz. Season complete",
+      "date": "2026-12-26",
+      "word_count": 365,
+      "text": "Charge On, Knights. UCF beat Minnesota 24-3 in the Cactus Bowl on Saturday night in Tempe, finished 7-6, and ended the Gophers' nine-game bowl winning streak. After an injury-plagued, up-and-down season, that's a finish worth celebrating.\n\nMinnesota struck first with a 56-yard Luke Drzewiecki field goal, and we trailed 3-0. Then our special teams flipped the field. Arthur Kingdom blocked a punt late in the first quarter, and Caleb Rollerson recovered it at the Minnesota 34. Rocco Marriott, getting his first significant playing time of the season according to the AP, threw a 15-yard touchdown to Josh Derry on the first play of the second quarter. 7-3 Knights.\n\nOur defense took it from there. Jayden Bellamy intercepted Max Shikenjanski near midfield and returned it 22 yards, and Will Stone kicked a 40-yard field goal for 10-3. Stone missed two other field goals, and we went 4 of 15 on third down, so it wasn't flawless. But Minnesota never reached our end zone.\n\nIn the third quarter, Ty Bartrum forced a fumble on a Javon Tracy punt return, and Grayson Brousseau recovered it at the Minnesota 45. Marriott then hit Tyren Hornes for 24 yards to the Minnesota 2 on fourth-and-1, and Landen Chambers scored from a yard out to make it 17-3. Marriott finished 5 of 10 for 89 yards and a touchdown, and Alonza Barnett III went 10 of 20 for 160 yards and a touchdown.\n\nLate in the fourth, Minnesota drove into our territory and reached our 23, and Rukeem Stroud intercepted Shikenjanski in the end zone. Then Barnett hit Rollerson for a 63-yard touchdown with 21 seconds left to finish it. Rollerson caught two balls for 100 yards, and Derry caught five for 85. Lewis Carter led us with eight tackles, and DJ Bell had six. Minnesota finished with 184 yards and three turnovers, and we didn't give it away once.\n\nThe AP noted this was our first bowl game since 2023, and that Marriott may be the quarterback of the future. We open 2027 at home against Louisiana on Aug. 28. Seven wins, a bowl trophy, and a defense that held a proud bowl team to a field goal. Go Knights.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Charge On, Knights. UCF beat Minnesota 24-3 in the Cactus Bowl on Saturday night in Tempe, finished 7-6, and ended the Gophers' nine-game bowl winning streak. After an injury-plagued, up-and-down season, that's a finish worth celebrating."
+        },
+        {
+          "type": "paragraph",
+          "text": "Minnesota struck first with a 56-yard Luke Drzewiecki field goal, and we trailed 3-0. Then our special teams flipped the field. Arthur Kingdom blocked a punt late in the first quarter, and Caleb Rollerson recovered it at the Minnesota 34. Rocco Marriott, getting his first significant playing time of the season according to the AP, threw a 15-yard touchdown to Josh Derry on the first play of the second quarter. 7-3 Knights."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our defense took it from there. Jayden Bellamy intercepted Max Shikenjanski near midfield and returned it 22 yards, and Will Stone kicked a 40-yard field goal for 10-3. Stone missed two other field goals, and we went 4 of 15 on third down, so it wasn't flawless. But Minnesota never reached our end zone."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the third quarter, Ty Bartrum forced a fumble on a Javon Tracy punt return, and Grayson Brousseau recovered it at the Minnesota 45. Marriott then hit Tyren Hornes for 24 yards to the Minnesota 2 on fourth-and-1, and Landen Chambers scored from a yard out to make it 17-3. Marriott finished 5 of 10 for 89 yards and a touchdown, and Alonza Barnett III went 10 of 20 for 160 yards and a touchdown."
+        },
+        {
+          "type": "paragraph",
+          "text": "Late in the fourth, Minnesota drove into our territory and reached our 23, and Rukeem Stroud intercepted Shikenjanski in the end zone. Then Barnett hit Rollerson for a 63-yard touchdown with 21 seconds left to finish it. Rollerson caught two balls for 100 yards, and Derry caught five for 85. Lewis Carter led us with eight tackles, and DJ Bell had six. Minnesota finished with 184 yards and three turnovers, and we didn't give it away once."
+        },
+        {
+          "type": "paragraph",
+          "text": "The AP noted this was our first bowl game since 2023, and that Marriott may be the quarterback of the future. We open 2027 at home against Louisiana on Aug. 28. Seven wins, a bowl trophy, and a defense that held a proud bowl team to a field goal. Go Knights."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "UCF beat Minnesota 24-3 in the Cactus Bowl on Saturday, Dec. 26, at Mountain America Stadium, and finishes 7-6."
+        },
+        {
+          "type": "fact",
+          "text": "Rocco Marriott threw a 15-yard touchdown to Josh Derry, and Alonza Barnett III threw a 63-yard touchdown to Caleb Rollerson."
+        },
+        {
+          "type": "fact",
+          "text": "Arthur Kingdom blocked a punt, and UCF recovered a fumble on a Minnesota punt return."
+        },
+        {
+          "type": "jab",
+          "text": "UCF ended Minnesota's nine-game bowl winning streak."
+        },
+        {
+          "type": "fact",
+          "text": "Season complete."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, UCF 24, Minnesota 3 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874422"
+        },
+        {
+          "label": "ESPN game recap (AP), UCF 24, Minnesota 3 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401874422"
+        },
+        {
+          "label": "ESPN play-by-play, Minnesota at UCF (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874422"
+        },
+        {
+          "label": "ESPN game page, Minnesota at UCF (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401874422"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-minnesota",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "minnesota",
+      "team_ids": [
+        "minnesota"
+      ],
+      "tab_id": "bigten",
+      "game_id": "401874422",
+      "title": "Minnesota vs UCF: Drzewiecki Boots a 56-Yarder, but Three Turnovers End the Bowl Run, 3-24",
+      "byline": "Torvald 'Tor' Engebretsen, The Minnesota Fanatic",
+      "matchup": "Final: UCF Knights (7-6) 24, Minnesota Golden Gophers (6-7) 3, Sat., Dec. 26, Mountain America Stadium, Tempe, Ariz. Season complete",
+      "date": "2026-12-26",
+      "word_count": 397,
+      "text": "Nine straight bowl wins, and then a long night in the desert. Minnesota lost to UCF 24-3 in the Cactus Bowl on Saturday night in Tempe, and the Gophers finish 6-7. I'm not going to dress it up. Our offense managed 184 yards and three turnovers, and we never found the end zone.\n\nThe start actually gave me hope. Luke Drzewiecki drilled a 56-yard field goal with 6:17 left in the first quarter, a Cactus Bowl record according to the AP, and we led 3-0. That was the high point. Late in the first quarter, Arthur Kingdom blocked a Tom Weston punt, and UCF took possession at the Minnesota 34. Rocco Marriott threw a 15-yard touchdown to Josh Derry on the first play of the second quarter, and the Knights led 7-3.\n\nMax Shikenjanski was making his first career start, and the AP noted he had attempted eight throws across the past two seasons. That's a tough spot for any quarterback. He went 13 of 27 for 122 yards and threw two interceptions. The first came in the second quarter, when Jayden Bellamy picked him off near midfield and returned it 22 yards. UCF kicked a 40-yard field goal to make it 10-3.\n\nOur defense fought hard all night. Matt Kingsbury was everywhere, with 13 tackles, 11 of them solo, and three sacks. Xion Chapman added a sack, and Mason Carrier had two tackles for loss. UCF missed two field goals and went 4 of 15 on third down, so this wasn't a blowout in the trenches. We just couldn't sustain anything on offense. Minnesota ran for 62 yards on 29 carries.\n\nThe third quarter hurt. Javon Tracy fumbled a punt return, Ty Bartrum forced it, and Grayson Brousseau recovered for UCF. The Knights turned that into a touchdown, Landen Chambers from a yard out, for 17-3. In the fourth quarter, Shikenjanski finally got us moving on an 11-play drive, but Rukeem Stroud intercepted him in the end zone. UCF answered with a 63-yard touchdown from Alonza Barnett III to Caleb Rollerson with 21 seconds left.\n\nCoach P.J. Fleck said afterward, per the AP, \"We have the ability to play better than we did tonight, that's for sure.\" I agree. The AP also noted the nine-game bowl winning streak was the second-longest in FBS history. It ends here, but the standard doesn't. Ski-U-Mah, and we'll be back.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nine straight bowl wins, and then a long night in the desert. Minnesota lost to UCF 24-3 in the Cactus Bowl on Saturday night in Tempe, and the Gophers finish 6-7. I'm not going to dress it up. Our offense managed 184 yards and three turnovers, and we never found the end zone."
+        },
+        {
+          "type": "paragraph",
+          "text": "The start actually gave me hope. Luke Drzewiecki drilled a 56-yard field goal with 6:17 left in the first quarter, a Cactus Bowl record according to the AP, and we led 3-0. That was the high point. Late in the first quarter, Arthur Kingdom blocked a Tom Weston punt, and UCF took possession at the Minnesota 34. Rocco Marriott threw a 15-yard touchdown to Josh Derry on the first play of the second quarter, and the Knights led 7-3."
+        },
+        {
+          "type": "paragraph",
+          "text": "Max Shikenjanski was making his first career start, and the AP noted he had attempted eight throws across the past two seasons. That's a tough spot for any quarterback. He went 13 of 27 for 122 yards and threw two interceptions. The first came in the second quarter, when Jayden Bellamy picked him off near midfield and returned it 22 yards. UCF kicked a 40-yard field goal to make it 10-3."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our defense fought hard all night. Matt Kingsbury was everywhere, with 13 tackles, 11 of them solo, and three sacks. Xion Chapman added a sack, and Mason Carrier had two tackles for loss. UCF missed two field goals and went 4 of 15 on third down, so this wasn't a blowout in the trenches. We just couldn't sustain anything on offense. Minnesota ran for 62 yards on 29 carries."
+        },
+        {
+          "type": "paragraph",
+          "text": "The third quarter hurt. Javon Tracy fumbled a punt return, Ty Bartrum forced it, and Grayson Brousseau recovered for UCF. The Knights turned that into a touchdown, Landen Chambers from a yard out, for 17-3. In the fourth quarter, Shikenjanski finally got us moving on an 11-play drive, but Rukeem Stroud intercepted him in the end zone. UCF answered with a 63-yard touchdown from Alonza Barnett III to Caleb Rollerson with 21 seconds left."
+        },
+        {
+          "type": "paragraph",
+          "text": "Coach P.J. Fleck said afterward, per the AP, \"We have the ability to play better than we did tonight, that's for sure.\" I agree. The AP also noted the nine-game bowl winning streak was the second-longest in FBS history. It ends here, but the standard doesn't. Ski-U-Mah, and we'll be back."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "UCF beat Minnesota 24-3 in the Cactus Bowl on Saturday, Dec. 26, at Mountain America Stadium. Minnesota finishes 6-7."
+        },
+        {
+          "type": "fact",
+          "text": "Luke Drzewiecki kicked a 56-yard field goal, Minnesota's only points."
+        },
+        {
+          "type": "fact",
+          "text": "Matt Kingsbury made 13 tackles with three sacks, but Minnesota lost three turnovers and gained 184 yards."
+        },
+        {
+          "type": "jab",
+          "text": "Minnesota's nine-game bowl winning streak ended in Tempe."
+        },
+        {
+          "type": "fact",
+          "text": "Season complete."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, UCF 24, Minnesota 3 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874422"
+        },
+        {
+          "label": "ESPN game recap (AP), UCF 24, Minnesota 3 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401874422"
+        },
+        {
+          "label": "ESPN play-by-play, Minnesota at UCF (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874422"
+        },
+        {
+          "label": "ESPN game page, Minnesota at UCF (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401874422"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-central-michigan",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "central-michigan",
+      "team_ids": [
+        "central-michigan"
+      ],
+      "tab_id": "mac",
+      "game_id": "401874420",
+      "title": "Central Michigan vs Marshall: Clerveaux and Woodford Run Hard, but Fourth-Quarter Turn Sinks the Chips, 24-41",
+      "byline": "Brynn Haverkamp, The Central Michigan Fanatic",
+      "matchup": "Final: Marshall Thundering Herd (8-5) 41, Central Michigan Chippewas (6-7) 24, Sat., Dec. 26, Hancock Whitney Stadium, Mobile, Ala. Season complete",
+      "date": "2026-12-26",
+      "word_count": 382,
+      "text": "We were tied 24-24 heading into the fourth quarter in Mobile, and I really believed we had a shot. Then Marshall scored 17 unanswered points, and Central Michigan lost the 68 Ventures Bowl 41-24 to finish 6-7. That one stings, Chippewa fans, because we played well enough for three quarters to win it.\n\nOur opening drive was a beauty: 13 plays, 75 yards, and Marcus Beamon, making his first career start according to the AP, ran it in from 8 yards. Marshall answered with a 75-yard drive of its own, helped by a 50-yard TJ Lester run, and Carlos Del Rio-Wilson scored from 3 yards to tie it. Braxton Doak kicked a 38-yard field goal for a 10-7 lead, but Lester broke a 45-yard touchdown run right after the kickoff.\n\nWe kept swinging. A 14-play, 75-yard drive ended with Jayden Clerveaux scoring from 2 yards for a 17-14 lead. Matthew McKenzie intercepted Del Rio-Wilson, but Zion Turner came in and led Marshall 80 yards, hitting Chris Culliver for a 12-yard touchdown with 32 seconds left in the half. We trailed 21-17 at the break.\n\nThe third quarter was ours for a while. Clerveaux ripped off a 30-yard run, and Nick Woodford scored from 10 yards to put us ahead 24-21. Marshall kicked a field goal to tie it at 24-24, and that's how the third ended. Clerveaux finished with 114 yards on 18 carries, and Woodford ran for 97 on 19. We ran for 248 yards as a team and held the ball for 34:40.\n\nThen the fourth quarter unraveled. Lester scored from 3 yards for 31-24. Our next possession lasted two plays, and Jalen Marshall intercepted Beamon. Two plays later, Lester scored again from 8 yards, and it was 38-24. We turned it loose on downs, Marshall added a 48-yard field goal, and Doak missed a 47-yarder late. Beamon went 10 of 19 for 103 yards with an interception, and he also ran for 35 yards and a touchdown. Darrell Bryant Jr. led us with eight tackles.\n\nThe AP noted Matt Drinkall has led Central Michigan to a 13-13 record in his two seasons. We ran the ball well, we fought back twice, and we just couldn't stop Lester when it mattered. Fire Up Chips, and we'll be back in 2027.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "We were tied 24-24 heading into the fourth quarter in Mobile, and I really believed we had a shot. Then Marshall scored 17 unanswered points, and Central Michigan lost the 68 Ventures Bowl 41-24 to finish 6-7. That one stings, Chippewa fans, because we played well enough for three quarters to win it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our opening drive was a beauty: 13 plays, 75 yards, and Marcus Beamon, making his first career start according to the AP, ran it in from 8 yards. Marshall answered with a 75-yard drive of its own, helped by a 50-yard TJ Lester run, and Carlos Del Rio-Wilson scored from 3 yards to tie it. Braxton Doak kicked a 38-yard field goal for a 10-7 lead, but Lester broke a 45-yard touchdown run right after the kickoff."
+        },
+        {
+          "type": "paragraph",
+          "text": "We kept swinging. A 14-play, 75-yard drive ended with Jayden Clerveaux scoring from 2 yards for a 17-14 lead. Matthew McKenzie intercepted Del Rio-Wilson, but Zion Turner came in and led Marshall 80 yards, hitting Chris Culliver for a 12-yard touchdown with 32 seconds left in the half. We trailed 21-17 at the break."
+        },
+        {
+          "type": "paragraph",
+          "text": "The third quarter was ours for a while. Clerveaux ripped off a 30-yard run, and Nick Woodford scored from 10 yards to put us ahead 24-21. Marshall kicked a field goal to tie it at 24-24, and that's how the third ended. Clerveaux finished with 114 yards on 18 carries, and Woodford ran for 97 on 19. We ran for 248 yards as a team and held the ball for 34:40."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then the fourth quarter unraveled. Lester scored from 3 yards for 31-24. Our next possession lasted two plays, and Jalen Marshall intercepted Beamon. Two plays later, Lester scored again from 8 yards, and it was 38-24. We turned it loose on downs, Marshall added a 48-yard field goal, and Doak missed a 47-yarder late. Beamon went 10 of 19 for 103 yards with an interception, and he also ran for 35 yards and a touchdown. Darrell Bryant Jr. led us with eight tackles."
+        },
+        {
+          "type": "paragraph",
+          "text": "The AP noted Matt Drinkall has led Central Michigan to a 13-13 record in his two seasons. We ran the ball well, we fought back twice, and we just couldn't stop Lester when it mattered. Fire Up Chips, and we'll be back in 2027."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Marshall beat Central Michigan 41-24 in the 68 Ventures Bowl on Saturday, Dec. 26, at Hancock Whitney Stadium. Central Michigan finishes 6-7."
+        },
+        {
+          "type": "fact",
+          "text": "Jayden Clerveaux ran for 114 yards and a touchdown, and Nick Woodford ran for 97 yards and a touchdown."
+        },
+        {
+          "type": "fact",
+          "text": "The game was tied 24-24 after three quarters before Marshall scored 17 fourth-quarter points."
+        },
+        {
+          "type": "jab",
+          "text": "TJ Lester ran for 130 yards and three touchdowns on 10 carries."
+        },
+        {
+          "type": "fact",
+          "text": "Season complete."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Marshall 41, Central Michigan 24 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874420"
+        },
+        {
+          "label": "ESPN game recap (AP), Marshall 41, Central Michigan 24 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401874420"
+        },
+        {
+          "label": "ESPN play-by-play, Marshall at Central Michigan (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874420"
+        },
+        {
+          "label": "ESPN game page, Marshall at Central Michigan (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401874420"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-marshall",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "marshall",
+      "team_ids": [
+        "marshall"
+      ],
+      "tab_id": "sunbelt",
+      "game_id": "401874420",
+      "title": "Marshall vs Central Michigan: TJ Lester Runs for 130 and Three Touchdowns, Herd Pull Away, 41-24",
+      "byline": "Mercy Holderby, The Marshall Fanatic",
+      "matchup": "Final: Marshall Thundering Herd (8-5) 41, Central Michigan Chippewas (6-7) 24, Sat., Dec. 26, Hancock Whitney Stadium, Mobile, Ala. Season complete",
+      "date": "2026-12-26",
+      "word_count": 379,
+      "text": "Marshall fans, on Saturday night in Mobile we proved it again. The Thundering Herd beat Central Michigan 41-24 in the 68 Ventures Bowl, finished 8-5, and watched TJ Lester run all night long. What a way to close the season.\n\nCentral Michigan struck first, marching 75 yards on its opening drive, and Marcus Beamon scored from 8 yards out. We answered immediately. Lester broke a 50-yard run on fourth-and-1, and Carlos Del Rio-Wilson scored from 3 yards to tie it at 7-7. The Chippewas kicked a 38-yard field goal to go up 10-7, and then Lester took the next snap 45 yards for a touchdown, two plays and 29 seconds after the kickoff. 14-10 Herd.\n\nIt stayed tight. Central Michigan went 75 yards in 14 plays, and Jayden Clerveaux scored from 2 yards for a 17-14 lead. Del Rio-Wilson was intercepted by Matthew McKenzie, but Zion Turner came in and drove us 80 yards in six plays. He hit Chris Culliver for a 12-yard touchdown with 32 seconds left in the half, and we led 21-17 at the break. Turner finished 11 of 16 for 147 yards and that touchdown.\n\nThe Chippewas went ahead 24-21 in the third quarter on a 10-yard Nick Woodford run, and Jorge Diaz Nicolas answered with a 27-yard field goal to tie it at 24-24. Then the fourth quarter belonged to Lester. He scored from 3 yards early in the fourth for 31-24. On the second play of Central Michigan's next possession, Jalen Marshall intercepted Beamon, and two plays later Lester ran it in from 8 yards for 38-24. Diaz Nicolas added a 48-yard field goal, and that was the ballgame.\n\nLester finished with 130 yards on 10 carries and three touchdowns, both career highs according to the AP. Marshall ran for 234 yards, and Xayvion Turner-Bradshaw caught five balls for 85. Sherone White Jr. returned five kickoffs for 124 yards. Caleb Clark-Glover and Cannon Lewis each made 10 tackles, and Kelvon McBride had a sack and two tackles for loss.\n\nThe AP noted Marshall improved to 14-6 in bowl games and went 13-12 in Tony Gibson's two seasons as coach. That's a proud program finishing proud. Eight wins, a bowl trophy, and a running back who made Mobile feel like Huntington. Go Herd.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Marshall fans, on Saturday night in Mobile we proved it again. The Thundering Herd beat Central Michigan 41-24 in the 68 Ventures Bowl, finished 8-5, and watched TJ Lester run all night long. What a way to close the season."
+        },
+        {
+          "type": "paragraph",
+          "text": "Central Michigan struck first, marching 75 yards on its opening drive, and Marcus Beamon scored from 8 yards out. We answered immediately. Lester broke a 50-yard run on fourth-and-1, and Carlos Del Rio-Wilson scored from 3 yards to tie it at 7-7. The Chippewas kicked a 38-yard field goal to go up 10-7, and then Lester took the next snap 45 yards for a touchdown, two plays and 29 seconds after the kickoff. 14-10 Herd."
+        },
+        {
+          "type": "paragraph",
+          "text": "It stayed tight. Central Michigan went 75 yards in 14 plays, and Jayden Clerveaux scored from 2 yards for a 17-14 lead. Del Rio-Wilson was intercepted by Matthew McKenzie, but Zion Turner came in and drove us 80 yards in six plays. He hit Chris Culliver for a 12-yard touchdown with 32 seconds left in the half, and we led 21-17 at the break. Turner finished 11 of 16 for 147 yards and that touchdown."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Chippewas went ahead 24-21 in the third quarter on a 10-yard Nick Woodford run, and Jorge Diaz Nicolas answered with a 27-yard field goal to tie it at 24-24. Then the fourth quarter belonged to Lester. He scored from 3 yards early in the fourth for 31-24. On the second play of Central Michigan's next possession, Jalen Marshall intercepted Beamon, and two plays later Lester ran it in from 8 yards for 38-24. Diaz Nicolas added a 48-yard field goal, and that was the ballgame."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lester finished with 130 yards on 10 carries and three touchdowns, both career highs according to the AP. Marshall ran for 234 yards, and Xayvion Turner-Bradshaw caught five balls for 85. Sherone White Jr. returned five kickoffs for 124 yards. Caleb Clark-Glover and Cannon Lewis each made 10 tackles, and Kelvon McBride had a sack and two tackles for loss."
+        },
+        {
+          "type": "paragraph",
+          "text": "The AP noted Marshall improved to 14-6 in bowl games and went 13-12 in Tony Gibson's two seasons as coach. That's a proud program finishing proud. Eight wins, a bowl trophy, and a running back who made Mobile feel like Huntington. Go Herd."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Marshall beat Central Michigan 41-24 in the 68 Ventures Bowl on Saturday, Dec. 26, at Hancock Whitney Stadium, and finishes 8-5."
+        },
+        {
+          "type": "fact",
+          "text": "TJ Lester ran for 130 yards and three touchdowns on 10 carries."
+        },
+        {
+          "type": "fact",
+          "text": "Zion Turner threw a 12-yard touchdown to Chris Culliver with 32 seconds left in the first half, and Jalen Marshall intercepted a throw in the fourth quarter."
+        },
+        {
+          "type": "jab",
+          "text": "Marshall scored 17 fourth-quarter points to pull away from a 24-24 tie."
+        },
+        {
+          "type": "fact",
+          "text": "Season complete."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Marshall 41, Central Michigan 24 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874420"
+        },
+        {
+          "label": "ESPN game recap (AP), Marshall 41, Central Michigan 24 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401874420"
+        },
+        {
+          "label": "ESPN play-by-play, Marshall at Central Michigan (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874420"
+        },
+        {
+          "label": "ESPN game page, Marshall at Central Michigan (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401874420"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-north-carolina",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "north-carolina",
+      "team_ids": [
+        "north-carolina"
+      ],
+      "tab_id": "acc",
+      "game_id": "401874419",
+      "title": "North Carolina vs Illinois: Shipp Shines Early, but Two Turnovers and No Stops Sink the Heels, 14-35",
+      "byline": "Ainsley Pemberton, The North Carolina Fanatic",
+      "matchup": "Final: Illinois Fighting Illini (7-6) 35, North Carolina Tar Heels (6-7) 14, Sat., Dec. 26, Bank of America Stadium, Charlotte, N.C. Season complete",
+      "date": "2026-12-26",
+      "word_count": 396,
+      "text": "For one drive, it looked like our afternoon in Charlotte. Travis Burgess found Jordan Shipp for a 38-yard touchdown on the opening possession, and Carolina led Illinois 7-0 in the Duke's Mayo Bowl. Then the game slipped away, and we lost 35-14 to finish 6-7. I'm not going to pretend that didn't hurt.\n\nIllinois answered with a 16-play drive that lasted 9:24, and Aidan Laughery scored from 4 yards to tie it. We had a chance to take control late in the first quarter when we reached the Illinois end zone, but Burgess was intercepted there by James Finley IV. Illinois turned that into a 12-play, 80-yard touchdown drive, and Christian Abney caught a 6-yard score for 14-7 at the half.\n\nThe second half was the problem. Illinois opened it with a touchdown, Davin Stoffel catching a 7-yard throw from Dane Eisenmenger after a 54-yard completion to Ty Robinson. Then the Illini held the ball for 9:05 on a 15-play drive and scored again, BJ Thurman from 17 yards, to make it 28-7. We had the ball for only 15:36 all game. That's hard to win with.\n\nShipp deserves his due. He caught eight balls for 119 yards and a touchdown, and he was the best player on our offense. Burgess threw for 219 yards and two touchdowns and ran for a team-high 56 yards. But he also threw that end-zone interception, and in the fourth quarter he fumbled on a 13-yard scramble, with Ben Clawson recovering for Illinois at the Illinois 30. The Illini scored again, Cedric Wyche II from a yard out, for 35-7. Burgess found Shamar Easter for a 16-yard touchdown with 2:01 left, but it was far too late.\n\nDefensively, Peyton Seelmann made 13 tackles and Derek McDonald had 12 with a sack, but Illinois ran for 257 yards and went 9 of 14 on third down. Eisenmenger completed 19 of 24 throws. We finished with 374 yards, so the offense moved the ball in stretches, but the two giveaways and the long Illinois drives decided it.\n\nCoach Bill Belichick said afterward, per the AP, \"It's not good enough,\" and pointed to the turnovers and the missed stops, while noting we were the youngest team in college football this year. That's the part I'll hold onto. A young roster, a bowl trip, and lessons that should show up next fall. Go Heels.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For one drive, it looked like our afternoon in Charlotte. Travis Burgess found Jordan Shipp for a 38-yard touchdown on the opening possession, and Carolina led Illinois 7-0 in the Duke's Mayo Bowl. Then the game slipped away, and we lost 35-14 to finish 6-7. I'm not going to pretend that didn't hurt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Illinois answered with a 16-play drive that lasted 9:24, and Aidan Laughery scored from 4 yards to tie it. We had a chance to take control late in the first quarter when we reached the Illinois end zone, but Burgess was intercepted there by James Finley IV. Illinois turned that into a 12-play, 80-yard touchdown drive, and Christian Abney caught a 6-yard score for 14-7 at the half."
+        },
+        {
+          "type": "paragraph",
+          "text": "The second half was the problem. Illinois opened it with a touchdown, Davin Stoffel catching a 7-yard throw from Dane Eisenmenger after a 54-yard completion to Ty Robinson. Then the Illini held the ball for 9:05 on a 15-play drive and scored again, BJ Thurman from 17 yards, to make it 28-7. We had the ball for only 15:36 all game. That's hard to win with."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shipp deserves his due. He caught eight balls for 119 yards and a touchdown, and he was the best player on our offense. Burgess threw for 219 yards and two touchdowns and ran for a team-high 56 yards. But he also threw that end-zone interception, and in the fourth quarter he fumbled on a 13-yard scramble, with Ben Clawson recovering for Illinois at the Illinois 30. The Illini scored again, Cedric Wyche II from a yard out, for 35-7. Burgess found Shamar Easter for a 16-yard touchdown with 2:01 left, but it was far too late."
+        },
+        {
+          "type": "paragraph",
+          "text": "Defensively, Peyton Seelmann made 13 tackles and Derek McDonald had 12 with a sack, but Illinois ran for 257 yards and went 9 of 14 on third down. Eisenmenger completed 19 of 24 throws. We finished with 374 yards, so the offense moved the ball in stretches, but the two giveaways and the long Illinois drives decided it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Coach Bill Belichick said afterward, per the AP, \"It's not good enough,\" and pointed to the turnovers and the missed stops, while noting we were the youngest team in college football this year. That's the part I'll hold onto. A young roster, a bowl trip, and lessons that should show up next fall. Go Heels."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Illinois beat North Carolina 35-14 in the Duke's Mayo Bowl on Saturday, Dec. 26, at Bank of America Stadium. North Carolina finishes 6-7."
+        },
+        {
+          "type": "fact",
+          "text": "Jordan Shipp caught eight balls for 119 yards and a touchdown, including a 38-yard score on the opening drive."
+        },
+        {
+          "type": "fact",
+          "text": "Travis Burgess threw for 219 yards and two touchdowns but had an end-zone interception and lost a fumble."
+        },
+        {
+          "type": "jab",
+          "text": "Illinois held the ball for 44:24 and scored 35 unanswered points."
+        },
+        {
+          "type": "fact",
+          "text": "Season complete."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Illinois 35, North Carolina 14 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874419"
+        },
+        {
+          "label": "ESPN game recap (AP), Illinois 35, North Carolina 14 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401874419"
+        },
+        {
+          "label": "ESPN play-by-play, Illinois at North Carolina (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874419"
+        },
+        {
+          "label": "ESPN game page, Illinois at North Carolina (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401874419"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-illinois",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "illinois",
+      "team_ids": [
+        "illinois"
+      ],
+      "tab_id": "bigten",
+      "game_id": "401874419",
+      "title": "Illinois vs North Carolina: Eisenmenger Throws Three Touchdowns, Illini Roll to 35 Unanswered, 35-14",
+      "byline": "Margery Vandermolen, The Illinois Fanatic",
+      "matchup": "Final: Illinois Fighting Illini (7-6) 35, North Carolina Tar Heels (6-7) 14, Sat., Dec. 26, Bank of America Stadium, Charlotte, N.C. Season complete",
+      "date": "2026-12-26",
+      "word_count": 367,
+      "text": "Thirty-five unanswered points, 44:24 of possession, and a freshman quarterback who looked like he owned Charlotte. Illinois beat North Carolina 35-14 in the Duke's Mayo Bowl on Saturday and finished 7-6. After dropping the last three games of the regular season, that is exactly the sendoff I wanted.\n\nIt didn't start well. Travis Burgess hit Jordan Shipp for a 38-yard touchdown on the opening possession, and Carolina led 7-0. Then our offense went to work. We answered with a 16-play, 75-yard drive that ate 9:24, and Aidan Laughery scored from 4 yards out to tie it. Laughery left with an injury later, but the tone was set: long drives, physical football, no panic.\n\nLate in the first quarter, Burgess threw into the end zone and James Finley IV intercepted it. We cashed that in with a 12-play, 80-yard drive, and Dane Eisenmenger found Christian Abney for a 6-yard touchdown to make it 14-7. That was the lead we took into halftime.\n\nThe second half was a clinic. Eisenmenger hit Ty Robinson for 54 yards to the Carolina 5 on the opening drive of the third, then found Davin Stoffel for a 7-yard touchdown. Next came a 15-play, 85-yard drive that took 9:05, capped by a 17-yard touchdown throw to BJ Thurman for 28-7. Three different tight ends caught touchdowns from Eisenmenger. That's a fun sentence to write.\n\nIn the fourth quarter, Burgess scrambled and fumbled, Pat Farrell forced it, and Ben Clawson recovered at the Illinois 30. We marched 70 yards in 12 plays, and Cedric Wyche II scored from a yard out for 35-7. Carolina added a late 16-yard touchdown from Burgess to Shamar Easter, but the game was long gone.\n\nEisenmenger, the game's MVP, went 19 of 24 for 226 yards and three touchdowns with no interceptions. Jordan Anderson ran for 103 yards on 27 carries, and Wyche added 102 on 16. Ty Robinson caught five balls for 102 yards. We ran it 56 times for 257 yards and didn't turn it loose. The AP reported that Eisenmenger re-signed with Illinois last week and hopes to start in 2027, and coach Bret Bielema took the mayo bath with his family. Illini fans, remember this afternoon.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thirty-five unanswered points, 44:24 of possession, and a freshman quarterback who looked like he owned Charlotte. Illinois beat North Carolina 35-14 in the Duke's Mayo Bowl on Saturday and finished 7-6. After dropping the last three games of the regular season, that is exactly the sendoff I wanted."
+        },
+        {
+          "type": "paragraph",
+          "text": "It didn't start well. Travis Burgess hit Jordan Shipp for a 38-yard touchdown on the opening possession, and Carolina led 7-0. Then our offense went to work. We answered with a 16-play, 75-yard drive that ate 9:24, and Aidan Laughery scored from 4 yards out to tie it. Laughery left with an injury later, but the tone was set: long drives, physical football, no panic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Late in the first quarter, Burgess threw into the end zone and James Finley IV intercepted it. We cashed that in with a 12-play, 80-yard drive, and Dane Eisenmenger found Christian Abney for a 6-yard touchdown to make it 14-7. That was the lead we took into halftime."
+        },
+        {
+          "type": "paragraph",
+          "text": "The second half was a clinic. Eisenmenger hit Ty Robinson for 54 yards to the Carolina 5 on the opening drive of the third, then found Davin Stoffel for a 7-yard touchdown. Next came a 15-play, 85-yard drive that took 9:05, capped by a 17-yard touchdown throw to BJ Thurman for 28-7. Three different tight ends caught touchdowns from Eisenmenger. That's a fun sentence to write."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the fourth quarter, Burgess scrambled and fumbled, Pat Farrell forced it, and Ben Clawson recovered at the Illinois 30. We marched 70 yards in 12 plays, and Cedric Wyche II scored from a yard out for 35-7. Carolina added a late 16-yard touchdown from Burgess to Shamar Easter, but the game was long gone."
+        },
+        {
+          "type": "paragraph",
+          "text": "Eisenmenger, the game's MVP, went 19 of 24 for 226 yards and three touchdowns with no interceptions. Jordan Anderson ran for 103 yards on 27 carries, and Wyche added 102 on 16. Ty Robinson caught five balls for 102 yards. We ran it 56 times for 257 yards and didn't turn it loose. The AP reported that Eisenmenger re-signed with Illinois last week and hopes to start in 2027, and coach Bret Bielema took the mayo bath with his family. Illini fans, remember this afternoon."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Illinois beat North Carolina 35-14 in the Duke's Mayo Bowl on Saturday, Dec. 26, at Bank of America Stadium, and finishes 7-6."
+        },
+        {
+          "type": "fact",
+          "text": "Dane Eisenmenger went 19 of 24 for 226 yards and three touchdowns, one each to tight ends Christian Abney, Davin Stoffel and BJ Thurman."
+        },
+        {
+          "type": "fact",
+          "text": "Illinois held the ball for 44:24, ran for 257 yards and committed no turnovers."
+        },
+        {
+          "type": "jab",
+          "text": "Illinois scored 35 unanswered points after falling behind 7-0."
+        },
+        {
+          "type": "fact",
+          "text": "Season complete."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Illinois 35, North Carolina 14 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874419"
+        },
+        {
+          "label": "ESPN game recap (AP), Illinois 35, North Carolina 14 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401874419"
+        },
+        {
+          "label": "ESPN play-by-play, Illinois at North Carolina (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874419"
+        },
+        {
+          "label": "ESPN game page, Illinois at North Carolina (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401874419"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-pittsburgh",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "pittsburgh",
+      "team_ids": [
+        "pittsburgh"
+      ],
+      "tab_id": "acc",
+      "game_id": "401874418",
+      "title": "Pittsburgh vs James Madison: Jackson Debuts, Panthers Can't Slow Evans at Fenway, 17-31",
+      "byline": "Dominic 'Yinz' Bertolucci, The Pittsburgh Fanatic",
+      "matchup": "Final: James Madison Dukes (10-3) 31, Pittsburgh Panthers (6-7) 17, Sat., Dec. 26, Fenway Park, Boston, Mass. Season complete",
+      "date": "2026-12-26",
+      "word_count": 436,
+      "text": "Yinz, I'm not going to sugarcoat a 31-17 loss to James Madison at Fenway Park. Pittsburgh finishes 6-7, and the Fenway Bowl ended with our offense stuck in neutral in the fourth quarter. It hurts, but there were real things to like about Beau Jackson's first college game.\n\nThe first quarter went sideways fast. Miles Halbert blocked our punt, but the Dukes went three plays for minus 4 yards and punted it back. We then drove to the James Madison 33 and gave it away on downs, and the Dukes took it 67 yards in 13 plays, ending with a 1-yard JC Evans touchdown run. We answered, though. Shawn Lee Jr. intercepted Evans and returned it 29 yards to the James Madison 23, and four plays later Jackson scored from 2 yards out to tie it at 7-7 early in the second.\n\nThen Evans started throwing deep. Noah Grevious caught a 17-yard touchdown, Antonio Chadha answered with a 45-yard field goal, and Evans hit Corey Scott for a 50-yard score to make it 21-10. Tony Forney grabbed an interception of his own late in the half, but we couldn't turn it into points.\n\nJackson came out swinging in the third. He found Censere Lee for a 13-yard touchdown to cut it to 21-17. Lee caught four balls for 84 yards, Demetrice McCray had three for 54, and Carson Kent caught five for 50. Jackson finished 15 of 34 for 204 yards with a touchdown and an interception, plus that rushing score. For a first start, that's a foundation.\n\nThe problem was what happened next. Evans hit Jeremiah Harrison for a 65-yard touchdown right after Lee's score, and the Dukes were back up by 11. We drove 14 plays to the James Madison 6 late in the third quarter, and Chadha missed a 24-yard field goal with 58 seconds left in the third. That was our last real shot. Alex Sanford Jr. made 13 tackles with a sack, Braylan Lovelace had 12, and our defense picked off Evans twice. But James Madison ran for 159 yards, Evans ran for 81 himself, and we committed 11 penalties for 84 yards.\n\nCoach Pat Narduzzi said afterward, per the AP, that we didn't play good enough in all three phases, and that defensively we didn't tackle like we needed to in space. Fair enough. The AP also noted that Mason Heintschel is expected back in 2027 after missing most of the season with a torn ACL, and that we open next season against Wisconsin in Dublin, Ireland, on Aug. 28. Hail to Pittsburgh, and we'll get this bowl win back.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Yinz, I'm not going to sugarcoat a 31-17 loss to James Madison at Fenway Park. Pittsburgh finishes 6-7, and the Fenway Bowl ended with our offense stuck in neutral in the fourth quarter. It hurts, but there were real things to like about Beau Jackson's first college game."
+        },
+        {
+          "type": "paragraph",
+          "text": "The first quarter went sideways fast. Miles Halbert blocked our punt, but the Dukes went three plays for minus 4 yards and punted it back. We then drove to the James Madison 33 and gave it away on downs, and the Dukes took it 67 yards in 13 plays, ending with a 1-yard JC Evans touchdown run. We answered, though. Shawn Lee Jr. intercepted Evans and returned it 29 yards to the James Madison 23, and four plays later Jackson scored from 2 yards out to tie it at 7-7 early in the second."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then Evans started throwing deep. Noah Grevious caught a 17-yard touchdown, Antonio Chadha answered with a 45-yard field goal, and Evans hit Corey Scott for a 50-yard score to make it 21-10. Tony Forney grabbed an interception of his own late in the half, but we couldn't turn it into points."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jackson came out swinging in the third. He found Censere Lee for a 13-yard touchdown to cut it to 21-17. Lee caught four balls for 84 yards, Demetrice McCray had three for 54, and Carson Kent caught five for 50. Jackson finished 15 of 34 for 204 yards with a touchdown and an interception, plus that rushing score. For a first start, that's a foundation."
+        },
+        {
+          "type": "paragraph",
+          "text": "The problem was what happened next. Evans hit Jeremiah Harrison for a 65-yard touchdown right after Lee's score, and the Dukes were back up by 11. We drove 14 plays to the James Madison 6 late in the third quarter, and Chadha missed a 24-yard field goal with 58 seconds left in the third. That was our last real shot. Alex Sanford Jr. made 13 tackles with a sack, Braylan Lovelace had 12, and our defense picked off Evans twice. But James Madison ran for 159 yards, Evans ran for 81 himself, and we committed 11 penalties for 84 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Coach Pat Narduzzi said afterward, per the AP, that we didn't play good enough in all three phases, and that defensively we didn't tackle like we needed to in space. Fair enough. The AP also noted that Mason Heintschel is expected back in 2027 after missing most of the season with a torn ACL, and that we open next season against Wisconsin in Dublin, Ireland, on Aug. 28. Hail to Pittsburgh, and we'll get this bowl win back."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "James Madison beat Pittsburgh 31-17 in the Fenway Bowl on Saturday, Dec. 26, at Fenway Park. Pittsburgh finishes 6-7."
+        },
+        {
+          "type": "fact",
+          "text": "Beau Jackson went 15 of 34 for 204 yards with a touchdown and an interception in his first college game, and ran for a 2-yard score."
+        },
+        {
+          "type": "fact",
+          "text": "Shawn Lee Jr. and Tony Forney intercepted JC Evans, and Alex Sanford Jr. made 13 tackles."
+        },
+        {
+          "type": "jab",
+          "text": "Pittsburgh missed a 24-yard field goal after a 14-play drive to the James Madison 6."
+        },
+        {
+          "type": "fact",
+          "text": "Season complete."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, James Madison 31, Pittsburgh 17 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874418"
+        },
+        {
+          "label": "ESPN game recap (AP), James Madison 31, Pittsburgh 17 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401874418"
+        },
+        {
+          "label": "ESPN play-by-play, James Madison at Pittsburgh (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874418"
+        },
+        {
+          "label": "ESPN game page, James Madison at Pittsburgh (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401874418"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-james-madison",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "james-madison",
+      "team_ids": [
+        "james-madison"
+      ],
+      "tab_id": "sunbelt",
+      "game_id": "401874418",
+      "title": "James Madison vs Pittsburgh: Evans Throws Three Touchdowns at Fenway, Dukes Roll, 31-17",
+      "byline": "Lila Shenandoah, The James Madison Fanatic",
+      "matchup": "Final: James Madison Dukes (10-3) 31, Pittsburgh Panthers (6-7) 17, Sat., Dec. 26, Fenway Park, Boston, Mass. Season complete",
+      "date": "2026-12-26",
+      "word_count": 430,
+      "text": "Fenway Park, purple everywhere, and JC Evans throwing footballs like home run balls. James Madison beat Pittsburgh 31-17 in the Fenway Bowl on Saturday and finished 10-3. I'll be honest, I grinned the whole way through the fourth quarter.\n\nMiles Halbert blocked a Pittsburgh punt in the first quarter, but we went three plays for minus 4 yards and punted it back. Pittsburgh then drove to our 33 and gave the ball away on downs. From there, our offense put together a 13-play, 67-yard drive that ended with Evans sneaking in from a yard out. Pittsburgh tied it early in the second on a 2-yard Beau Jackson run, but Evans answered fast. He hit Noah Grevious for a 17-yard touchdown, and Grevious juked his way into the end zone to make it 14-7.\n\nPittsburgh kicked a 45-yard field goal to get within 14-10, and then Evans uncorked the first of his deep shots, a 50-yard touchdown to Corey Scott down the right side for 21-10. We weren't perfect. Evans threw two interceptions, and Seth Cromwell lost a fumble at the end of the third quarter. Three giveaways is a lot for us, and Pittsburgh deserves credit for hanging around.\n\nThe Panthers cut it to 21-17 midway through the third on a 13-yard Jackson throw to Censere Lee. Then Evans responded with the throw of the day, a 65-yard strike to Jeremiah Harrison down the left side, and it was 28-17. Harrison finished with two catches for 70 yards, and Scott had four for 69. Evans went 13 of 22 for 198 yards and three touchdowns, and he ran 15 times for 81 yards and a score. That's a quarterback doing everything.\n\nOur defense squeezed Pittsburgh late. The Panthers drove 14 plays to our 6 late in the third quarter, and Antonio Chadha missed a 24-yard field goal with 58 seconds left in the third. Later, Morgan Suarez drilled a 43-yarder with 4:09 left to make it 31-17. Seth Gathers led us with eight tackles, TJ McGill had seven, and Nakian Jackson intercepted a Jackson throw in the second quarter. Pittsburgh ran for only 71 yards on 29 carries and was flagged 11 times for 84 yards.\n\nThe AP noted this was our second bowl win since joining the FBS in 2023, and Evans was also the quarterback when we won the Boca Raton Bowl in 2024. Next season we move to the American, and we open against Duquesne on Aug. 28. Ten wins, a bowl trophy from a ballpark, and a quarterback who made Fenway feel like Harrisonburg. Go Dukes.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fenway Park, purple everywhere, and JC Evans throwing footballs like home run balls. James Madison beat Pittsburgh 31-17 in the Fenway Bowl on Saturday and finished 10-3. I'll be honest, I grinned the whole way through the fourth quarter."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miles Halbert blocked a Pittsburgh punt in the first quarter, but we went three plays for minus 4 yards and punted it back. Pittsburgh then drove to our 33 and gave the ball away on downs. From there, our offense put together a 13-play, 67-yard drive that ended with Evans sneaking in from a yard out. Pittsburgh tied it early in the second on a 2-yard Beau Jackson run, but Evans answered fast. He hit Noah Grevious for a 17-yard touchdown, and Grevious juked his way into the end zone to make it 14-7."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pittsburgh kicked a 45-yard field goal to get within 14-10, and then Evans uncorked the first of his deep shots, a 50-yard touchdown to Corey Scott down the right side for 21-10. We weren't perfect. Evans threw two interceptions, and Seth Cromwell lost a fumble at the end of the third quarter. Three giveaways is a lot for us, and Pittsburgh deserves credit for hanging around."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Panthers cut it to 21-17 midway through the third on a 13-yard Jackson throw to Censere Lee. Then Evans responded with the throw of the day, a 65-yard strike to Jeremiah Harrison down the left side, and it was 28-17. Harrison finished with two catches for 70 yards, and Scott had four for 69. Evans went 13 of 22 for 198 yards and three touchdowns, and he ran 15 times for 81 yards and a score. That's a quarterback doing everything."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our defense squeezed Pittsburgh late. The Panthers drove 14 plays to our 6 late in the third quarter, and Antonio Chadha missed a 24-yard field goal with 58 seconds left in the third. Later, Morgan Suarez drilled a 43-yarder with 4:09 left to make it 31-17. Seth Gathers led us with eight tackles, TJ McGill had seven, and Nakian Jackson intercepted a Jackson throw in the second quarter. Pittsburgh ran for only 71 yards on 29 carries and was flagged 11 times for 84 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "The AP noted this was our second bowl win since joining the FBS in 2023, and Evans was also the quarterback when we won the Boca Raton Bowl in 2024. Next season we move to the American, and we open against Duquesne on Aug. 28. Ten wins, a bowl trophy from a ballpark, and a quarterback who made Fenway feel like Harrisonburg. Go Dukes."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "James Madison beat Pittsburgh 31-17 in the Fenway Bowl on Saturday, Dec. 26, at Fenway Park, and finishes 10-3."
+        },
+        {
+          "type": "fact",
+          "text": "JC Evans threw for 198 yards and three touchdowns and ran for 81 yards and a score."
+        },
+        {
+          "type": "fact",
+          "text": "Jeremiah Harrison caught a 65-yard touchdown and Corey Scott caught a 50-yard touchdown."
+        },
+        {
+          "type": "jab",
+          "text": "Pittsburgh ran for 71 yards and committed 11 penalties."
+        },
+        {
+          "type": "fact",
+          "text": "Season complete. James Madison moves to the American next season."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, James Madison 31, Pittsburgh 17 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874418"
+        },
+        {
+          "label": "ESPN game recap (AP), James Madison 31, Pittsburgh 17 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401874418"
+        },
+        {
+          "label": "ESPN play-by-play, James Madison at Pittsburgh (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874418"
+        },
+        {
+          "label": "ESPN game page, James Madison at Pittsburgh (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401874418"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-northwestern",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "northwestern",
+      "team_ids": [
+        "northwestern"
+      ],
+      "tab_id": "bigten",
+      "game_id": "401874417",
+      "title": "Northwestern vs Virginia: Brus Runs the Defense, Jones Breaks Up the Fourth-Down Throw, 20-14",
+      "byline": "Ezra Lindqvist, The Northwestern Fanatic",
+      "matchup": "Final: Northwestern Wildcats (8-5) 20, Virginia Cavaliers (7-6) 14, Sat., Dec. 26, Yankee Stadium, Bronx, N.Y. Season complete",
+      "date": "2026-12-26",
+      "word_count": 429,
+      "text": "Seven straight bowl wins. Let that sink in, Wildcat fans. Northwestern beat Virginia 20-14 in the Pinstripe Bowl at Yankee Stadium on Saturday, finished 8-5, and did it with a defense that refused to blink when Virginia had the ball at our 10 in the final two minutes.\n\nIt was scoreless after one quarter, and our defense set the tone early. Braydon Brus and Michael Kilbane sacked Beau Pribula on fourth down at our 43. Then in the second quarter, Marquet Dorsey Jr. intercepted Pribula at our 22 and returned it 20 yards. A few minutes later, Damon Walters buried Pribula in the Virginia end zone and knocked the ball loose, and Kilbane recovered it for a touchdown with 10:18 left in the half. That's how you score without your offense touching the ball.\n\nVirginia tied it at 7-7 on a 4-yard Xavier Brown run with 32 seconds left before halftime, and I'll admit I was nervous. But Nicco Marchiol settled everything down after the break. He ripped off a 47-yard run to set up Jackson Kleather's 33-yard field goal early in the third. Then he led a 13-play, 89-yard drive that ended on the first play of the fourth quarter, when he faked a handoff and flipped a 5-yard touchdown to Drew Wagner for 17-7.\n\nVirginia answered with a 14-yard touchdown throw from Pribula to Jekail Middlebrook, but Caleb Komolafe answered right back with a 50-yard run, and Kleather added a 37-yard field goal with 7:13 left. Komolafe finished with 105 yards on 15 carries, and Griffin Wilde caught eight balls for 84 yards. Marchiol went 16 of 23 for 127 yards and a touchdown with no interceptions, and we didn't turn it loose once.\n\nThen came the stand. Virginia drove 16 plays to our 10. On the play before the big one, Walters nearly intercepted Pribula in the end zone. On fourth-and-6, Pribula scrambled and threw high for Kameron Courtney, and Alijah Jones stepped in front of it with 1:13 left. Brus, named the game's MVP according to the AP, piled up 14 tackles, one shy of his career best. Damon Walters made 10 tackles with a sack and two batted throws, and Braden Turner added 10.\n\nThe AP also noted that Brus became only the second defensive player to win Pinstripe Bowl MVP honors since Yankee Stadium started hosting the game in 2010. That's fitting, because this defense carried us. Virginia gained 365 yards and still couldn't finish. Eight wins, a seventh straight bowl victory, and a Holy Cross opener waiting on Sept. 4. Go 'Cats.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Seven straight bowl wins. Let that sink in, Wildcat fans. Northwestern beat Virginia 20-14 in the Pinstripe Bowl at Yankee Stadium on Saturday, finished 8-5, and did it with a defense that refused to blink when Virginia had the ball at our 10 in the final two minutes."
+        },
+        {
+          "type": "paragraph",
+          "text": "It was scoreless after one quarter, and our defense set the tone early. Braydon Brus and Michael Kilbane sacked Beau Pribula on fourth down at our 43. Then in the second quarter, Marquet Dorsey Jr. intercepted Pribula at our 22 and returned it 20 yards. A few minutes later, Damon Walters buried Pribula in the Virginia end zone and knocked the ball loose, and Kilbane recovered it for a touchdown with 10:18 left in the half. That's how you score without your offense touching the ball."
+        },
+        {
+          "type": "paragraph",
+          "text": "Virginia tied it at 7-7 on a 4-yard Xavier Brown run with 32 seconds left before halftime, and I'll admit I was nervous. But Nicco Marchiol settled everything down after the break. He ripped off a 47-yard run to set up Jackson Kleather's 33-yard field goal early in the third. Then he led a 13-play, 89-yard drive that ended on the first play of the fourth quarter, when he faked a handoff and flipped a 5-yard touchdown to Drew Wagner for 17-7."
+        },
+        {
+          "type": "paragraph",
+          "text": "Virginia answered with a 14-yard touchdown throw from Pribula to Jekail Middlebrook, but Caleb Komolafe answered right back with a 50-yard run, and Kleather added a 37-yard field goal with 7:13 left. Komolafe finished with 105 yards on 15 carries, and Griffin Wilde caught eight balls for 84 yards. Marchiol went 16 of 23 for 127 yards and a touchdown with no interceptions, and we didn't turn it loose once."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then came the stand. Virginia drove 16 plays to our 10. On the play before the big one, Walters nearly intercepted Pribula in the end zone. On fourth-and-6, Pribula scrambled and threw high for Kameron Courtney, and Alijah Jones stepped in front of it with 1:13 left. Brus, named the game's MVP according to the AP, piled up 14 tackles, one shy of his career best. Damon Walters made 10 tackles with a sack and two batted throws, and Braden Turner added 10."
+        },
+        {
+          "type": "paragraph",
+          "text": "The AP also noted that Brus became only the second defensive player to win Pinstripe Bowl MVP honors since Yankee Stadium started hosting the game in 2010. That's fitting, because this defense carried us. Virginia gained 365 yards and still couldn't finish. Eight wins, a seventh straight bowl victory, and a Holy Cross opener waiting on Sept. 4. Go 'Cats."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Northwestern beat Virginia 20-14 in the Pinstripe Bowl on Saturday, Dec. 26, at Yankee Stadium, and finishes 8-5."
+        },
+        {
+          "type": "fact",
+          "text": "Michael Kilbane recovered a fumble in the Virginia end zone for a touchdown, and Braydon Brus made 14 tackles and was named MVP."
+        },
+        {
+          "type": "fact",
+          "text": "Alijah Jones broke up Beau Pribula's fourth-down throw from the Northwestern 10 with 1:13 left."
+        },
+        {
+          "type": "jab",
+          "text": "Virginia gained 365 yards and still left the Bronx without the trophy."
+        },
+        {
+          "type": "fact",
+          "text": "Season complete. The AP reported Northwestern's seventh straight bowl win."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Northwestern 20, Virginia 14 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874417"
+        },
+        {
+          "label": "ESPN game recap (AP), Northwestern 20, Virginia 14 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401874417"
+        },
+        {
+          "label": "ESPN play-by-play, Virginia at Northwestern (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874417"
+        },
+        {
+          "label": "ESPN game page, Virginia at Northwestern (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401874417"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-virginia",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "virginia",
+      "team_ids": [
+        "virginia"
+      ],
+      "tab_id": "acc",
+      "game_id": "401874417",
+      "title": "Virginia vs Northwestern: 365 Yards, Two Giveaways and a Fourth-Down Stop in the Bronx, 14-20",
+      "byline": "Prescott Ashby-Lowell, The Virginia Fanatic",
+      "matchup": "Final: Northwestern Wildcats (8-5) 20, Virginia Cavaliers (7-6) 14, Sat., Dec. 26, Yankee Stadium, Bronx, N.Y. Season complete",
+      "date": "2026-12-26",
+      "word_count": 443,
+      "text": "We outgained them by 94 yards, held the ball for 33:14, piled up 26 first downs and still flew home from the Bronx on the wrong end of a 20-14 Pinstripe Bowl. Virginia finishes 7-6, and I'm still replaying the last drive in my head, because we had the football at the Northwestern 10 with a chance to win it.\n\nThe first quarter was a defensive wrestling match, scoreless, with Beau Pribula getting swallowed by Braydon Brus and Michael Kilbane on fourth down at the Northwestern 43. Then the second quarter turned cruel. Marquet Dorsey Jr. intercepted Pribula at the Northwestern 22. On our next possession, Damon Walters sacked Pribula in our own end zone and forced a fumble, and Kilbane fell on it for a touchdown. Just like that it was 7-0, and we hadn't given up a yard to get there.\n\nGive our guys credit, because they answered. We marched 77 yards in 10 plays, and Xavier Brown punched it in from 4 yards with 32 seconds left in the half to make it 7-7. Brown ran for 61 yards on nine carries before leaving with an injury in the fourth quarter, and Jekail Middlebrook carried 15 times for 88 yards. Our defense did its part all afternoon. Kam Robinson made 10 tackles, and Fisher Camac had eight with 1.5 sacks. Northwestern finished with 271 yards and 13 first downs.\n\nThe second half belonged to the Wildcats' kicking game and one long march. Jackson Kleather hit a 33-yard field goal in the third, and on the first play of the fourth, Nicco Marchiol faked a handoff and found Drew Wagner from 5 yards for 17-7. We came right back, 75 yards in 10 plays, and Pribula hit Middlebrook for a 14-yard touchdown with 10:01 left to cut it to 17-14. Then Caleb Komolafe broke a 50-yard run on the next Northwestern possession, and Kleather's 37-yarder made it 20-14.\n\nOur last real chance was a 16-play, 65-yard drive that chewed six minutes. On fourth-and-6 from the 10, Pribula scrambled right, shook loose and threw high for Kameron Courtney, and Alijah Jones stepped in front of it with 1:13 left. Pribula finished 20 of 32 for 163 yards with a touchdown and an interception, and Middlebrook caught six balls for 42 yards and that score.\n\nThe AP noted we finished with 18 wins across the last two seasons, one shy of the school record, and missed a chance at back-to-back bowl wins for the first time since 2002 and 2003. That stings. But 365 yards, 202 of them on the ground, tell me this program is built right. Wahoowa, and we'll be back.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "We outgained them by 94 yards, held the ball for 33:14, piled up 26 first downs and still flew home from the Bronx on the wrong end of a 20-14 Pinstripe Bowl. Virginia finishes 7-6, and I'm still replaying the last drive in my head, because we had the football at the Northwestern 10 with a chance to win it."
+        },
+        {
+          "type": "paragraph",
+          "text": "The first quarter was a defensive wrestling match, scoreless, with Beau Pribula getting swallowed by Braydon Brus and Michael Kilbane on fourth down at the Northwestern 43. Then the second quarter turned cruel. Marquet Dorsey Jr. intercepted Pribula at the Northwestern 22. On our next possession, Damon Walters sacked Pribula in our own end zone and forced a fumble, and Kilbane fell on it for a touchdown. Just like that it was 7-0, and we hadn't given up a yard to get there."
+        },
+        {
+          "type": "paragraph",
+          "text": "Give our guys credit, because they answered. We marched 77 yards in 10 plays, and Xavier Brown punched it in from 4 yards with 32 seconds left in the half to make it 7-7. Brown ran for 61 yards on nine carries before leaving with an injury in the fourth quarter, and Jekail Middlebrook carried 15 times for 88 yards. Our defense did its part all afternoon. Kam Robinson made 10 tackles, and Fisher Camac had eight with 1.5 sacks. Northwestern finished with 271 yards and 13 first downs."
+        },
+        {
+          "type": "paragraph",
+          "text": "The second half belonged to the Wildcats' kicking game and one long march. Jackson Kleather hit a 33-yard field goal in the third, and on the first play of the fourth, Nicco Marchiol faked a handoff and found Drew Wagner from 5 yards for 17-7. We came right back, 75 yards in 10 plays, and Pribula hit Middlebrook for a 14-yard touchdown with 10:01 left to cut it to 17-14. Then Caleb Komolafe broke a 50-yard run on the next Northwestern possession, and Kleather's 37-yarder made it 20-14."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our last real chance was a 16-play, 65-yard drive that chewed six minutes. On fourth-and-6 from the 10, Pribula scrambled right, shook loose and threw high for Kameron Courtney, and Alijah Jones stepped in front of it with 1:13 left. Pribula finished 20 of 32 for 163 yards with a touchdown and an interception, and Middlebrook caught six balls for 42 yards and that score."
+        },
+        {
+          "type": "paragraph",
+          "text": "The AP noted we finished with 18 wins across the last two seasons, one shy of the school record, and missed a chance at back-to-back bowl wins for the first time since 2002 and 2003. That stings. But 365 yards, 202 of them on the ground, tell me this program is built right. Wahoowa, and we'll be back."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Northwestern beat Virginia 20-14 in the Pinstripe Bowl on Saturday, Dec. 26, at Yankee Stadium. Virginia finishes 7-6."
+        },
+        {
+          "type": "fact",
+          "text": "Virginia outgained Northwestern 365 yards to 271 and held the ball for 33:14, but lost two turnovers."
+        },
+        {
+          "type": "fact",
+          "text": "Alijah Jones broke up Beau Pribula's fourth-down throw from the Northwestern 10 with 1:13 left."
+        },
+        {
+          "type": "jab",
+          "text": "Xavier Brown tied it at halftime with a 4-yard touchdown run, and Jekail Middlebrook caught a 14-yard touchdown in the fourth."
+        },
+        {
+          "type": "fact",
+          "text": "Season complete."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Northwestern 20, Virginia 14 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874417"
+        },
+        {
+          "label": "ESPN game recap (AP), Northwestern 20, Virginia 14 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401874417"
+        },
+        {
+          "label": "ESPN play-by-play, Virginia at Northwestern (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874417"
+        },
+        {
+          "label": "ESPN game page, Virginia at Northwestern (Dec. 26, 2026)",
+          "url": "https://www.espn.com/college-football/game/_/gameId/401874417"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-min",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "min",
+      "team_ids": [
+        "min"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873147",
+      "title": "Minnesota Vikings vs Washington Commanders Week 16: Second-Half Stall Costs Vikes, 10-17",
+      "byline": "",
+      "matchup": "Final: Washington Commanders (7-7-1) 17, Minnesota Vikings (10-5) 10, Sat., Dec. 26, U.S. Bank Stadium, Minneapolis. Next: at New York Jets, Sun., Jan. 3, 1:00 PM ET, MetLife Stadium, East Rutherford",
+      "date": "2026-12-26",
+      "word_count": 342,
+      "text": "Well, that felt like stepping out of U.S. Bank Stadium into a subzero January wind without a parka. In Saturday night's Week 16 Minnesota Vikings vs Washington Commanders matchup, our Vikings jumped out 10-0, held the ball for 32:04, and then watched the offense freeze completely after halftime in a frustrating 17-10 loss that drops us to 10-5. Skol Nation deserved a warmer post-Christmas finish than zero second-half points.\n\nEarly on, everything hummed like a crisp drive down Hennepin Avenue. Kirk Cousins capped an opening march with a 1-yard quarterback keeper, and Will Reichard boomed a 55-yard field goal in the second quarter to make it 10-0. Aaron Jones Sr. ran hard for 71 yards on 13 carries, and Jordan Mason added 52 yards on 10 totes as Minnesota piled up 124 rushing yards. Our pass rush brought real heat, too: Ivan Pace Jr., Jalen Redmond, Dallas Turner, and Tyrion Ingram-Dawkins each sacked Jayden Daniels once, while Blake Cashman flew around for 13 tackles and two tackles for loss.\n\nSo how on earth did we lose? Two costly turnovers and a ground defense that wore down when it mattered most. Kirk Cousins went 27 of 36 for 231 yards with zero touchdowns and an interception by K'Lavon Chaisson, while T.J. Hockenson—who caught six balls for 54 yards—lost a painful fumble recovered by Daniel Ekuale. Justin Jefferson had six catches for 59 yards and Jordan Addison had five for 24, yet we went 3 of 11 on third down and could never punch the ball back into the end zone.\n\nMeanwhile, Washington's Jacory Croskey-Merritt churned out 128 rushing yards and a tying score, and Antonio Williams burned us for 103 receiving yards including the 22-yard winner with 6:25 to play. Losing by a touchdown when overall yardage finished 336 to 335 stings like crazy.\n\nTake a deep breath, say a prayer for sharper red-zone execution, and pack for New Jersey. Next Sunday we visit the New York Jets at MetLife Stadium with 10 wins already banked and plenty left to play for. Skol!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Well, that felt like stepping out of U.S. Bank Stadium into a subzero January wind without a parka. In Saturday night's Week 16 Minnesota Vikings vs Washington Commanders matchup, our Vikings jumped out 10-0, held the ball for 32:04, and then watched the offense freeze completely after halftime in a frustrating 17-10 loss that drops us to 10-5. Skol Nation deserved a warmer post-Christmas finish than zero second-half points."
+        },
+        {
+          "type": "paragraph",
+          "text": "Early on, everything hummed like a crisp drive down Hennepin Avenue. Kirk Cousins capped an opening march with a 1-yard quarterback keeper, and Will Reichard boomed a 55-yard field goal in the second quarter to make it 10-0. Aaron Jones Sr. ran hard for 71 yards on 13 carries, and Jordan Mason added 52 yards on 10 totes as Minnesota piled up 124 rushing yards. Our pass rush brought real heat, too: Ivan Pace Jr., Jalen Redmond, Dallas Turner, and Tyrion Ingram-Dawkins each sacked Jayden Daniels once, while Blake Cashman flew around for 13 tackles and two tackles for loss."
+        },
+        {
+          "type": "paragraph",
+          "text": "So how on earth did we lose? Two costly turnovers and a ground defense that wore down when it mattered most. Kirk Cousins went 27 of 36 for 231 yards with zero touchdowns and an interception by K'Lavon Chaisson, while T.J. Hockenson—who caught six balls for 54 yards—lost a painful fumble recovered by Daniel Ekuale. Justin Jefferson had six catches for 59 yards and Jordan Addison had five for 24, yet we went 3 of 11 on third down and could never punch the ball back into the end zone."
+        },
+        {
+          "type": "paragraph",
+          "text": "Meanwhile, Washington's Jacory Croskey-Merritt churned out 128 rushing yards and a tying score, and Antonio Williams burned us for 103 receiving yards including the 22-yard winner with 6:25 to play. Losing by a touchdown when overall yardage finished 336 to 335 stings like crazy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Take a deep breath, say a prayer for sharper red-zone execution, and pack for New Jersey. Next Sunday we visit the New York Jets at MetLife Stadium with 10 wins already banked and plenty left to play for. Skol!"
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Minnesota Vikings lost 17-10 to the Washington Commanders on Saturday, Dec. 26, at U.S. Bank Stadium, falling to 10-5."
+        },
+        {
+          "type": "fact",
+          "text": "Minnesota led 10-0 after a Kirk Cousins 1-yard rushing touchdown and a Will Reichard 55-yard field goal, then went scoreless in the second half."
+        },
+        {
+          "type": "fact",
+          "text": "Kirk Cousins went 27 of 36 for 231 yards with one interception, and T.J. Hockenson lost a fumble as Minnesota committed two turnovers to zero."
+        },
+        {
+          "type": "fact",
+          "text": "Blake Cashman led the defense with 13 tackles, and four Vikings recorded sacks of Jayden Daniels."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at New York Jets, Sunday, Jan. 3, 1:00 PM ET, MetLife Stadium, East Rutherford."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Commanders 17, Vikings 10 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873147"
+        },
+        {
+          "label": "ESPN play-by-play, Commanders at Vikings (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873147"
+        },
+        {
+          "label": "ESPN game page, Commanders at Vikings (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873147"
+        },
+        {
+          "label": "ESPN game recap, Commanders 17, Vikings 10 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873147"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-wsh",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "wsh",
+      "team_ids": [
+        "wsh"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873147",
+      "title": "Washington Commanders vs Minnesota Vikings Week 16: 17 Unanswered in Minneapolis, 17-10",
+      "byline": "",
+      "matchup": "Final: Washington Commanders (7-7-1) 17, Minnesota Vikings (10-5) 10, Sat., Dec. 26, U.S. Bank Stadium, Minneapolis. Next: at Jacksonville Jaguars, Sat., Jan. 2, 4:30 PM ET, EverBank Stadium, Jacksonville",
+      "date": "2026-12-26",
+      "word_count": 345,
+      "text": "Hail to the burgundy and gold, because we just marched into the loudest purple spaceship in the Midwest and hushed the horn! In Saturday night's Week 16 Washington Commanders vs Minnesota Vikings battle at U.S. Bank Stadium, our Commanders shook off an early 10-0 hole, scored 17 unanswered points, and walked out with a gritty 17-10 road victory that pushes us back to 7-7-1. Grab a half-smoke on U Street and celebrate, Washington faithful!\n\nThis win had grit written all over it. Jayden Daniels stayed cool under heavy pressure—Minnesota got to him four times for 26 yards—yet he went 13 of 19 for 218 yards, one touchdown, and zero interceptions. His fourth-quarter strike to Antonio Williams from 22 yards out with 6:25 left was pure poetry, capping a breakout night for Williams, who finished with five catches for 103 yards including a 47-yard bomb. Meanwhile, Jacory Croskey-Merritt channeled the old Hogs spirit, grinding out 128 rushing yards on 23 carries and bulldozing across from 1 yard out in the third quarter to knot the score at 10-10.\n\nAnd thank the good Lord for this defense after halftime. Minnesota did not score a single point in the third or fourth quarter! K'Lavon Chaisson snatched a crucial interception off Kirk Cousins, Daniel Ekuale pounced on a T.J. Hockenson fumble, and Frankie Luvu and Odafe Oweh each dropped Cousins for a sack. Nick Cross led the charge with 10 tackles, Sonny Styles added nine, and Jeremy Reaves chipped in eight as Washington held Justin Jefferson to 59 yards and zero touchdowns.\n\nOkay, Riley Patterson did miss one of his two field goal tries before nailing a 33-yarder just before halftime, and four sacks allowed is a reminder to tighten up pass protection. Still, winning the turnover battle by two takeaways to zero on the road against a 10-5 playoff contender shows exactly what this locker room is made of.\n\nNext Saturday afternoon we fly south to EverBank Stadium to tangle with the Jacksonville Jaguars. Keep that poise, keep feeding Jacory Croskey-Merritt, and let Jayden Daniels cook. Raise Hail!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hail to the burgundy and gold, because we just marched into the loudest purple spaceship in the Midwest and hushed the horn! In Saturday night's Week 16 Washington Commanders vs Minnesota Vikings battle at U.S. Bank Stadium, our Commanders shook off an early 10-0 hole, scored 17 unanswered points, and walked out with a gritty 17-10 road victory that pushes us back to 7-7-1. Grab a half-smoke on U Street and celebrate, Washington faithful!"
+        },
+        {
+          "type": "paragraph",
+          "text": "This win had grit written all over it. Jayden Daniels stayed cool under heavy pressure—Minnesota got to him four times for 26 yards—yet he went 13 of 19 for 218 yards, one touchdown, and zero interceptions. His fourth-quarter strike to Antonio Williams from 22 yards out with 6:25 left was pure poetry, capping a breakout night for Williams, who finished with five catches for 103 yards including a 47-yard bomb. Meanwhile, Jacory Croskey-Merritt channeled the old Hogs spirit, grinding out 128 rushing yards on 23 carries and bulldozing across from 1 yard out in the third quarter to knot the score at 10-10."
+        },
+        {
+          "type": "paragraph",
+          "text": "And thank the good Lord for this defense after halftime. Minnesota did not score a single point in the third or fourth quarter! K'Lavon Chaisson snatched a crucial interception off Kirk Cousins, Daniel Ekuale pounced on a T.J. Hockenson fumble, and Frankie Luvu and Odafe Oweh each dropped Cousins for a sack. Nick Cross led the charge with 10 tackles, Sonny Styles added nine, and Jeremy Reaves chipped in eight as Washington held Justin Jefferson to 59 yards and zero touchdowns."
+        },
+        {
+          "type": "paragraph",
+          "text": "Okay, Riley Patterson did miss one of his two field goal tries before nailing a 33-yarder just before halftime, and four sacks allowed is a reminder to tighten up pass protection. Still, winning the turnover battle by two takeaways to zero on the road against a 10-5 playoff contender shows exactly what this locker room is made of."
+        },
+        {
+          "type": "paragraph",
+          "text": "Next Saturday afternoon we fly south to EverBank Stadium to tangle with the Jacksonville Jaguars. Keep that poise, keep feeding Jacory Croskey-Merritt, and let Jayden Daniels cook. Raise Hail!"
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Washington Commanders rallied from a 10-0 deficit to beat the Minnesota Vikings 17-10 on Saturday, Dec. 26, at U.S. Bank Stadium, moving to 7-7-1."
+        },
+        {
+          "type": "fact",
+          "text": "Jayden Daniels completed 13 of 19 passes for 218 yards and the go-ahead 22-yard touchdown to Antonio Williams (five catches, 103 yards)."
+        },
+        {
+          "type": "fact",
+          "text": "Jacory Croskey-Merritt carried 23 times for 128 yards and a third-quarter touchdown."
+        },
+        {
+          "type": "jab",
+          "text": "Minnesota's Gjallarhorn went completely silent after halftime while Washington scored 17 unanswered points."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at Jacksonville Jaguars, Saturday, Jan. 2, 4:30 PM ET, EverBank Stadium, Jacksonville."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Commanders 17, Vikings 10 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873147"
+        },
+        {
+          "label": "ESPN play-by-play, Commanders at Vikings (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873147"
+        },
+        {
+          "label": "ESPN game page, Commanders at Vikings (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873147"
+        },
+        {
+          "label": "ESPN game recap, Commanders 17, Vikings 10 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873147"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-ind",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "ind",
+      "team_ids": [
+        "ind"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873145",
+      "title": "Indianapolis Colts vs Cincinnati Bengals Week 16: Five Turnovers Doom Indy, 23-41",
+      "byline": "",
+      "matchup": "Final: Cincinnati Bengals (10-5) 41, Indianapolis Colts (4-11) 23, Sat., Dec. 26, Lucas Oil Stadium, Indianapolis. Next: at Cleveland Browns, Sun., Jan. 3, 1:00 PM ET, Huntington Bank Field, Cleveland",
+      "date": "2026-12-26",
+      "word_count": 356,
+      "text": "Somebody check the roof at Lucas Oil Stadium, because it felt like the sky fell straight onto the horseshoe in the second half. In the Week 16 Indianapolis Colts vs Cincinnati Bengals showdown on Saturday afternoon, our Colts actually outgained Cincinnati 383 yards to 299 and still walked off the turf staring at a 41-23 defeat that drops us to 4-11. You do not need a math degree from Purdue to solve that riddle: five turnovers to zero will sink any football team on God's green earth.\n\nThe maddening part is how competitive this looked through two quarters. Jonathan Taylor punched in an 8-yard touchdown run on his way to 62 rushing yards, Anthony Richardson Sr. powered in from 1 yard out while dashing for 83 yards on 10 carries, and Spencer Shrader drilled a 31-yard field goal as the first half expired to keep us within 20-16. Tight end Tyler Warren looked like a future cornerstone, hauling in seven catches for 83 yards and a 12-yard fourth-quarter touchdown, while Anthony Gould chipped in five grabs for 53 yards.\n\nThen the giveaway avalanche buried us. Anthony Richardson Sr. finished 18 of 33 for 203 yards and a touchdown, yet threw four interceptions—two to Jordan Battle, one to Bryan Cook, and one to DJ Turner II—and lost a fumble recovered by Dax Hill. Handing Joe Burrow short fields all afternoon is like inviting a lion into your living room; Burrow needed only 117 passing yards to throw four touchdowns, and Samaje Perine gashed our front for 137 rushing yards including a 58-yard gallop.\n\nGive credit to West Weeks with 11 tackles, Bryce Boettcher with 10, A.J. Haulcy with nine, and Adetomiwa Adebawore for our lone sack. They battled until the horn, even with seven penalties costing us 79 yards and a missed extra point early from Spencer Shrader. Yet at 4-11, moral victories taste like stale tenderloin on Meridian Street.\n\nNext Sunday we head north to Huntington Bank Field to face the Cleveland Browns. Protect the football, feed Jonathan Taylor and Tyler Warren, and finish with pride. Go Colts, and Lord grant us clean hands in January.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Somebody check the roof at Lucas Oil Stadium, because it felt like the sky fell straight onto the horseshoe in the second half. In the Week 16 Indianapolis Colts vs Cincinnati Bengals showdown on Saturday afternoon, our Colts actually outgained Cincinnati 383 yards to 299 and still walked off the turf staring at a 41-23 defeat that drops us to 4-11. You do not need a math degree from Purdue to solve that riddle: five turnovers to zero will sink any football team on God's green earth."
+        },
+        {
+          "type": "paragraph",
+          "text": "The maddening part is how competitive this looked through two quarters. Jonathan Taylor punched in an 8-yard touchdown run on his way to 62 rushing yards, Anthony Richardson Sr. powered in from 1 yard out while dashing for 83 yards on 10 carries, and Spencer Shrader drilled a 31-yard field goal as the first half expired to keep us within 20-16. Tight end Tyler Warren looked like a future cornerstone, hauling in seven catches for 83 yards and a 12-yard fourth-quarter touchdown, while Anthony Gould chipped in five grabs for 53 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then the giveaway avalanche buried us. Anthony Richardson Sr. finished 18 of 33 for 203 yards and a touchdown, yet threw four interceptions—two to Jordan Battle, one to Bryan Cook, and one to DJ Turner II—and lost a fumble recovered by Dax Hill. Handing Joe Burrow short fields all afternoon is like inviting a lion into your living room; Burrow needed only 117 passing yards to throw four touchdowns, and Samaje Perine gashed our front for 137 rushing yards including a 58-yard gallop."
+        },
+        {
+          "type": "paragraph",
+          "text": "Give credit to West Weeks with 11 tackles, Bryce Boettcher with 10, A.J. Haulcy with nine, and Adetomiwa Adebawore for our lone sack. They battled until the horn, even with seven penalties costing us 79 yards and a missed extra point early from Spencer Shrader. Yet at 4-11, moral victories taste like stale tenderloin on Meridian Street."
+        },
+        {
+          "type": "paragraph",
+          "text": "Next Sunday we head north to Huntington Bank Field to face the Cleveland Browns. Protect the football, feed Jonathan Taylor and Tyler Warren, and finish with pride. Go Colts, and Lord grant us clean hands in January."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Indianapolis Colts fell to the Cincinnati Bengals 41-23 on Saturday, Dec. 26, at Lucas Oil Stadium, dropping to 4-11."
+        },
+        {
+          "type": "fact",
+          "text": "Indianapolis outgained Cincinnati 383 yards to 299 but committed five turnovers while forcing zero."
+        },
+        {
+          "type": "fact",
+          "text": "Anthony Richardson Sr. threw for 203 yards and a touchdown with four interceptions and a lost fumble, while rushing for 83 yards and a score."
+        },
+        {
+          "type": "fact",
+          "text": "Tyler Warren led Colts receivers with seven catches for 83 yards and a touchdown, and Jonathan Taylor ran for 62 yards and a score."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at Cleveland Browns, Sunday, Jan. 3, 1:00 PM ET, Huntington Bank Field, Cleveland."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Bengals 41, Colts 23 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873145"
+        },
+        {
+          "label": "ESPN play-by-play, Bengals at Colts (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873145"
+        },
+        {
+          "label": "ESPN game page, Bengals at Colts (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873145"
+        },
+        {
+          "label": "ESPN game recap, Bengals 41, Colts 23 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873145"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-cin",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "cin",
+      "team_ids": [
+        "cin"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873145",
+      "title": "Cincinnati Bengals vs Indianapolis Colts Week 16: Burrow's Four Touchdowns, 41-23",
+      "byline": "",
+      "matchup": "Final: Cincinnati Bengals (10-5) 41, Indianapolis Colts (4-11) 23, Sat., Dec. 26, Lucas Oil Stadium, Indianapolis. Next: vs. Baltimore Ravens, Thu., Dec. 31, 8:15 PM ET, Paycor Stadium, Cincinnati",
+      "date": "2026-12-26",
+      "word_count": 363,
+      "text": "Pour a fresh bowl of three-way chili and ring every bell from Over-the-Rhine to the banks of the Ohio River, because the Cincinnati Bengals just walked into Lucas Oil Stadium and hung 41 points on the Indianapolis Colts! In this Week 16 Cincinnati Bengals vs Indianapolis Colts Saturday showcase, Joe Burrow and Samaje Perine turned a brisk December afternoon into a 41-23 jungle celebration that lifts our squad to 10-5 and keeps the AFC North crown right in our sights.\n\nHonestly, you have to admire how surgical Joe Burrow looked when the field shrank. He finished 17 of 23 for 117 yards and four touchdowns with zero interceptions, tossing scoring strikes to Mike Gesicki from 11 yards out, Ja'Marr Chase from 6 yards, Tee Higgins from 3 yards, and Samaje Perine from 3 yards. When Chase Brown was out, Perine stepped into the feature role like a bowling ball blessed by heaven, rumbling 20 times for 137 yards and a touchdown—including a 58-yard burst—plus three catches for 29 yards and another score.\n\nThen our defense decided to crash the Colts' holiday party and steal every present under the tree. Cincinnati forced five turnovers and gave away zero! Jordan Battle hauled in two interceptions, Bryan Cook grabbed another while piling up 10 tackles, DJ Turner II snagged another interception off Anthony Richardson Sr., and Dax Hill pounced on a fumble. Josh Newton added a sack and two tackles for loss, while Evan McPherson stayed automatic with field goals from 35 and 56 yards plus five extra points.\n\nIf we need one small nit to inspect before Thursday, Indianapolis still moved the ball for 383 yards, including 83 rushing yards from Anthony Richardson Sr. and 83 receiving yards from Tyler Warren. We cannot hand out that much yardage against Baltimore and expect five gifts every week. Still, dominating possession for 32:40 and scoring 21 unanswered points after halftime? That is championship football, Who Dey style.\n\nNow the stakes get loud. The Baltimore Ravens roll into Paycor Stadium on New Year's Eve, Thursday night, under the downtown lights. Rest those legs, praise the Lord for a healthy Joe Burrow, and get ready to roar. Who Dey!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pour a fresh bowl of three-way chili and ring every bell from Over-the-Rhine to the banks of the Ohio River, because the Cincinnati Bengals just walked into Lucas Oil Stadium and hung 41 points on the Indianapolis Colts! In this Week 16 Cincinnati Bengals vs Indianapolis Colts Saturday showcase, Joe Burrow and Samaje Perine turned a brisk December afternoon into a 41-23 jungle celebration that lifts our squad to 10-5 and keeps the AFC North crown right in our sights."
+        },
+        {
+          "type": "paragraph",
+          "text": "Honestly, you have to admire how surgical Joe Burrow looked when the field shrank. He finished 17 of 23 for 117 yards and four touchdowns with zero interceptions, tossing scoring strikes to Mike Gesicki from 11 yards out, Ja'Marr Chase from 6 yards, Tee Higgins from 3 yards, and Samaje Perine from 3 yards. When Chase Brown was out, Perine stepped into the feature role like a bowling ball blessed by heaven, rumbling 20 times for 137 yards and a touchdown—including a 58-yard burst—plus three catches for 29 yards and another score."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then our defense decided to crash the Colts' holiday party and steal every present under the tree. Cincinnati forced five turnovers and gave away zero! Jordan Battle hauled in two interceptions, Bryan Cook grabbed another while piling up 10 tackles, DJ Turner II snagged another interception off Anthony Richardson Sr., and Dax Hill pounced on a fumble. Josh Newton added a sack and two tackles for loss, while Evan McPherson stayed automatic with field goals from 35 and 56 yards plus five extra points."
+        },
+        {
+          "type": "paragraph",
+          "text": "If we need one small nit to inspect before Thursday, Indianapolis still moved the ball for 383 yards, including 83 rushing yards from Anthony Richardson Sr. and 83 receiving yards from Tyler Warren. We cannot hand out that much yardage against Baltimore and expect five gifts every week. Still, dominating possession for 32:40 and scoring 21 unanswered points after halftime? That is championship football, Who Dey style."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now the stakes get loud. The Baltimore Ravens roll into Paycor Stadium on New Year's Eve, Thursday night, under the downtown lights. Rest those legs, praise the Lord for a healthy Joe Burrow, and get ready to roar. Who Dey!"
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Cincinnati Bengals defeated the Indianapolis Colts 41-23 on Saturday, Dec. 26, at Lucas Oil Stadium to improve to 10-5."
+        },
+        {
+          "type": "fact",
+          "text": "Joe Burrow went 17 of 23 for 117 yards and four touchdowns with zero interceptions."
+        },
+        {
+          "type": "fact",
+          "text": "Samaje Perine rushed 20 times for 137 yards and a touchdown and caught three passes for 29 yards and a score."
+        },
+        {
+          "type": "jab",
+          "text": "Indianapolis gained 383 yards and still handed Cincinnati five turnovers like an early New Year's gift."
+        },
+        {
+          "type": "fact",
+          "text": "Next: vs. Baltimore Ravens, Thursday, Dec. 31, 8:15 PM ET, Paycor Stadium, Cincinnati."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Bengals 41, Colts 23 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873145"
+        },
+        {
+          "label": "ESPN play-by-play, Bengals at Colts (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873145"
+        },
+        {
+          "label": "ESPN game page, Bengals at Colts (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873145"
+        },
+        {
+          "label": "ESPN game recap, Bengals 41, Colts 23 (Dec. 26, 2026)",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873145"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    }
+  ]
+}
