@@ -3,9 +3,192 @@
   "date": "2026-12-28",
   "week": "2026-12-28",
   "theme": "mmqb",
-  "theme_label": "Monday recaps coming this morning",
-  "published_at": "2026-12-28T06:02:08Z",
-  "count": 0,
+  "theme_label": "Monday Morning Quarterback",
+  "published_at": "2026-12-29T05:26:14Z",
+  "count": 2,
   "lead_id": null,
-  "articles": []
+  "articles": [
+    {
+      "id": "fanatic_team-nyg",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "nyg",
+      "team_ids": [
+        "nyg"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873155",
+      "title": "New York Giants vs Detroit Lions Week 16: Giants Fall 17-10",
+      "byline": "Carmine \"Pidge\" Esposito, The New York Giants Fanatic",
+      "matchup": "Final: Detroit Lions (12-3) 17, New York Giants (8-6-1) 10, Mon., Dec. 28, Ford Field, Detroit. Next: at Dallas Cowboys, Sun., Jan. 3, 1:00 PM ET, AT&T Stadium, Arlington",
+      "date": "2026-12-28",
+      "word_count": 374,
+      "text": "Even the holiday lights around Detroit couldn't cheer up a Giants fan tonight. Golden Holiday Winter Lighting was showing off its display at Beacon Park, but the only lights I cared about were on the scoreboard at Ford Field. In Monday Night Football's Week 16 New York Giants vs Detroit Lions game, Jahmyr Gibbs scored twice in the first half, and John Harbaugh's Giants answered with three scoreless quarters. We lost 17-10.\n\nAnd God knows we had chances before halftime. We reached Detroit territory repeatedly and came away with nothing. Ben Sauls hit the upright from 49 yards. Later, J.J. McCarthy found Jalin Hyatt for 39 yards to the Detroit 3, but Brian Branch and Derrick Barnes stopped McCarthy short on the final play before halftime. Meanwhile Jahmyr Gibbs scored a touchdown through the air and another on a 20-yard run, and Detroit led 14-0.\n\nThen our front woke up. Kayvon Thibodeaux forced and recovered a Gibbs fumble late in the third quarter, and McCarthy threw a 40-yard touchdown to Isaiah Likely on the first play of the fourth. Abdul Carter sacked Jared Goff and forced another fumble, which Dawuane Smoot recovered. That set up a 44-yard field goal from Ben Sauls, cutting Detroit's advantage to 14-10.\n\nThis franchise built its proudest teams on quarterback pressure and disciplined situational football. The pressure was there: Arvell Reese led us with 11 tackles and added a sack. The situational offense was not. We converted 1-12 third downs and rushed for 67 yards. You can't ask John Harbaugh's team to win road games in December when every third down feels like a rescue mission.\n\nIsaiah Likely was the exception worth framing, with seven catches for 96 yards and that touchdown. He also caught a 21-yard throw from Jameis Winston late, keeping our last possession alive before Winston's final attempt fell incomplete. Detroit had extended its advantage with a field goal after a long drive.\n\nWe're 8-6-1 now, and Washington has pulled within a game of us in the NFC East. I'll be sending the pigeons back from Detroit with a strongly worded message. Sunday we go to Dallas, where a New Yorker needs no extra motivation. Big Blue, fix the offense and go make the Cowboys miserable.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Even the holiday lights around Detroit couldn't cheer up a Giants fan tonight. Golden Holiday Winter Lighting was showing off its display at Beacon Park, but the only lights I cared about were on the scoreboard at Ford Field. In Monday Night Football's Week 16 New York Giants vs Detroit Lions game, Jahmyr Gibbs scored twice in the first half, and John Harbaugh's Giants answered with three scoreless quarters. We lost 17-10."
+        },
+        {
+          "type": "paragraph",
+          "text": "And God knows we had chances before halftime. We reached Detroit territory repeatedly and came away with nothing. Ben Sauls hit the upright from 49 yards. Later, J.J. McCarthy found Jalin Hyatt for 39 yards to the Detroit 3, but Brian Branch and Derrick Barnes stopped McCarthy short on the final play before halftime. Meanwhile Jahmyr Gibbs scored a touchdown through the air and another on a 20-yard run, and Detroit led 14-0."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then our front woke up. Kayvon Thibodeaux forced and recovered a Gibbs fumble late in the third quarter, and McCarthy threw a 40-yard touchdown to Isaiah Likely on the first play of the fourth. Abdul Carter sacked Jared Goff and forced another fumble, which Dawuane Smoot recovered. That set up a 44-yard field goal from Ben Sauls, cutting Detroit's advantage to 14-10."
+        },
+        {
+          "type": "paragraph",
+          "text": "This franchise built its proudest teams on quarterback pressure and disciplined situational football. The pressure was there: Arvell Reese led us with 11 tackles and added a sack. The situational offense was not. We converted 1-12 third downs and rushed for 67 yards. You can't ask John Harbaugh's team to win road games in December when every third down feels like a rescue mission."
+        },
+        {
+          "type": "paragraph",
+          "text": "Isaiah Likely was the exception worth framing, with seven catches for 96 yards and that touchdown. He also caught a 21-yard throw from Jameis Winston late, keeping our last possession alive before Winston's final attempt fell incomplete. Detroit had extended its advantage with a field goal after a long drive."
+        },
+        {
+          "type": "paragraph",
+          "text": "We're 8-6-1 now, and Washington has pulled within a game of us in the NFC East. I'll be sending the pigeons back from Detroit with a strongly worded message. Sunday we go to Dallas, where a New Yorker needs no extra motivation. Big Blue, fix the offense and go make the Cowboys miserable."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The New York Giants lost to the Detroit Lions 17-10 on Monday, Dec. 28, at Ford Field in Detroit, falling to 8-6-1."
+        },
+        {
+          "type": "fact",
+          "text": "Isaiah Likely caught seven balls for 96 yards and a touchdown; the Giants recovered two Detroit fumbles."
+        },
+        {
+          "type": "jab",
+          "text": "New York converted only 1-12 third downs, which made Jordan Stout one of the busiest Giants in Detroit."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at Dallas Cowboys, Sunday, Jan. 3, 1:00 PM ET, AT&T Stadium, Arlington."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Lions 17, Giants 10 (Dec. 28, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873155"
+        },
+        {
+          "label": "ESPN recap, Lions 17, Giants 10 (Dec. 28, 2026)",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873155"
+        },
+        {
+          "label": "ESPN play-by-play, Lions 17, Giants 10 (Dec. 28, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873155"
+        },
+        {
+          "label": "CBS Detroit, Jahmyr Gibbs helps Lions hold on for 17-10 win (Dec. 28, 2026)",
+          "url": "https://www.cbsnews.com/detroit/news/lions-win-17-10-over-giants/"
+        },
+        {
+          "label": "Detroit Newsroom, holiday light displays across metro Detroit (Dec. 24, 2026)",
+          "url": "https://detroitnewsroom.com/2026/12/24/holiday-light-displays-open-across-wayne-oakland-and-macomb-counties/"
+        },
+        {
+          "label": "ESPN New York Giants 2026 schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/nyg/new-york-giants"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-det",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "det",
+      "team_ids": [
+        "det"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873155",
+      "title": "Detroit Lions vs New York Giants Week 16: Gibbs Leads Lions, 17-10",
+      "byline": "Dot Kaminski, The Detroit Lions Fanatic",
+      "matchup": "Final: Detroit Lions (12-3) 17, New York Giants (8-6-1) 10, Mon., Dec. 28, Ford Field, Detroit. Next: at Chicago Bears, Sun., Jan. 3, 4:25 PM ET, Soldier Field, Chicago",
+      "date": "2026-12-28",
+      "word_count": 339,
+      "text": "The 64-foot tree at Campus Martius Park wasn't the only bright thing in downtown Detroit tonight. Monday Night Football's Week 16 Detroit Lions vs New York Giants game was our final regular-season home date at Ford Field, and Jahmyr Gibbs sent the 64,191 fans home smiling. Detroit beat New York 17-10.\n\nThe first quarter belonged to missed field goals from both teams. Then Jared Goff woke us up with a 30-yard throw to Amon-Ra St. Brown and a 42-yard strike to Jameson Williams on consecutive snaps. Gibbs capped that drive with a 4-yard touchdown catch, and before halftime he ran 20 yards for another score to make it 14-0.\n\nGibbs is at his best when the defense has to honor him on every snap, whether he's in the backfield or split out as a receiver. He finished with 94 rushing yards on 25 carries and four catches. Goff completed 24 of 32 attempts for 275 yards, and Amon-Ra St. Brown caught five balls for 104 yards.\n\nBrian Branch and Derrick Barnes stopped J.J. McCarthy short of the end zone as the first half expired. Our defense spent the rest of the night cleaning up after the offense, though, and I'd rather the offense buy them dinner. Gibbs lost a fumble to Kayvon Thibodeaux late in the third quarter, and New York scored quickly to start the fourth. Abdul Carter then stripped Goff, leading to a Giants field goal that made it 14-10.\n\nDan Campbell's Lions responded with a 12-play drive that ate 6:48 and ended in Jake Bates' 37-yard field goal. Jack Fox later pinned the Giants at their own 10 with a 60-yard punt, and New York's final heave fell incomplete.\n\nThat's four straight wins and a 12-3 record. The pie case has the right score written on it tonight, but I've added a note about ball security in smaller letters. Thank God we held on. Sunday we travel to Soldier Field to face the Chicago Bears, with first place in the NFC North at stake. One Pride!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The 64-foot tree at Campus Martius Park wasn't the only bright thing in downtown Detroit tonight. Monday Night Football's Week 16 Detroit Lions vs New York Giants game was our final regular-season home date at Ford Field, and Jahmyr Gibbs sent the 64,191 fans home smiling. Detroit beat New York 17-10."
+        },
+        {
+          "type": "paragraph",
+          "text": "The first quarter belonged to missed field goals from both teams. Then Jared Goff woke us up with a 30-yard throw to Amon-Ra St. Brown and a 42-yard strike to Jameson Williams on consecutive snaps. Gibbs capped that drive with a 4-yard touchdown catch, and before halftime he ran 20 yards for another score to make it 14-0."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gibbs is at his best when the defense has to honor him on every snap, whether he's in the backfield or split out as a receiver. He finished with 94 rushing yards on 25 carries and four catches. Goff completed 24 of 32 attempts for 275 yards, and Amon-Ra St. Brown caught five balls for 104 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Brian Branch and Derrick Barnes stopped J.J. McCarthy short of the end zone as the first half expired. Our defense spent the rest of the night cleaning up after the offense, though, and I'd rather the offense buy them dinner. Gibbs lost a fumble to Kayvon Thibodeaux late in the third quarter, and New York scored quickly to start the fourth. Abdul Carter then stripped Goff, leading to a Giants field goal that made it 14-10."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dan Campbell's Lions responded with a 12-play drive that ate 6:48 and ended in Jake Bates' 37-yard field goal. Jack Fox later pinned the Giants at their own 10 with a 60-yard punt, and New York's final heave fell incomplete."
+        },
+        {
+          "type": "paragraph",
+          "text": "That's four straight wins and a 12-3 record. The pie case has the right score written on it tonight, but I've added a note about ball security in smaller letters. Thank God we held on. Sunday we travel to Soldier Field to face the Chicago Bears, with first place in the NFC North at stake. One Pride!"
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "The Detroit Lions defeated the New York Giants 17-10 on Monday, Dec. 28, at Ford Field in Detroit, improving to 12-3."
+        },
+        {
+          "type": "fact",
+          "text": "Jahmyr Gibbs rushed for 94 yards and scored two touchdowns, and Jared Goff completed 24 of 32 attempts for 275 yards."
+        },
+        {
+          "type": "jab",
+          "text": "Detroit lost two fumbles in the second half, apparently deciding that a two-score lead left too little time for the defense to have fun."
+        },
+        {
+          "type": "fact",
+          "text": "Next: at Chicago Bears, Sunday, Jan. 3, 4:25 PM ET, Soldier Field, Chicago."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Lions 17, Giants 10 (Dec. 28, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873155"
+        },
+        {
+          "label": "ESPN recap, Lions 17, Giants 10 (Dec. 28, 2026)",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873155"
+        },
+        {
+          "label": "ESPN play-by-play, Lions 17, Giants 10 (Dec. 28, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873155"
+        },
+        {
+          "label": "CBS Detroit, Jahmyr Gibbs helps Lions hold on for 17-10 win (Dec. 28, 2026)",
+          "url": "https://www.cbsnews.com/detroit/news/lions-win-17-10-over-giants/"
+        },
+        {
+          "label": "Detroit Newsroom, holiday light displays across metro Detroit (Dec. 24, 2026)",
+          "url": "https://detroitnewsroom.com/2026/12/24/holiday-light-displays-open-across-wayne-oakland-and-macomb-counties/"
+        },
+        {
+          "label": "ESPN Detroit Lions 2026 schedule",
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/det/detroit-lions"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    }
+  ]
 }
