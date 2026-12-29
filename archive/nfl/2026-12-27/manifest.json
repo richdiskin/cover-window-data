@@ -1,0 +1,29 @@
+{
+ "league": "nfl",
+ "date": "2026-12-27",
+ "label": "NFL, Week 16",
+ "status": "final",
+ "archived_utc": "2026-12-29T15:01:28Z",
+ "finalized_utc": "2026-12-29T15:01:28Z",
+ "pending_games": [],
+ "files": {
+  "games.json": {
+   "bytes": 370404,
+   "source": "main@accd167:nfl/games.json"
+  },
+  "monday.json": {
+   "bytes": 35766,
+   "source": "main@accd167:nfl/monday.json"
+  },
+  "results.json": {
+   "bytes": 5386,
+   "source": "ESPN scoreboard 20261224,20261225,20261226,20261227,20261228"
+  },
+  "standings.json": {
+   "bytes": 266,
+   "source": "main@accd167:nfl/standings.json"
+  }
+ },
+ "read_only": true,
+ "note": "Archived exactly as it was live. Open with the same game pages, read-only."
+}
