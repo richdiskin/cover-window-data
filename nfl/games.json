@@ -3295,35 +3295,35 @@
     "source": "DraftKings via ESPN pickcenter (opening line from Action Network Open)",
     "source_url": "https://www.actionnetwork.com/nfl/odds",
     "api": "https://api.actionnetwork.com/web/v2/scoreboard/nfl?bookIds=15,30",
-    "fetched_at_utc": "2026-12-29T14:55:34Z",
+    "fetched_at_utc": "2026-12-29T15:49:28Z",
     "action_network_game_id": 291083,
     "home_line": -17.5,
-    "total": 41.5,
+    "total": 40.5,
     "open_home_line": -1.5,
     "open_total": 45.5,
     "spread_display": "San Francisco 49ers −17.5",
     "open_timestamp": ""
    },
    "injuries": {
-    "source": "NFL.com official injury report, https://www.nfl.com/injuries/league/2026/reg17 (not out yet; checked Dec 29, 9:55 AM ET)",
-    "fetched_at_utc": "2026-12-29T14:55:53Z",
+    "source": "NFL.com official injury report, https://www.nfl.com/injuries/league/2026/reg17 (not out yet; checked Dec 29, 10:51 AM ET)",
+    "fetched_at_utc": "2026-12-29T15:51:07Z",
     "away": null,
     "home": null
    },
    "schedule_source": "ESPN public scoreboard https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270103",
    "spread": "Philadelphia Eagles +17.5",
-   "story_text": "49ers 27, Eagles 14. Eagles cover the 17.5. Under 41.5. The Formula projects San Francisco by 15 against a 17.5-point line.",
+   "story_text": "49ers 27, Eagles 14. Eagles cover the 17.5. Over 40.5. The Formula projects San Francisco by 15 against a 17.5-point line.",
    "why_this_score": "",
    "betting_text": "",
-   "total_pick": "Under",
+   "total_pick": "Over",
    "total_reason_public": "",
    "line_used": {
     "home_line": -17.5,
-    "total": 41.5,
-    "source": "DraftKings via ESPN pickcenter as of Dec 29, 9:59 AM ET",
-    "as_of_utc": "2026-12-29T14:55:34Z"
+    "total": 40.5,
+    "source": "DraftKings via ESPN pickcenter as of Dec 29, 10:48 AM ET",
+    "as_of_utc": "2026-12-29T15:48:16Z"
    },
-   "total_line": 41.5,
+   "total_line": 40.5,
    "prediction": {
     "away_score": 14,
     "home_score": 27,
@@ -3339,7 +3339,7 @@
     },
     {
      "id": "H2",
-     "public_case": "Projected points: San Francisco 49ers 25.2, Philadelphia Eagles 15.5. Availability: expected starting quarterbacks Brock Purdy (SF) and Joe Milton III (PHI). NFL.com official Week 17 injury report (checked Dec 29, 9:55 AM ET): not out yet, so no quarterback is ruled out. Weather forecast for the kickoff window (National Weather Service): sustained wind 20 mph from the south-southeast, gusts to 40 mph, 58°F, light rain. Projected total lowered by 6 points (from 46 to 40).",
+     "public_case": "Projected points: San Francisco 49ers 25.2, Philadelphia Eagles 15.5. Availability: expected starting quarterbacks Brock Purdy (SF) and Joe Milton III (PHI). NFL.com official Week 17 injury report (checked Dec 29, 10:51 AM ET): not out yet, so no quarterback is ruled out. Weather forecast for the kickoff window (National Weather Service): sustained wind 20 mph from the south-southeast, gusts to 40 mph, 58°F, light rain. Projected total lowered by 5 points (from 46 to 41).",
      "market": "spread",
      "best_bet": false
     },
@@ -3351,7 +3351,7 @@
     },
     {
      "id": "H4",
-     "public_case": "Spread opened San Francisco 49ers −17.5 (Dec 29, 3:38 AM ET) and is San Francisco 49ers −17.5 now (Dec 29, 9:55 AM ET), a 0-point move. Total opened 41.5 (Dec 29, 1:33 AM ET) and is 41.5 now, a 0-point move. The bets-versus-money split is not published free, so it is not included.",
+     "public_case": "Spread opened San Francisco 49ers −17.5 (Dec 29, 3:38 AM ET) and is San Francisco 49ers −17.5 now (Dec 29, 10:49 AM ET), a 0-point move. Total opened 41.5 (Dec 29, 1:33 AM ET) and is 40.5 now, a 1-point move. The bets-versus-money split is not published free, so it is not included.",
      "market": "spread",
      "best_bet": false
     },
@@ -3368,10 +3368,10 @@
    },
    "sourced_reasons": [
     "Schedule, venue, TV: ESPN scoreboard, as of Dec 29, 9:55 AM ET; kickoff also matches Action Network's listed start time.",
-    "Lines: DraftKings via ESPN pickcenter as of Dec 29, 9:59 AM ET.",
+    "Lines: DraftKings via ESPN pickcenter as of Dec 29, 10:48 AM ET.",
     "The Formula ratings: nflverse play-by-play as of Dec 29, 9:55 AM ET, Weeks 1–16 finals.",
     "The Formula total: nflverse game results, 2026 Weeks 1–16 finals.",
-    "Injuries: NFL.com official Week 17 injury report not out yet (checked Dec 29, 9:55 AM ET); Next Man Up uses each team’s last starter.",
+    "Injuries: NFL.com official Week 17 injury report not out yet (checked Dec 29, 10:51 AM ET); Next Man Up uses each team’s last starter.",
     "Follow The Money: move from the first consensus line at or after Dec 29, 12:15 AM ET (Action Network line history).",
     "Records and points: ESPN team pages, as of Dec 29, 9:55 AM ET.",
     "Next Man Up: 2026 game scores (nflverse game results); expected starting quarterbacks from nflverse play-by-play, the NFL.com Week 17 injury report and team announcements.",
@@ -3384,22 +3384,22 @@
     "label": "",
     "source": "Cover Writer",
     "projected_total": 41,
-    "market_total": 41.5,
-    "pick": "Under",
-    "text": "Under 41.5"
+    "market_total": 40.5,
+    "pick": "Over",
+    "text": "Over 40.5"
    },
    "display": {
     "writer": {
      "score_line": "Projected: San Francisco 49ers 27, Philadelphia Eagles 14 (Total 41)",
      "side": "Philadelphia Eagles +17.5",
-     "ou": "Under 41.5",
+     "ou": "Over 40.5",
      "label": ""
     },
     "handicappers": [
      {
       "name": "The Formula",
       "side_line": "Side: Philadelphia Eagles +17.5 · Likes this side",
-      "ou_line": "O/U: Under 41.5",
+      "ou_line": "O/U: Over 40.5",
       "score_line": "Projected: San Francisco 49ers 28, Philadelphia Eagles 13 (Total 41)",
       "basis_line": "Net ratings San Francisco 49ers 5.4, Philadelphia Eagles −7.8 (nflverse play-by-play, Dec 29, 2026)",
       "independent": true,
@@ -3409,29 +3409,29 @@
      {
       "name": "Next Man Up",
       "side_line": "Side: Philadelphia Eagles +17.5 · Likes this side",
-      "ou_line": "O/U: Under 41.5",
-      "score_line": "Projected: San Francisco 49ers 25, Philadelphia Eagles 15 (Total 40)",
-      "basis_line": "Projected points: San Francisco 49ers 25.2, Philadelphia Eagles 15.5. Availability: expected starting quarterbacks Brock Purdy (SF) and Joe Milton III (PHI). NFL.com official Week 17 injury report (checked Dec 29, 9:55 AM ET): not out yet, so no quarterback is ruled out. Weather forecast for the kickoff window (National Weather Service): sustained wind 20 mph from the south-southeast, gusts to 40 mph, 58°F, light rain. Projected total lowered by 6 points (from 46 to 40).",
+      "ou_line": "O/U: Over 40.5",
+      "score_line": "Projected: San Francisco 49ers 25, Philadelphia Eagles 16 (Total 41)",
+      "basis_line": "Projected points: San Francisco 49ers 25.2, Philadelphia Eagles 15.5. Availability: expected starting quarterbacks Brock Purdy (SF) and Joe Milton III (PHI). NFL.com official Week 17 injury report (checked Dec 29, 10:51 AM ET): not out yet, so no quarterback is ruled out. Weather forecast for the kickoff window (National Weather Service): sustained wind 20 mph from the south-southeast, gusts to 40 mph, 58°F, light rain. Projected total lowered by 5 points (from 46 to 41).",
       "independent": true,
-      "distance_from_spread": 7.5,
-      "distance_from_total": 1.5
+      "distance_from_spread": 8.5,
+      "distance_from_total": 0.5
      },
      {
       "name": "Letdown Watch",
       "side_line": "Side: Philadelphia Eagles +17.5",
-      "ou_line": "O/U: Under 41.5",
+      "ou_line": "O/U: Under 40.5",
       "score_line": "Projected: San Francisco 49ers 28, Philadelphia Eagles 12 (Total 40)",
       "basis_line": "Rest and travel: Philadelphia Eagles: 10 days since its last game, travels 2502 miles; San Francisco 49ers: 7 days since its last game, plays at home. Projected: 49ers by 15.6, total 40.2.",
       "independent": true,
       "distance_from_spread": 1.5,
-      "distance_from_total": 1.5
+      "distance_from_total": 0.5
      },
      {
       "name": "Follow The Money",
       "side_line": "Side: no pick (not enough line movement)",
-      "ou_line": "O/U: no pick (not enough total movement)",
+      "ou_line": "O/U: Under 40.5 · Likes this total",
       "score_line": "No score of its own — reads the market (see the market line).",
-      "basis_line": "Spread opened San Francisco 49ers −17.5 (Dec 29, 3:38 AM ET) and is San Francisco 49ers −17.5 now (Dec 29, 9:55 AM ET), a 0-point move. Total opened 41.5 (Dec 29, 1:33 AM ET) and is 41.5 now, a 0-point move. The bets-versus-money split is not published free, so it is not included.",
+      "basis_line": "Spread opened San Francisco 49ers −17.5 (Dec 29, 3:38 AM ET) and is San Francisco 49ers −17.5 now (Dec 29, 10:49 AM ET), a 0-point move. Total opened 41.5 (Dec 29, 1:33 AM ET) and is 40.5 now, a 1-point move. The bets-versus-money split is not published free, so it is not included.",
       "independent": false,
       "distance_from_spread": 0.5,
       "distance_from_total": 0.5
@@ -3439,12 +3439,12 @@
      {
       "name": "In The Trenches",
       "side_line": "Side: Philadelphia Eagles +17.5 · Likes this side",
-      "ou_line": "O/U: Over 41.5",
+      "ou_line": "O/U: Over 40.5",
       "score_line": "Projected: San Francisco 49ers 27, Philadelphia Eagles 15 (Total 42)",
       "basis_line": "Line-of-scrimmage matchup (nflverse play-by-play through Week 16). Weather forecast for the kickoff window (National Weather Service): sustained wind 20 mph from the south-southeast, gusts to 40 mph, 58°F, light rain. Projected total lowered by 5 points (from 47 to 42).",
       "independent": true,
       "distance_from_spread": 5.5,
-      "distance_from_total": 0.5
+      "distance_from_total": 1.5
      }
     ],
     "best_bets": [],
@@ -3462,10 +3462,10 @@
      }
     },
     "market": {
-     "score_line": "Market: San Francisco 49ers 30, Philadelphia Eagles 12 (Total 42)",
+     "score_line": "Market: San Francisco 49ers 29, Philadelphia Eagles 11 (Total 40)",
      "spread": "San Francisco 49ers −17.5",
-     "total": "41.5",
-     "source": "DraftKings via ESPN pickcenter as of Dec 29, 9:59 AM ET",
+     "total": "40.5",
+     "source": "DraftKings via ESPN pickcenter as of Dec 29, 10:48 AM ET",
      "note": "The market’s own numbers, shown for comparison only."
     },
     "story_pending": true,
@@ -3478,7 +3478,10 @@
    "story_sources": [
     "ESPN team pages https://www.espn.com/nfl/team/_/name/phi and https://www.espn.com/nfl/team/_/name/sf, retrieved Dec 29, 9:55 AM ET"
    ],
-   "locked": false
+   "locked": false,
+   "revisit": {
+    "reason": "line moved"
+   }
   },
   {
    "game_id": "401873157",
