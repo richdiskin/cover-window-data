@@ -1,297 +1,507 @@
 {
- "generated_at_et": "2026-12-26T22:50:57-05:00",
- "today_et": "2026-12-26",
- "tomorrow_et": "2026-12-27",
+ "generated_at_et": "2026-12-30T12:21:00-05:00",
+ "today_et": "2026-12-30",
+ "tomorrow_et": "2026-12-31",
  "section": "nhl",
  "label": "NHL",
  "source": "ESPN public JSON hockey/nhl scoreboard",
  "counts": {
-  "today": 11,
-  "tomorrow": 7
+  "today": 5,
+  "tomorrow": 8
  },
  "days": {
   "today": [
    {
-    "id": "401892994",
+    "id": "401893030",
     "day": "today",
-    "start_iso": "2026-12-26T23:00Z",
-    "start_et": "6:00 PM ET",
-    "start_et_iso": "2026-12-26T18:00-05:00",
-    "state": "post",
-    "status": "Final",
+    "start_iso": "2026-12-30T21:00Z",
+    "start_et": "4:00 PM ET",
+    "start_et_iso": "2026-12-30T16:00-05:00",
+    "state": "pre",
+    "status": "12/30 - 4:00 PM EST",
     "neutral_site": false,
     "away": {
-     "name": "Tampa Bay Lightning",
-     "abbr": "TB",
-     "record": "20-13-5",
+     "name": "Washington Capitals",
+     "abbr": "WSH",
+     "record": "21-15-0",
      "rank": null,
-     "score": "1"
+     "score": "0"
+    },
+    "home": {
+     "name": "New York Islanders",
+     "abbr": "NYI",
+     "record": "19-13-7",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "UBS Arena",
+    "venue_city": "Elmont",
+    "venue_state": "NY",
+    "broadcasts": [
+     "ESPN+",
+     "MSGSN",
+     "MNMT"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "WSH -142",
+      "details_kind": "moneyline",
+      "details_display": "Washington Capitals -142",
+      "over_under": 5.5,
+      "moneyline_away": "-142",
+      "moneyline_home": "+120"
+     }
+    ]
+   },
+   {
+    "id": "401893031",
+    "day": "today",
+    "start_iso": "2026-12-31T00:00Z",
+    "start_et": "7:00 PM ET",
+    "start_et_iso": "2026-12-30T19:00-05:00",
+    "state": "pre",
+    "status": "12/30 - 7:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Buffalo Sabres",
+     "abbr": "BUF",
+     "record": "20-14-5",
+     "rank": null,
+     "score": "0"
     },
     "home": {
      "name": "Florida Panthers",
      "abbr": "FLA",
-     "record": "22-11-5",
+     "record": "23-11-5",
      "rank": null,
-     "score": "4"
+     "score": "0"
     },
     "venue": "Amerant Bank Arena",
     "venue_city": "Sunrise",
     "venue_state": "FL",
     "broadcasts": [
      "ESPN+",
-     "Scripps Sports",
-     "The Spot - MTN"
+     "MSGB",
+     "Scripps Sports"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "FLA -170",
+      "details_kind": "moneyline",
+      "details_display": "Florida Panthers -170",
+      "over_under": 6.5,
+      "moneyline_away": "+142",
+      "moneyline_home": "-170"
+     }
+    ]
    },
    {
-    "id": "401892995",
+    "id": "401893032",
     "day": "today",
-    "start_iso": "2026-12-27T00:00Z",
-    "start_et": "7:00 PM ET",
-    "start_et_iso": "2026-12-26T19:00-05:00",
-    "state": "post",
-    "status": "Final",
+    "start_iso": "2026-12-31T00:30Z",
+    "start_et": "7:30 PM ET",
+    "start_et_iso": "2026-12-30T19:30-05:00",
+    "state": "pre",
+    "status": "12/30 - 7:30 PM EST",
     "neutral_site": false,
     "away": {
-     "name": "New York Islanders",
-     "abbr": "NYI",
-     "record": "18-13-7",
+     "name": "Edmonton Oilers",
+     "abbr": "EDM",
+     "record": "28-9-4",
      "rank": null,
-     "score": "2"
+     "score": "0"
     },
     "home": {
      "name": "Boston Bruins",
      "abbr": "BOS",
-     "record": "20-17-1",
+     "record": "21-17-1",
      "rank": null,
-     "score": "5"
+     "score": "0"
     },
     "venue": "TD Garden",
     "venue_city": "Boston",
     "venue_state": "MA",
     "broadcasts": [
      "ESPN+",
-     "MSGSN",
      "NESN"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "EDM -135",
+      "details_kind": "moneyline",
+      "details_display": "Edmonton Oilers -135",
+      "over_under": 6.5,
+      "moneyline_away": "-135",
+      "moneyline_home": "+114"
+     }
+    ]
    },
    {
-    "id": "401892996",
+    "id": "401893033",
     "day": "today",
-    "start_iso": "2026-12-27T00:00Z",
-    "start_et": "7:00 PM ET",
-    "start_et_iso": "2026-12-26T19:00-05:00",
-    "state": "post",
-    "status": "Final",
+    "start_iso": "2026-12-31T02:30Z",
+    "start_et": "9:30 PM ET",
+    "start_et_iso": "2026-12-30T21:30-05:00",
+    "state": "pre",
+    "status": "12/30 - 9:30 PM EST",
     "neutral_site": false,
     "away": {
-     "name": "New Jersey Devils",
-     "abbr": "NJ",
-     "record": "27-12-0",
+     "name": "Seattle Kraken",
+     "abbr": "SEA",
+     "record": "16-14-7",
      "rank": null,
-     "score": "1"
+     "score": "0"
     },
     "home": {
-     "name": "Buffalo Sabres",
-     "abbr": "BUF",
-     "record": "20-13-5",
+     "name": "Vancouver Canucks",
+     "abbr": "VAN",
+     "record": "8-31-2",
      "rank": null,
-     "score": "5"
+     "score": "0"
     },
-    "venue": "KeyBank Center",
-    "venue_city": "Buffalo",
-    "venue_state": "NY",
+    "venue": "Rogers Arena",
+    "venue_city": "Vancouver",
+    "venue_state": "BC",
     "broadcasts": [
      "ESPN+",
-     "MSG",
-     "MSGB"
+     "KONG",
+     "Prime Video (Local)"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "SEA -112",
+      "details_kind": "moneyline",
+      "details_display": "Seattle Kraken -112",
+      "over_under": 6.5,
+      "moneyline_away": "-112",
+      "moneyline_home": "-108"
+     }
+    ]
    },
    {
-    "id": "401892997",
+    "id": "401893034",
     "day": "today",
-    "start_iso": "2026-12-27T00:00Z",
-    "start_et": "7:00 PM ET",
-    "start_et_iso": "2026-12-26T19:00-05:00",
-    "state": "post",
-    "status": "Final/OT",
+    "start_iso": "2026-12-31T03:00Z",
+    "start_et": "10:00 PM ET",
+    "start_et_iso": "2026-12-30T22:00-05:00",
+    "state": "pre",
+    "status": "12/30 - 10:00 PM EST",
     "neutral_site": false,
     "away": {
      "name": "Toronto Maple Leafs",
      "abbr": "TOR",
-     "record": "12-21-7",
+     "record": "13-21-7",
      "rank": null,
-     "score": "2"
+     "score": "0"
     },
     "home": {
-     "name": "Montreal Canadiens",
-     "abbr": "MTL",
-     "record": "19-12-8",
+     "name": "Los Angeles Kings",
+     "abbr": "LA",
+     "record": "17-17-3",
      "rank": null,
-     "score": "3"
+     "score": "0"
     },
-    "venue": "Bell Centre",
-    "venue_city": "Montreal",
-    "venue_state": "QC",
+    "venue": "crypto.com Arena",
+    "venue_city": "Los Angeles",
+    "venue_state": "CA",
     "broadcasts": [
-     "ESPN+"
+     "ESPN+",
+     "ABTV"
     ],
-    "odds": []
-   },
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "LA -166",
+      "details_kind": "moneyline",
+      "details_display": "Los Angeles Kings -166",
+      "over_under": 6.5,
+      "moneyline_away": "+140",
+      "moneyline_home": "-166"
+     }
+    ]
+   }
+  ],
+  "tomorrow": [
    {
-    "id": "401892999",
-    "day": "today",
-    "start_iso": "2026-12-27T00:00Z",
-    "start_et": "7:00 PM ET",
-    "start_et_iso": "2026-12-26T19:00-05:00",
-    "state": "post",
-    "status": "Final",
+    "id": "401893035",
+    "day": "tomorrow",
+    "start_iso": "2026-12-31T19:00Z",
+    "start_et": "2:00 PM ET",
+    "start_et_iso": "2026-12-31T14:00-05:00",
+    "state": "pre",
+    "status": "12/31 - 2:00 PM EST",
     "neutral_site": false,
     "away": {
      "name": "Pittsburgh Penguins",
      "abbr": "PIT",
-     "record": "15-20-3",
+     "record": "15-21-3",
      "rank": null,
-     "score": "2"
+     "score": "0"
     },
     "home": {
+     "name": "Ottawa Senators",
+     "abbr": "OTT",
+     "record": "24-11-5",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Canadian Tire Centre",
+    "venue_city": "Ottawa",
+    "venue_state": "ON",
+    "broadcasts": [
+     "ESPN+"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "OTT -192",
+      "details_kind": "moneyline",
+      "details_display": "Ottawa Senators -192",
+      "over_under": 6.5,
+      "moneyline_away": "+160",
+      "moneyline_home": "-192"
+     }
+    ]
+   },
+   {
+    "id": "401893036",
+    "day": "tomorrow",
+    "start_iso": "2026-12-31T19:00Z",
+    "start_et": "2:00 PM ET",
+    "start_et_iso": "2026-12-31T14:00-05:00",
+    "state": "pre",
+    "status": "12/31 - 2:00 PM EST",
+    "neutral_site": false,
+    "away": {
      "name": "Carolina Hurricanes",
      "abbr": "CAR",
-     "record": "28-6-3",
+     "record": "30-6-3",
      "rank": null,
-     "score": "8"
+     "score": "0"
     },
-    "venue": "Lenovo Center",
-    "venue_city": "Raleigh",
-    "venue_state": "NC",
+    "home": {
+     "name": "Detroit Red Wings",
+     "abbr": "DET",
+     "record": "15-20-5",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Little Caesars Arena",
+    "venue_city": "Detroit",
+    "venue_state": "MI",
     "broadcasts": [
      "ESPN+",
      "CARNHL",
-     "WRAL-TV"
-    ],
-    "odds": []
-   },
-   {
-    "id": "401893000",
-    "day": "today",
-    "start_iso": "2026-12-27T00:00Z",
-    "start_et": "7:00 PM ET",
-    "start_et_iso": "2026-12-26T19:00-05:00",
-    "state": "post",
-    "status": "Final",
-    "neutral_site": false,
-    "away": {
-     "name": "Detroit Red Wings",
-     "abbr": "DET",
-     "record": "14-19-5",
-     "rank": null,
-     "score": "1"
-    },
-    "home": {
-     "name": "Nashville Predators",
-     "abbr": "NSH",
-     "record": "20-10-8",
-     "rank": null,
-     "score": "3"
-    },
-    "venue": "Bridgestone Arena",
-    "venue_city": "Nashville",
-    "venue_state": "TN",
-    "broadcasts": [
-     "ESPN+",
-     "Scripps Sports",
      "DSN"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "CAR -270",
+      "details_kind": "moneyline",
+      "details_display": "Carolina Hurricanes -270",
+      "over_under": 6.5,
+      "moneyline_away": "-270",
+      "moneyline_home": "+220"
+     }
+    ]
    },
    {
-    "id": "401893001",
-    "day": "today",
-    "start_iso": "2026-12-27T00:00Z",
-    "start_et": "7:00 PM ET",
-    "start_et_iso": "2026-12-26T19:00-05:00",
-    "state": "post",
-    "status": "Final",
+    "id": "401893037",
+    "day": "tomorrow",
+    "start_iso": "2026-12-31T19:00Z",
+    "start_et": "2:00 PM ET",
+    "start_et_iso": "2026-12-31T14:00-05:00",
+    "state": "pre",
+    "status": "12/31 - 2:00 PM EST",
     "neutral_site": false,
     "away": {
-     "name": "Winnipeg Jets",
-     "abbr": "WPG",
-     "record": "20-15-5",
+     "name": "Montreal Canadiens",
+     "abbr": "MTL",
+     "record": "20-13-8",
      "rank": null,
-     "score": "3"
+     "score": "0"
     },
     "home": {
-     "name": "Minnesota Wild",
-     "abbr": "MIN",
-     "record": "24-9-7",
+     "name": "Tampa Bay Lightning",
+     "abbr": "TB",
+     "record": "20-14-6",
      "rank": null,
-     "score": "2"
+     "score": "0"
     },
-    "venue": "Grand Casino Arena",
-    "venue_city": "Saint Paul",
-    "venue_state": "MN",
+    "venue": "Benchmark International Arena",
+    "venue_city": "Tampa",
+    "venue_state": "FL",
     "broadcasts": [
      "ESPN+",
-     "MINNHL"
+     "The Spot - MTN"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "TB -135",
+      "details_kind": "moneyline",
+      "details_display": "Tampa Bay Lightning -135",
+      "over_under": 5.5,
+      "moneyline_away": "+114",
+      "moneyline_home": "-135"
+     }
+    ]
    },
    {
-    "id": "401892998",
-    "day": "today",
-    "start_iso": "2026-12-27T01:00Z",
-    "start_et": "8:00 PM ET",
-    "start_et_iso": "2026-12-26T20:00-05:00",
-    "state": "post",
-    "status": "Final",
+    "id": "401893038",
+    "day": "tomorrow",
+    "start_iso": "2026-12-31T19:00Z",
+    "start_et": "2:00 PM ET",
+    "start_et_iso": "2026-12-31T14:00-05:00",
+    "state": "pre",
+    "status": "12/31 - 2:00 PM EST",
     "neutral_site": false,
     "away": {
-     "name": "Columbus Blue Jackets",
-     "abbr": "CBJ",
-     "record": "18-18-1",
-     "rank": null,
-     "score": "4"
-    },
-    "home": {
      "name": "Washington Capitals",
      "abbr": "WSH",
-     "record": "20-15-0",
+     "record": "21-15-0",
      "rank": null,
-     "score": "6"
+     "score": "0"
     },
-    "venue": "Capital One Arena",
-    "venue_city": "Washington",
-    "venue_state": "DC",
+    "home": {
+     "name": "Columbus Blue Jackets",
+     "abbr": "CBJ",
+     "record": "19-18-2",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Nationwide Arena",
+    "venue_city": "Columbus",
+    "venue_state": "OH",
     "broadcasts": [
      "ESPN+",
      "CBJNHL",
      "MNMT"
     ],
-    "odds": []
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "WSH -118",
+      "details_kind": "moneyline",
+      "details_display": "Washington Capitals -118",
+      "over_under": 6.5,
+      "moneyline_away": "-118",
+      "moneyline_home": "-102"
+     }
+    ]
    },
    {
-    "id": "401893002",
-    "day": "today",
-    "start_iso": "2026-12-27T03:00Z",
-    "start_et": "10:00 PM ET",
-    "start_et_iso": "2026-12-26T22:00-05:00",
-    "state": "in",
-    "status": "End of 1st",
+    "id": "401893039",
+    "day": "tomorrow",
+    "start_iso": "2026-12-31T20:00Z",
+    "start_et": "3:00 PM ET",
+    "start_et_iso": "2026-12-31T15:00-05:00",
+    "state": "pre",
+    "status": "12/31 - 3:00 PM EST",
     "neutral_site": false,
     "away": {
-     "name": "Vancouver Canucks",
-     "abbr": "VAN",
-     "record": "8-29-2",
+     "name": "St. Louis Blues",
+     "abbr": "STL",
+     "record": "21-16-4",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Vegas Golden Knights",
+     "abbr": "VGK",
+     "record": "21-9-11",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "T-Mobile Arena",
+    "venue_city": "Las Vegas",
+    "venue_state": "NV",
+    "broadcasts": [
+     "ESPN+",
+     "Blues App",
+     "BN+",
+     "ABC32",
+     "Scripps Sports"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "VGK -166",
+      "details_kind": "moneyline",
+      "details_display": "Vegas Golden Knights -166",
+      "over_under": 6.5,
+      "moneyline_away": "+140",
+      "moneyline_home": "-166"
+     }
+    ]
+   },
+   {
+    "id": "401891812",
+    "day": "tomorrow",
+    "start_iso": "2026-12-31T23:00Z",
+    "start_et": "6:00 PM ET",
+    "start_et_iso": "2026-12-31T18:00-05:00",
+    "state": "pre",
+    "status": "12/31 - 6:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Colorado Avalanche",
+     "abbr": "COL",
+     "record": "23-10-5",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Utah Mammoth",
+     "abbr": "UTA",
+     "record": "21-15-5",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Rice-Eccles Stadium",
+    "venue_city": "Salt Lake City",
+    "venue_state": "UT",
+    "broadcasts": [
+     "TNT",
+     "truTV"
+    ],
+    "odds": [
+     {
+      "provider": "DraftKings",
+      "details": "COL -130",
+      "details_kind": "moneyline",
+      "details_display": "Colorado Avalanche -130",
+      "over_under": 6.5,
+      "moneyline_away": "-130",
+      "moneyline_home": "+110"
+     }
+    ]
+   },
+   {
+    "id": "401893040",
+    "day": "tomorrow",
+    "start_iso": "2027-01-01T01:00Z",
+    "start_et": "8:00 PM ET",
+    "start_et_iso": "2026-12-31T20:00-05:00",
+    "state": "pre",
+    "status": "12/31 - 8:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Winnipeg Jets",
+     "abbr": "WPG",
+     "record": "20-16-5",
      "rank": null,
      "score": "0"
     },
     "home": {
      "name": "Calgary Flames",
      "abbr": "CGY",
-     "record": "14-20-4",
+     "record": "16-20-4",
      "rank": null,
      "score": "0"
     },
@@ -301,374 +511,59 @@
     "broadcasts": [
      "ESPN+"
     ],
-    "odds": []
-   },
-   {
-    "id": "401893003",
-    "day": "today",
-    "start_iso": "2026-12-27T03:00Z",
-    "start_et": "10:00 PM ET",
-    "start_et_iso": "2026-12-26T22:00-05:00",
-    "state": "in",
-    "status": "End of 1st",
-    "neutral_site": false,
-    "away": {
-     "name": "Utah Mammoth",
-     "abbr": "UTA",
-     "record": "20-14-5",
-     "rank": null,
-     "score": "0"
-    },
-    "home": {
-     "name": "Los Angeles Kings",
-     "abbr": "LA",
-     "record": "15-17-3",
-     "rank": null,
-     "score": "1"
-    },
-    "venue": "crypto.com Arena",
-    "venue_city": "Los Angeles",
-    "venue_state": "CA",
-    "broadcasts": [
-     "ESPN+",
-     "Utah 16",
-     "Mammoth+",
-     "ABTV"
-    ],
-    "odds": []
-   },
-   {
-    "id": "401893004",
-    "day": "today",
-    "start_iso": "2026-12-27T03:00Z",
-    "start_et": "10:00 PM ET",
-    "start_et_iso": "2026-12-26T22:00-05:00",
-    "state": "in",
-    "status": "End of 1st",
-    "neutral_site": false,
-    "away": {
-     "name": "Vegas Golden Knights",
-     "abbr": "VGK",
-     "record": "20-9-9",
-     "rank": null,
-     "score": "2"
-    },
-    "home": {
-     "name": "San Jose Sharks",
-     "abbr": "SJ",
-     "record": "19-18-3",
-     "rank": null,
-     "score": "0"
-    },
-    "venue": "SAP Center at San Jose",
-    "venue_city": "San Jose",
-    "venue_state": "CA",
-    "broadcasts": [
-     "ESPN+",
-     "NBC Sports BA",
-     "Scripps Sports"
-    ],
-    "odds": []
-   }
-  ],
-  "tomorrow": [
-   {
-    "id": "401893005",
-    "day": "tomorrow",
-    "start_iso": "2026-12-27T20:00Z",
-    "start_et": "3:00 PM ET",
-    "start_et_iso": "2026-12-27T15:00-05:00",
-    "state": "pre",
-    "status": "12/27 - 3:00 PM EST",
-    "neutral_site": false,
-    "away": {
-     "name": "Philadelphia Flyers",
-     "abbr": "PHI",
-     "record": "15-17-7",
-     "rank": null,
-     "score": "0"
-    },
-    "home": {
-     "name": "Chicago Blackhawks",
-     "abbr": "CHI",
-     "record": "13-21-2",
-     "rank": null,
-     "score": "0"
-    },
-    "venue": "United Center",
-    "venue_city": "Chicago",
-    "venue_state": "IL",
-    "broadcasts": [
-     "ESPN+",
-     "NBC Sports Phil",
-     "CHSN"
-    ],
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "PHI -155",
+      "details": "WPG -142",
       "details_kind": "moneyline",
-      "details_display": "Philadelphia Flyers -155",
-      "over_under": 5.5,
-      "moneyline_away": "-155",
-      "moneyline_home": "+130"
+      "details_display": "Winnipeg Jets -142",
+      "over_under": 6.5,
+      "moneyline_away": "-142",
+      "moneyline_home": "+120"
      }
     ]
    },
    {
-    "id": "401893007",
+    "id": "401893041",
     "day": "tomorrow",
-    "start_iso": "2026-12-27T22:00Z",
-    "start_et": "5:00 PM ET",
-    "start_et_iso": "2026-12-27T17:00-05:00",
+    "start_iso": "2027-01-01T02:00Z",
+    "start_et": "9:00 PM ET",
+    "start_et_iso": "2026-12-31T21:00-05:00",
     "state": "pre",
-    "status": "12/27 - 5:00 PM EST",
+    "status": "12/31 - 9:00 PM EST",
     "neutral_site": false,
     "away": {
      "name": "New York Rangers",
      "abbr": "NYR",
-     "record": "19-16-3",
+     "record": "21-16-3",
      "rank": null,
      "score": "0"
     },
     "home": {
-     "name": "St. Louis Blues",
-     "abbr": "STL",
-     "record": "21-14-4",
-     "rank": null,
-     "score": "0"
-    },
-    "venue": "Enterprise Center",
-    "venue_city": "St. Louis",
-    "venue_state": "MO",
-    "broadcasts": [
-     "ESPN+",
-     "MSG2",
-     "Blues App",
-     "BN+"
-    ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "STL -130",
-      "details_kind": "moneyline",
-      "details_display": "St. Louis Blues -130",
-      "over_under": 6.5,
-      "moneyline_away": "+110",
-      "moneyline_home": "-130"
-     }
-    ]
-   },
-   {
-    "id": "401893006",
-    "day": "tomorrow",
-    "start_iso": "2026-12-27T23:00Z",
-    "start_et": "6:00 PM ET",
-    "start_et_iso": "2026-12-27T18:00-05:00",
-    "state": "pre",
-    "status": "12/27 - 6:00 PM EST",
-    "neutral_site": false,
-    "away": {
-     "name": "Edmonton Oilers",
-     "abbr": "EDM",
-     "record": "27-8-4",
-     "rank": null,
-     "score": "0"
-    },
-    "home": {
-     "name": "Columbus Blue Jackets",
-     "abbr": "CBJ",
-     "record": "18-18-1",
-     "rank": null,
-     "score": "0"
-    },
-    "venue": "Nationwide Arena",
-    "venue_city": "Columbus",
-    "venue_state": "OH",
-    "broadcasts": [
-     "ESPN+",
-     "CBJNHL"
-    ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "EDM -175",
-      "details_kind": "moneyline",
-      "details_display": "Edmonton Oilers -175",
-      "over_under": 6.5,
-      "moneyline_away": "-175",
-      "moneyline_home": "+145"
-     }
-    ]
-   },
-   {
-    "id": "401893008",
-    "day": "tomorrow",
-    "start_iso": "2026-12-28T00:00Z",
-    "start_et": "7:00 PM ET",
-    "start_et_iso": "2026-12-27T19:00-05:00",
-    "state": "pre",
-    "status": "12/27 - 7:00 PM EST",
-    "neutral_site": false,
-    "away": {
      "name": "Dallas Stars",
      "abbr": "DAL",
-     "record": "22-12-2",
+     "record": "22-13-3",
      "rank": null,
      "score": "0"
     },
-    "home": {
-     "name": "Montreal Canadiens",
-     "abbr": "MTL",
-     "record": "19-12-8",
-     "rank": null,
-     "score": "0"
-    },
-    "venue": "Bell Centre",
-    "venue_city": "Montreal",
-    "venue_state": "QC",
+    "venue": "American Airlines Center",
+    "venue_city": "Dallas",
+    "venue_state": "TX",
     "broadcasts": [
      "ESPN+",
+     "MSGSN",
+     "KDFI",
      "Prime Video (Local)"
     ],
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "DAL -115",
+      "details": "DAL -162",
       "details_kind": "moneyline",
-      "details_display": "Dallas Stars -115",
+      "details_display": "Dallas Stars -162",
       "over_under": 5.5,
-      "moneyline_away": "-115",
-      "moneyline_home": "-105"
-     }
-    ]
-   },
-   {
-    "id": "401893009",
-    "day": "tomorrow",
-    "start_iso": "2026-12-28T00:00Z",
-    "start_et": "7:00 PM ET",
-    "start_et_iso": "2026-12-27T19:00-05:00",
-    "state": "pre",
-    "status": "12/27 - 7:00 PM EST",
-    "neutral_site": false,
-    "away": {
-     "name": "Boston Bruins",
-     "abbr": "BOS",
-     "record": "20-17-1",
-     "rank": null,
-     "score": "0"
-    },
-    "home": {
-     "name": "New Jersey Devils",
-     "abbr": "NJ",
-     "record": "27-12-0",
-     "rank": null,
-     "score": "0"
-    },
-    "venue": "Prudential Center",
-    "venue_city": "Newark",
-    "venue_state": "NJ",
-    "broadcasts": [
-     "ESPN+",
-     "MSGSN",
-     "NESN"
-    ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "NJ -205",
-      "details_kind": "moneyline",
-      "details_display": "New Jersey Devils -205",
-      "over_under": 6.5,
-      "moneyline_away": "+170",
-      "moneyline_home": "-205"
-     }
-    ]
-   },
-   {
-    "id": "401893010",
-    "day": "tomorrow",
-    "start_iso": "2026-12-28T00:00Z",
-    "start_et": "7:00 PM ET",
-    "start_et_iso": "2026-12-27T19:00-05:00",
-    "state": "pre",
-    "status": "12/27 - 7:00 PM EST",
-    "neutral_site": false,
-    "away": {
-     "name": "Ottawa Senators",
-     "abbr": "OTT",
-     "record": "23-10-5",
-     "rank": null,
-     "score": "0"
-    },
-    "home": {
-     "name": "New York Islanders",
-     "abbr": "NYI",
-     "record": "18-13-7",
-     "rank": null,
-     "score": "0"
-    },
-    "venue": "UBS Arena",
-    "venue_city": "Elmont",
-    "venue_state": "NY",
-    "broadcasts": [
-     "ESPN+",
-     "MSG2"
-    ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "OTT -198",
-      "details_kind": "moneyline",
-      "details_display": "Ottawa Senators -198",
-      "over_under": 5.5,
-      "moneyline_away": "-198",
-      "moneyline_home": "+164"
-     }
-    ]
-   },
-   {
-    "id": "401893011",
-    "day": "tomorrow",
-    "start_iso": "2026-12-28T01:00Z",
-    "start_et": "8:00 PM ET",
-    "start_et_iso": "2026-12-27T20:00-05:00",
-    "state": "pre",
-    "status": "12/27 - 8:00 PM EST",
-    "neutral_site": false,
-    "away": {
-     "name": "Colorado Avalanche",
-     "abbr": "COL",
-     "record": "22-9-5",
-     "rank": null,
-     "score": "0"
-    },
-    "home": {
-     "name": "Anaheim Ducks",
-     "abbr": "ANA",
-     "record": "18-18-3",
-     "rank": null,
-     "score": "0"
-    },
-    "venue": "Honda Center",
-    "venue_city": "Anaheim",
-    "venue_state": "CA",
-    "broadcasts": [
-     "ESPN+",
-     "KTTV",
-     "Prime Video (Local)",
-     "Altitude 2 Sports"
-    ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "COL -180",
-      "details_kind": "moneyline",
-      "details_display": "Colorado Avalanche -180",
-      "over_under": 6.5,
-      "moneyline_away": "-180",
-      "moneyline_home": "+150"
+      "moneyline_away": "+136",
+      "moneyline_home": "-162"
      }
     ]
    }

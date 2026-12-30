@@ -1,13 +1,13 @@
 {
- "generated_at_et": "2026-12-26T22:50:57-05:00",
- "today_et": "2026-12-26",
- "tomorrow_et": "2026-12-27",
+ "generated_at_et": "2026-12-30T12:21:00-05:00",
+ "today_et": "2026-12-30",
+ "tomorrow_et": "2026-12-31",
  "section": "ufc",
  "label": "UFC",
  "source": "ESPN public JSON mma/ufc scoreboard (dates=2027)",
  "counts": {
   "events": 10,
-  "bouts": 69
+  "bouts": 70
  },
  "events": [
   {
@@ -649,28 +649,6 @@
    "status": "Scheduled",
    "bouts": [
     {
-     "id": "401936460",
-     "weight_class": "Middleweight",
-     "rounds": 3,
-     "fighters": [
-      {
-       "name": "Julien LeBlanc",
-       "record": "10-4-0",
-       "country": "Canada"
-      },
-      {
-       "name": "Vlasto Čepo",
-       "record": "14-4-0",
-       "country": "Serbia"
-      }
-     ],
-     "broadcasts": [
-      "Paramount+"
-     ],
-     "start_iso": "2027-01-31T00:00Z",
-     "start_et": "7:00 PM ET"
-    },
-    {
      "id": "401936459",
      "weight_class": "Heavyweight",
      "rounds": 3,
@@ -689,8 +667,30 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-01-31T00:00Z",
-     "start_et": "7:00 PM ET"
+     "start_iso": "2027-01-30T21:00Z",
+     "start_et": "4:00 PM ET"
+    },
+    {
+     "id": "401936460",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Julien LeBlanc",
+       "record": "10-4-0",
+       "country": "Canada"
+      },
+      {
+       "name": "Vlasto Čepo",
+       "record": "14-4-0",
+       "country": "Serbia"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-01-30T23:00Z",
+     "start_et": "6:00 PM ET"
     },
     {
      "id": "401936141",
@@ -711,8 +711,8 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-01-31T00:00Z",
-     "start_et": "7:00 PM ET"
+     "start_iso": "2027-01-30T23:00Z",
+     "start_et": "6:00 PM ET"
     },
     {
      "id": "401930623",
@@ -733,8 +733,8 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-01-31T00:00Z",
-     "start_et": "7:00 PM ET"
+     "start_iso": "2027-01-30T23:00Z",
+     "start_et": "6:00 PM ET"
     },
     {
      "id": "401936293",
@@ -755,8 +755,8 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-01-31T02:00Z",
-     "start_et": "9:00 PM ET"
+     "start_iso": "2027-01-31T01:00Z",
+     "start_et": "8:00 PM ET"
     },
     {
      "id": "401930621",
@@ -777,8 +777,8 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-01-31T02:00Z",
-     "start_et": "9:00 PM ET"
+     "start_iso": "2027-01-31T01:00Z",
+     "start_et": "8:00 PM ET"
     },
     {
      "id": "401936458",
@@ -799,8 +799,8 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-01-31T02:00Z",
-     "start_et": "9:00 PM ET"
+     "start_iso": "2027-01-31T01:00Z",
+     "start_et": "8:00 PM ET"
     },
     {
      "id": "401930620",
@@ -821,8 +821,8 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-01-31T02:00Z",
-     "start_et": "9:00 PM ET"
+     "start_iso": "2027-01-31T01:00Z",
+     "start_et": "8:00 PM ET"
     },
     {
      "id": "401931631",
@@ -843,8 +843,8 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-01-31T02:00Z",
-     "start_et": "9:00 PM ET"
+     "start_iso": "2027-01-31T01:00Z",
+     "start_et": "8:00 PM ET"
     }
    ],
    "bout_count": 9,
@@ -1369,9 +1369,9 @@
   {
    "id": "600062902",
    "name": "UFC 337: Strickland vs. Imavov 2",
-   "start_iso": "2027-02-20T22:00Z",
+   "start_iso": "2027-02-20T21:00Z",
    "date_et": "Sat Feb 20, 2027",
-   "start_et": "5:00 PM ET",
+   "start_et": "4:00 PM ET",
    "venue": "Kia Center",
    "city": "Orlando",
    "state": "FL",
@@ -1397,74 +1397,8 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-02-20T22:00Z",
-     "start_et": "5:00 PM ET"
-    },
-    {
-     "id": "401945373",
-     "weight_class": "Middleweight",
-     "rounds": 3,
-     "fighters": [
-      {
-       "name": "Luis Hernandez",
-       "record": "9-0-0",
-       "country": "USA"
-      },
-      {
-       "name": "Mickey Gall",
-       "record": "7-8-0",
-       "country": "USA"
-      }
-     ],
-     "broadcasts": [
-      "Paramount+"
-     ],
-     "start_iso": "2027-02-21T00:00Z",
-     "start_et": "7:00 PM ET"
-    },
-    {
-     "id": "401945372",
-     "weight_class": "Women's Strawweight",
-     "rounds": 3,
-     "fighters": [
-      {
-       "name": "Jessica Andrade",
-       "record": "26-15-0",
-       "country": "Brazil"
-      },
-      {
-       "name": "Tina Black",
-       "record": "16-4-0",
-       "country": "Brazil"
-      }
-     ],
-     "broadcasts": [
-      "Paramount+"
-     ],
-     "start_iso": "2027-02-21T00:00Z",
-     "start_et": "7:00 PM ET"
-    },
-    {
-     "id": "401945371",
-     "weight_class": "Middleweight",
-     "rounds": 3,
-     "fighters": [
-      {
-       "name": "Ryan Gandra",
-       "record": "11-1-0",
-       "country": "Brazil"
-      },
-      {
-       "name": "Brunno Ferreira",
-       "record": "15-5-0",
-       "country": "Brazil"
-      }
-     ],
-     "broadcasts": [
-      "Paramount+"
-     ],
-     "start_iso": "2027-02-21T00:00Z",
-     "start_et": "7:00 PM ET"
+     "start_iso": "2027-02-20T21:00Z",
+     "start_et": "4:00 PM ET"
     },
     {
      "id": "401934443",
@@ -1485,30 +1419,74 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-02-20T22:00Z",
-     "start_et": "5:00 PM ET"
+     "start_iso": "2027-02-20T21:00Z",
+     "start_et": "4:00 PM ET"
     },
     {
-     "id": "401945370",
-     "weight_class": "Heavyweight",
+     "id": "401945373",
+     "weight_class": "Middleweight",
      "rounds": 3,
      "fighters": [
       {
-       "name": "Anthony Wint",
+       "name": "Luis Hernandez",
        "record": "9-0-0",
        "country": "USA"
       },
       {
-       "name": "Allen Frye Jr.",
-       "record": "7-1-0",
+       "name": "Mickey Gall",
+       "record": "7-8-0",
        "country": "USA"
       }
      ],
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-02-21T02:00Z",
-     "start_et": "9:00 PM ET"
+     "start_iso": "2027-02-20T23:00Z",
+     "start_et": "6:00 PM ET"
+    },
+    {
+     "id": "401945372",
+     "weight_class": "Women's Strawweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Jessica Andrade",
+       "record": "26-15-0",
+       "country": "Brazil"
+      },
+      {
+       "name": "Tina Black",
+       "record": "16-4-0",
+       "country": "Brazil"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-20T23:00Z",
+     "start_et": "6:00 PM ET"
+    },
+    {
+     "id": "401945371",
+     "weight_class": "Middleweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Ryan Gandra",
+       "record": "11-1-0",
+       "country": "Brazil"
+      },
+      {
+       "name": "Brunno Ferreira",
+       "record": "15-5-0",
+       "country": "Brazil"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-20T23:00Z",
+     "start_et": "6:00 PM ET"
     },
     {
      "id": "401934442",
@@ -1529,8 +1507,30 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-02-21T00:00Z",
-     "start_et": "7:00 PM ET"
+     "start_iso": "2027-02-20T23:00Z",
+     "start_et": "6:00 PM ET"
+    },
+    {
+     "id": "401945370",
+     "weight_class": "Heavyweight",
+     "rounds": 3,
+     "fighters": [
+      {
+       "name": "Anthony Wint",
+       "record": "9-0-0",
+       "country": "USA"
+      },
+      {
+       "name": "Allen Frye Jr.",
+       "record": "7-1-0",
+       "country": "USA"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-21T01:00Z",
+     "start_et": "8:00 PM ET"
     },
     {
      "id": "401945369",
@@ -1551,8 +1551,8 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-02-21T02:00Z",
-     "start_et": "9:00 PM ET"
+     "start_iso": "2027-02-21T01:00Z",
+     "start_et": "8:00 PM ET"
     },
     {
      "id": "401944367",
@@ -1573,8 +1573,8 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-02-21T02:00Z",
-     "start_et": "9:00 PM ET"
+     "start_iso": "2027-02-21T01:00Z",
+     "start_et": "8:00 PM ET"
     },
     {
      "id": "401942241",
@@ -1595,8 +1595,8 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-02-21T02:00Z",
-     "start_et": "9:00 PM ET"
+     "start_iso": "2027-02-21T01:00Z",
+     "start_et": "8:00 PM ET"
     },
     {
      "id": "401934441",
@@ -1617,8 +1617,8 @@
      "broadcasts": [
       "Paramount+"
      ],
-     "start_iso": "2027-02-21T02:00Z",
-     "start_et": "9:00 PM ET"
+     "start_iso": "2027-02-21T01:00Z",
+     "start_et": "8:00 PM ET"
     }
    ],
    "bout_count": 11,
@@ -1626,7 +1626,7 @@
   },
   {
    "id": "600063620",
-   "name": "UFC Fight Night: Vegas",
+   "name": "UFC Fight Night: Fiziev vs. Ribovics",
    "start_iso": "2027-02-27T22:00Z",
    "date_et": "Sat Feb 27, 2027",
    "start_et": "5:00 PM ET",
@@ -1635,9 +1635,32 @@
    "state": "NV",
    "country": "USA",
    "status": "Scheduled",
-   "bouts": [],
-   "bout_count": 0,
-   "card_pending": true
+   "bouts": [
+    {
+     "id": "401942198",
+     "weight_class": "Lightweight",
+     "rounds": 5,
+     "fighters": [
+      {
+       "name": "Rafael Fiziev",
+       "record": "14-5-0",
+       "country": "Azerbaijan"
+      },
+      {
+       "name": "Esteban Ribovics",
+       "record": "17-3-0",
+       "country": "Argentina"
+      }
+     ],
+     "broadcasts": [
+      "Paramount+"
+     ],
+     "start_iso": "2027-02-28T01:00Z",
+     "start_et": "8:00 PM ET"
+    }
+   ],
+   "bout_count": 1,
+   "card_pending": false
   },
   {
    "id": "600064100",
