@@ -4,8 +4,8 @@
   "week": "2026-12-28",
   "theme": "mmqb",
   "theme_label": "Monday Morning Quarterback",
-  "published_at": "2026-12-30T05:32:54Z",
-  "count": 10,
+  "published_at": "2026-12-30T13:10:12Z",
+  "count": 12,
   "lead_id": null,
   "articles": [
     {
@@ -329,6 +329,148 @@
         {
           "label": "WBRC, East Carolina, South Carolina tour Birmingham ahead of Birmingham Bowl (Dec. 26, 2026)",
           "url": "https://www.wbrc.com/2026/12/27/east-carolina-south-carolina-tour-birmingham-ahead-birmingham-bowl/"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-houston",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "houston",
+      "team_ids": [
+        "houston"
+      ],
+      "tab_id": "big12",
+      "game_id": "401874426",
+      "title": "Houston vs Oregon: Turnovers Sink Cougars in San Antonio",
+      "byline": "Yolanda 'Yo' Pacheco, The Houston Fanatic",
+      "matchup": "Final: Oregon Ducks (9-4) 38, Houston Cougars (9-4) 16, Tue., Dec. 29, Alamodome, San Antonio. Season complete",
+      "date": "2026-12-29",
+      "word_count": 332,
+      "text": "Coogs, that was a rough way to end a nine-win season. Oregon beat Houston 38-16 on Tuesday night in the Alamo Bowl at the Alamodome. We walked into San Antonio ranked 16th against No. 20 Oregon, and for a while this looked like a game we could win. By the final whistle, three turnovers had buried us.\n\nGive Makhi Hughes his due. Playing against his former school, he carried 19 times for 107 yards and tied the score at 10-10 with a 5-yard touchdown run in the second quarter. It was his third collegiate season with at least 1,000 rushing yards. As a team we outrushed Oregon 162 yards to 125, with DJ Butler adding 52. We moved the ball well enough on the ground. Finishing drives was another matter.\n\nOregon struck back before halftime, when Dylan Raiola connected with Dakorien Moore from 5 yards out. We never reached the end zone again. Jonathan Dimas was perfect, making all three field goals from 49, 29 and 41 yards, but Dimas accounted for 10 of our 16 points, and that was nowhere near enough.\n\nKeisean Henderson threw two interceptions and lost a fumble. Gavin Nix's third-quarter interception led to an Oregon touchdown run by Jordon Davison. Early in the fourth quarter, Dimas cut the deficit to 24-16, so we still had a chance. Then Devon Jackson returned an interception 20 yards for a touchdown, and Oregon was ahead 31-16. After that, we failed on fourth down, and Oregon added another rushing touchdown.\n\nHenderson is a freshman who was in only his third career start. He won against West Virginia and Baylor before this, and I'm not throwing those games away because of one bad night. Still, protecting the football has to be a priority next season. We finished 9-4, the same record as Oregon, which makes the size of this defeat even harder to swallow. Louisiana State comes to Houston on Sept. 4. I'll be there, expecting a much cleaner night. Go Coogs.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Coogs, that was a rough way to end a nine-win season. Oregon beat Houston 38-16 on Tuesday night in the Alamo Bowl at the Alamodome. We walked into San Antonio ranked 16th against No. 20 Oregon, and for a while this looked like a game we could win. By the final whistle, three turnovers had buried us."
+        },
+        {
+          "type": "paragraph",
+          "text": "Give Makhi Hughes his due. Playing against his former school, he carried 19 times for 107 yards and tied the score at 10-10 with a 5-yard touchdown run in the second quarter. It was his third collegiate season with at least 1,000 rushing yards. As a team we outrushed Oregon 162 yards to 125, with DJ Butler adding 52. We moved the ball well enough on the ground. Finishing drives was another matter."
+        },
+        {
+          "type": "paragraph",
+          "text": "Oregon struck back before halftime, when Dylan Raiola connected with Dakorien Moore from 5 yards out. We never reached the end zone again. Jonathan Dimas was perfect, making all three field goals from 49, 29 and 41 yards, but Dimas accounted for 10 of our 16 points, and that was nowhere near enough."
+        },
+        {
+          "type": "paragraph",
+          "text": "Keisean Henderson threw two interceptions and lost a fumble. Gavin Nix's third-quarter interception led to an Oregon touchdown run by Jordon Davison. Early in the fourth quarter, Dimas cut the deficit to 24-16, so we still had a chance. Then Devon Jackson returned an interception 20 yards for a touchdown, and Oregon was ahead 31-16. After that, we failed on fourth down, and Oregon added another rushing touchdown."
+        },
+        {
+          "type": "paragraph",
+          "text": "Henderson is a freshman who was in only his third career start. He won against West Virginia and Baylor before this, and I'm not throwing those games away because of one bad night. Still, protecting the football has to be a priority next season. We finished 9-4, the same record as Oregon, which makes the size of this defeat even harder to swallow. Louisiana State comes to Houston on Sept. 4. I'll be there, expecting a much cleaner night. Go Coogs."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Houston lost 38-16 to Oregon in the Alamo Bowl and finished the season 9-4."
+        },
+        {
+          "type": "fact",
+          "text": "Makhi Hughes ran 19 times for 107 yards and Houston's only touchdown."
+        },
+        {
+          "type": "jab",
+          "text": "Houston committed three turnovers. Oregon committed none."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Oregon 38, Houston 16 (Dec. 29, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874426"
+        },
+        {
+          "label": "ESPN recap (AP), No. 20 Oregon rolls past No. 16 Houston 38-16 in Alamo Bowl (Dec. 29, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874426"
+        },
+        {
+          "label": "ESPN play-by-play, Oregon 38, Houston 16 (Dec. 29, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874426"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-oregon",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "oregon",
+      "team_ids": [
+        "oregon"
+      ],
+      "tab_id": "bigten",
+      "game_id": "401874426",
+      "title": "Oregon vs Houston: Raiola Leads Ducks to Alamo Bowl Win",
+      "byline": "Phoenix 'Nix' Wyatt-Aldana, The Oregon Fanatic",
+      "matchup": "Final: Oregon Ducks (9-4) 38, Houston Cougars (9-4) 16, Tue., Dec. 29, Alamodome, San Antonio. Season complete",
+      "date": "2026-12-29",
+      "word_count": 308,
+      "text": "Remember that miserable night against Washington in November? Tuesday in San Antonio gave us a much better ending. Oregon beat Houston 38-16 in the Alamo Bowl, and Dylan Raiola joined his father, Dominic, as the first father and son to win this bowl. Dominic was Nebraska's starting center in the 2000 game. Now the trophy is coming home with the Ducks.\n\nHouston arrived ranked 16th, and we were ranked 20th. We seized control on our opening drive, going 75 yards in 13 plays before Brandon Smith ran in from 5 yards out. The Cougars still tied it 10-10 when Makhi Hughes scored in the second quarter. With seven seconds left before halftime, Raiola found Dakorien Moore for a 5-yard touchdown, and we went to the break ahead 17-10.\n\nRaiola finished with 23 completions in 36 attempts, 292 yards and no interceptions. Jalen Lott caught four balls for 93 yards, and Moore made six catches. Our defense had more trouble stopping Houston on the ground: the Cougars actually ran for 162 yards to our 125. Three different Ducks did run into the end zone, though, and we converted 10 of 17 third downs to keep drives alive.\n\nThe defense took the ball away when it mattered most. Gavin Nix intercepted Keisean Henderson in the third quarter, and Jordon Davison soon plunged in from a yard out for a 24-13 lead. Devon Jackson then returned an interception 20 yards for a touchdown with 6:07 remaining. Matayo Uiagalelei added a first-quarter sack, his 30th for Oregon, a new program career record.\n\nWe finished without a turnover while Houston lost the ball three times. That's the kind of game Dan Lanning's guys needed after missing the playoffs. Seven penalties for 55 yards still give the staff something to chew on this winter, but the Alamo Bowl trophy belongs in Eugene. Go Ducks.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Remember that miserable night against Washington in November? Tuesday in San Antonio gave us a much better ending. Oregon beat Houston 38-16 in the Alamo Bowl, and Dylan Raiola joined his father, Dominic, as the first father and son to win this bowl. Dominic was Nebraska's starting center in the 2000 game. Now the trophy is coming home with the Ducks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Houston arrived ranked 16th, and we were ranked 20th. We seized control on our opening drive, going 75 yards in 13 plays before Brandon Smith ran in from 5 yards out. The Cougars still tied it 10-10 when Makhi Hughes scored in the second quarter. With seven seconds left before halftime, Raiola found Dakorien Moore for a 5-yard touchdown, and we went to the break ahead 17-10."
+        },
+        {
+          "type": "paragraph",
+          "text": "Raiola finished with 23 completions in 36 attempts, 292 yards and no interceptions. Jalen Lott caught four balls for 93 yards, and Moore made six catches. Our defense had more trouble stopping Houston on the ground: the Cougars actually ran for 162 yards to our 125. Three different Ducks did run into the end zone, though, and we converted 10 of 17 third downs to keep drives alive."
+        },
+        {
+          "type": "paragraph",
+          "text": "The defense took the ball away when it mattered most. Gavin Nix intercepted Keisean Henderson in the third quarter, and Jordon Davison soon plunged in from a yard out for a 24-13 lead. Devon Jackson then returned an interception 20 yards for a touchdown with 6:07 remaining. Matayo Uiagalelei added a first-quarter sack, his 30th for Oregon, a new program career record."
+        },
+        {
+          "type": "paragraph",
+          "text": "We finished without a turnover while Houston lost the ball three times. That's the kind of game Dan Lanning's guys needed after missing the playoffs. Seven penalties for 55 yards still give the staff something to chew on this winter, but the Alamo Bowl trophy belongs in Eugene. Go Ducks."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Oregon beat Houston 38-16 in the Alamo Bowl in San Antonio, and both teams finished 9-4."
+        },
+        {
+          "type": "fact",
+          "text": "Dylan Raiola threw for 292 yards and a touchdown with no interceptions."
+        },
+        {
+          "type": "jab",
+          "text": "Houston had 21 first downs, just like Oregon, but scored only one touchdown."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Oregon 38, Houston 16 (Dec. 29, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874426"
+        },
+        {
+          "label": "ESPN recap (AP), No. 20 Oregon rolls past No. 16 Houston 38-16 in Alamo Bowl (Dec. 29, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874426"
+        },
+        {
+          "label": "ESPN play-by-play, Oregon 38, Houston 16 (Dec. 29, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874426"
         }
       ],
       "sources_display": "button",
