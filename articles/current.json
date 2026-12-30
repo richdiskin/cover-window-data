@@ -1,13 +1,341 @@
 {
   "schema": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "week": "2026-12-28",
   "theme": "mmqb",
   "theme_label": "Monday Morning Quarterback",
-  "published_at": "2026-12-29T05:36:55Z",
-  "count": 6,
+  "published_at": "2026-12-30T05:32:54Z",
+  "count": 10,
   "lead_id": null,
   "articles": [
+    {
+      "id": "fanatic_team-clemson",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "clemson",
+      "team_ids": [
+        "clemson"
+      ],
+      "tab_id": "acc",
+      "game_id": "401874425",
+      "title": "Clemson vs Oklahoma State: Tigers Lose 44-21 in Orlando",
+      "byline": "Dixie-Lynn Pruitt, The Clemson Fanatic",
+      "matchup": "Final: Oklahoma State Cowboys (9-4) 44, Clemson Tigers (8-5) 21, Tue., Dec. 29, Camping World Stadium, Orlando. Season complete",
+      "date": "2026-12-29",
+      "word_count": 363,
+      "text": "Fold the flag carefully tonight. Clemson Tigers vs Oklahoma State Cowboys was supposed to be a festive farewell for Dabo Swinney's seniors, but Tuesday's Pop-Tarts Bowl at Camping World Stadium in Orlando ended with Clemson losing 44-21. It was the first meeting between the programs. I love this team enough to tell the truth about it, and the truth is that Oklahoma State dictated the entire evening.\n\nI watch defensive fronts the way other people watch dancers: who's moving, who's late, who leaves a gap. Against Caleb Hawkins, we never found the right steps. Hawkins ran for 137 yards and scored three touchdowns, two rushing and one receiving. Oklahoma State rushed for 251 yards and scored in every quarter.\n\nOur offense gave the Cowboys far too much help. Mo Horn intercepted Trent Pearman on Clemson's second possession and returned it to our 6, and Hawkins scored on the next play. Ethan Wesloski and LaDainian Fields intercepted Pearman later. That's three interceptions from us and zero turnovers from Oklahoma State. Pearman finished 19 of 37 for 161 yards and threw a 2-yard touchdown to Logan Brooking on fourth down in the second quarter.\n\nWe couldn't run, either: 71 yards on 28 carries. We went 6 of 18 on third downs and trailed 24-10 at halftime. Clemson fans had brought Pop-Tarts to their Orlando tailgates. The offense never produced a course worth serving alongside them.\n\nThere were performances worth keeping. Bryant Wesco Jr. caught six balls for 99 yards. Corey Myrick made 14 tackles, and Jahiem Lawson had 2.5 sacks. Our defense held Oklahoma State to 3 of 12 on third down, a strange footnote given the 44 points the Cowboys scored. Nolan Hauser made both field goals and set a Football Bowl Subdivision single-season record by connecting on his 32nd of the season.\n\nChris Denson's late touchdown and Brock Bradley's two-point run set the final score. Oklahoma State got the edible mascot and the celebration. We kept our traditional orange helmets, while the Cowboys added sprinkles to theirs.\n\nThank you, and thank God, to our seniors who wore this uniform for the last time. We finish 8-5. The offseason homework starts now. Go Tigers.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fold the flag carefully tonight. Clemson Tigers vs Oklahoma State Cowboys was supposed to be a festive farewell for Dabo Swinney's seniors, but Tuesday's Pop-Tarts Bowl at Camping World Stadium in Orlando ended with Clemson losing 44-21. It was the first meeting between the programs. I love this team enough to tell the truth about it, and the truth is that Oklahoma State dictated the entire evening."
+        },
+        {
+          "type": "paragraph",
+          "text": "I watch defensive fronts the way other people watch dancers: who's moving, who's late, who leaves a gap. Against Caleb Hawkins, we never found the right steps. Hawkins ran for 137 yards and scored three touchdowns, two rushing and one receiving. Oklahoma State rushed for 251 yards and scored in every quarter."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our offense gave the Cowboys far too much help. Mo Horn intercepted Trent Pearman on Clemson's second possession and returned it to our 6, and Hawkins scored on the next play. Ethan Wesloski and LaDainian Fields intercepted Pearman later. That's three interceptions from us and zero turnovers from Oklahoma State. Pearman finished 19 of 37 for 161 yards and threw a 2-yard touchdown to Logan Brooking on fourth down in the second quarter."
+        },
+        {
+          "type": "paragraph",
+          "text": "We couldn't run, either: 71 yards on 28 carries. We went 6 of 18 on third downs and trailed 24-10 at halftime. Clemson fans had brought Pop-Tarts to their Orlando tailgates. The offense never produced a course worth serving alongside them."
+        },
+        {
+          "type": "paragraph",
+          "text": "There were performances worth keeping. Bryant Wesco Jr. caught six balls for 99 yards. Corey Myrick made 14 tackles, and Jahiem Lawson had 2.5 sacks. Our defense held Oklahoma State to 3 of 12 on third down, a strange footnote given the 44 points the Cowboys scored. Nolan Hauser made both field goals and set a Football Bowl Subdivision single-season record by connecting on his 32nd of the season."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chris Denson's late touchdown and Brock Bradley's two-point run set the final score. Oklahoma State got the edible mascot and the celebration. We kept our traditional orange helmets, while the Cowboys added sprinkles to theirs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thank you, and thank God, to our seniors who wore this uniform for the last time. We finish 8-5. The offseason homework starts now. Go Tigers."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Oklahoma State beat Clemson 44-21 in the Pop-Tarts Bowl on Tuesday, Dec. 29, at Camping World Stadium in Orlando. Clemson finished 8-5."
+        },
+        {
+          "type": "fact",
+          "text": "Clemson threw three interceptions and rushed for 71 yards. Bryant Wesco Jr. caught six balls for 99 yards."
+        },
+        {
+          "type": "jab",
+          "text": "Oklahoma State won the right to celebrate with the Pop-Tarts Bowl's edible mascot. Clemson heads back to Tiger Town with a long winter of film study."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Oklahoma State 44, Clemson 21 (Dec. 29, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874425"
+        },
+        {
+          "label": "ESPN play-by-play, Oklahoma State 44, Clemson 21 (Dec. 29, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874425"
+        },
+        {
+          "label": "WRDW/WAGT, Clemson falls to Oklahoma State in Pop-Tarts Bowl, finishes season 8-5 (Dec. 29, 2026)",
+          "url": "https://www.wrdw.com/2026/12/30/clemson-falls-oklahoma-state-pop-tarts-bowl-finishes-season-8-5/"
+        },
+        {
+          "label": "Oklahoma State Athletics, Oklahoma State set for first meeting with Clemson in Pop-Tarts Bowl (Dec. 23, 2026)",
+          "url": "https://okstate.com/news/2026/12/23/cowboy-football-oklahoma-state-set-for-first-meeting-with-clemson-in-pop-tarts-bowl"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-oklahoma-state",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "oklahoma-state",
+      "team_ids": [
+        "oklahoma-state"
+      ],
+      "tab_id": "big12",
+      "game_id": "401874425",
+      "title": "Oklahoma State vs Clemson: Hawkins Powers 44-21 Bowl Win",
+      "byline": "Dusty Lockridge, The Oklahoma State Fanatic",
+      "matchup": "Final: Oklahoma State Cowboys (9-4) 44, Clemson Tigers (8-5) 21, Tue., Dec. 29, Camping World Stadium, Orlando. Season complete",
+      "date": "2026-12-29",
+      "word_count": 343,
+      "text": "Bring on the toaster. Tuesday night's Pop-Tarts Bowl, Oklahoma State Cowboys vs Clemson Tigers, was the first meeting between these two programs, and Caleb Hawkins made sure the introduction stung. Eric Morris's Cowboys beat Clemson 44-21 at Camping World Stadium in Orlando, scoring in every quarter.\n\nIn roping, you don't waste a good start out of the chute. Our offense didn't waste one either. Mo Horn intercepted Trent Pearman and returned the ball 26 yards to the Clemson 6. On the next play, Hawkins ran 6 yards for a touchdown. Broderick Vehrs was making his first collegiate start, and the Cowboys quickly gave him a lead to work with.\n\nVehrs completed 18 of 27 throws for 168 yards with two touchdowns and no interceptions. He hit Wyatt Young for a 30-yard score in the second quarter, then faced third-and-15 on the following drive and threw to Hawkins, who finished a 23-yard touchdown. Third-and-15, freshman quarterback, no problem.\n\nHawkins rushed 19 times for 137 yards and two touchdowns, including an 8-yard run in the third quarter, and caught four throws for 38 yards. William Mason added 94 rushing yards and an 8-yard touchdown in the fourth. We ran for 251 yards as a team while holding Clemson to 71.\n\nI'll be straight about our one sloppy area: we converted just 3 of 12 third downs and committed seven penalties. But we didn't turn the ball away once, while our defense intercepted Pearman three times. Ethan Wesloski returned one 40 yards to the Clemson 2, and LaDainian Fields added the third late in the third quarter. Isaiah Chisom led us with 10 tackles and broke up a throw to end Clemson's final drive.\n\nSam Keltner made field goals from 24, 31 and 29 yards plus all five extra points. After the game, Morris dug into the edible Pop-Tart mascot, a fitting finish for a team that put sprinkles on its helmets for the occasion.\n\nOur first bowl trip since 2023 ends with a 9-4 season. Thank the Lord for this bunch from Stillwater. Go Pokes.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bring on the toaster. Tuesday night's Pop-Tarts Bowl, Oklahoma State Cowboys vs Clemson Tigers, was the first meeting between these two programs, and Caleb Hawkins made sure the introduction stung. Eric Morris's Cowboys beat Clemson 44-21 at Camping World Stadium in Orlando, scoring in every quarter."
+        },
+        {
+          "type": "paragraph",
+          "text": "In roping, you don't waste a good start out of the chute. Our offense didn't waste one either. Mo Horn intercepted Trent Pearman and returned the ball 26 yards to the Clemson 6. On the next play, Hawkins ran 6 yards for a touchdown. Broderick Vehrs was making his first collegiate start, and the Cowboys quickly gave him a lead to work with."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vehrs completed 18 of 27 throws for 168 yards with two touchdowns and no interceptions. He hit Wyatt Young for a 30-yard score in the second quarter, then faced third-and-15 on the following drive and threw to Hawkins, who finished a 23-yard touchdown. Third-and-15, freshman quarterback, no problem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hawkins rushed 19 times for 137 yards and two touchdowns, including an 8-yard run in the third quarter, and caught four throws for 38 yards. William Mason added 94 rushing yards and an 8-yard touchdown in the fourth. We ran for 251 yards as a team while holding Clemson to 71."
+        },
+        {
+          "type": "paragraph",
+          "text": "I'll be straight about our one sloppy area: we converted just 3 of 12 third downs and committed seven penalties. But we didn't turn the ball away once, while our defense intercepted Pearman three times. Ethan Wesloski returned one 40 yards to the Clemson 2, and LaDainian Fields added the third late in the third quarter. Isaiah Chisom led us with 10 tackles and broke up a throw to end Clemson's final drive."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sam Keltner made field goals from 24, 31 and 29 yards plus all five extra points. After the game, Morris dug into the edible Pop-Tart mascot, a fitting finish for a team that put sprinkles on its helmets for the occasion."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our first bowl trip since 2023 ends with a 9-4 season. Thank the Lord for this bunch from Stillwater. Go Pokes."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Oklahoma State beat Clemson 44-21 in the Pop-Tarts Bowl on Tuesday, Dec. 29, at Camping World Stadium in Orlando, finishing 9-4."
+        },
+        {
+          "type": "fact",
+          "text": "Caleb Hawkins rushed for 137 yards and scored three touchdowns. Oklahoma State intercepted Trent Pearman three times and committed no turnovers."
+        },
+        {
+          "type": "jab",
+          "text": "Clemson rushed for 71 yards as a team. Caleb Hawkins rushed for 137 by himself."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Oklahoma State 44, Clemson 21 (Dec. 29, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874425"
+        },
+        {
+          "label": "ESPN play-by-play, Oklahoma State 44, Clemson 21 (Dec. 29, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874425"
+        },
+        {
+          "label": "WRDW/WAGT, Clemson falls to Oklahoma State in Pop-Tarts Bowl, finishes season 8-5 (Dec. 29, 2026)",
+          "url": "https://www.wrdw.com/2026/12/30/clemson-falls-oklahoma-state-pop-tarts-bowl-finishes-season-8-5/"
+        },
+        {
+          "label": "On3, Oklahoma State celebrates Pop-Tarts Bowl win, eats edible mascot (Dec. 29, 2026)",
+          "url": "https://www.on3.com/news/oklahoma-state-celebrates-pop-tarts-bowl-win-eats-edible-mascot/"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-east-carolina",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "east-carolina",
+      "team_ids": [
+        "east-carolina"
+      ],
+      "tab_id": "aac",
+      "game_id": "401874424",
+      "title": "East Carolina vs South Carolina: Pirates Fall in Birmingham",
+      "byline": "Bartholomew 'Bart' Quidley, The East Carolina Fanatic",
+      "matchup": "Final: South Carolina Gamecocks (7-6) 35, East Carolina Pirates (7-6) 27, Tue., Dec. 29, Protective Stadium, Birmingham. Season complete",
+      "date": "2026-12-29",
+      "word_count": 366,
+      "text": "East Carolina Pirates vs South Carolina Gamecocks began with TJ Engleman Jr. racing 34 yards for our first touchdown in Tuesday's 20th Birmingham Bowl. By the end of that first quarter, Blake Harrell's Pirates had 21 points, and Greenville felt like the capital of Alabama. South Carolina rallied to win 35-27 at Protective Stadium, and I'm hauling a heavy heart home to the Tar River.\n\nOur defense stopped the Gamecocks on fourth-and-1 during the opening drive. Ashton Levells-Mitchell forced and recovered a Maurice Brown II fumble, setting up a 3-yard touchdown from Mitch Griffis to Engleman. Ashton Gray then recovered a fumble in the end zone for our third touchdown. Three scores, three different flavors, and a 21-7 lead.\n\nGriffis threw for 301 yards and no interceptions, finding Jason Dickerson for three catches and 103 yards. Engleman rushed for 96 yards and scored twice. Andrew Conrad added field goals from 50 and 43 yards, the second giving us a 27-21 lead in the third quarter.\n\nSo why are we the ones going home without hardware? Third down. We went 5 of 18, and we were flagged seven times for 79 yards. Our first four offensive possessions ended in scores; the rest of the afternoon produced one field goal and a missed 43-yard attempt by Noah Perez before halftime. When Rae'mon Mosby intercepted LaNorris Sellers in the third quarter, we answered with a three-play punt.\n\nCredit to LaNorris Sellers, whom our defense couldn't contain when it mattered most. Sellers capped a 96-yard drive with an 11-yard touchdown run early in the fourth quarter, and Maurice Brown II scored later in the quarter. South Carolina finished with 233 rushing yards.\n\nWe still had a chance at the end. Griffis threw toward Dickerson in the end zone on fourth down, incomplete. This was our second loss at Protective Stadium this season, following our earlier defeat to Alabama-Birmingham on the same field, and it ended our streak of three straight bowl wins. Pirates belong on the Atlantic. I'll happily leave this Birmingham disappointment behind.\n\nBoth teams finish 7-6. I'm thankful to God for the fight this crew showed, and we'll welcome Western Carolina to Greenville on Sept. 4. Go Pirates.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "East Carolina Pirates vs South Carolina Gamecocks began with TJ Engleman Jr. racing 34 yards for our first touchdown in Tuesday's 20th Birmingham Bowl. By the end of that first quarter, Blake Harrell's Pirates had 21 points, and Greenville felt like the capital of Alabama. South Carolina rallied to win 35-27 at Protective Stadium, and I'm hauling a heavy heart home to the Tar River."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our defense stopped the Gamecocks on fourth-and-1 during the opening drive. Ashton Levells-Mitchell forced and recovered a Maurice Brown II fumble, setting up a 3-yard touchdown from Mitch Griffis to Engleman. Ashton Gray then recovered a fumble in the end zone for our third touchdown. Three scores, three different flavors, and a 21-7 lead."
+        },
+        {
+          "type": "paragraph",
+          "text": "Griffis threw for 301 yards and no interceptions, finding Jason Dickerson for three catches and 103 yards. Engleman rushed for 96 yards and scored twice. Andrew Conrad added field goals from 50 and 43 yards, the second giving us a 27-21 lead in the third quarter."
+        },
+        {
+          "type": "paragraph",
+          "text": "So why are we the ones going home without hardware? Third down. We went 5 of 18, and we were flagged seven times for 79 yards. Our first four offensive possessions ended in scores; the rest of the afternoon produced one field goal and a missed 43-yard attempt by Noah Perez before halftime. When Rae'mon Mosby intercepted LaNorris Sellers in the third quarter, we answered with a three-play punt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Credit to LaNorris Sellers, whom our defense couldn't contain when it mattered most. Sellers capped a 96-yard drive with an 11-yard touchdown run early in the fourth quarter, and Maurice Brown II scored later in the quarter. South Carolina finished with 233 rushing yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "We still had a chance at the end. Griffis threw toward Dickerson in the end zone on fourth down, incomplete. This was our second loss at Protective Stadium this season, following our earlier defeat to Alabama-Birmingham on the same field, and it ended our streak of three straight bowl wins. Pirates belong on the Atlantic. I'll happily leave this Birmingham disappointment behind."
+        },
+        {
+          "type": "paragraph",
+          "text": "Both teams finish 7-6. I'm thankful to God for the fight this crew showed, and we'll welcome Western Carolina to Greenville on Sept. 4. Go Pirates."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "South Carolina beat East Carolina 35-27 in the Birmingham Bowl on Tuesday, Dec. 29, at Protective Stadium. Both teams finished 7-6."
+        },
+        {
+          "type": "fact",
+          "text": "East Carolina scored 21 first-quarter points, with two touchdowns from TJ Engleman Jr. Mitch Griffis threw for 301 yards."
+        },
+        {
+          "type": "jab",
+          "text": "South Carolina turned the ball away three times and won anyway. East Carolina committed no turnovers; the problem was 5 of 18 on third down."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, South Carolina 35, East Carolina 27 (Dec. 29, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874424"
+        },
+        {
+          "label": "ESPN recap (AP), South Carolina 35, East Carolina 27 (Dec. 29, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874424"
+        },
+        {
+          "label": "East Carolina Athletics, ECU Falls To South Carolina In JLab Birmingham Bowl, 35-27 (Dec. 29, 2026)",
+          "url": "https://ecupirates.com/news/2026/12/29/football-ecu-falls-to-south-carolina-in-jlab-birmingham-bowl-35-27"
+        },
+        {
+          "label": "WBRC, East Carolina, South Carolina tour Birmingham ahead of Birmingham Bowl (Dec. 26, 2026)",
+          "url": "https://www.wbrc.com/2026/12/27/east-carolina-south-carolina-tour-birmingham-ahead-birmingham-bowl/"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-south-carolina",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "south-carolina",
+      "team_ids": [
+        "south-carolina"
+      ],
+      "tab_id": "sec",
+      "game_id": "401874424",
+      "title": "South Carolina vs East Carolina: Sellers' Birmingham Rally",
+      "byline": "Beaumont 'Beau' Cheraw, The South Carolina Fanatic",
+      "matchup": "Final: South Carolina Gamecocks (7-6) 35, East Carolina Pirates (7-6) 27, Tue., Dec. 29, Protective Stadium, Birmingham. Season complete",
+      "date": "2026-12-29",
+      "word_count": 328,
+      "text": "Garnet suits Birmingham beautifully. Tuesday's 20th Birmingham Bowl, South Carolina Gamecocks vs East Carolina Pirates, ended with LaNorris Sellers atop our history books and South Carolina beating East Carolina 35-27 at Protective Stadium. I've been waiting for a bowl trophy since 2021, and nobody is taking this one out of my hands.\n\nThe opening act was ugly, and any honest Gamecock will say so. East Carolina stopped us on fourth down on our first drive and struck immediately with a 34-yard touchdown run by TJ Engleman Jr. The Pirates led 21-7 in the first quarter, with Ashton Gray scoring their third touchdown by recovering a fumble in the end zone. We committed three turnovers, including two interceptions by Sellers.\n\nSellers punishes a defense with his arm and his legs, and East Carolina had to account for both. In the second quarter, he threw 19 yards to Brady Hunt to make it 24-21. Sellers also set South Carolina's career record for combined rushing and throwing yardage in that quarter, surpassing Todd Ellis. He finished 20 of 31 for 258 yards and added 85 rushing yards.\n\nAndrew Conrad kicked the Pirates ahead 27-21 in the third quarter. They never scored again. Sellers directed a 96-yard drive and capped it on third down with an 11-yard touchdown run, nine seconds into the fourth quarter, putting us ahead 28-27. Kosci Barnes broke up East Carolina's next fourth-down attempt, and Maurice Brown II, who had lost a first-quarter fumble, ran in from a yard out. Redemption, and then some.\n\nWe gained 498 yards, 233 of them rushing. Birmingham native Kelby Collins, who took his teammates to the Birmingham Civil Rights Institute on Saturday, recorded a sack, and our defense ended the Pirates' last chance by forcing an incompletion on fourth down.\n\nShane Beamer's Gamecocks finish 7-6. The turnovers still need fixing before Furman visits Columbia on Aug. 28, but I'll save that lecture for tomorrow. Thank God for this comeback. Forever to Thee.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Garnet suits Birmingham beautifully. Tuesday's 20th Birmingham Bowl, South Carolina Gamecocks vs East Carolina Pirates, ended with LaNorris Sellers atop our history books and South Carolina beating East Carolina 35-27 at Protective Stadium. I've been waiting for a bowl trophy since 2021, and nobody is taking this one out of my hands."
+        },
+        {
+          "type": "paragraph",
+          "text": "The opening act was ugly, and any honest Gamecock will say so. East Carolina stopped us on fourth down on our first drive and struck immediately with a 34-yard touchdown run by TJ Engleman Jr. The Pirates led 21-7 in the first quarter, with Ashton Gray scoring their third touchdown by recovering a fumble in the end zone. We committed three turnovers, including two interceptions by Sellers."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sellers punishes a defense with his arm and his legs, and East Carolina had to account for both. In the second quarter, he threw 19 yards to Brady Hunt to make it 24-21. Sellers also set South Carolina's career record for combined rushing and throwing yardage in that quarter, surpassing Todd Ellis. He finished 20 of 31 for 258 yards and added 85 rushing yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Andrew Conrad kicked the Pirates ahead 27-21 in the third quarter. They never scored again. Sellers directed a 96-yard drive and capped it on third down with an 11-yard touchdown run, nine seconds into the fourth quarter, putting us ahead 28-27. Kosci Barnes broke up East Carolina's next fourth-down attempt, and Maurice Brown II, who had lost a first-quarter fumble, ran in from a yard out. Redemption, and then some."
+        },
+        {
+          "type": "paragraph",
+          "text": "We gained 498 yards, 233 of them rushing. Birmingham native Kelby Collins, who took his teammates to the Birmingham Civil Rights Institute on Saturday, recorded a sack, and our defense ended the Pirates' last chance by forcing an incompletion on fourth down."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shane Beamer's Gamecocks finish 7-6. The turnovers still need fixing before Furman visits Columbia on Aug. 28, but I'll save that lecture for tomorrow. Thank God for this comeback. Forever to Thee."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "South Carolina beat East Carolina 35-27 in the Birmingham Bowl on Tuesday, Dec. 29, at Protective Stadium in Birmingham, finishing 7-6."
+        },
+        {
+          "type": "fact",
+          "text": "LaNorris Sellers threw for 258 yards and a touchdown, rushed for 85 yards and another touchdown, and set South Carolina's career record for combined rushing and throwing yardage."
+        },
+        {
+          "type": "jab",
+          "text": "East Carolina scored 21 points in the first quarter. After that, the Pirates managed two field goals."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, South Carolina 35, East Carolina 27 (Dec. 29, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874424"
+        },
+        {
+          "label": "ESPN recap (AP), South Carolina 35, East Carolina 27 (Dec. 29, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874424"
+        },
+        {
+          "label": "East Carolina Athletics, ECU Falls To South Carolina In JLab Birmingham Bowl, 35-27 (Dec. 29, 2026)",
+          "url": "https://ecupirates.com/news/2026/12/29/football-ecu-falls-to-south-carolina-in-jlab-birmingham-bowl-35-27"
+        },
+        {
+          "label": "WBRC, East Carolina, South Carolina tour Birmingham ahead of Birmingham Bowl (Dec. 26, 2026)",
+          "url": "https://www.wbrc.com/2026/12/27/east-carolina-south-carolina-tour-birmingham-ahead-birmingham-bowl/"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
     {
       "id": "fanatic_team-nyg",
       "kind": "fanatic_team",
