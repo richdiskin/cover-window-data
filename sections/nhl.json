@@ -1,234 +1,19 @@
 {
- "generated_at_et": "2026-12-30T12:21:00-05:00",
- "today_et": "2026-12-30",
- "tomorrow_et": "2026-12-31",
+ "generated_at_et": "2026-12-31T09:17:29-05:00",
+ "today_et": "2026-12-31",
+ "tomorrow_et": "2027-01-01",
  "section": "nhl",
  "label": "NHL",
  "source": "ESPN public JSON hockey/nhl scoreboard",
  "counts": {
-  "today": 5,
-  "tomorrow": 8
+  "today": 8,
+  "tomorrow": 5
  },
  "days": {
   "today": [
    {
-    "id": "401893030",
-    "day": "today",
-    "start_iso": "2026-12-30T21:00Z",
-    "start_et": "4:00 PM ET",
-    "start_et_iso": "2026-12-30T16:00-05:00",
-    "state": "pre",
-    "status": "12/30 - 4:00 PM EST",
-    "neutral_site": false,
-    "away": {
-     "name": "Washington Capitals",
-     "abbr": "WSH",
-     "record": "21-15-0",
-     "rank": null,
-     "score": "0"
-    },
-    "home": {
-     "name": "New York Islanders",
-     "abbr": "NYI",
-     "record": "19-13-7",
-     "rank": null,
-     "score": "0"
-    },
-    "venue": "UBS Arena",
-    "venue_city": "Elmont",
-    "venue_state": "NY",
-    "broadcasts": [
-     "ESPN+",
-     "MSGSN",
-     "MNMT"
-    ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "WSH -142",
-      "details_kind": "moneyline",
-      "details_display": "Washington Capitals -142",
-      "over_under": 5.5,
-      "moneyline_away": "-142",
-      "moneyline_home": "+120"
-     }
-    ]
-   },
-   {
-    "id": "401893031",
-    "day": "today",
-    "start_iso": "2026-12-31T00:00Z",
-    "start_et": "7:00 PM ET",
-    "start_et_iso": "2026-12-30T19:00-05:00",
-    "state": "pre",
-    "status": "12/30 - 7:00 PM EST",
-    "neutral_site": false,
-    "away": {
-     "name": "Buffalo Sabres",
-     "abbr": "BUF",
-     "record": "20-14-5",
-     "rank": null,
-     "score": "0"
-    },
-    "home": {
-     "name": "Florida Panthers",
-     "abbr": "FLA",
-     "record": "23-11-5",
-     "rank": null,
-     "score": "0"
-    },
-    "venue": "Amerant Bank Arena",
-    "venue_city": "Sunrise",
-    "venue_state": "FL",
-    "broadcasts": [
-     "ESPN+",
-     "MSGB",
-     "Scripps Sports"
-    ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "FLA -170",
-      "details_kind": "moneyline",
-      "details_display": "Florida Panthers -170",
-      "over_under": 6.5,
-      "moneyline_away": "+142",
-      "moneyline_home": "-170"
-     }
-    ]
-   },
-   {
-    "id": "401893032",
-    "day": "today",
-    "start_iso": "2026-12-31T00:30Z",
-    "start_et": "7:30 PM ET",
-    "start_et_iso": "2026-12-30T19:30-05:00",
-    "state": "pre",
-    "status": "12/30 - 7:30 PM EST",
-    "neutral_site": false,
-    "away": {
-     "name": "Edmonton Oilers",
-     "abbr": "EDM",
-     "record": "28-9-4",
-     "rank": null,
-     "score": "0"
-    },
-    "home": {
-     "name": "Boston Bruins",
-     "abbr": "BOS",
-     "record": "21-17-1",
-     "rank": null,
-     "score": "0"
-    },
-    "venue": "TD Garden",
-    "venue_city": "Boston",
-    "venue_state": "MA",
-    "broadcasts": [
-     "ESPN+",
-     "NESN"
-    ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "EDM -135",
-      "details_kind": "moneyline",
-      "details_display": "Edmonton Oilers -135",
-      "over_under": 6.5,
-      "moneyline_away": "-135",
-      "moneyline_home": "+114"
-     }
-    ]
-   },
-   {
-    "id": "401893033",
-    "day": "today",
-    "start_iso": "2026-12-31T02:30Z",
-    "start_et": "9:30 PM ET",
-    "start_et_iso": "2026-12-30T21:30-05:00",
-    "state": "pre",
-    "status": "12/30 - 9:30 PM EST",
-    "neutral_site": false,
-    "away": {
-     "name": "Seattle Kraken",
-     "abbr": "SEA",
-     "record": "16-14-7",
-     "rank": null,
-     "score": "0"
-    },
-    "home": {
-     "name": "Vancouver Canucks",
-     "abbr": "VAN",
-     "record": "8-31-2",
-     "rank": null,
-     "score": "0"
-    },
-    "venue": "Rogers Arena",
-    "venue_city": "Vancouver",
-    "venue_state": "BC",
-    "broadcasts": [
-     "ESPN+",
-     "KONG",
-     "Prime Video (Local)"
-    ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "SEA -112",
-      "details_kind": "moneyline",
-      "details_display": "Seattle Kraken -112",
-      "over_under": 6.5,
-      "moneyline_away": "-112",
-      "moneyline_home": "-108"
-     }
-    ]
-   },
-   {
-    "id": "401893034",
-    "day": "today",
-    "start_iso": "2026-12-31T03:00Z",
-    "start_et": "10:00 PM ET",
-    "start_et_iso": "2026-12-30T22:00-05:00",
-    "state": "pre",
-    "status": "12/30 - 10:00 PM EST",
-    "neutral_site": false,
-    "away": {
-     "name": "Toronto Maple Leafs",
-     "abbr": "TOR",
-     "record": "13-21-7",
-     "rank": null,
-     "score": "0"
-    },
-    "home": {
-     "name": "Los Angeles Kings",
-     "abbr": "LA",
-     "record": "17-17-3",
-     "rank": null,
-     "score": "0"
-    },
-    "venue": "crypto.com Arena",
-    "venue_city": "Los Angeles",
-    "venue_state": "CA",
-    "broadcasts": [
-     "ESPN+",
-     "ABTV"
-    ],
-    "odds": [
-     {
-      "provider": "DraftKings",
-      "details": "LA -166",
-      "details_kind": "moneyline",
-      "details_display": "Los Angeles Kings -166",
-      "over_under": 6.5,
-      "moneyline_away": "+140",
-      "moneyline_home": "-166"
-     }
-    ]
-   }
-  ],
-  "tomorrow": [
-   {
     "id": "401893035",
-    "day": "tomorrow",
+    "day": "today",
     "start_iso": "2026-12-31T19:00Z",
     "start_et": "2:00 PM ET",
     "start_et_iso": "2026-12-31T14:00-05:00",
@@ -258,18 +43,18 @@
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "OTT -192",
+      "details": "OTT -205",
       "details_kind": "moneyline",
-      "details_display": "Ottawa Senators -192",
+      "details_display": "Ottawa Senators -205",
       "over_under": 6.5,
-      "moneyline_away": "+160",
-      "moneyline_home": "-192"
+      "moneyline_away": "+170",
+      "moneyline_home": "-205"
      }
     ]
    },
    {
     "id": "401893036",
-    "day": "tomorrow",
+    "day": "today",
     "start_iso": "2026-12-31T19:00Z",
     "start_et": "2:00 PM ET",
     "start_et_iso": "2026-12-31T14:00-05:00",
@@ -301,18 +86,18 @@
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "CAR -270",
+      "details": "CAR -278",
       "details_kind": "moneyline",
-      "details_display": "Carolina Hurricanes -270",
+      "details_display": "Carolina Hurricanes -278",
       "over_under": 6.5,
-      "moneyline_away": "-270",
-      "moneyline_home": "+220"
+      "moneyline_away": "-278",
+      "moneyline_home": "+225"
      }
     ]
    },
    {
     "id": "401893037",
-    "day": "tomorrow",
+    "day": "today",
     "start_iso": "2026-12-31T19:00Z",
     "start_et": "2:00 PM ET",
     "start_et_iso": "2026-12-31T14:00-05:00",
@@ -343,18 +128,18 @@
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "TB -135",
+      "details": "TB -108",
       "details_kind": "moneyline",
-      "details_display": "Tampa Bay Lightning -135",
+      "details_display": "Tampa Bay Lightning -108",
       "over_under": 5.5,
-      "moneyline_away": "+114",
-      "moneyline_home": "-135"
+      "moneyline_away": "-112",
+      "moneyline_home": "-108"
      }
     ]
    },
    {
     "id": "401893038",
-    "day": "tomorrow",
+    "day": "today",
     "start_iso": "2026-12-31T19:00Z",
     "start_et": "2:00 PM ET",
     "start_et_iso": "2026-12-31T14:00-05:00",
@@ -364,7 +149,7 @@
     "away": {
      "name": "Washington Capitals",
      "abbr": "WSH",
-     "record": "21-15-0",
+     "record": "22-15-0",
      "rank": null,
      "score": "0"
     },
@@ -397,7 +182,7 @@
    },
    {
     "id": "401893039",
-    "day": "tomorrow",
+    "day": "today",
     "start_iso": "2026-12-31T20:00Z",
     "start_et": "3:00 PM ET",
     "start_et_iso": "2026-12-31T15:00-05:00",
@@ -431,18 +216,18 @@
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "VGK -166",
+      "details": "VGK -155",
       "details_kind": "moneyline",
-      "details_display": "Vegas Golden Knights -166",
+      "details_display": "Vegas Golden Knights -155",
       "over_under": 6.5,
-      "moneyline_away": "+140",
-      "moneyline_home": "-166"
+      "moneyline_away": "+130",
+      "moneyline_home": "-155"
      }
     ]
    },
    {
     "id": "401891812",
-    "day": "tomorrow",
+    "day": "today",
     "start_iso": "2026-12-31T23:00Z",
     "start_et": "6:00 PM ET",
     "start_et_iso": "2026-12-31T18:00-05:00",
@@ -484,7 +269,7 @@
    },
    {
     "id": "401893040",
-    "day": "tomorrow",
+    "day": "today",
     "start_iso": "2027-01-01T01:00Z",
     "start_et": "8:00 PM ET",
     "start_et_iso": "2026-12-31T20:00-05:00",
@@ -514,18 +299,18 @@
     "odds": [
      {
       "provider": "DraftKings",
-      "details": "WPG -142",
+      "details": "WPG -135",
       "details_kind": "moneyline",
-      "details_display": "Winnipeg Jets -142",
+      "details_display": "Winnipeg Jets -135",
       "over_under": 6.5,
-      "moneyline_away": "-142",
-      "moneyline_home": "+120"
+      "moneyline_away": "-135",
+      "moneyline_home": "+114"
      }
     ]
    },
    {
     "id": "401893041",
-    "day": "tomorrow",
+    "day": "today",
     "start_iso": "2027-01-01T02:00Z",
     "start_et": "9:00 PM ET",
     "start_et_iso": "2026-12-31T21:00-05:00",
@@ -566,6 +351,173 @@
       "moneyline_home": "-162"
      }
     ]
+   }
+  ],
+  "tomorrow": [
+   {
+    "id": "401893042",
+    "day": "tomorrow",
+    "start_iso": "2027-01-01T19:00Z",
+    "start_et": "2:00 PM ET",
+    "start_et_iso": "2027-01-01T14:00-05:00",
+    "state": "pre",
+    "status": "1/1 - 2:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Florida Panthers",
+     "abbr": "FLA",
+     "record": "24-11-5",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Nashville Predators",
+     "abbr": "NSH",
+     "record": "21-10-9",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Bridgestone Arena",
+    "venue_city": "Nashville",
+    "venue_state": "TN",
+    "broadcasts": [
+     "ESPN+",
+     "Scripps Sports"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401893043",
+    "day": "tomorrow",
+    "start_iso": "2027-01-01T20:00Z",
+    "start_et": "3:00 PM ET",
+    "start_et_iso": "2027-01-01T15:00-05:00",
+    "state": "pre",
+    "status": "1/1 - 3:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Boston Bruins",
+     "abbr": "BOS",
+     "record": "21-18-1",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Chicago Blackhawks",
+     "abbr": "CHI",
+     "record": "14-22-2",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "United Center",
+    "venue_city": "Chicago",
+    "venue_state": "IL",
+    "broadcasts": [
+     "ESPN+",
+     "CHSN",
+     "NESN"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401893044",
+    "day": "tomorrow",
+    "start_iso": "2027-01-01T21:00Z",
+    "start_et": "4:00 PM ET",
+    "start_et_iso": "2027-01-01T16:00-05:00",
+    "state": "pre",
+    "status": "1/1 - 4:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "New Jersey Devils",
+     "abbr": "NJ",
+     "record": "27-14-0",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Anaheim Ducks",
+     "abbr": "ANA",
+     "record": "19-19-3",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "Honda Center",
+    "venue_city": "Anaheim",
+    "venue_state": "CA",
+    "broadcasts": [
+     "ESPN+",
+     "MSGSN",
+     "KCOP",
+     "Prime Video (Local)",
+     "Fox 11 Plus"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401893045",
+    "day": "tomorrow",
+    "start_iso": "2027-01-01T21:00Z",
+    "start_et": "4:00 PM ET",
+    "start_et_iso": "2027-01-01T16:00-05:00",
+    "state": "pre",
+    "status": "1/1 - 4:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Philadelphia Flyers",
+     "abbr": "PHI",
+     "record": "15-19-7",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "San Jose Sharks",
+     "abbr": "SJ",
+     "record": "21-19-3",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "SAP Center at San Jose",
+    "venue_city": "San Jose",
+    "venue_state": "CA",
+    "broadcasts": [
+     "ESPN+",
+     "NBC Sports Phil",
+     "NBC Sports BA"
+    ],
+    "odds": []
+   },
+   {
+    "id": "401893046",
+    "day": "tomorrow",
+    "start_iso": "2027-01-01T23:00Z",
+    "start_et": "6:00 PM ET",
+    "start_et_iso": "2027-01-01T18:00-05:00",
+    "state": "pre",
+    "status": "1/1 - 6:00 PM EST",
+    "neutral_site": false,
+    "away": {
+     "name": "Minnesota Wild",
+     "abbr": "MIN",
+     "record": "25-9-7",
+     "rank": null,
+     "score": "0"
+    },
+    "home": {
+     "name": "Pittsburgh Penguins",
+     "abbr": "PIT",
+     "record": "15-21-3",
+     "rank": null,
+     "score": "0"
+    },
+    "venue": "PPG Paints Arena",
+    "venue_city": "Pittsburgh",
+    "venue_state": "PA",
+    "broadcasts": [
+     "MINNHL",
+     "NHL Net"
+    ],
+    "odds": []
    }
   ]
  }

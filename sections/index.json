@@ -1,7 +1,7 @@
 {
- "generated_at_et": "2026-12-30T12:21:00-05:00",
- "today_et": "2026-12-30",
- "tomorrow_et": "2026-12-31",
+ "generated_at_et": "2026-12-31T09:17:29-05:00",
+ "today_et": "2026-12-31",
+ "tomorrow_et": "2027-01-01",
  "sections": [
   {
    "slug": "nba",
@@ -9,16 +9,16 @@
    "label": "NBA",
    "data": "sections/nba.json",
    "counts": {
-    "today": 6,
-    "tomorrow": 9
+    "today": 9,
+    "tomorrow": 6
    },
    "articles_feed": "sections/nba_articles.json",
    "article_counts": {
-    "total": 16,
-    "fanatic": 8,
-    "gambler": 8
+    "total": 20,
+    "fanatic": 10,
+    "gambler": 10
    },
-   "articles_feed_sha256": "c97cbe2c069509eb9adac897bdf9fe0f80fb3a34eb38283125da0e6d4e2ab2c7"
+   "articles_feed_sha256": "8a2a5c6bd21bb047f68f9e9b55f0b98958f141142d15f1ffd93b62aa32089fc1"
   },
   {
    "slug": "college-basketball",
@@ -26,17 +26,17 @@
    "label": "College Basketball",
    "data": "sections/college-basketball.json",
    "counts": {
-    "today": 51,
-    "tomorrow": 47,
-    "day_after": 13
+    "today": 47,
+    "tomorrow": 13,
+    "day_after": 144
    },
    "articles_feed": "sections/college-basketball_articles.json",
    "article_counts": {
-    "total": 13,
-    "fanatic": 7,
-    "gambler": 6
+    "total": 17,
+    "fanatic": 9,
+    "gambler": 8
    },
-   "articles_feed_sha256": "508591a38fb84d8f66bfb9dac364fa5d92189246aa672d27a18c4a289ed2f821"
+   "articles_feed_sha256": "975cb25006e21b8bcb3e0794e890eda2e0b6c66c1c826f16f26236e6843048ee"
   },
   {
    "slug": "nhl",
@@ -44,16 +44,16 @@
    "label": "NHL",
    "data": "sections/nhl.json",
    "counts": {
-    "today": 5,
-    "tomorrow": 8
+    "today": 8,
+    "tomorrow": 5
    },
    "articles_feed": "sections/nhl_articles.json",
    "article_counts": {
-    "total": 16,
-    "fanatic": 8,
-    "gambler": 8
+    "total": 20,
+    "fanatic": 10,
+    "gambler": 10
    },
-   "articles_feed_sha256": "d9d7ae6fa0928dd594881fa4087111b01e4bffa0b4aa65651e48df036209cad6"
+   "articles_feed_sha256": "391df3a97ad472504cda0a591f6d0fac90ef4ee87d0fe6dd5b3ee50d1f416e89"
   },
   {
    "slug": "ufc",
@@ -93,60 +93,60 @@
  ],
  "sources": [
   {
-   "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261230",
-   "http_status": 200,
-   "saved_as": "/workspace/coverwindow/staging/2026-12-30_multisport_daily/fetched/sources/basketball_nba_20261230.json",
-   "fetched_at_et": "2026-12-30T12:21:00-05:00",
-   "sha256": "7b1a4f5cb6e9ba019db7683afbd0eebc4d85c33de8aeae10740a4a728feba861",
-   "bytes": 121233
-  },
-  {
    "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261231",
    "http_status": 200,
-   "saved_as": "/workspace/coverwindow/staging/2026-12-30_multisport_daily/fetched/sources/basketball_nba_20261231.json",
-   "fetched_at_et": "2026-12-30T12:21:01-05:00",
-   "sha256": "c26c8b9e5b27d17228f625d41f23cd41541ae240fa3366494fee83eb8af98c6f",
-   "bytes": 124113
+   "saved_as": "/workspace/coverwindow/staging/2026-12-31_multisport_daily/sources/basketball_nba_20261231.json",
+   "fetched_at_et": "2026-12-31T09:17:29-05:00",
+   "sha256": "5d79adb9f7332a36505d224a30d1ed115fa5026386e00126b3423467c9ba4b50",
+   "bytes": 180471
   },
   {
-   "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261230&groups=50&limit=400",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101",
    "http_status": 200,
-   "saved_as": "/workspace/coverwindow/staging/2026-12-30_multisport_daily/fetched/sources/basketball_mens-college-basketball_20261230.json",
-   "fetched_at_et": "2026-12-30T12:21:01-05:00",
-   "sha256": "3adaa23d19723a082c6d877a6844b85e91bc96a0652f68ea9ca6a17c5946c5af",
-   "bytes": 905831
+   "saved_as": "/workspace/coverwindow/staging/2026-12-31_multisport_daily/sources/basketball_nba_20270101.json",
+   "fetched_at_et": "2026-12-31T09:17:29-05:00",
+   "sha256": "65281765a9f3372f27976b90c68340fcb842cd8ee41a2a1b171637b3b2f19923",
+   "bytes": 83758
   },
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261231&groups=50&limit=400",
    "http_status": 200,
-   "saved_as": "/workspace/coverwindow/staging/2026-12-30_multisport_daily/fetched/sources/basketball_mens-college-basketball_20261231.json",
-   "fetched_at_et": "2026-12-30T12:21:01-05:00",
-   "sha256": "bba5f18114cd4fcdc39db3bc0c444ca86ac7933806e2103ba85ca42434cf629b",
-   "bytes": 589754
+   "saved_as": "/workspace/coverwindow/staging/2026-12-31_multisport_daily/sources/basketball_mens-college-basketball_20261231.json",
+   "fetched_at_et": "2026-12-31T09:17:29-05:00",
+   "sha256": "aaa20c64ff3acc1f6ae9779b82282b2ff3ccb8d7b1b49bf61f9f624641375f64",
+   "bytes": 850665
   },
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270101&groups=50&limit=400",
    "http_status": 200,
-   "saved_as": "/workspace/coverwindow/staging/2026-12-30_multisport_daily/fetched/sources/basketball_mens-college-basketball_20270101.json",
-   "fetched_at_et": "2026-12-30T12:21:01-05:00",
-   "sha256": "6c2db4dccbb3ad6279b319ba53c6fa0a161698e5f73729bd77a51f9250fcf849",
-   "bytes": 171420
+   "saved_as": "/workspace/coverwindow/staging/2026-12-31_multisport_daily/sources/basketball_mens-college-basketball_20270101.json",
+   "fetched_at_et": "2026-12-31T09:17:29-05:00",
+   "sha256": "4cf1b58b44496e29de3edd7a9ccf17aced3503d0c0407fa5f2018edfd41131d4",
+   "bytes": 171398
   },
   {
-   "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261230",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20270102&groups=50&limit=400",
    "http_status": 200,
-   "saved_as": "/workspace/coverwindow/staging/2026-12-30_multisport_daily/fetched/sources/hockey_nhl_20261230.json",
-   "fetched_at_et": "2026-12-30T12:21:01-05:00",
-   "sha256": "0ebd4405eede360ca90c6a9dcd6af8c96056d04ef6ea98039bf6ff3ed43edf03",
-   "bytes": 106237
+   "saved_as": "/workspace/coverwindow/staging/2026-12-31_multisport_daily/sources/basketball_mens-college-basketball_20270102.json",
+   "fetched_at_et": "2026-12-31T09:17:30-05:00",
+   "sha256": "6cf37a2fe018b9960d1dcf3d3b2d65735c91b2e9cf3590c9443549b86cb7b362",
+   "bytes": 1845169
   },
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261231",
    "http_status": 200,
-   "saved_as": "/workspace/coverwindow/staging/2026-12-30_multisport_daily/fetched/sources/hockey_nhl_20261231.json",
-   "fetched_at_et": "2026-12-30T12:21:01-05:00",
-   "sha256": "9a7ac9d9058dabe223708a9c41d04f146df6a1bd4628176dae616ef4dc90e4fe",
-   "bytes": 167007
+   "saved_as": "/workspace/coverwindow/staging/2026-12-31_multisport_daily/sources/hockey_nhl_20261231.json",
+   "fetched_at_et": "2026-12-31T09:17:30-05:00",
+   "sha256": "98f7dcfef88cc4264adc4698b7a20eac46de9e05966804b727574cb721007189",
+   "bytes": 166979
+  },
+  {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20270101",
+   "http_status": 200,
+   "saved_as": "/workspace/coverwindow/staging/2026-12-31_multisport_daily/sources/hockey_nhl_20270101.json",
+   "fetched_at_et": "2026-12-31T09:17:30-05:00",
+   "sha256": "7d686f465548a9ff8b275639b35f3ebb9319e811d01c641d989ca9588566a040",
+   "bytes": 75362
   },
   {
    "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=2027",
@@ -181,6 +181,6 @@
    "bytes": 83930
   }
  ],
- "articles_total": 59,
- "articles_updated_at_et": "2026-12-30T12:21:00-05:00"
+ "articles_total": 71,
+ "articles_updated_at_et": "2026-12-31T09:17:29-05:00"
 }
