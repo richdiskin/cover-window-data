@@ -4,8 +4,8 @@
   "week": "2026-12-28",
   "theme": "mmqb",
   "theme_label": "Monday Morning Quarterback",
-  "published_at": "2027-01-01T05:29:00Z",
-  "count": 26,
+  "published_at": "2027-01-01T05:30:16Z",
+  "count": 28,
   "lead_id": null,
   "articles": [
     {
@@ -621,6 +621,160 @@
         {
           "label": "On3, Instant takes: Nebraska 22, Florida 18 (Dec. 31, 2026)",
           "url": "https://www.on3.com/teams/nebraska-cornhuskers/news/instant-takes-nebraska-22-no-19-florida-18/"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-usc",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "usc",
+      "team_ids": [
+        "usc"
+      ],
+      "tab_id": "bigten",
+      "game_id": "401874430",
+      "title": "Southern California vs Ole Miss: Trojans run out of answers",
+      "byline": "Sterling Ashworth-Vance, The Southern California Fanatic",
+      "matchup": "Final: Southern California Trojans (9-4) 24, Ole Miss Rebels (9-4) 35, Thu., Dec. 31, Allegiant Stadium, Las Vegas. Season complete",
+      "date": "2026-12-31",
+      "word_count": 312,
+      "text": "A homecoming should end with a standing ovation. Jayden Maiava attended high school near Allegiant Stadium in Las Vegas and began his college career at UNLV, and he returned there Thursday for his final game as the Southern California Trojans met the Ole Miss Rebels. He threw for 369 yards. We still lost 35-24, and that hurts more than I'd like to admit to anyone from Westwood.\n\nFor most of the first half, this looked like a Trojan team making its case after being the first team left out of the College Football Playoff. Madden Riordan intercepted Trinidad Chambliss early. Waymond Jordan finished a 15-play, 75-yard march with a 1-yard touchdown, Caden Chittenden kicked a 41-yard field goal, and King Miller scored from 4 yards after Luke Wafle blocked an Ole Miss field goal. That put us ahead 17-7.\n\nThen came the backbreaking sequence. Joshua Dye ran 67 yards before halftime. Every time Lincoln Riley's offense answered, Ole Miss seemed to answer faster. Jordan's second touchdown, a 3-yard run, gave us a 24-21 lead in the third quarter. On Ole Miss's next play, Deuce Alexander caught a 75-yard touchdown. We never led again, and we didn't score in the fourth quarter.\n\nLook at what we produced: 524 yards, 29 first downs, 40:04 of possession. Trent Mosley caught 12 balls for 146 yards, and Miller ran 21 times for 127 yards. Maiava completed 35 of 58 throws without an interception. But we converted only 1 of 5 on fourth down. Ole Miss had the ball for 19:56 and scored five touchdowns. That's the lesson, and it's an infuriating one because our offense did so much right.\n\nSouthern California came in 7-0 this season when rushing for more than 120 yards. We rushed for 155 and lost. We finish 9-4. Thank you, Jayden, for a farewell full of fight. Fight On, today and always.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A homecoming should end with a standing ovation. Jayden Maiava attended high school near Allegiant Stadium in Las Vegas and began his college career at UNLV, and he returned there Thursday for his final game as the Southern California Trojans met the Ole Miss Rebels. He threw for 369 yards. We still lost 35-24, and that hurts more than I'd like to admit to anyone from Westwood."
+        },
+        {
+          "type": "paragraph",
+          "text": "For most of the first half, this looked like a Trojan team making its case after being the first team left out of the College Football Playoff. Madden Riordan intercepted Trinidad Chambliss early. Waymond Jordan finished a 15-play, 75-yard march with a 1-yard touchdown, Caden Chittenden kicked a 41-yard field goal, and King Miller scored from 4 yards after Luke Wafle blocked an Ole Miss field goal. That put us ahead 17-7."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then came the backbreaking sequence. Joshua Dye ran 67 yards before halftime. Every time Lincoln Riley's offense answered, Ole Miss seemed to answer faster. Jordan's second touchdown, a 3-yard run, gave us a 24-21 lead in the third quarter. On Ole Miss's next play, Deuce Alexander caught a 75-yard touchdown. We never led again, and we didn't score in the fourth quarter."
+        },
+        {
+          "type": "paragraph",
+          "text": "Look at what we produced: 524 yards, 29 first downs, 40:04 of possession. Trent Mosley caught 12 balls for 146 yards, and Miller ran 21 times for 127 yards. Maiava completed 35 of 58 throws without an interception. But we converted only 1 of 5 on fourth down. Ole Miss had the ball for 19:56 and scored five touchdowns. That's the lesson, and it's an infuriating one because our offense did so much right."
+        },
+        {
+          "type": "paragraph",
+          "text": "Southern California came in 7-0 this season when rushing for more than 120 yards. We rushed for 155 and lost. We finish 9-4. Thank you, Jayden, for a farewell full of fight. Fight On, today and always."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Southern California lost 35-24 to Ole Miss on Thursday, Dec. 31, at Allegiant Stadium, Las Vegas, finishing 9-4."
+        },
+        {
+          "type": "fact",
+          "text": "Jayden Maiava threw for 369 yards, Trent Mosley caught 12 balls for 146 yards, and King Miller rushed for 127 yards."
+        },
+        {
+          "type": "jab",
+          "text": "Southern California led 17-7 in the second quarter and 24-21 in the third, then went scoreless in the fourth."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Ole Miss 35, Southern California 24 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874430"
+        },
+        {
+          "label": "ESPN recap, Ole Miss 35, Southern California 24 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874430"
+        },
+        {
+          "label": "Ole Miss Athletics, Ole Miss claims victory against Southern California, 35-24 (Dec. 31, 2026)",
+          "url": "https://olemisssports.com/news/2026/12/31/no-21-football-claims-las-vegas-bowl-victory-over-no-12-usc-35-24"
+        },
+        {
+          "label": "Rebel Walk, Ole Miss beats Southern California 35-24 as Chambliss goes out a winner (Dec. 31, 2026)",
+          "url": "https://therebelwalk.com/2026/12/ole-miss-beats-usc-las-vegas-bowl/"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-smu",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "smu",
+      "team_ids": [
+        "smu"
+      ],
+      "tab_id": "acc",
+      "game_id": "401874396",
+      "title": "Southern Methodist vs UCLA: Mustangs shut out in El Paso",
+      "byline": "Tatum Delacroix-Price, The Southern Methodist Fanatic",
+      "matchup": "Final: Southern Methodist Mustangs (7-6) 0, UCLA Bruins (11-3) 30, Thu., Dec. 31, Sun Bowl, El Paso. Season complete",
+      "date": "2026-12-31",
+      "word_count": 325,
+      "text": "El Paso gave the Southern Methodist hilltop a harsh farewell to 2026. The Southern Methodist Mustangs traveled to the Sun Bowl in El Paso, having never won this particular bowl, and left with a third straight Sun Bowl defeat after the UCLA Bruins won 30-0. I'm sitting here in Dallas wanting to rewrite the whole afternoon. I can't.\n\nFor years on the Hilltop we've been spoiled by fast, clever offenses. Rhett Lashlee built this program's modern identity on tempo, and when the Pony Express gets going, defenses look like they're chasing a train down Mockingbird Lane. In El Paso we gained 139 yards, the first time an Southern Methodist team has been held below 200 in Lashlee's five seasons. We converted 2 of 12 on third down. Put that on the wall of the film room.\n\nUCLA scored on its opening drive when Ty Dieffenbach ran in from 5 yards. Our defense did get some stops, and Brandon Miyazono led Southern Methodist with eight tackles. Those guys spent far too much time on the field: UCLA held the ball for 37:06. Jaivian Thomas made it 17-0 before halftime, and Madden Iamaleava threw a 17-yard touchdown to Harry Lodge on the first drive after it.\n\nThe worst moment came in the third quarter. Ty Hawkins was sacked at our own 18 and lost a fumble, and UCLA turned that into a 32-yard field goal. Two interceptions followed. Dante Lovett made the first one in UCLA's end zone, ending our best chance to break the zero.\n\nChristian Rhodes led Southern Methodist with 43 rushing yards on seven carries. Tripp Riordan caught a 33-yard completion, one of the rare times our offense broke into open space, and I cheered that like it was a touchdown.\n\nWe finish 7-6 after four straight losses. Yamir Knight is coming back, and that gives me something real to look forward to. Pony Up, always, even when the pony needs a long rest.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "El Paso gave the Southern Methodist hilltop a harsh farewell to 2026. The Southern Methodist Mustangs traveled to the Sun Bowl in El Paso, having never won this particular bowl, and left with a third straight Sun Bowl defeat after the UCLA Bruins won 30-0. I'm sitting here in Dallas wanting to rewrite the whole afternoon. I can't."
+        },
+        {
+          "type": "paragraph",
+          "text": "For years on the Hilltop we've been spoiled by fast, clever offenses. Rhett Lashlee built this program's modern identity on tempo, and when the Pony Express gets going, defenses look like they're chasing a train down Mockingbird Lane. In El Paso we gained 139 yards, the first time an Southern Methodist team has been held below 200 in Lashlee's five seasons. We converted 2 of 12 on third down. Put that on the wall of the film room."
+        },
+        {
+          "type": "paragraph",
+          "text": "UCLA scored on its opening drive when Ty Dieffenbach ran in from 5 yards. Our defense did get some stops, and Brandon Miyazono led Southern Methodist with eight tackles. Those guys spent far too much time on the field: UCLA held the ball for 37:06. Jaivian Thomas made it 17-0 before halftime, and Madden Iamaleava threw a 17-yard touchdown to Harry Lodge on the first drive after it."
+        },
+        {
+          "type": "paragraph",
+          "text": "The worst moment came in the third quarter. Ty Hawkins was sacked at our own 18 and lost a fumble, and UCLA turned that into a 32-yard field goal. Two interceptions followed. Dante Lovett made the first one in UCLA's end zone, ending our best chance to break the zero."
+        },
+        {
+          "type": "paragraph",
+          "text": "Christian Rhodes led Southern Methodist with 43 rushing yards on seven carries. Tripp Riordan caught a 33-yard completion, one of the rare times our offense broke into open space, and I cheered that like it was a touchdown."
+        },
+        {
+          "type": "paragraph",
+          "text": "We finish 7-6 after four straight losses. Yamir Knight is coming back, and that gives me something real to look forward to. Pony Up, always, even when the pony needs a long rest."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Southern Methodist lost 30-0 to UCLA in the Sun Bowl on Thursday, Dec. 31, in El Paso, finishing 7-6."
+        },
+        {
+          "type": "fact",
+          "text": "Christian Rhodes led Southern Methodist with 43 rushing yards, and Brandon Miyazono led the Mustangs with eight tackles."
+        },
+        {
+          "type": "fact",
+          "text": "Southern Methodist lost one fumble and threw two interceptions."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, UCLA 30, Southern Methodist 0 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874396"
+        },
+        {
+          "label": "ESPN recap, UCLA 30, Southern Methodist 0 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874396"
+        },
+        {
+          "label": "Southern Methodist Athletics, Sun Bowl box score against UCLA (Dec. 31, 2026)",
+          "url": "https://smumustangs.com/sports/football/stats/2026/ucla/boxscore/14896"
+        },
+        {
+          "label": "CBS Sports, UCLA shuts out Southern Methodist in Sun Bowl (Dec. 31, 2026)",
+          "url": "https://www.cbssports.com/college-football/news/ucla-blanks-smu-30-0-in-sun-bowl-for-program-record-11th-win/"
         }
       ],
       "sources_display": "button",
