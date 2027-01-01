@@ -1,13 +1,633 @@
 {
   "schema": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "week": "2026-12-28",
   "theme": "mmqb",
   "theme_label": "Monday Morning Quarterback",
-  "published_at": "2026-12-31T05:23:52Z",
-  "count": 18,
+  "published_at": "2027-01-01T05:29:00Z",
+  "count": 26,
   "lead_id": null,
   "articles": [
+    {
+      "id": "fanatic_team-bal",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "bal",
+      "team_ids": [
+        "bal"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873156",
+      "title": "Ravens vs Bengals Week 17: Baltimore loses in overtime",
+      "byline": "",
+      "matchup": "Final/OT: Baltimore Ravens (5-10-1) 30, Cincinnati Bengals (11-5) 37, Thu., Dec. 31, Paycor Stadium, Cincinnati. Next: vs Pittsburgh Steelers, Week 18, date and time TBD",
+      "date": "2026-12-31",
+      "word_count": 329,
+      "text": "Another overtime. Baltimore, I need you to sit down before I tell you the rest. The Baltimore Ravens lost 37-30 to the Cincinnati Bengals at Paycor Stadium on New Year's Eve, handing Cincinnati the AFC North in front of a record 67,504 people. It was our fifth overtime game this season and our third straight. I'm starting to think the NFL schedules these just to test Baltimore's blood pressure.\n\nWe grew up on Ray Lewis and Ed Reed, on defenses that made every yard feel stolen. Tonight the yardage belonged to our offense. Jacoby Brissett completed 23 of 31 throws for 328 yards and a touchdown, Derrick Henry rushed 16 times for 109 yards and two touchdowns, and Zay Flowers caught seven balls for 120 yards. Baltimore gained 485 yards to Cincinnati's 429. Read that twice and tell me this sport is fair.\n\nHenry tied it early in the second quarter and later gave us a 17-10 lead. Cincinnati answered each time. In the third quarter Brissett threw a 22-yard touchdown to Gage Larvadain, and Tyler Loop kicked field goals from 49 and 45 yards in the fourth to put us ahead 30-23. Loop made all three of his field goals. Not a complaint to file there.\n\nThen Joe Burrow threw the tying touchdown to Ja'Marr Chase, his third of the night to Chase. We reached the Cincinnati 29 on the next drive, and an aborted play ended with Brissett's fumble, recovered by Demetrius Knight Jr. That's the snap I'll see every time I close my eyes this week.\n\nCincinnati scored first in overtime. We needed a touchdown on our turn, reached our own 47, and Dexter Lawrence II sacked Brissett on third down and again on fourth down.\n\nOur defense also let Cincinnati convert 10 of 17 third downs. Chase finished with 12 catches and three touchdowns. We are 5-10-1, with Pittsburgh coming to Baltimore in Week 18. I'll be in purple anyway. Baltimore doesn't abandon its flock.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Another overtime. Baltimore, I need you to sit down before I tell you the rest. The Baltimore Ravens lost 37-30 to the Cincinnati Bengals at Paycor Stadium on New Year's Eve, handing Cincinnati the AFC North in front of a record 67,504 people. It was our fifth overtime game this season and our third straight. I'm starting to think the NFL schedules these just to test Baltimore's blood pressure."
+        },
+        {
+          "type": "paragraph",
+          "text": "We grew up on Ray Lewis and Ed Reed, on defenses that made every yard feel stolen. Tonight the yardage belonged to our offense. Jacoby Brissett completed 23 of 31 throws for 328 yards and a touchdown, Derrick Henry rushed 16 times for 109 yards and two touchdowns, and Zay Flowers caught seven balls for 120 yards. Baltimore gained 485 yards to Cincinnati's 429. Read that twice and tell me this sport is fair."
+        },
+        {
+          "type": "paragraph",
+          "text": "Henry tied it early in the second quarter and later gave us a 17-10 lead. Cincinnati answered each time. In the third quarter Brissett threw a 22-yard touchdown to Gage Larvadain, and Tyler Loop kicked field goals from 49 and 45 yards in the fourth to put us ahead 30-23. Loop made all three of his field goals. Not a complaint to file there."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then Joe Burrow threw the tying touchdown to Ja'Marr Chase, his third of the night to Chase. We reached the Cincinnati 29 on the next drive, and an aborted play ended with Brissett's fumble, recovered by Demetrius Knight Jr. That's the snap I'll see every time I close my eyes this week."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cincinnati scored first in overtime. We needed a touchdown on our turn, reached our own 47, and Dexter Lawrence II sacked Brissett on third down and again on fourth down."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our defense also let Cincinnati convert 10 of 17 third downs. Chase finished with 12 catches and three touchdowns. We are 5-10-1, with Pittsburgh coming to Baltimore in Week 18. I'll be in purple anyway. Baltimore doesn't abandon its flock."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Baltimore lost 37-30 to Cincinnati in overtime on Thursday, Dec. 31, at Paycor Stadium, falling to 5-10-1."
+        },
+        {
+          "type": "fact",
+          "text": "Derrick Henry rushed for 109 yards and two touchdowns, and Jacoby Brissett threw for 328 yards and a touchdown."
+        },
+        {
+          "type": "fact",
+          "text": "Baltimore led 30-23 in the fourth quarter before Cincinnati tied the game."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Cincinnati 37, Baltimore 30 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873156"
+        },
+        {
+          "label": "ESPN recap, Cincinnati 37, Baltimore 30 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873156"
+        },
+        {
+          "label": "Bengals.com, Bengals-Ravens Week 17 final score and game recap (Dec. 31, 2026)",
+          "url": "https://www.bengals.com/news/bengals-ravens-recap-postgame-notes-quotes-stats-week-17-2026"
+        },
+        {
+          "label": "ESPN play-by-play, Cincinnati 37, Baltimore 30 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873156"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-cin",
+      "kind": "fanatic_team",
+      "league": "nfl",
+      "team_id": "cin",
+      "team_ids": [
+        "cin"
+      ],
+      "tab_id": "nfl",
+      "game_id": "401873156",
+      "title": "Bengals vs Ravens Week 17: Cincinnati wins North",
+      "byline": "",
+      "matchup": "Final/OT: Baltimore Ravens (5-10-1) 30, Cincinnati Bengals (11-5) 37, Thu., Dec. 31, Paycor Stadium, Cincinnati. Next: vs Cleveland Browns, Week 18, date and time TBD, Paycor Stadium, Cincinnati",
+      "date": "2026-12-31",
+      "word_count": 336,
+      "text": "WHO DEY! A record crowd of 67,504 filled Paycor Stadium on New Year's Eve, and the Cincinnati Bengals gave the Queen City an AFC North title before the calendar turned. The Bengals beat the Baltimore Ravens 37-30 in overtime, clinching the division and their first playoff trip since 2022. Cincinnati, order the five-way. Tonight it's celebration cheese.\n\nJordan Battle set the tone by tackling Derrick Henry for a loss on fourth and 1 on Baltimore's opening drive. Joe Burrow and Ja'Marr Chase then connected for a 13-yard touchdown, the first of their three together. Henry made us work for everything after that, running 16 times for 109 yards and two second-quarter touchdowns. Chase answered before halftime, and we went in tied 17-17.\n\nThe fourth quarter was where I started bargaining with the universe. Evan McPherson missed a 50-yard field goal with 9:18 left while Baltimore led 27-23, and Tyler Loop answered with a 45-yard field goal at 5:32 to push the Ravens ahead 30-23. Burrow then needed four plays to go 70 yards, finishing with a 5-yard touchdown to Chase that tied the game 30-30. That was Chase's 66th career touchdown, tying Chad Johnson for the Bengals record. Chad himself could not have planned a better scene.\n\nBaltimore drove into our territory afterward, but Jacoby Brissett lost a fumble on an aborted play, and Demetrius Knight Jr. recovered. In overtime, Burrow hit Chase for 31 yards on fourth and 3, then found Andrei Iosivas for the 8-yard winner. The Ravens got their own overtime possession and ended it with two straight sacks by Dexter Lawrence II.\n\nBurrow completed 36 of 59 throws for 410 yards and four touchdowns. Chase had 12 catches for 185 yards, and Tee Higgins added seven for 106. Our running game managed only 46 yards, which is the one thing I'll grumble about while eating.\n\nZac Taylor's team has given Cincinnati a reason to look forward to January again. We're 11-5 and host Cleveland in Week 18. Thank God for Joe Burrow.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "WHO DEY! A record crowd of 67,504 filled Paycor Stadium on New Year's Eve, and the Cincinnati Bengals gave the Queen City an AFC North title before the calendar turned. The Bengals beat the Baltimore Ravens 37-30 in overtime, clinching the division and their first playoff trip since 2022. Cincinnati, order the five-way. Tonight it's celebration cheese."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jordan Battle set the tone by tackling Derrick Henry for a loss on fourth and 1 on Baltimore's opening drive. Joe Burrow and Ja'Marr Chase then connected for a 13-yard touchdown, the first of their three together. Henry made us work for everything after that, running 16 times for 109 yards and two second-quarter touchdowns. Chase answered before halftime, and we went in tied 17-17."
+        },
+        {
+          "type": "paragraph",
+          "text": "The fourth quarter was where I started bargaining with the universe. Evan McPherson missed a 50-yard field goal with 9:18 left while Baltimore led 27-23, and Tyler Loop answered with a 45-yard field goal at 5:32 to push the Ravens ahead 30-23. Burrow then needed four plays to go 70 yards, finishing with a 5-yard touchdown to Chase that tied the game 30-30. That was Chase's 66th career touchdown, tying Chad Johnson for the Bengals record. Chad himself could not have planned a better scene."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baltimore drove into our territory afterward, but Jacoby Brissett lost a fumble on an aborted play, and Demetrius Knight Jr. recovered. In overtime, Burrow hit Chase for 31 yards on fourth and 3, then found Andrei Iosivas for the 8-yard winner. The Ravens got their own overtime possession and ended it with two straight sacks by Dexter Lawrence II."
+        },
+        {
+          "type": "paragraph",
+          "text": "Burrow completed 36 of 59 throws for 410 yards and four touchdowns. Chase had 12 catches for 185 yards, and Tee Higgins added seven for 106. Our running game managed only 46 yards, which is the one thing I'll grumble about while eating."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zac Taylor's team has given Cincinnati a reason to look forward to January again. We're 11-5 and host Cleveland in Week 18. Thank God for Joe Burrow."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Cincinnati beat Baltimore 37-30 in overtime on Thursday, Dec. 31, at Paycor Stadium, clinching the AFC North and moving to 11-5."
+        },
+        {
+          "type": "fact",
+          "text": "Joe Burrow threw for 410 yards and four touchdowns. Ja'Marr Chase caught 12 balls for 185 yards and three touchdowns."
+        },
+        {
+          "type": "jab",
+          "text": "Baltimore gained 485 yards to Cincinnati's 429, but lost a late fumble while tied 30-30."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Cincinnati 37, Baltimore 30 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873156"
+        },
+        {
+          "label": "ESPN recap, Cincinnati 37, Baltimore 30 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873156"
+        },
+        {
+          "label": "Bengals.com, Bengals-Ravens Week 17 final score and game recap (Dec. 31, 2026)",
+          "url": "https://www.bengals.com/news/bengals-ravens-recap-postgame-notes-quotes-stats-week-17-2026"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-baylor",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "baylor",
+      "team_ids": [
+        "baylor"
+      ],
+      "tab_id": "big12",
+      "game_id": "401874431",
+      "title": "Baylor vs Missouri: Bears fall short in Houston",
+      "byline": "Maggie Whitlock, The Baylor Fanatic",
+      "matchup": "Final: Baylor Bears (6-7) 28, Missouri Tigers (8-5) 31, Thu., Dec. 31, Reliant Stadium, Houston. Season complete",
+      "date": "2026-12-31",
+      "word_count": 322,
+      "text": "The drive from Waco to Houston is a familiar one for Baylor families, and plenty of us made it on New Year's Eve hoping the Texas Bowl would bring a clean ending to a turbulent season. The Baylor Bears instead lost 31-28 to the Missouri Tigers. It was our first meeting with Missouri since 2011, when we shared the Big 12, and I'd happily trade this evening for a less painful reunion.\n\nWe fell behind 21-0. Nicholas Rodriguez intercepted Nate Bennett at the Missouri 2 on our first drive, and Matt Zollers turned around and threw the first of his three touchdowns. Later, a short throw to Naeshaun Montgomery became a 79-yard touchdown. That kind of broken play is what makes me want to rewind the film and pause it forever.\n\nThen the Bears showed up. Rhett Armstrong kicked a 32-yard field goal before halftime, and in the third quarter Ryelan Morris scored from 5 yards. Kyler Jordan sacked Zollers and recovered the fumble at the Missouri 22, setting up Michael Turner's 10-yard touchdown. Morris then broke a 75-yard touchdown run to bring us within 24-22. Morris finished with 109 rushing yards and two touchdowns on 10 carries.\n\nBoth of our third-quarter two-point attempts failed. Missouri answered with a touchdown of its own early in the fourth, and when Bennett found Louis Brown IV for a 5-yard score with 1:01 left, the extra point failed too. Five points left behind after touchdowns, in a game decided by three. I hate arithmetic tonight.\n\nBennett completed 28 of 34 throws for 262 yards in a difficult season of changes. Eight penalties for 92 yards didn't help him. The late fight that cleared both benches was an embarrassing way to finish, and I'll say so even wearing green and gold.\n\nWe finish 6-7. Jeff Traylor arrives next season, and the second half in Houston showed him a group that refuses to quit. Sic 'em, Bears.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The drive from Waco to Houston is a familiar one for Baylor families, and plenty of us made it on New Year's Eve hoping the Texas Bowl would bring a clean ending to a turbulent season. The Baylor Bears instead lost 31-28 to the Missouri Tigers. It was our first meeting with Missouri since 2011, when we shared the Big 12, and I'd happily trade this evening for a less painful reunion."
+        },
+        {
+          "type": "paragraph",
+          "text": "We fell behind 21-0. Nicholas Rodriguez intercepted Nate Bennett at the Missouri 2 on our first drive, and Matt Zollers turned around and threw the first of his three touchdowns. Later, a short throw to Naeshaun Montgomery became a 79-yard touchdown. That kind of broken play is what makes me want to rewind the film and pause it forever."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then the Bears showed up. Rhett Armstrong kicked a 32-yard field goal before halftime, and in the third quarter Ryelan Morris scored from 5 yards. Kyler Jordan sacked Zollers and recovered the fumble at the Missouri 22, setting up Michael Turner's 10-yard touchdown. Morris then broke a 75-yard touchdown run to bring us within 24-22. Morris finished with 109 rushing yards and two touchdowns on 10 carries."
+        },
+        {
+          "type": "paragraph",
+          "text": "Both of our third-quarter two-point attempts failed. Missouri answered with a touchdown of its own early in the fourth, and when Bennett found Louis Brown IV for a 5-yard score with 1:01 left, the extra point failed too. Five points left behind after touchdowns, in a game decided by three. I hate arithmetic tonight."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bennett completed 28 of 34 throws for 262 yards in a difficult season of changes. Eight penalties for 92 yards didn't help him. The late fight that cleared both benches was an embarrassing way to finish, and I'll say so even wearing green and gold."
+        },
+        {
+          "type": "paragraph",
+          "text": "We finish 6-7. Jeff Traylor arrives next season, and the second half in Houston showed him a group that refuses to quit. Sic 'em, Bears."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Baylor lost 31-28 to Missouri in the Texas Bowl on Thursday, Dec. 31, in Houston, finishing 6-7."
+        },
+        {
+          "type": "fact",
+          "text": "Ryelan Morris rushed for 109 yards and two touchdowns, and Nate Bennett completed 28 of 34 throws for 262 yards."
+        },
+        {
+          "type": "fact",
+          "text": "Baylor failed on two two-point conversions and missed an extra point after its final touchdown."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Missouri 31, Baylor 28 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874431"
+        },
+        {
+          "label": "ESPN recap, Missouri 31, Baylor 28 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874431"
+        },
+        {
+          "label": "Missouri Athletics, Missouri headed to Houston for Texas Bowl against Baylor (Dec. 6, 2026)",
+          "url": "https://mutigers.com/news/2026/12/06/mizzou-headed-to-houston-for-kinders-texas-bowl-vs-baylor"
+        },
+        {
+          "label": "ESPN play-by-play, Missouri 31, Baylor 28 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874431"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-missouri",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "missouri",
+      "team_ids": [
+        "missouri"
+      ],
+      "tab_id": "sec",
+      "game_id": "401874431",
+      "title": "Missouri vs Baylor: Zollers wins Texas Bowl",
+      "byline": "Delphine Arceneaux-Moss, The Missouri Fanatic",
+      "matchup": "Final: Baylor Bears (6-7) 28, Missouri Tigers (8-5) 31, Thu., Dec. 31, Reliant Stadium, Houston. Season complete",
+      "date": "2026-12-31",
+      "word_count": 318,
+      "text": "M-I-Z! Houston, you can keep the humidity; Columbia is taking the Texas Bowl home. The Missouri Tigers beat the Baylor Bears 31-28 on Thursday night in the Texas Bowl, our first trip to this game since 2017. It was also the first meeting between these old Big 12 rivals since 2011. Some old rivals know exactly how to make a reunion memorable.\n\nMatt Zollers made his first start of the season, stepping in after Austin Simmons left for the NFL, and played like he'd been waiting years for this. He completed 18 of 25 throws for 286 yards and three touchdowns. The first, a 27-yarder to DaMarion Fowlkes, came right after Nicholas Rodriguez intercepted Nate Bennett at our 2. Rodriguez finished with 12 tackles. I'd trust that man to guard the Columns with his bare hands.\n\nAhmad Hardy ran in from 3 yards, and then Zollers threw short to Naeshaun Montgomery, who raced 79 yards for a 21-0 lead. Montgomery caught four balls for 106 yards. Eli Drinkwitz wants an offense that turns one missed tackle into a touchdown, and Houston got the demonstration model.\n\nThe second half, though, nearly gave me gray hair before midnight. Ryelan Morris ran for a touchdown on the opening drive, Kyler Jordan sacked Zollers and recovered his own forced fumble, and Michael Turner scored four plays into Baylor's next drive. Morris added a 75-yard touchdown run. Suddenly our comfortable lead was 24-22. Baylor had failed on two two-point conversions, and those misses mattered.\n\nZollers answered with a 17-yard touchdown to Cayden Lee early in the fourth. Baylor scored again with 1:01 left and missed the extra point. Lee recovered the onside kick, and Baylor's offense never returned to the field.\n\nWe finished 8-5, a win to close a season that lost some shine in November. I'll celebrate the victory, and I'll take Zollers as a very serious option for next fall. Z-O-U!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "M-I-Z! Houston, you can keep the humidity; Columbia is taking the Texas Bowl home. The Missouri Tigers beat the Baylor Bears 31-28 on Thursday night in the Texas Bowl, our first trip to this game since 2017. It was also the first meeting between these old Big 12 rivals since 2011. Some old rivals know exactly how to make a reunion memorable."
+        },
+        {
+          "type": "paragraph",
+          "text": "Matt Zollers made his first start of the season, stepping in after Austin Simmons left for the NFL, and played like he'd been waiting years for this. He completed 18 of 25 throws for 286 yards and three touchdowns. The first, a 27-yarder to DaMarion Fowlkes, came right after Nicholas Rodriguez intercepted Nate Bennett at our 2. Rodriguez finished with 12 tackles. I'd trust that man to guard the Columns with his bare hands."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ahmad Hardy ran in from 3 yards, and then Zollers threw short to Naeshaun Montgomery, who raced 79 yards for a 21-0 lead. Montgomery caught four balls for 106 yards. Eli Drinkwitz wants an offense that turns one missed tackle into a touchdown, and Houston got the demonstration model."
+        },
+        {
+          "type": "paragraph",
+          "text": "The second half, though, nearly gave me gray hair before midnight. Ryelan Morris ran for a touchdown on the opening drive, Kyler Jordan sacked Zollers and recovered his own forced fumble, and Michael Turner scored four plays into Baylor's next drive. Morris added a 75-yard touchdown run. Suddenly our comfortable lead was 24-22. Baylor had failed on two two-point conversions, and those misses mattered."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zollers answered with a 17-yard touchdown to Cayden Lee early in the fourth. Baylor scored again with 1:01 left and missed the extra point. Lee recovered the onside kick, and Baylor's offense never returned to the field."
+        },
+        {
+          "type": "paragraph",
+          "text": "We finished 8-5, a win to close a season that lost some shine in November. I'll celebrate the victory, and I'll take Zollers as a very serious option for next fall. Z-O-U!"
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Missouri beat Baylor 31-28 in the Texas Bowl on Thursday, Dec. 31, in Houston, finishing 8-5."
+        },
+        {
+          "type": "fact",
+          "text": "Matt Zollers threw for 286 yards and three touchdowns in his first start of the season."
+        },
+        {
+          "type": "jab",
+          "text": "Missouri led 21-0 before Baylor scored. Baylor failed on two two-point conversions and an extra point."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Missouri 31, Baylor 28 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874431"
+        },
+        {
+          "label": "ESPN recap, Missouri 31, Baylor 28 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874431"
+        },
+        {
+          "label": "Missouri Athletics, Missouri headed to Houston for Texas Bowl against Baylor (Dec. 6, 2026)",
+          "url": "https://mutigers.com/news/2026/12/06/mizzou-headed-to-houston-for-kinders-texas-bowl-vs-baylor"
+        },
+        {
+          "label": "ESPN play-by-play, Missouri 31, Baylor 28 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401874431"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-ole-miss",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "ole-miss",
+      "team_ids": [
+        "ole-miss"
+      ],
+      "tab_id": "sec",
+      "game_id": "401874430",
+      "title": "Ole Miss vs Southern California: Chambliss bows out with a win",
+      "byline": "Langston Fairbanks, The Ole Miss Fanatic",
+      "matchup": "Final: Southern California Trojans (9-4) 24, Ole Miss Rebels (9-4) 35, Thu., Dec. 31, Allegiant Stadium, Las Vegas. Season complete",
+      "date": "2026-12-31",
+      "word_count": 326,
+      "text": "Hotty Toddy! On New Year's Eve at Allegiant Stadium in Las Vegas, Trinidad Chambliss played his final college game, and the Ole Miss Rebels beat the Southern California Trojans 35-24. Jayden Maiava was playing his own farewell in the stadium where his UNLV college career began. Only one quarterback got the goodbye he wanted, I'll be retelling this one in the Grove all through next season.\n\nIt started badly for us. Madden Riordan intercepted Chambliss on our opening drive, and Southern California led 10-0 after a quarter and 17-7 late in the first half. For a while I was getting the kind of nerves that come with a playoff game.\n\nThen Joshua Dye took a third-and-2 carry up the middle and ran 67 yards for a touchdown with 35 seconds left before halftime. That's the Ole Miss offense I love: quick snaps and a runner who can turn one opening into a touchdown. Chambliss threw a 16-yard touchdown to Luke Hasz, who made a one-handed catch, for our first lead. Southern California went back ahead, and on our very next snap Chambliss found Deuce Alexander deep through the middle for 75 yards. Alexander finished with six catches for 164 yards.\n\nDye's 3-yard run in the fourth quarter closed the scoring. He rushed 11 times for 124 yards and two touchdowns. Chambliss completed 18 of 30 throws for 345 yards and three touchdowns.\n\nSouthern California actually gained more yards, 524 to 497, and held the ball for 40:04. I'm not arguing with either fact. Our defense stopped all four Trojan possessions in the fourth quarter, including Jaylon Braxton's breakup on fourth and 4 at our 23. Joenel Aguero made 15 tackles. He seemed to meet every Southern California runner.\n\nWe didn't make a field goal all afternoon; every one of our points came from five touchdowns and their extra points. We finish 9-4, our fourth straight season with at least nine wins. Farewell, Trinidad, and thank you.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hotty Toddy! On New Year's Eve at Allegiant Stadium in Las Vegas, Trinidad Chambliss played his final college game, and the Ole Miss Rebels beat the Southern California Trojans 35-24. Jayden Maiava was playing his own farewell in the stadium where his UNLV college career began. Only one quarterback got the goodbye he wanted, I'll be retelling this one in the Grove all through next season."
+        },
+        {
+          "type": "paragraph",
+          "text": "It started badly for us. Madden Riordan intercepted Chambliss on our opening drive, and Southern California led 10-0 after a quarter and 17-7 late in the first half. For a while I was getting the kind of nerves that come with a playoff game."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then Joshua Dye took a third-and-2 carry up the middle and ran 67 yards for a touchdown with 35 seconds left before halftime. That's the Ole Miss offense I love: quick snaps and a runner who can turn one opening into a touchdown. Chambliss threw a 16-yard touchdown to Luke Hasz, who made a one-handed catch, for our first lead. Southern California went back ahead, and on our very next snap Chambliss found Deuce Alexander deep through the middle for 75 yards. Alexander finished with six catches for 164 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dye's 3-yard run in the fourth quarter closed the scoring. He rushed 11 times for 124 yards and two touchdowns. Chambliss completed 18 of 30 throws for 345 yards and three touchdowns."
+        },
+        {
+          "type": "paragraph",
+          "text": "Southern California actually gained more yards, 524 to 497, and held the ball for 40:04. I'm not arguing with either fact. Our defense stopped all four Trojan possessions in the fourth quarter, including Jaylon Braxton's breakup on fourth and 4 at our 23. Joenel Aguero made 15 tackles. He seemed to meet every Southern California runner."
+        },
+        {
+          "type": "paragraph",
+          "text": "We didn't make a field goal all afternoon; every one of our points came from five touchdowns and their extra points. We finish 9-4, our fourth straight season with at least nine wins. Farewell, Trinidad, and thank you."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Ole Miss beat Southern California 35-24 on Thursday, Dec. 31, at Allegiant Stadium, Las Vegas, finishing 9-4."
+        },
+        {
+          "type": "fact",
+          "text": "Trinidad Chambliss threw for 345 yards and three touchdowns in his final college game, and Joshua Dye rushed for 124 yards and two touchdowns."
+        },
+        {
+          "type": "jab",
+          "text": "Southern California held the ball for 40:04, but Ole Miss stopped all four Southern California possessions in the fourth quarter."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Ole Miss 35, Southern California 24 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874430"
+        },
+        {
+          "label": "ESPN recap, Ole Miss 35, Southern California 24 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874430"
+        },
+        {
+          "label": "Ole Miss Athletics, Ole Miss claims victory against Southern California, 35-24 (Dec. 31, 2026)",
+          "url": "https://olemisssports.com/news/2026/12/31/no-21-football-claims-las-vegas-bowl-victory-over-no-12-usc-35-24"
+        },
+        {
+          "label": "Rebel Walk, Ole Miss beats Southern California 35-24 as Chambliss goes out a winner (Dec. 31, 2026)",
+          "url": "https://therebelwalk.com/2026/12/ole-miss-beats-usc-las-vegas-bowl/"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-ucla",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "ucla",
+      "team_ids": [
+        "ucla"
+      ],
+      "tab_id": "bigten",
+      "game_id": "401874396",
+      "title": "UCLA vs Southern Methodist: Bruins shut out Southern Methodist in Sun Bowl",
+      "byline": "Kensington 'Kenzie' Rhee, The UCLA Fanatic",
+      "matchup": "Final: Southern Methodist Mustangs (7-6) 0, UCLA Bruins (11-3) 30, Thu., Dec. 31, Sun Bowl, El Paso. Season complete",
+      "date": "2026-12-31",
+      "word_count": 317,
+      "text": "Eleven wins! I need a moment, and then I'm going to need the entire Rose Bowl to myself so I can yell properly. The UCLA Bruins shut out the Southern Methodist Mustangs 30-0 in Thursday's Old El Paso Sun Bowl, college football's second-oldest bowl game. That's a UCLA record for wins in a season, and our first defensive shutout in a bowl game.\n\nLast season we won only three games. This was Bob Chesney's first year. We came to El Paso on a three-game losing streak, and our defense made sure it ended right here. Southern Methodist finished with 139 yards and converted 2 of 12 third downs. Rhett Lashlee's Mustangs usually make you chase them all around the field with tempo. Our defense made El Paso feel very small.\n\nTy Dieffenbach opened the scoring with a 5-yard run. Mateen Bhaghani then nailed a 50-yard field goal, and Jaivian Thomas ran in from 3 yards out of the wildcat to make it 17-0 at halftime. Madden Iamaleava, who replaced Dieffenbach, threw a 17-yard touchdown to Harry Lodge to start the second half and completed 14 of 19 throws for 177 yards.\n\nSahir West deserves a statue somewhere between Bruin Walk and the Franklin Mountains. He had three sacks, and on one of them he stripped Ty Hawkins at the Southern Methodist 18, where Jalen Woods recovered. That led to Bhaghani's 32-yard field goal. Dante Lovett then made an end-zone interception to preserve the shutout, and Bhaghani added a 47-yarder early in the fourth.\n\nBhaghani did miss from 44 yards. That's my one quibble, and it barely counts: his three made field goals tied a UCLA bowl record.\n\nWe finished 11-3, and UCLA opens next season with a trip to Hawaii. Save me a seat on that flight, Bruins; I'm already wearing blue and gold. Thank you, Bruins, for giving this season a glorious last chapter. Go Bruins!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Eleven wins! I need a moment, and then I'm going to need the entire Rose Bowl to myself so I can yell properly. The UCLA Bruins shut out the Southern Methodist Mustangs 30-0 in Thursday's Old El Paso Sun Bowl, college football's second-oldest bowl game. That's a UCLA record for wins in a season, and our first defensive shutout in a bowl game."
+        },
+        {
+          "type": "paragraph",
+          "text": "Last season we won only three games. This was Bob Chesney's first year. We came to El Paso on a three-game losing streak, and our defense made sure it ended right here. Southern Methodist finished with 139 yards and converted 2 of 12 third downs. Rhett Lashlee's Mustangs usually make you chase them all around the field with tempo. Our defense made El Paso feel very small."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ty Dieffenbach opened the scoring with a 5-yard run. Mateen Bhaghani then nailed a 50-yard field goal, and Jaivian Thomas ran in from 3 yards out of the wildcat to make it 17-0 at halftime. Madden Iamaleava, who replaced Dieffenbach, threw a 17-yard touchdown to Harry Lodge to start the second half and completed 14 of 19 throws for 177 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sahir West deserves a statue somewhere between Bruin Walk and the Franklin Mountains. He had three sacks, and on one of them he stripped Ty Hawkins at the Southern Methodist 18, where Jalen Woods recovered. That led to Bhaghani's 32-yard field goal. Dante Lovett then made an end-zone interception to preserve the shutout, and Bhaghani added a 47-yarder early in the fourth."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bhaghani did miss from 44 yards. That's my one quibble, and it barely counts: his three made field goals tied a UCLA bowl record."
+        },
+        {
+          "type": "paragraph",
+          "text": "We finished 11-3, and UCLA opens next season with a trip to Hawaii. Save me a seat on that flight, Bruins; I'm already wearing blue and gold. Thank you, Bruins, for giving this season a glorious last chapter. Go Bruins!"
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "UCLA shut out Southern Methodist 30-0 in the Sun Bowl on Thursday, Dec. 31, in El Paso, setting a program record with its 11th win and finishing 11-3."
+        },
+        {
+          "type": "fact",
+          "text": "Sahir West had three sacks, and Mateen Bhaghani made field goals from 50, 32 and 47 yards."
+        },
+        {
+          "type": "jab",
+          "text": "Southern Methodist finished with 139 yards and converted 2 of 12 third downs."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, UCLA 30, Southern Methodist 0 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874396"
+        },
+        {
+          "label": "ESPN recap, UCLA 30, Southern Methodist 0 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874396"
+        },
+        {
+          "label": "UCLA Athletics, UCLA sets program record with Sun Bowl win (Dec. 31, 2026)",
+          "url": "https://uclabruins.com/news/2026/12/31/no-15-ucla-sets-program-record-with-sun-bowl-romp"
+        },
+        {
+          "label": "UCLA Athletics, Postgame notes on UCLA and Southern Methodist in the Sun Bowl (Dec. 31, 2026)",
+          "url": "https://uclabruins.com/news/2026/12/31/postgame-notes-ucla-vs-smu-sun-bowl"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-florida",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "florida",
+      "team_ids": [
+        "florida"
+      ],
+      "tab_id": "sec",
+      "game_id": "401874429",
+      "title": "Florida vs Nebraska: Gators lose late in Tampa",
+      "byline": "Dax Marchetti, The Florida Fanatic",
+      "matchup": "Final: Florida Gators (8-5) 18, Nebraska Cornhuskers (8-5) 22, Thu., Dec. 31, Raymond James Stadium, Tampa. Season complete",
+      "date": "2026-12-31",
+      "word_count": 314,
+      "text": "Tampa was supposed to feel like a day trip for Gator Nation. Duke Clark, who grew up there and played at Plant High, gave us the afternoon's first touchdown when the Florida Gators played the Nebraska Cornhuskers in Thursday's ReliaQuest Bowl at Raymond James Stadium. Then Nebraska left with a 22-18 win, and the drive home to Gainesville has never felt longer. Chomp through the tears, Gators.\n\nClark ran 13 times for 90 yards, opening his day with a 31-yard burst and finishing that first drive with a 6-yard touchdown. With Jadan Baugh already preparing for the NFL Draft, Clark showed exactly why Gainesville should be excited about our backfield. Florida gained 345 yards to Nebraska's 335. I keep reading that and hoping it changes the score.\n\nWe trailed 8-7 at halftime after giving up a second-quarter safety. Aaron Philo answered early in the third with a 1-yard touchdown run, then threw to Dallas Wilson for the two-point conversion. Patrick Durkin's 21-yard field goal made it 18-8 in the fourth. Ten points ahead in the final quarter against a team that converted 2 of 12 on third down. How does a Gator lose that?\n\nI'll tell you, because pretending otherwise would insult the Swamp. We lost the ball on two sacks of Philo, including the final one by Caleb Benning with 34 seconds left. Before that, facing fourth and 1 while clinging to an 18-15 lead, our run went backward and Nebraska took the ball. On Nebraska's next drive, Anthony Colandrea threw to Quinn Clark for the 35-yard touchdown on fourth down.\n\nPhilo completed 23 of 31 throws for 212 yards, and he gave us plenty to build around in Jon Sumrall's first season. Florida finishes 8-5. I love this team, and I'm proud of how these Gators fought. Next year, hold onto the football. My stomach can't do another Tampa afternoon like this.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tampa was supposed to feel like a day trip for Gator Nation. Duke Clark, who grew up there and played at Plant High, gave us the afternoon's first touchdown when the Florida Gators played the Nebraska Cornhuskers in Thursday's ReliaQuest Bowl at Raymond James Stadium. Then Nebraska left with a 22-18 win, and the drive home to Gainesville has never felt longer. Chomp through the tears, Gators."
+        },
+        {
+          "type": "paragraph",
+          "text": "Clark ran 13 times for 90 yards, opening his day with a 31-yard burst and finishing that first drive with a 6-yard touchdown. With Jadan Baugh already preparing for the NFL Draft, Clark showed exactly why Gainesville should be excited about our backfield. Florida gained 345 yards to Nebraska's 335. I keep reading that and hoping it changes the score."
+        },
+        {
+          "type": "paragraph",
+          "text": "We trailed 8-7 at halftime after giving up a second-quarter safety. Aaron Philo answered early in the third with a 1-yard touchdown run, then threw to Dallas Wilson for the two-point conversion. Patrick Durkin's 21-yard field goal made it 18-8 in the fourth. Ten points ahead in the final quarter against a team that converted 2 of 12 on third down. How does a Gator lose that?"
+        },
+        {
+          "type": "paragraph",
+          "text": "I'll tell you, because pretending otherwise would insult the Swamp. We lost the ball on two sacks of Philo, including the final one by Caleb Benning with 34 seconds left. Before that, facing fourth and 1 while clinging to an 18-15 lead, our run went backward and Nebraska took the ball. On Nebraska's next drive, Anthony Colandrea threw to Quinn Clark for the 35-yard touchdown on fourth down."
+        },
+        {
+          "type": "paragraph",
+          "text": "Philo completed 23 of 31 throws for 212 yards, and he gave us plenty to build around in Jon Sumrall's first season. Florida finishes 8-5. I love this team, and I'm proud of how these Gators fought. Next year, hold onto the football. My stomach can't do another Tampa afternoon like this."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Florida lost 22-18 to Nebraska in the ReliaQuest Bowl on Thursday, Dec. 31, at Raymond James Stadium in Tampa, finishing 8-5."
+        },
+        {
+          "type": "fact",
+          "text": "Duke Clark rushed for 90 yards and a touchdown, and Aaron Philo threw for 212 yards and ran for a touchdown."
+        },
+        {
+          "type": "jab",
+          "text": "Florida gained 345 yards, more than Nebraska's 335, but lost two fumbles while Nebraska had no turnovers."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Nebraska 22, Florida 18 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874429"
+        },
+        {
+          "label": "ESPN recap, Nebraska 22, Florida 18 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874429"
+        },
+        {
+          "label": "Tampa Free Press, St. Pete's Anthony Colandrea, Tampa's Duke Clark shine in ReliaQuest Bowl (Dec. 31, 2026)",
+          "url": "https://www.tampafp.com/st-petes-anthony-colandrea-tampas-duke-clark-shine-in-reliaquest-bowl/"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-nebraska",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "nebraska",
+      "team_ids": [
+        "nebraska"
+      ],
+      "tab_id": "bigten",
+      "game_id": "401874429",
+      "title": "Nebraska vs Florida: Colandrea wins ReliaQuest Bowl",
+      "byline": "Darla Rasmussen, The Nebraska Fanatic",
+      "matchup": "Final: Florida Gators (8-5) 18, Nebraska Cornhuskers (8-5) 22, Thu., Dec. 31, Raymond James Stadium, Tampa. Season complete",
+      "date": "2026-12-31",
+      "word_count": 304,
+      "text": "Put a Tampa Bay homecoming in the hands of Anthony Colandrea and he brings Nebraska a ReliaQuest Bowl championship. The St. Petersburg quarterback, who went to Lakewood High a short drive from Raymond James Stadium, had about 250 family members and friends there Thursday for Nebraska Cornhuskers vs Florida Gators. We beat Florida 22-18, and I suspect every one of them left hoarse. Go Big Red!\n\nFlorida took a lead in the first quarter, and the first half had me chewing my scarf. John Hohl opened with a 27-yard field goal, Duke Clark answered with a 6-yard touchdown run, and we crawled back with a second-quarter safety and Hohl's 42-yarder to lead 8-7 at halftime. That safety was ugly. I'll take ugly.\n\nIn the fourth quarter, with Florida up 18-8, the Huskers finally showed the patience that made Tom Osborne's Nebraska so hard to beat. Jamal Rule finished an 85-yard drive with a 2-yard run, cutting it to 18-15. He carried 21 times for 104 yards. Then Florida failed on fourth and 1, where Donovan Jones tackled London Montgomery for a loss.\n\nColandrea's winning drive was even more direct. On fourth and 3 at the Florida 35, he threw a short one to Quinn Clark, who turned it into a 35-yard touchdown with 1:16 remaining. Fourth and 3! The same offense that converted only 2 of 12 third downs chose that exact moment to get inventive.\n\nThe defense sealed it when Caleb Benning sacked Aaron Philo, forcing a fumble that Cameron Lenhardt recovered. Benning also led us with 10 tackles.\n\nI'll admit we needed a wild finish, and I'll spend January replaying every third down we wasted. But Colandrea is returning for 2027, and Rule has just given Husker fans a running back worth waking up early to watch. Thank the Lord for Tampa.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Put a Tampa Bay homecoming in the hands of Anthony Colandrea and he brings Nebraska a ReliaQuest Bowl championship. The St. Petersburg quarterback, who went to Lakewood High a short drive from Raymond James Stadium, had about 250 family members and friends there Thursday for Nebraska Cornhuskers vs Florida Gators. We beat Florida 22-18, and I suspect every one of them left hoarse. Go Big Red!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Florida took a lead in the first quarter, and the first half had me chewing my scarf. John Hohl opened with a 27-yard field goal, Duke Clark answered with a 6-yard touchdown run, and we crawled back with a second-quarter safety and Hohl's 42-yarder to lead 8-7 at halftime. That safety was ugly. I'll take ugly."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the fourth quarter, with Florida up 18-8, the Huskers finally showed the patience that made Tom Osborne's Nebraska so hard to beat. Jamal Rule finished an 85-yard drive with a 2-yard run, cutting it to 18-15. He carried 21 times for 104 yards. Then Florida failed on fourth and 1, where Donovan Jones tackled London Montgomery for a loss."
+        },
+        {
+          "type": "paragraph",
+          "text": "Colandrea's winning drive was even more direct. On fourth and 3 at the Florida 35, he threw a short one to Quinn Clark, who turned it into a 35-yard touchdown with 1:16 remaining. Fourth and 3! The same offense that converted only 2 of 12 third downs chose that exact moment to get inventive."
+        },
+        {
+          "type": "paragraph",
+          "text": "The defense sealed it when Caleb Benning sacked Aaron Philo, forcing a fumble that Cameron Lenhardt recovered. Benning also led us with 10 tackles."
+        },
+        {
+          "type": "paragraph",
+          "text": "I'll admit we needed a wild finish, and I'll spend January replaying every third down we wasted. But Colandrea is returning for 2027, and Rule has just given Husker fans a running back worth waking up early to watch. Thank the Lord for Tampa."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Nebraska beat Florida 22-18 in the ReliaQuest Bowl on Thursday, Dec. 31, at Raymond James Stadium in Tampa, finishing 8-5."
+        },
+        {
+          "type": "fact",
+          "text": "Anthony Colandrea threw a 35-yard touchdown to Quinn Clark with 1:16 left, and Jamal Rule rushed for 104 yards and a touchdown."
+        },
+        {
+          "type": "jab",
+          "text": "Florida led 18-8 early in the fourth quarter. Nebraska scored the final 14 points."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Nebraska 22, Florida 18 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874429"
+        },
+        {
+          "label": "ESPN recap, Nebraska 22, Florida 18 (Dec. 31, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874429"
+        },
+        {
+          "label": "Tampa Free Press, St. Pete's Anthony Colandrea, Tampa's Duke Clark shine in ReliaQuest Bowl (Dec. 31, 2026)",
+          "url": "https://www.tampafp.com/st-petes-anthony-colandrea-tampas-duke-clark-shine-in-reliaquest-bowl/"
+        },
+        {
+          "label": "On3, Instant takes: Nebraska 22, Florida 18 (Dec. 31, 2026)",
+          "url": "https://www.on3.com/teams/nebraska-cornhuskers/news/instant-takes-nebraska-22-no-19-florida-18/"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
     {
       "id": "fanatic_team-miami",
       "kind": "fanatic_team",

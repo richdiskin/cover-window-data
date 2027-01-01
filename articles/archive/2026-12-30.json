@@ -1,0 +1,485 @@
+{
+  "schema": 1,
+  "date": "2026-12-30",
+  "theme": "mmqb",
+  "theme_label": "Monday Morning Quarterback",
+  "published_at": "2027-01-01T05:29:00Z",
+  "count": 6,
+  "lead_id": "fanatic_team-miami",
+  "articles": [
+    {
+      "id": "fanatic_team-miami",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "miami",
+      "team_ids": [
+        "miami"
+      ],
+      "tab_id": "acc",
+      "game_id": "401874299",
+      "title": "Miami vs Utah: Hurricanes' playoff run ends in Glendale",
+      "byline": "Javi 'The Breeze' Castillo, The Miami Fanatic",
+      "matchup": "Final: Miami Hurricanes (12-3) 18, Utah Utes (14-0) 35, Wed., Dec. 30, State Farm Stadium, Glendale. Season complete",
+      "date": "2026-12-30",
+      "word_count": 352,
+      "text": "We came to Glendale defending our Fiesta Bowl title, with a celebration of the Hall of Fame at the afternoon tailgate on the Great Lawn at Sportsman's Park. For one half of Wednesday's quarterfinal, The U looked ready to win here again. By the end of Miami vs Utah at State Farm Stadium, Utah had beaten the Hurricanes 35-18, and our season was finished.\n\nThe opening drive was pure Miami rhythm: 11 plays, 75 yards, finished by Jordan Lyle's 7-yard touchdown run. Darian Mensah was intercepted by Elijah Reed later in the first quarter, but Utah couldn't turn that into points. Wayshawn Parker did tie it early in the second quarter with an 85-yard run, one missed stop that changed the feel of the half.\n\nOur front answered. Marquise Lightfoot sacked Devon Dampier and forced a fumble, Zechariah Poyser recovered, and Jake Weinberg kicked a 31-yard field goal. We led 10-7 at halftime. Lightfoot finished with eight tackles, and Armondo Blount shared a sack with Justin Scott. That was the kind of pressure I wanted to see all night.\n\nUtah took control after the break with two straight touchdown drives, of 75 and 96 yards. Dampier threw to Noah Bennee for the first and Creed Whittemore for the second. We hit back early in the fourth quarter when Mensah found Daylyn Upshaw for a 42-yard touchdown and ran in the two-point conversion himself, cutting the deficit to 21-18.\n\nThen Utah answered with Parker's 19-yard touchdown, and our next drive ended on downs. Dampier ran in another score, and our final possession also ended on downs. Miami went 0 for 2 on fourth down for the game.\n\nMensah completed 31 of 41 throws for 255 yards, and Malachi Toney caught seven balls for 58 yards. The passing kept us moving in short chunks, but 62 rushing yards and nine penalties left us with too little help against a Utah team that ran for 212.\n\nI'm proud of this 12-3 team, and I'm hurting for a group that came so far. Coral Gables doesn't forget nights like this. It's still all about The U.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "We came to Glendale defending our Fiesta Bowl title, with a celebration of the Hall of Fame at the afternoon tailgate on the Great Lawn at Sportsman's Park. For one half of Wednesday's quarterfinal, The U looked ready to win here again. By the end of Miami vs Utah at State Farm Stadium, Utah had beaten the Hurricanes 35-18, and our season was finished."
+        },
+        {
+          "type": "paragraph",
+          "text": "The opening drive was pure Miami rhythm: 11 plays, 75 yards, finished by Jordan Lyle's 7-yard touchdown run. Darian Mensah was intercepted by Elijah Reed later in the first quarter, but Utah couldn't turn that into points. Wayshawn Parker did tie it early in the second quarter with an 85-yard run, one missed stop that changed the feel of the half."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our front answered. Marquise Lightfoot sacked Devon Dampier and forced a fumble, Zechariah Poyser recovered, and Jake Weinberg kicked a 31-yard field goal. We led 10-7 at halftime. Lightfoot finished with eight tackles, and Armondo Blount shared a sack with Justin Scott. That was the kind of pressure I wanted to see all night."
+        },
+        {
+          "type": "paragraph",
+          "text": "Utah took control after the break with two straight touchdown drives, of 75 and 96 yards. Dampier threw to Noah Bennee for the first and Creed Whittemore for the second. We hit back early in the fourth quarter when Mensah found Daylyn Upshaw for a 42-yard touchdown and ran in the two-point conversion himself, cutting the deficit to 21-18."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then Utah answered with Parker's 19-yard touchdown, and our next drive ended on downs. Dampier ran in another score, and our final possession also ended on downs. Miami went 0 for 2 on fourth down for the game."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mensah completed 31 of 41 throws for 255 yards, and Malachi Toney caught seven balls for 58 yards. The passing kept us moving in short chunks, but 62 rushing yards and nine penalties left us with too little help against a Utah team that ran for 212."
+        },
+        {
+          "type": "paragraph",
+          "text": "I'm proud of this 12-3 team, and I'm hurting for a group that came so far. Coral Gables doesn't forget nights like this. It's still all about The U."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Utah beat Miami 35-18 in the Fiesta Bowl on Wednesday, Dec. 30, at State Farm Stadium in Glendale; Miami finished 12-3."
+        },
+        {
+          "type": "fact",
+          "text": "Darian Mensah completed 31 of 41 throws for 255 yards, with a touchdown and an interception."
+        },
+        {
+          "type": "jab",
+          "text": "Miami rushed for 62 yards in Glendale. Wayshawn Parker had 85 on one run."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Utah 35, Miami 18 (Dec. 30, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874299"
+        },
+        {
+          "label": "ESPN recap (AP), Utah 35, Miami 18 (Dec. 30, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874299"
+        },
+        {
+          "label": "Arizona's Family, Heading to the Fiesta Bowl in Glendale? What fans should know before kickoff (Dec. 30, 2026)",
+          "url": "https://www.azfamily.com/2026/12/30/heading-fiesta-bowl-glendale-what-fans-should-know-before-kickoff/"
+        },
+        {
+          "label": "Fiesta Bowl, National Football Foundation Hall of Fame Tailgate (Dec. 30, 2026)",
+          "url": "https://www.nfftailgate.com/"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-utah",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "utah",
+      "team_ids": [
+        "utah"
+      ],
+      "tab_id": "big12",
+      "game_id": "401874299",
+      "title": "Utah vs Miami: Dampier sends undefeated Utes to semis",
+      "byline": "Aspen Mortensen, The Utah Fanatic",
+      "matchup": "Final: Miami Hurricanes (12-3) 18, Utah Utes (14-0) 35, Wed., Dec. 30, State Farm Stadium, Glendale. Next: Sugar Bowl semifinal, Fri., Jan. 15, 2027",
+      "date": "2026-12-30",
+      "word_count": 336,
+      "text": "Devon Dampier went home to the Valley and wouldn't let Miami spoil the homecoming. The Saguaro High School graduate threw two touchdowns and ran for another on Wednesday night at State Farm Stadium in Glendale, where Utah beat Miami 35-18 in the Fiesta Bowl. The Utes are 14-0 and headed to the College Football Playoff semifinals.\n\nUtah vs Miami opened with the Hurricanes looking like the sharper team. Jordan Lyle capped Miami's 75-yard opening drive with a 7-yard touchdown run, and we went scoreless in the first quarter. Early in the second, Wayshawn Parker broke right and ran 85 yards for the tying touchdown. Miami still led 10-7 at halftime after Marquise Lightfoot stripped Dampier and Jake Weinberg kicked a 31-yard field goal.\n\nI trust this team, but I'll admit that halftime had me fidgeting. Morgan Scalley's Utes took the opening drive of the second half 75 yards, and Dampier threw a 1-yard touchdown to Noah Bennee. On Utah's next possession, we marched 96 yards, ending with Dampier's 20-yard touchdown to Creed Whittemore. We went from trailing 10-7 to leading 21-10. That's the Utah offense I know.\n\nMiami cut it to 21-18 early in the fourth quarter on Darian Mensah's 42-yard touchdown to Daylyn Upshaw and a two-point conversion. Parker ended any talk of a Miami comeback with a 19-yard touchdown run. Dampier then scored from a yard out with 3:57 left.\n\nParker finished with 153 rushing yards on 16 carries and also caught five balls for 40 yards. Pairing his speed with Dampier's ability to run and throw made us dangerous after halftime. Whittemore led our receivers with five catches for 62 yards. Elijah Elliss recorded two sacks, and Jackson Bennee led the defense with eight tackles.\n\nFor years, Utah fans have carried the memory of unbeaten teams in 2004 and 2008 that were left out of the national title chase. This time, we're still playing. Thank God for this team. Now it's on to New Orleans for the Jan. 15 Sugar Bowl. Utah Utes!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Devon Dampier went home to the Valley and wouldn't let Miami spoil the homecoming. The Saguaro High School graduate threw two touchdowns and ran for another on Wednesday night at State Farm Stadium in Glendale, where Utah beat Miami 35-18 in the Fiesta Bowl. The Utes are 14-0 and headed to the College Football Playoff semifinals."
+        },
+        {
+          "type": "paragraph",
+          "text": "Utah vs Miami opened with the Hurricanes looking like the sharper team. Jordan Lyle capped Miami's 75-yard opening drive with a 7-yard touchdown run, and we went scoreless in the first quarter. Early in the second, Wayshawn Parker broke right and ran 85 yards for the tying touchdown. Miami still led 10-7 at halftime after Marquise Lightfoot stripped Dampier and Jake Weinberg kicked a 31-yard field goal."
+        },
+        {
+          "type": "paragraph",
+          "text": "I trust this team, but I'll admit that halftime had me fidgeting. Morgan Scalley's Utes took the opening drive of the second half 75 yards, and Dampier threw a 1-yard touchdown to Noah Bennee. On Utah's next possession, we marched 96 yards, ending with Dampier's 20-yard touchdown to Creed Whittemore. We went from trailing 10-7 to leading 21-10. That's the Utah offense I know."
+        },
+        {
+          "type": "paragraph",
+          "text": "Miami cut it to 21-18 early in the fourth quarter on Darian Mensah's 42-yard touchdown to Daylyn Upshaw and a two-point conversion. Parker ended any talk of a Miami comeback with a 19-yard touchdown run. Dampier then scored from a yard out with 3:57 left."
+        },
+        {
+          "type": "paragraph",
+          "text": "Parker finished with 153 rushing yards on 16 carries and also caught five balls for 40 yards. Pairing his speed with Dampier's ability to run and throw made us dangerous after halftime. Whittemore led our receivers with five catches for 62 yards. Elijah Elliss recorded two sacks, and Jackson Bennee led the defense with eight tackles."
+        },
+        {
+          "type": "paragraph",
+          "text": "For years, Utah fans have carried the memory of unbeaten teams in 2004 and 2008 that were left out of the national title chase. This time, we're still playing. Thank God for this team. Now it's on to New Orleans for the Jan. 15 Sugar Bowl. Utah Utes!"
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Utah beat Miami 35-18 in the Fiesta Bowl on Wednesday, Dec. 30, at State Farm Stadium in Glendale, advancing at 14-0 to the College Football Playoff semifinals."
+        },
+        {
+          "type": "fact",
+          "text": "Wayshawn Parker rushed for 153 yards and two touchdowns, and Devon Dampier accounted for three second-half touchdowns."
+        },
+        {
+          "type": "jab",
+          "text": "Miami led 10-7 at halftime. Utah scored 28 points after halftime."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Utah 35, Miami 18 (Dec. 30, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874299"
+        },
+        {
+          "label": "ESPN recap (AP), Utah 35, Miami 18 (Dec. 30, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874299"
+        },
+        {
+          "label": "Arizona's Family, Heading to the Fiesta Bowl in Glendale? What fans should know before kickoff (Dec. 30, 2026)",
+          "url": "https://www.azfamily.com/2026/12/30/heading-fiesta-bowl-glendale-what-fans-should-know-before-kickoff/"
+        },
+        {
+          "label": "Fiesta Bowl, National Football Foundation Hall of Fame Tailgate (Dec. 30, 2026)",
+          "url": "https://www.nfftailgate.com/"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-kentucky",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "kentucky",
+      "team_ids": [
+        "kentucky"
+      ],
+      "tab_id": "sec",
+      "game_id": "401874428",
+      "title": "Kentucky vs Penn State: Wildcats' offense stalls late",
+      "byline": "Rhett Abernathy-Coyle, The Kentucky Fanatic",
+      "matchup": "Final: Penn State Nittany Lions (8-5) 27, Kentucky Wildcats (8-5) 20, Wed., Dec. 30, Nissan Stadium, Nashville. Season complete",
+      "date": "2026-12-30",
+      "word_count": 320,
+      "text": "Big Blue Nation made itself heard in Nashville before kickoff. The Wildcat Marching Band was scheduled to face Penn State's band on Broadway Tuesday night, and the UK Alumni Association planned a pregame party for Wednesday morning. Then Kentucky vs Penn State got underway at Nissan Stadium, and the Music City Bowl played two very different halves. Penn State beat Kentucky 27-20.\n\nThe first half sounded like our encore. Penn State went ahead on a 46-yard touchdown from Rocco Becht to Benjamin Brahmer, but Ty Bryant intercepted Becht, and Jovantae Barnes answered with a 19-yard touchdown run. Becht ran for another score to make it 14-7. We then put together an 18-play drive that ended with Adam Zouagui's 28-yard field goal.\n\nBryant wasn't finished. He returned a Becht fumble 42 yards for a touchdown, giving us a 17-14 lead. Just before halftime, Grant Godfrey intercepted Alex Manske and returned it 56 yards, helping set up Zouagui's 47-yard field goal as time expired. Kentucky led 20-14, and I was feeling mighty good about our chances.\n\nThen we stopped scoring entirely. Matt Ponatoski, starting his first college game, was sacked and lost a fumble in the third quarter. Penn State turned that into a field goal. In the fourth quarter, Ibn McDaniels intercepted Ponatoski twice, and the first of those interceptions set up Manske's 16-yard touchdown to Brett Eskildsen. Ryan Barker's 50-yard field goal completed the scoring.\n\nPonatoski finished 14 of 39 for 115 yards. An offense that completes so few throws puts enormous strain on its defense. Meanwhile, Barnes ran 15 times for 91 yards. We converted 4 of 18 third downs and gained 226 yards.\n\nI'm proud of the fight our defense showed, especially Elijah Barnes with 11 tackles and Cedric Works with two sacks. Will Stein's first season ends at 8-5. That's a foundation, but this second half is the lesson Kentucky carries into 2027. C-A-T-S, Cats! Cats! Cats!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Big Blue Nation made itself heard in Nashville before kickoff. The Wildcat Marching Band was scheduled to face Penn State's band on Broadway Tuesday night, and the UK Alumni Association planned a pregame party for Wednesday morning. Then Kentucky vs Penn State got underway at Nissan Stadium, and the Music City Bowl played two very different halves. Penn State beat Kentucky 27-20."
+        },
+        {
+          "type": "paragraph",
+          "text": "The first half sounded like our encore. Penn State went ahead on a 46-yard touchdown from Rocco Becht to Benjamin Brahmer, but Ty Bryant intercepted Becht, and Jovantae Barnes answered with a 19-yard touchdown run. Becht ran for another score to make it 14-7. We then put together an 18-play drive that ended with Adam Zouagui's 28-yard field goal."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bryant wasn't finished. He returned a Becht fumble 42 yards for a touchdown, giving us a 17-14 lead. Just before halftime, Grant Godfrey intercepted Alex Manske and returned it 56 yards, helping set up Zouagui's 47-yard field goal as time expired. Kentucky led 20-14, and I was feeling mighty good about our chances."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then we stopped scoring entirely. Matt Ponatoski, starting his first college game, was sacked and lost a fumble in the third quarter. Penn State turned that into a field goal. In the fourth quarter, Ibn McDaniels intercepted Ponatoski twice, and the first of those interceptions set up Manske's 16-yard touchdown to Brett Eskildsen. Ryan Barker's 50-yard field goal completed the scoring."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ponatoski finished 14 of 39 for 115 yards. An offense that completes so few throws puts enormous strain on its defense. Meanwhile, Barnes ran 15 times for 91 yards. We converted 4 of 18 third downs and gained 226 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "I'm proud of the fight our defense showed, especially Elijah Barnes with 11 tackles and Cedric Works with two sacks. Will Stein's first season ends at 8-5. That's a foundation, but this second half is the lesson Kentucky carries into 2027. C-A-T-S, Cats! Cats! Cats!"
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Penn State beat Kentucky 27-20 in the Music City Bowl on Wednesday, Dec. 30, at Nissan Stadium in Nashville; Kentucky finished 8-5."
+        },
+        {
+          "type": "fact",
+          "text": "Ty Bryant returned a fumble 42 yards for a touchdown and also intercepted a throw by Rocco Becht."
+        },
+        {
+          "type": "jab",
+          "text": "All three of Kentucky's turnovers came in the second half."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Penn State 27, Kentucky 20 (Dec. 30, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874428"
+        },
+        {
+          "label": "ESPN recap (AP), Penn State 27, Kentucky 20 (Dec. 30, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874428"
+        },
+        {
+          "label": "UK Athletics, Kentucky Falls to Penn State in Liberty Mutual Music City Bowl (Dec. 30, 2026)",
+          "url": "https://ukathletics.com/news/2026/12/30/kentucky-falls-to-penn-state-in-liberty-mutual-music-city-bowl/"
+        },
+        {
+          "label": "On3, Going to the Music City Bowl? Here's where to find fellow Kentucky fans",
+          "url": "https://www.on3.com/teams/kentucky-wildcats/news/going-to-the-music-city-bowl-heres-where-to-find-fellow-kentucky-fans/"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-penn-state",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "penn-state",
+      "team_ids": [
+        "penn-state"
+      ],
+      "tab_id": "bigten",
+      "game_id": "401874428",
+      "title": "Penn State vs Kentucky: Manske, defense rally in Nashville",
+      "byline": "Luann Kessler, The Penn State Fanatic",
+      "matchup": "Final: Penn State Nittany Lions (8-5) 27, Kentucky Wildcats (8-5) 20, Wed., Dec. 30, Nissan Stadium, Nashville. Season complete",
+      "date": "2026-12-30",
+      "word_count": 321,
+      "text": "The night before Wednesday's Music City Bowl, Penn State's marching band and Kentucky's were scheduled for a battle of the bands on Nashville's Broadway. At Nissan Stadium the next afternoon, Penn State vs Kentucky took until the fourth quarter to settle its own contest. The Nittany Lions came back to beat the Wildcats 27-20.\n\nRocco Becht gave us an early jolt, throwing 46 yards to Benjamin Brahmer for a touchdown, and later ran in from a yard out for a 14-7 lead. Kentucky kept coming. Ty Bryant intercepted Becht to set up Jovantae Barnes's 19-yard touchdown run, then returned a Becht fumble 42 yards for Kentucky's first lead. Adam Zouagui added two field goals in the second quarter, and Kentucky led 20-14 at halftime.\n\nThat is where our defense took charge. Third quarter: Kentucky lost a fumble deep in Penn State territory, recovered by Cam Smith, and Ryan Barker followed with a 40-yard field goal. Fourth quarter: Ibn McDaniels intercepted Matt Ponatoski. On the next drive, Alex Manske threw 16 yards to Brett Eskildsen, and we led 24-20 with 6:12 remaining.\n\nManske had replaced Becht in the second quarter. He completed 6 of 16 throws, and nobody is framing those numbers, but the one that mattered most was his touchdown to Eskildsen in the fourth quarter. Later, Ryan Barker's 50-yard field goal widened the lead, and McDaniels intercepted Ponatoski again with 1:54 left. Kooper Ebel led our defense with 10 tackles.\n\nBrahmer deserves his own verse in whatever song Nashville writes about this game. He caught nine balls for 161 yards, while the rest of Penn State combined for five receptions and 46 yards. Kentucky knew where the ball was going and still couldn't stop it.\n\nNine penalties and three turnovers? We have to clean those up. Still, Kentucky went scoreless in the second half, and Matt Campbell finishes his first season 8-5 with a bowl trophy. We Are! Penn State!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The night before Wednesday's Music City Bowl, Penn State's marching band and Kentucky's were scheduled for a battle of the bands on Nashville's Broadway. At Nissan Stadium the next afternoon, Penn State vs Kentucky took until the fourth quarter to settle its own contest. The Nittany Lions came back to beat the Wildcats 27-20."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rocco Becht gave us an early jolt, throwing 46 yards to Benjamin Brahmer for a touchdown, and later ran in from a yard out for a 14-7 lead. Kentucky kept coming. Ty Bryant intercepted Becht to set up Jovantae Barnes's 19-yard touchdown run, then returned a Becht fumble 42 yards for Kentucky's first lead. Adam Zouagui added two field goals in the second quarter, and Kentucky led 20-14 at halftime."
+        },
+        {
+          "type": "paragraph",
+          "text": "That is where our defense took charge. Third quarter: Kentucky lost a fumble deep in Penn State territory, recovered by Cam Smith, and Ryan Barker followed with a 40-yard field goal. Fourth quarter: Ibn McDaniels intercepted Matt Ponatoski. On the next drive, Alex Manske threw 16 yards to Brett Eskildsen, and we led 24-20 with 6:12 remaining."
+        },
+        {
+          "type": "paragraph",
+          "text": "Manske had replaced Becht in the second quarter. He completed 6 of 16 throws, and nobody is framing those numbers, but the one that mattered most was his touchdown to Eskildsen in the fourth quarter. Later, Ryan Barker's 50-yard field goal widened the lead, and McDaniels intercepted Ponatoski again with 1:54 left. Kooper Ebel led our defense with 10 tackles."
+        },
+        {
+          "type": "paragraph",
+          "text": "Brahmer deserves his own verse in whatever song Nashville writes about this game. He caught nine balls for 161 yards, while the rest of Penn State combined for five receptions and 46 yards. Kentucky knew where the ball was going and still couldn't stop it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nine penalties and three turnovers? We have to clean those up. Still, Kentucky went scoreless in the second half, and Matt Campbell finishes his first season 8-5 with a bowl trophy. We Are! Penn State!"
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Penn State beat Kentucky 27-20 in the Music City Bowl on Wednesday, Dec. 30, at Nissan Stadium in Nashville, finishing 8-5."
+        },
+        {
+          "type": "fact",
+          "text": "Benjamin Brahmer caught nine balls for 161 yards and a touchdown, and Ibn McDaniels made two fourth-quarter interceptions."
+        },
+        {
+          "type": "jab",
+          "text": "Kentucky led 20-14 at halftime. The Wildcats scored zero points after that."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Penn State 27, Kentucky 20 (Dec. 30, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874428"
+        },
+        {
+          "label": "ESPN recap (AP), Penn State 27, Kentucky 20 (Dec. 30, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874428"
+        },
+        {
+          "label": "Penn State Athletics, Music City Bowl recap: Penn State 27, Kentucky 20 (Dec. 30, 2026)",
+          "url": "https://gopsusports.com/news/2026/12/30/second-half-shutout-powers-penn-state-football-to-27-20-music-city-bowl-victory-over-kentucky"
+        },
+        {
+          "label": "On3, Going to the Music City Bowl? Here's where to find fellow Kentucky fans",
+          "url": "https://www.on3.com/teams/kentucky-wildcats/news/going-to-the-music-city-bowl-heres-where-to-find-fellow-kentucky-fans/"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-louisville",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "louisville",
+      "team_ids": [
+        "louisville"
+      ],
+      "tab_id": "acc",
+      "game_id": "401874427",
+      "title": "Louisville vs Auburn: Cardinals collapse in Gator Bowl",
+      "byline": "Bianca Thornberry, The Louisville Fanatic",
+      "matchup": "Final: Louisville Cardinals (8-5) 17, Auburn Tigers (9-4) 61, Wed., Dec. 30, EverBank Stadium, Jacksonville. Season complete",
+      "date": "2026-12-30",
+      "word_count": 328,
+      "text": "Louisville will remember Wednesday's Gator Bowl at EverBank Stadium for all the wrong reasons. This was Jacksonville's last Gator Bowl before the stadium closes for an extended renovation; the 2027 edition is headed to Gainesville. Auburn 61, Louisville 17 is not the mark I wanted the Cardinals to leave there.\n\nI'll say this for our first half: we competed. In Louisville vs Auburn, Briggs Cherry threw a 20-yard touchdown to TreyShun Hurry in the first quarter. Carson Hilbert tied the game 10-10 with a 27-yard field goal in the second. When Auburn went ahead 17-10, Cherry drove us 70 yards in 37 seconds, and Keyjuan Brown scored on a 4-yard run. Tied again, 17-17.\n\nRayshawn Pleasant returned the very next kickoff 100 yards for an Auburn touchdown. We still got a late chance when Myles Norwood recovered a muffed Auburn punt, but the half ended with us failing to score, trailing 24-17. That sequence changed the whole afternoon.\n\nAfter halftime, our offense stopped producing. Auburn scored three third-quarter touchdowns: Byrum Brown threw to Chas Nimrod, Brown ran in from 2 yards out, and Brown threw to Jake Johnson. Auburn's quarterback finished with 204 rushing yards and five touchdowns. Whenever he got into space, we looked a step late. Blake Ruffin kept fighting and led Louisville with 13 tackles, but as a team we never found a defense that could contain him.\n\nWe lost three fumbles and converted only 2 of 14 third downs. In the second half, every Louisville drive ended in a punt or a lost fumble. Cherry finished 22 of 29 for 180 yards without an interception, and Hurry caught six balls for 89 yards. Those two gave us something to build on, and I appreciate every Cardinal who stayed and played.\n\nEight wins and five losses is a respectable season, but there's no sugarcoating this ending. Jeff Brohm has until Richmond visits on Aug. 28 to get this corrected. I'll be watching, Cardinals. Go Cards.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Louisville will remember Wednesday's Gator Bowl at EverBank Stadium for all the wrong reasons. This was Jacksonville's last Gator Bowl before the stadium closes for an extended renovation; the 2027 edition is headed to Gainesville. Auburn 61, Louisville 17 is not the mark I wanted the Cardinals to leave there."
+        },
+        {
+          "type": "paragraph",
+          "text": "I'll say this for our first half: we competed. In Louisville vs Auburn, Briggs Cherry threw a 20-yard touchdown to TreyShun Hurry in the first quarter. Carson Hilbert tied the game 10-10 with a 27-yard field goal in the second. When Auburn went ahead 17-10, Cherry drove us 70 yards in 37 seconds, and Keyjuan Brown scored on a 4-yard run. Tied again, 17-17."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rayshawn Pleasant returned the very next kickoff 100 yards for an Auburn touchdown. We still got a late chance when Myles Norwood recovered a muffed Auburn punt, but the half ended with us failing to score, trailing 24-17. That sequence changed the whole afternoon."
+        },
+        {
+          "type": "paragraph",
+          "text": "After halftime, our offense stopped producing. Auburn scored three third-quarter touchdowns: Byrum Brown threw to Chas Nimrod, Brown ran in from 2 yards out, and Brown threw to Jake Johnson. Auburn's quarterback finished with 204 rushing yards and five touchdowns. Whenever he got into space, we looked a step late. Blake Ruffin kept fighting and led Louisville with 13 tackles, but as a team we never found a defense that could contain him."
+        },
+        {
+          "type": "paragraph",
+          "text": "We lost three fumbles and converted only 2 of 14 third downs. In the second half, every Louisville drive ended in a punt or a lost fumble. Cherry finished 22 of 29 for 180 yards without an interception, and Hurry caught six balls for 89 yards. Those two gave us something to build on, and I appreciate every Cardinal who stayed and played."
+        },
+        {
+          "type": "paragraph",
+          "text": "Eight wins and five losses is a respectable season, but there's no sugarcoating this ending. Jeff Brohm has until Richmond visits on Aug. 28 to get this corrected. I'll be watching, Cardinals. Go Cards."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Auburn beat Louisville 61-17 in the Gator Bowl on Wednesday, Dec. 30, at EverBank Stadium in Jacksonville; Louisville finished 8-5."
+        },
+        {
+          "type": "fact",
+          "text": "TreyShun Hurry caught six balls for 89 yards and a touchdown, and Blake Ruffin led Louisville with 13 tackles."
+        },
+        {
+          "type": "jab",
+          "text": "Louisville gained 357 yards for the game but scored nothing in the second half."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Auburn 61, Louisville 17 (Dec. 30, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874427"
+        },
+        {
+          "label": "ESPN recap (AP), Auburn 61, Louisville 17 (Dec. 30, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874427"
+        },
+        {
+          "label": "Jacksonville Today, Auburn embraces Gator Bowl and annihilates Louisville (Dec. 30, 2026)",
+          "url": "https://jaxtoday.org/2026/12/30/gator-bowl/"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    },
+    {
+      "id": "fanatic_team-auburn",
+      "kind": "fanatic_team",
+      "league": "college",
+      "team_id": "auburn",
+      "team_ids": [
+        "auburn"
+      ],
+      "tab_id": "sec",
+      "game_id": "401874427",
+      "title": "Auburn vs Louisville: Byrum Brown rules Gator Bowl",
+      "byline": "Lacey Bellamy, The Auburn Fanatic",
+      "matchup": "Final: Louisville Cardinals (8-5) 17, Auburn Tigers (9-4) 61, Wed., Dec. 30, EverBank Stadium, Jacksonville. Season complete",
+      "date": "2026-12-30",
+      "word_count": 321,
+      "text": "Jacksonville, thank you for the send-off. Wednesday's Gator Bowl between the Auburn Tigers and Louisville Cardinals was the last at EverBank Stadium before its renovation closure; next year's game moves to Gainesville. For this farewell, Auburn scored 61 points, the most in Gator Bowl history, and beat Louisville 61-17. War Eagle!\n\nDon't let that score fool you into thinking we strolled through the first half. Alex McPherson opened the scoring with a 36-yard field goal, and the Cardinals kept answering. Louisville tied it 17-17 with 1:14 left before halftime. Rayshawn Pleasant responded by returning the ensuing kickoff 100 yards for a touchdown. That's 100 yards of orange and blue heaven.\n\nByrum Brown made his final college game one for the Auburn family album. He rushed 22 times for 204 yards, with two touchdowns from 2 yards out, and completed 19 of 26 throws for 179 yards and three more scores. Jake Johnson caught two of those touchdowns, and Chas Nimrod took the other 45 yards early in the third quarter.\n\nNimrod's touchdown was the first of three Auburn scores in the third quarter. Brown ran in for the second, and Johnson caught the third, putting us ahead 45-17. Louisville didn't score after halftime. The defense held the Cardinals to 2 of 14 on third down for the game, and Auburn recovered three Louisville fumbles.\n\nWe weren't done scoring, either. Cody Sigler ran in from a yard out early in the fourth quarter, McPherson kicked a 35-yard field goal, and Tristan Ti'a found DeShawn Spencer for a 4-yard touchdown. Jeremiah Cobb also broke 100 rushing yards, with 107 on 15 carries, as Auburn piled up 588 yards.\n\nOur trip back to this bowl came 52 years after our previous Gator Bowl appearance. Alex Golesh's first season ends at 9-4, with our first bowl win since 2018. Let's go, Plains! I'm grateful to every Tiger who gave this season that kind of finish.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Jacksonville, thank you for the send-off. Wednesday's Gator Bowl between the Auburn Tigers and Louisville Cardinals was the last at EverBank Stadium before its renovation closure; next year's game moves to Gainesville. For this farewell, Auburn scored 61 points, the most in Gator Bowl history, and beat Louisville 61-17. War Eagle!"
+        },
+        {
+          "type": "paragraph",
+          "text": "Don't let that score fool you into thinking we strolled through the first half. Alex McPherson opened the scoring with a 36-yard field goal, and the Cardinals kept answering. Louisville tied it 17-17 with 1:14 left before halftime. Rayshawn Pleasant responded by returning the ensuing kickoff 100 yards for a touchdown. That's 100 yards of orange and blue heaven."
+        },
+        {
+          "type": "paragraph",
+          "text": "Byrum Brown made his final college game one for the Auburn family album. He rushed 22 times for 204 yards, with two touchdowns from 2 yards out, and completed 19 of 26 throws for 179 yards and three more scores. Jake Johnson caught two of those touchdowns, and Chas Nimrod took the other 45 yards early in the third quarter."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nimrod's touchdown was the first of three Auburn scores in the third quarter. Brown ran in for the second, and Johnson caught the third, putting us ahead 45-17. Louisville didn't score after halftime. The defense held the Cardinals to 2 of 14 on third down for the game, and Auburn recovered three Louisville fumbles."
+        },
+        {
+          "type": "paragraph",
+          "text": "We weren't done scoring, either. Cody Sigler ran in from a yard out early in the fourth quarter, McPherson kicked a 35-yard field goal, and Tristan Ti'a found DeShawn Spencer for a 4-yard touchdown. Jeremiah Cobb also broke 100 rushing yards, with 107 on 15 carries, as Auburn piled up 588 yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our trip back to this bowl came 52 years after our previous Gator Bowl appearance. Alex Golesh's first season ends at 9-4, with our first bowl win since 2018. Let's go, Plains! I'm grateful to every Tiger who gave this season that kind of finish."
+        }
+      ],
+      "summary": [
+        {
+          "type": "fact",
+          "text": "Auburn beat Louisville 61-17 in the Gator Bowl on Wednesday, Dec. 30, at EverBank Stadium in Jacksonville, finishing 9-4."
+        },
+        {
+          "type": "fact",
+          "text": "Byrum Brown rushed for 204 yards and two touchdowns and threw for 179 yards and three touchdowns."
+        },
+        {
+          "type": "jab",
+          "text": "Louisville tied the game 17-17 late in the first half. Auburn answered with 44 unanswered points."
+        }
+      ],
+      "sources": [
+        {
+          "label": "ESPN box score, Auburn 61, Louisville 17 (Dec. 30, 2026)",
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401874427"
+        },
+        {
+          "label": "ESPN recap (AP), Auburn 61, Louisville 17 (Dec. 30, 2026)",
+          "url": "https://www.espn.com/college-football/recap?gameId=401874427"
+        },
+        {
+          "label": "Jacksonville Today, Auburn embraces Gator Bowl and annihilates Louisville (Dec. 30, 2026)",
+          "url": "https://jaxtoday.org/2026/12/30/gator-bowl/"
+        },
+        {
+          "label": "Auburn Athletics, Auburn returns to Gator Bowl after 52 years to face Louisville (Dec. 6, 2026)",
+          "url": "https://auburntigers.com/news/2026/12/06/auburn-returns-to-gator-bowl-after-52-years-to-face-louisville"
+        }
+      ],
+      "sources_display": "button",
+      "age_21": false,
+      "sponsored": false,
+      "venues": []
+    }
+  ]
+}
